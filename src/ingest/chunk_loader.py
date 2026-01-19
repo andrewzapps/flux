@@ -32,12 +32,16 @@ def get_document_id_by_external_id(cur, source: str, external_id: str) -> int:
 def generate_embeddings(texts: List[str]) -> List[List[float]]:
     from langchain_ollama import OllamaEmbeddings
     
-    embeddings_model = OllamaEmbeddings(model="mistral:7b")
+    embeddings_model = OllamaEmbeddings(model="nomic-embed-text")
     return embeddings_model.embed_documents(texts)
 
 
 def load_chunks(chunks_file: Path, batch_size: int = 100, generate_embeddings_flag: bool = True) -> tuple:
     start_time = time.time()
+    
+    with open(chunks_file, 'r', encoding='utf-8') as f:
+        total_lines = sum(1 for line in f if line.strip())
+    
     conn = get_db_connection()
     cur = conn.cursor()
     
@@ -47,9 +51,10 @@ def load_chunks(chunks_file: Path, batch_size: int = 100, generate_embeddings_fl
     total_chunks = 0
     embedding_time = 0
     db_time = 0
+    last_progress_time = time.time()
     
     with open(chunks_file, 'r', encoding='utf-8') as f:
-        for line in f:
+        for line_num, line in enumerate(f, 1):
             line = line.strip()
             if not line:
                 continue
@@ -60,9 +65,10 @@ def load_chunks(chunks_file: Path, batch_size: int = 100, generate_embeddings_fl
                 total_chunks += 1
                 
                 if len(batch) >= batch_size:
-                    batch_start = time.time()
-                    count, skip_count, emb_time, insert_time = _insert_chunk_batch(cur, conn, batch, generate_embeddings_flag)
-                    batch_end = time.time()
+                    count, skip_count, emb_time, insert_time = _insert_chunk_batch(
+                        cur, conn, batch, generate_embeddings_flag, 
+                        total_chunks, total_lines, start_time
+                    )
                     inserted += count
                     skipped += skip_count
                     embedding_time += emb_time
@@ -72,7 +78,10 @@ def load_chunks(chunks_file: Path, batch_size: int = 100, generate_embeddings_fl
                 continue
     
     if batch:
-        count, skip_count, emb_time, insert_time = _insert_chunk_batch(cur, conn, batch, generate_embeddings_flag)
+        count, skip_count, emb_time, insert_time = _insert_chunk_batch(
+            cur, conn, batch, generate_embeddings_flag,
+            total_chunks, total_lines, start_time
+        )
         inserted += count
         skipped += skip_count
         embedding_time += emb_time
@@ -82,34 +91,35 @@ def load_chunks(chunks_file: Path, batch_size: int = 100, generate_embeddings_fl
     cur.close()
     conn.close()
     
+    print(f"\n{'='*60}")
+    print("Benchmark Results:")
+    print(f"{'='*60}")
+    print(f"Total chunks processed: {total_chunks}")
+    print(f"Chunks inserted: {inserted}")
+    print(f"Chunks skipped: {skipped}")
+    print(f"\nTiming:")
+    print(f"  Total time: {total_time:.2f}s")
     if generate_embeddings_flag:
-        print(f"\n{'='*60}")
-        print("Benchmark Results:")
-        print(f"{'='*60}")
-        print(f"Total chunks processed: {total_chunks}")
-        print(f"Chunks inserted: {inserted}")
-        print(f"Chunks skipped: {skipped}")
-        print(f"\nTiming:")
-        print(f"  Total time: {total_time:.2f}s")
         print(f"  Embedding generation: {embedding_time:.2f}s ({embedding_time/total_time*100:.1f}%)")
-        print(f"  Database operations: {db_time:.2f}s ({db_time/total_time*100:.1f}%)")
-        print(f"  Other overhead: {total_time - embedding_time - db_time:.2f}s")
-        print(f"\nPerformance:")
-        if embedding_time > 0:
-            print(f"  Embeddings per second: {total_chunks/embedding_time:.2f}")
-        if total_time > 0:
-            print(f"  Overall chunks per second: {total_chunks/total_time:.2f}")
-        print(f"{'='*60}")
+    print(f"  Database operations: {db_time:.2f}s ({db_time/total_time*100:.1f}%)")
+    print(f"  Other overhead: {total_time - embedding_time - db_time:.2f}s")
+    print(f"\nPerformance:")
+    if generate_embeddings_flag and embedding_time > 0:
+        print(f"  Embeddings per second: {total_chunks/embedding_time:.2f}")
+    if total_time > 0:
+        print(f"  Overall chunks per second: {total_chunks/total_time:.2f}")
+    print(f"{'='*60}")
     
     return inserted, skipped
 
 
-def _insert_chunk_batch(cur, conn, batch: List[Dict], should_generate_embeddings: bool) -> tuple:
+def _insert_chunk_batch(cur, conn, batch: List[Dict], should_generate_embeddings: bool, 
+                       current_count: int, total_count: int, start_time: float) -> tuple:
     values = []
     embedding_time = 0
     db_time = 0
     
-    for chunk in batch:
+    for idx, chunk in enumerate(batch):
         source = chunk.get("metadata", {}).get("source", "reactome")
         external_id = chunk.get("metadata", {}).get("external_id", "")
         
@@ -128,6 +138,13 @@ def _insert_chunk_batch(cur, conn, batch: List[Dict], should_generate_embeddings
             embedding_time += time.time() - emb_start
             if embeddings:
                 embedding = embeddings[0]
+            
+            elapsed = time.time() - start_time
+            progress = (current_count - len(batch) + idx + 1) / total_count * 100
+            rate = (current_count - len(batch) + idx + 1) / elapsed if elapsed > 0 else 0
+            eta = (total_count - (current_count - len(batch) + idx + 1)) / rate if rate > 0 else 0
+            print(f"\r  [{current_count - len(batch) + idx + 1}/{total_count}] {progress:.1f}% | "
+                  f"Rate: {rate:.2f} chunks/s | ETA: {eta:.0f}s", end='', flush=True)
         
         values.append((
             document_id,
@@ -157,8 +174,10 @@ def _insert_chunk_batch(cur, conn, batch: List[Dict], should_generate_embeddings
         db_time = time.time() - db_start
         inserted = len(result)
         skipped = len(batch) - inserted
-    except Exception:
+    except Exception as e:
         conn.rollback()
+        print(f"\nError inserting batch: {e}")
+        print(f"Sample values: document_id={values[0][0] if values else None}, chunk_index={values[0][1] if values else None}")
         skipped = len(batch)
         inserted = 0
     
@@ -176,7 +195,6 @@ if __name__ == "__main__":
     generate_embeds = True
     
     print(f"Loading chunks from {chunks_file}...")
-    print("Generating embeddings with Ollama (mistral:7b)...")
     
     inserted, skipped = load_chunks(chunks_file, generate_embeddings_flag=generate_embeds)
     print(f"Inserted {inserted} chunks")

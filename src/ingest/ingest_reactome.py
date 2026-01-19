@@ -68,7 +68,7 @@ def main(
         )
         print(f"✓ Normalized {len(documents)} documents")
         print(f"✓ Documents saved to {documents_file}")
-        print(f"✓ Created {len(chunks)} semantic chunks with Ollama (mistral:7b)")
+        print(f"✓ Created {len(chunks)} semantic chunks with Ollama (nomic-embed-text)")
         print(f"✓ Chunks saved to {chunks_file}")
         
         if documents_file.exists():
@@ -108,7 +108,6 @@ def main(
                 use_semantic_chunking=True
             )
             print(f"✓ Normalized {len(documents)} documents")
-            print(f"✓ Created {len(chunks)} semantic chunks with Ollama (mistral:7b)")
         
         if not skip_load:
             if documents_file.exists():

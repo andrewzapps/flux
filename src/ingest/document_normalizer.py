@@ -92,7 +92,7 @@ def normalize_pathways_from_files(
     
     chunker = None
     if use_semantic_chunking:
-        embeddings = OllamaEmbeddings(model="mistral:7b")
+        embeddings = OllamaEmbeddings(model="nomic-embed-text")
         chunker = SemanticChunker(
             embeddings=embeddings,
             breakpoint_threshold_type="percentile",
@@ -145,7 +145,3 @@ if __name__ == "__main__":
         chunks_output_file=chunks_file,
         use_semantic_chunking=True
     )
-    print(f"Normalized {len(documents)} documents")
-    print(f"Created {len(chunks)} semantic chunks with Ollama (mistral:7b)")
-    print(f"Chunks saved to {chunks_file}")
-    print(f"Documents saved to {output_file}")
