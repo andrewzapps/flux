@@ -1,4 +1,5 @@
 from typing import List, Dict
+import numpy as np
 from langchain_experimental.text_splitter import SemanticChunker
 from langchain_ollama import OllamaEmbeddings
 
@@ -17,7 +18,8 @@ def chunk_and_embed_query(query: str) -> List[Dict]:
     results = []
     for idx, chunk in enumerate(text_chunks):
         content = chunk.page_content
-        embedding = embeddings_model.embed_query(content)
+        embedding_list = embeddings_model.embed_query(content)
+        embedding = np.array(embedding_list)
         
         results.append({
             "chunk_index": idx,
@@ -35,4 +37,8 @@ if __name__ == "__main__":
     print(f"Created {len(chunks)} chunks from query")
     for chunk in chunks:
         print(f"  Chunk {chunk['chunk_index']}: {chunk['content'][:80]}...")
-        print(f"    Embedding dimensions: {len(chunk['embedding'])}")
+        embedding = chunk['embedding']
+        if isinstance(embedding, np.ndarray):
+            print(f"    Embedding dimensions: {embedding.shape[0]} (numpy array)")
+        else:
+            print(f"    Embedding dimensions: {len(embedding)}")
