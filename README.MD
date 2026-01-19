@@ -1,0 +1,1 @@
+-note sources are limited for retrieval because semantically embedding each sentence locally takes up a lot of compute and time
