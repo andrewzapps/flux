@@ -28,17 +28,3 @@ def chunk_and_embed_query(query: str) -> List[Dict]:
         })
     
     return results
-
-
-if __name__ == "__main__":
-    test_query = "What is apoptosis and how does it relate to cell death?"
-    
-    chunks = chunk_and_embed_query(test_query)
-    print(f"Created {len(chunks)} chunks from query")
-    for chunk in chunks:
-        print(f"  Chunk {chunk['chunk_index']}: {chunk['content'][:80]}...")
-        embedding = chunk['embedding']
-        if isinstance(embedding, np.ndarray):
-            print(f"    Embedding dimensions: {embedding.shape[0]} (numpy array)")
-        else:
-            print(f"    Embedding dimensions: {len(embedding)}")

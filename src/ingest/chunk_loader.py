@@ -3,6 +3,7 @@ import os
 import time
 from pathlib import Path
 from typing import List, Dict
+import numpy as np
 import psycopg2
 from psycopg2.extras import execute_values
 from dotenv import load_dotenv
@@ -29,11 +30,12 @@ def get_document_id_by_external_id(cur, source: str, external_id: str) -> int:
     return result[0] if result else None
 
 
-def generate_embeddings(texts: List[str]) -> List[List[float]]:
+def generate_embeddings(texts: List[str]) -> np.ndarray:
     from langchain_ollama import OllamaEmbeddings
     
     embeddings_model = OllamaEmbeddings(model="nomic-embed-text")
-    return embeddings_model.embed_documents(texts)
+    embeddings_list = embeddings_model.embed_documents(texts)
+    return np.array(embeddings_list)
 
 
 def load_chunks(chunks_file: Path, batch_size: int = 100, generate_embeddings_flag: bool = True) -> tuple:
@@ -136,7 +138,7 @@ def _insert_chunk_batch(cur, conn, batch: List[Dict], should_generate_embeddings
             emb_start = time.time()
             embeddings = generate_embeddings([content])
             embedding_time += time.time() - emb_start
-            if embeddings:
+            if embeddings.size > 0:
                 embedding = embeddings[0]
             
             elapsed = time.time() - start_time
@@ -146,11 +148,16 @@ def _insert_chunk_batch(cur, conn, batch: List[Dict], should_generate_embeddings
             print(f"\r  [{current_count - len(batch) + idx + 1}/{total_count}] {progress:.1f}% | "
                   f"Rate: {rate:.2f} chunks/s | ETA: {eta:.0f}s", end='', flush=True)
         
+        embedding_value = None
+        if embedding is not None:
+            embedding_list = embedding.tolist() if isinstance(embedding, np.ndarray) else embedding
+            embedding_value = json.dumps(embedding_list)
+        
         values.append((
             document_id,
             chunk_index,
             content,
-            json.dumps(embedding) if embedding else None,
+            embedding_value,
             metadata
         ))
     
