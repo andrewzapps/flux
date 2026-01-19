@@ -1,0 +1,735 @@
+{
+  "pathway_id": "R-HSA-167169",
+  "details": {
+    "dbId": 167169,
+    "displayName": "HIV Transcription Elongation",
+    "stId": "R-HSA-167169",
+    "stIdVersion": "R-HSA-167169.4",
+    "created": {
+      "dbId": 167170,
+      "displayName": "Matthews, L, 2005-10-11 08:41:32",
+      "dateTime": "2005-10-11 12:41:32",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 9847082,
+      "displayName": "Weiser, Joel, 2023-10-12",
+      "dateTime": "2023-10-12 00:40:25",
+      "note": "Pathway updated date",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": true,
+    "isInferred": true,
+    "maxDepth": 4,
+    "name": [
+      "HIV Transcription Elongation"
+    ],
+    "releaseDate": "2005-06-13",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 165064,
+        "displayName": "Matthews, L, Rice, AP, 2005-07-27 00:00:00",
+        "dateTime": "2005-07-27 04:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "crossReference": [
+      {
+        "dbId": 12000648,
+        "displayName": "Mondo:0005109",
+        "databaseName": "Mondo",
+        "identifier": "0005109",
+        "url": "https://monarchinitiative.org/MONDO:0005109",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "disease": [
+      {
+        "dbId": 1660559,
+        "displayName": "Human immunodeficiency virus infectious disease",
+        "databaseName": "DOID",
+        "definition": "A viral infectious disease that results_in destruction of immune system, leading to life-threatening opportunistic infections and cancers, has_material_basis_in Human immunodeficiency virus 1 or has_material_basis_in Human immunodeficiency virus 2, which are transmitted_by sexual contact, transmitted_by transfer of blood, semen, vaginal fluid, pre-ejaculate, or breast milk, transmitted_by congenital method, and transmitted_by contaminated needles. The virus infects helper T cells (CD4+ T cells) which are directly or indirectly destroyed, macrophages, and dendritic cells. The infection has_symptom diarrhea, has_symptom fatigue, has_symptom fever, has_symptom vaginal yeast infection, has_symptom headache, has_symptom mouth sores, has_symptom muscle aches, has_symptom sore throat, and has_symptom swollen lymph glands.",
+        "identifier": "526",
+        "name": [
+          "Human immunodeficiency virus infectious disease"
+        ],
+        "synonym": [
+          "HIV infection"
+        ],
+        "url": "https://www.ebi.ac.uk/ols/ontologies/doid/terms?obo_id=DOID:526",
+        "className": "Disease",
+        "schemaClass": "Disease"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 165066,
+        "displayName": "Matthews, L, 2005-07-26 23:29:22",
+        "dateTime": "2005-07-27 03:29:22",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 167172,
+        "displayName": "Transcription of the HIV genome",
+        "stId": "R-HSA-167172",
+        "stIdVersion": "R-HSA-167172.4",
+        "isInDisease": true,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "Transcription of the HIV genome"
+        ],
+        "releaseDate": "2006-01-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000648
+        ],
+        "literatureReference": [
+          {
+            "dbId": 167724,
+            "displayName": "Tackling Tat",
+            "title": "Tackling Tat",
+            "journal": "J Mol Biol",
+            "pages": "235-54",
+            "pubMedIdentifier": 10550206,
+            "volume": 293,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10550206",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 165620,
+            "displayName": "Retroviruses as model systems for the study of nuclear RNA export",
+            "title": "Retroviruses as model systems for the study of nuclear RNA export",
+            "journal": "Virology",
+            "pages": "203-10",
+            "pubMedIdentifier": 9791012,
+            "volume": 249,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9791012",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-12-08",
+        "hasEvent": [
+          167169
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "figure": [
+      {
+        "dbId": 167487,
+        "displayName": "/figures/TAT_mediated_Elong.jpg",
+        "url": "/figures/TAT_mediated_Elong.jpg",
+        "className": "Figure",
+        "schemaClass": "Figure"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 17842,
+      "displayName": "transcription elongation by RNA polymerase II",
+      "accession": "0006368",
+      "databaseName": "GO",
+      "definition": "The extension of an RNA molecule after transcription pausing and promoter clearance at an RNA polymerase II promoter by the addition of ribonucleotides catalyzed by RNA polymerase II.",
+      "name": "transcription elongation by RNA polymerase II",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0006368",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "inferredFrom": [
+      {
+        "dbId": 75955,
+        "displayName": "RNA Polymerase II Transcription Elongation",
+        "stId": "R-HSA-75955",
+        "stIdVersion": "R-HSA-75955.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "RNA Polymerase II Transcription Elongation"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 113808,
+            "displayName": "Different phosphorylated forms of RNA polymerase II and associated mRNA processing factors during transcription.",
+            "title": "Different phosphorylated forms of RNA polymerase II and associated mRNA processing factors during transcription.",
+            "journal": "Genes Dev",
+            "pages": "2452-60",
+            "pubMedIdentifier": 11018013,
+            "volume": 14,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11018013",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 113793,
+            "displayName": "The RNA polymerase II elongation complex.",
+            "title": "The RNA polymerase II elongation complex.",
+            "journal": "Annu Rev Biochem",
+            "pages": "693-715",
+            "pubMedIdentifier": 12676794,
+            "volume": 72,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12676794",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 113809,
+            "displayName": "Running with RNA polymerase: eukaryotic transcript elongation.",
+            "title": "Running with RNA polymerase: eukaryotic transcript elongation.",
+            "journal": "Trends Genet",
+            "pages": "543-50",
+            "pubMedIdentifier": 14550628,
+            "volume": 19,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14550628",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "orthologousEvent": [
+          167169
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-12-08",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "literatureReference": [
+      167724,
+      {
+        "dbId": 167786,
+        "displayName": "Regulation of TAK/P-TEFb in CD4+ T lymphocytes and macrophages",
+        "title": "Regulation of TAK/P-TEFb in CD4+ T lymphocytes and macrophages",
+        "journal": "Curr HIV Res",
+        "pages": "395-404",
+        "pubMedIdentifier": 15049426,
+        "volume": 1,
+        "year": 2003,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/15049426",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "relatedSpecies": [
+      {
+        "dbId": 164493,
+        "displayName": "Human immunodeficiency virus 1",
+        "name": [
+          "Human immunodeficiency virus 1",
+          "Human immunodeficiency virus type 1",
+          "HIV1",
+          "HIV-1",
+          "Human immunodeficiency virus type 1 (isolate 90CF056 group M subtype H)",
+          "Human immunodeficiency virus type 1 (isolate 92BR025 group M subtype C)",
+          "Human immunodeficiency virus type 1 (isolate 92NG083 group M subtype G)",
+          "Human immunodeficiency virus type 1 (isolate 93BR020 group M subtype F1)",
+          "Human immunodeficiency virus type 1 (isolate 96CM-MP535 group M subtype K)",
+          "Human immunodeficiency virus type 1 (isolate 97ZR-EQTB11 group M subtype K)",
+          "Human immunodeficiency virus type 1 (isolate ANT70 group O)",
+          "Human immunodeficiency virus type 1 (isolate ARV2/SF2 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate BH10 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate BH5 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate BH8 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate BRU/LAI group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate BRVA group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate CDC-451 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate ELI group M subtype D)",
+          "Human immunodeficiency virus type 1 (isolate ETH2220 group M subtype C)",
+          "Human immunodeficiency virus type 1 (isolate HXB2 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate HXB3 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate JH32 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate JRCSF group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate KB-1/ETR group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate Lai group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate LW123 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate MAL group M subtype A)",
+          "Human immunodeficiency virus type 1 (isolate MFA group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate MN group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate MP255 group M subtype F2)",
+          "Human immunodeficiency virus type 1 (isolate MP257 group M subtype F2)",
+          "Human immunodeficiency virus type 1 (isolate MVP5180 group O)",
+          "Human immunodeficiency virus type 1 (isolate N1T-A group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate NDK group M subtype D)",
+          "Human immunodeficiency virus type 1 (isolate NY5 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate OYI group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate PCV12 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate RF/HAT3 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate SC group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate SE6165 group M subtype G)",
+          "Human immunodeficiency virus type 1 (isolate SE9173 group M subtype J)",
+          "Human immunodeficiency virus type 1 (isolate SE9280 group M subtype J)",
+          "Human immunodeficiency virus type 1 (isolate SF162 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate SF33 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate U455 group M subtype A)",
+          "Human immunodeficiency virus type 1 (isolate VI850 group M subtype F1)",
+          "Human immunodeficiency virus type 1 (isolate VI991 group M subtype H)",
+          "Human immunodeficiency virus type 1 (isolate WMJ1 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate WMJ22 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate YBF106 group N)",
+          "Human immunodeficiency virus type 1 (isolate YBF30 group N)",
+          "Human immunodeficiency virus type 1 (isolate YU-2 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate Z2/CDC-Z34 group M subtype D)",
+          "Human immunodeficiency virus type 1 (isolate Z3 group M subtype U)",
+          "Human immunodeficiency virus type 1 (isolate Z321 group M subtype A)",
+          "Human immunodeficiency virus type 1 (isolate Z6 group M subtype D)",
+          "Human immunodeficiency virus type 1 (isolate Z84 group M subtype D)",
+          "Human immunodeficiency virus type 1 (strain 89.6 group M subtype B)"
+        ],
+        "taxId": "11676",
+        "crossReference": [
+          {
+            "dbId": 164488,
+            "displayName": "NCBI_taxonomy:11676",
+            "databaseName": "NCBI Taxonomy",
+            "identifier": "11676",
+            "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=11676",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "abbreviation": "HIV",
+        "className": "Species",
+        "schemaClass": "Species"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 170741,
+        "displayName": "In the absence of the HIV-1 protein Tat, transcription of th...",
+        "text": "In the absence of the HIV-1 protein Tat, transcription of the proviral DNA is inefficient and results in the production of truncated transcripts (Kao et al., 1987). While initiation of transcription from the HIV-1 LTR and formation of the early elongation complex occurs normally, transcription elongation is incomplete with non-processive polymerases disengaging from the proviral DNA template prematurely (reviewed in Karn 1999). The mechanism of Tat-mediated elongation is described below.",
+        "literatureReference": [
+          167724,
+          {
+            "dbId": 170634,
+            "displayName": "Anti-termination of transcription within the long terminal repeat of HIV-1 by tat gene product",
+            "title": "Anti-termination of transcription within the long terminal repeat of HIV-1 by tat gene product",
+            "journal": "Nature",
+            "pages": "489-93",
+            "pubMedIdentifier": 2825027,
+            "volume": 330,
+            "year": 1987,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/2825027",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9790593,
+        "displayName": "Update Tracker - [Pathway:167169] HIV Transcription Elongation - v33:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          167169
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9784080,
+        "displayName": "Update Tracker - [Pathway:167169] HIV Transcription Elongation - v54:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          167169
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9789302,
+        "displayName": "Update Tracker - [Pathway:167169] HIV Transcription Elongation - v38:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          167169
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9775451,
+        "displayName": "Update Tracker - [Pathway:167169] HIV Transcription Elongation - v79:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          167169
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2021-12-08",
+    "hasEvent": [
+      {
+        "dbId": 167158,
+        "displayName": "Formation of the HIV-1 Early Elongation Complex",
+        "stId": "R-HSA-167158",
+        "stIdVersion": "R-HSA-167158.4",
+        "isInDisease": true,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Formation of the HIV-1 Early Elongation Complex"
+        ],
+        "releaseDate": "2005-04-11",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000648
+        ],
+        "eventOf": [
+          167169
+        ],
+        "literatureReference": [
+          {
+            "dbId": 113794,
+            "displayName": "Evidence that negative elongation factor represses transcription elongation through binding to a DRB sensitivity-inducing factor/RNA polymerase II complex and RNA.",
+            "title": "Evidence that negative elongation factor represses transcription elongation through binding to a DRB sensitivity-inducing factor/RNA polymerase II complex and RNA.",
+            "journal": "Mol Cell Biol",
+            "pages": "2918-27",
+            "pubMedIdentifier": 11940650,
+            "volume": 22,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11940650",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 113797,
+            "displayName": "Structure-function analysis of human Spt4: evidence that hSpt4 and hSpt5 exert their roles in transcriptional elongation as parts of the DSIF complex.",
+            "title": "Structure-function analysis of human Spt4: evidence that hSpt4 and hSpt5 exert their roles in transcriptional elongation as parts of the DSIF complex.",
+            "journal": "Genes Cells",
+            "pages": "371-8",
+            "pubMedIdentifier": 12653964,
+            "volume": 8,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12653964",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 113810,
+            "displayName": "FCP1, a phosphatase specific for the heptapeptide repeat of the largest subunit of RNA polymerase II, stimulates transcription elongation.",
+            "title": "FCP1, a phosphatase specific for the heptapeptide repeat of the largest subunit of RNA polymerase II, stimulates transcription elongation.",
+            "journal": "Mol Cell Biol",
+            "pages": "7543-52",
+            "pubMedIdentifier": 12370301,
+            "volume": 22,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12370301",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-12-08",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 167246,
+        "displayName": "Tat-mediated elongation of the HIV-1 transcript",
+        "stId": "R-HSA-167246",
+        "stIdVersion": "R-HSA-167246.4",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "Tat-mediated elongation of the HIV-1 transcript"
+        ],
+        "releaseDate": "2006-01-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000648
+        ],
+        "eventOf": [
+          167169
+        ],
+        "literatureReference": [
+          167724,
+          170634,
+          {
+            "dbId": 170749,
+            "displayName": "A new paradigm in eukaryotic biology: HIV Tat and the control of transcriptional elongation",
+            "title": "A new paradigm in eukaryotic biology: HIV Tat and the control of transcriptional elongation",
+            "journal": "PLoS Biol",
+            "pages": "e76",
+            "pubMedIdentifier": 15719065,
+            "volume": 3,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15719065",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 170773,
+            "displayName": "Human immunodeficiency virus 1 tat protein binds trans-activation-responsive region (TAR) RNA in vitro",
+            "title": "Human immunodeficiency virus 1 tat protein binds trans-activation-responsive region (TAR) RNA in vitro",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "6925-9",
+            "pubMedIdentifier": 2476805,
+            "volume": 86,
+            "year": 1989,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/2476805",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 170711,
+            "displayName": "Dynamics of human immunodeficiency virus transcription: P-TEFb phosphorylates RD and dissociates negative effectors from the transactivation response element",
+            "title": "Dynamics of human immunodeficiency virus transcription: P-TEFb phosphorylates RD and dissociates negative effectors from the transactivation response element",
+            "journal": "Mol Cell Biol",
+            "pages": "787-95",
+            "pubMedIdentifier": 14701750,
+            "volume": 24,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14701750",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 170767,
+            "displayName": "Domains in the SPT5 protein that modulate its transcriptional regulatory properties",
+            "title": "Domains in the SPT5 protein that modulate its transcriptional regulatory properties",
+            "journal": "Mol Cell Biol",
+            "pages": "2970-83",
+            "pubMedIdentifier": 10757782,
+            "volume": 20,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10757782",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 170766,
+            "displayName": "HIV-1 infection and regulation of Tat function in macrophages",
+            "title": "HIV-1 infection and regulation of Tat function in macrophages",
+            "journal": "Int J Biochem Cell Biol",
+            "pages": "1767-75",
+            "pubMedIdentifier": 15183343,
+            "volume": 36,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15183343",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 170763,
+            "displayName": "Tat modifies the activity of CDK9 to phosphorylate serine 5 of the RNA polymerase II carboxyl-terminal domain during human immunodeficiency virus type 1 transcription",
+            "title": "Tat modifies the activity of CDK9 to phosphorylate serine 5 of the RNA polymerase II carboxyl-terminal domain during human immunodeficiency virus type 1 transcription",
+            "journal": "Mol Cell Biol",
+            "pages": "5077-86",
+            "pubMedIdentifier": 10866664,
+            "volume": 20,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10866664",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 167818,
+            "displayName": "Tat transactivation: a model for the regulation of eukaryotic transcriptional elongation",
+            "title": "Tat transactivation: a model for the regulation of eukaryotic transcriptional elongation",
+            "journal": "Virology",
+            "pages": "245-53",
+            "pubMedIdentifier": 10562489,
+            "volume": 264,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10562489",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 113798,
+            "displayName": "DSIF, a novel transcription elongation factor that regulates RNA polymerase II processivity, is composed of human Spt4 and Spt5 homologs.",
+            "title": "DSIF, a novel transcription elongation factor that regulates RNA polymerase II processivity, is composed of human Spt4 and Spt5 homologs.",
+            "journal": "Genes Dev",
+            "pages": "343-56",
+            "pubMedIdentifier": 9450929,
+            "volume": 12,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9450929",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 170692,
+            "displayName": "Lentivirus Tat proteins specifically associate with a cellular protein kinase, TAK, that hyperphosphorylates the carboxyl-terminal domain of the large subunit of RNA polymerase II: candidate for a Tat cofactor",
+            "title": "Lentivirus Tat proteins specifically associate with a cellular protein kinase, TAK, that hyperphosphorylates the carboxyl-terminal domain of the large subunit of RNA polymerase II: candidate for a Tat cofactor",
+            "journal": "J Virol",
+            "pages": "1612-20",
+            "pubMedIdentifier": 7853496,
+            "volume": 69,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7853496",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 170758,
+            "displayName": "NELF, a multisubunit complex containing RD, cooperates with DSIF to repress RNA polymerase II elongation",
+            "title": "NELF, a multisubunit complex containing RD, cooperates with DSIF to repress RNA polymerase II elongation",
+            "journal": "Cell",
+            "pages": "41-51",
+            "pubMedIdentifier": 10199401,
+            "volume": 97,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10199401",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          113794,
+          {
+            "dbId": 167873,
+            "displayName": "A novel CDK9-associated C-type cyclin interacts directly with HIV-1 Tat and mediates its high-affinity, loop-specific binding to TAR RNA",
+            "title": "A novel CDK9-associated C-type cyclin interacts directly with HIV-1 Tat and mediates its high-affinity, loop-specific binding to TAR RNA",
+            "journal": "Cell",
+            "pages": "451-62",
+            "pubMedIdentifier": 9491887,
+            "volume": 92,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9491887",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2022-04-07",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 167242,
+        "displayName": "Abortive elongation of HIV-1 transcript in the absence of Tat",
+        "stId": "R-HSA-167242",
+        "stIdVersion": "R-HSA-167242.4",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Abortive elongation of HIV-1 transcript in the absence of Tat"
+        ],
+        "releaseDate": "2005-06-13",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000648
+        ],
+        "eventOf": [
+          167169
+        ],
+        "literatureReference": [
+          170634,
+          113798,
+          170758
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-12-08",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

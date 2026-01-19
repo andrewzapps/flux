@@ -1,0 +1,2617 @@
+{
+  "pathway_id": "R-HSA-140837",
+  "details": {
+    "dbId": 140837,
+    "displayName": "Intrinsic Pathway of Fibrin Clot Formation",
+    "stId": "R-HSA-140837",
+    "stIdVersion": "R-HSA-140837.11",
+    "created": {
+      "dbId": 140579,
+      "displayName": "D'Eustachio, P, 2004-08-24 14:00:00",
+      "dateTime": "2004-08-24 18:00:00",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 10889020,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 05:10:51",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "Intrinsic Pathway of Fibrin Clot Formation",
+      "Generation of intrinsic Factor X activating complex"
+    ],
+    "releaseDate": "2004-10-27",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      140579
+    ],
+    "crossReference": [
+      {
+        "dbId": 12838746,
+        "displayName": "BioModels Database:BIOMD0000000339",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000339",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000339",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838736,
+        "displayName": "BioModels Database:BIOMD0000000340",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000340",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000340",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838734,
+        "displayName": "BioModels Database:BIOMD0000000338",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000338",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000338",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 984,
+        "displayName": "extracellular region",
+        "accession": "0005576",
+        "databaseName": "GO",
+        "definition": "The space external to the outermost structure of a cell. For cells without external protective or external encapsulating structures this refers to space outside of the plasma membrane. This term covers the host cell environment outside an intracellular parasite.",
+        "name": "extracellular region",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005576",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 165080,
+        "displayName": "D'Eustachio, P, 0000-00-00 00:00:00",
+        "dateTime": "2025-11-12 02:04:42",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 140877,
+        "displayName": "Formation of Fibrin Clot (Clotting Cascade)",
+        "stId": "R-HSA-140877",
+        "stIdVersion": "R-HSA-140877.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "Formation of Fibrin Clot (Clotting Cascade)"
+        ],
+        "releaseDate": "2004-10-27",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 140914,
+            "displayName": "The coagulation cascade: initiation, maintenance, and regulation",
+            "title": "The coagulation cascade: initiation, maintenance, and regulation",
+            "journal": "Biochemistry",
+            "pages": "10363-70",
+            "pubMedIdentifier": 1931959,
+            "volume": 30,
+            "year": 1991,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/1931959",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 140899,
+            "displayName": "The dynamics of thrombin formation",
+            "title": "The dynamics of thrombin formation",
+            "journal": "Arterioscler Thromb Vasc Biol",
+            "pages": "17-25",
+            "pubMedIdentifier": 12524220,
+            "volume": 23,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12524220",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/REACT_2051.1",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2023-03-29",
+        "hasEvent": [
+          140837
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "figure": [
+      {
+        "dbId": 158319,
+        "displayName": "/figures/intrinsic_path.jpg",
+        "url": "/figures/intrinsic_path.jpg",
+        "className": "Figure",
+        "schemaClass": "Figure"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 23206,
+      "displayName": "blood coagulation, intrinsic pathway",
+      "accession": "0007597",
+      "databaseName": "GO",
+      "definition": "A protein activation cascade that initiates blood coagulation, triggered when Factor XII, prekallikrein (PK) and high-molecular-weight kininogen  (HK) assemble on a suitable surface or polymer. This results in the reciprocal activation of factor XII to Factor XIIa by kallikrein, and PK to kallikrein by Factor XIIa. The resulting generation of Factor XIIa activates Factor XI to Factor XIa, which then converts Factor IX to Factor IXa. Factor IXa converts Factor X to Xa. Factor Xa then initiates the common pathway.",
+      "name": "blood coagulation, intrinsic pathway",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0007597",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      140914,
+      {
+        "dbId": 158226,
+        "displayName": "Platelets and thrombin generation",
+        "title": "Platelets and thrombin generation",
+        "journal": "Arterioscler Thromb Vasc Biol",
+        "pages": "1381-9",
+        "pubMedIdentifier": 12231555,
+        "volume": 22,
+        "year": 2002,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/12231555",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 140839,
+        "displayName": "Tissue factor pathway inhibitor and the revised theory of coagulation",
+        "title": "Tissue factor pathway inhibitor and the revised theory of coagulation",
+        "journal": "Annu Rev Med",
+        "pages": "103-12",
+        "pubMedIdentifier": 7598447,
+        "volume": 46,
+        "year": 1995,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/7598447",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 158249,
+        "displayName": "The physiologic basis of assembly and activation of the plasma kallikrein/kinin system",
+        "title": "The physiologic basis of assembly and activation of the plasma kallikrein/kinin system",
+        "journal": "Thromb Haemost",
+        "pages": "1-3",
+        "pubMedIdentifier": 14691562,
+        "volume": 91,
+        "year": 2004,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/14691562",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10086671,
+        "displayName": "Intrinsic Pathway of Fibrin Clot Formation",
+        "stId": "R-MMU-140837",
+        "stIdVersion": "R-MMU-140837.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Intrinsic Pathway of Fibrin Clot Formation",
+          "Generation of intrinsic Factor X activating complex"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          140837
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10202079,
+        "displayName": "Intrinsic Pathway of Fibrin Clot Formation",
+        "stId": "R-RNO-140837",
+        "stIdVersion": "R-RNO-140837.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Intrinsic Pathway of Fibrin Clot Formation",
+          "Generation of intrinsic Factor X activating complex"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          140837
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10308056,
+        "displayName": "Intrinsic Pathway of Fibrin Clot Formation",
+        "stId": "R-CFA-140837",
+        "stIdVersion": "R-CFA-140837.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Intrinsic Pathway of Fibrin Clot Formation",
+          "Generation of intrinsic Factor X activating complex"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          140837
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10421523,
+        "displayName": "Intrinsic Pathway of Fibrin Clot Formation",
+        "stId": "R-BTA-140837",
+        "stIdVersion": "R-BTA-140837.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Intrinsic Pathway of Fibrin Clot Formation",
+          "Generation of intrinsic Factor X activating complex"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          140837
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10533616,
+        "displayName": "Intrinsic Pathway of Fibrin Clot Formation",
+        "stId": "R-SSC-140837",
+        "stIdVersion": "R-SSC-140837.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Intrinsic Pathway of Fibrin Clot Formation",
+          "Generation of intrinsic Factor X activating complex"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          140837
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10624917,
+        "displayName": "Intrinsic Pathway of Fibrin Clot Formation",
+        "stId": "R-DRE-140837",
+        "stIdVersion": "R-DRE-140837.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Intrinsic Pathway of Fibrin Clot Formation",
+          "Generation of intrinsic Factor X activating complex"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          140837
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10705285,
+        "displayName": "Intrinsic Pathway of Fibrin Clot Formation",
+        "stId": "R-XTR-140837",
+        "stIdVersion": "R-XTR-140837.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Intrinsic Pathway of Fibrin Clot Formation",
+          "Generation of intrinsic Factor X activating complex"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          140837
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10801386,
+        "displayName": "Intrinsic Pathway of Fibrin Clot Formation",
+        "stId": "R-GGA-140837",
+        "stIdVersion": "R-GGA-140837.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Intrinsic Pathway of Fibrin Clot Formation",
+          "Generation of intrinsic Factor X activating complex"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          140837
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10886113,
+        "displayName": "Intrinsic Pathway of Fibrin Clot Formation",
+        "stId": "R-DME-140837",
+        "stIdVersion": "R-DME-140837.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Intrinsic Pathway of Fibrin Clot Formation",
+          "Generation of intrinsic Factor X activating complex"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          140837
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10970454,
+        "displayName": "Intrinsic Pathway of Fibrin Clot Formation",
+        "stId": "R-CEL-140837",
+        "stIdVersion": "R-CEL-140837.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Intrinsic Pathway of Fibrin Clot Formation",
+          "Generation of intrinsic Factor X activating complex"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          140837
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 165091,
+        "displayName": "Rush, MG, 2008-01-11 00:00:00",
+        "dateTime": "2008-01-11 05:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 140838,
+        "displayName": "The intrinsic pathway of blood clotting connects interaction...",
+        "text": "The intrinsic pathway of blood clotting connects interactions among kininogen (high molecular weight kininogen, HK), prekallikrein (PK), and factor XII to the activation of clotting factor X by a series of reactions that is independent of the extrinsic pathway and that is not subject to inhibition by TFPI. It is thus essential for the prolongation of the clotting cascade: while the reactions of the extrinsic pathway appear to be sufficient to initiate clot formation, those of the intrinsic pathway are required to maintain it (Broze 1995; Davie et al. 1991; Monroe et al. 2002). The intrinsic pathway can be divided into three parts: 1) reactions involving interactions of kininogen, prekallikrein, and factor XII, leading to the activation of factor XII, 2) reactions involving factor XI, factor IX, factor VIII, and von Willebrand factor (vWF) leading to the activation of factors VIII and IX, and 3) reactions that inactivate factor XIIa and kallikrein.<p>Kininogen, prekallikrein, and factor XII were first identified as proteins needed for the rapid formation of clots when whole blood is exposed to negatively charged surfaces in vitro. Early studies in vitro identified several possible sets of interactions, in which small quantities of one or more of these proteins 'autoactivate' and then catalyze the formation of larger quantities of activated factors. Subsequent work, however, suggests that these factors form complexes on endothelial cell surfaces mediated by C1q binding protein (C1q bp), that the first activation event is the cleavage of prekallikrein by prolylcarboxypeptidase, and that the resulting kallikrein catalyzes the activation of factor XII (Schmaier 2004).<p>The second group of events, occurs in vivo on the surfaces of activated platelets (although most biochemical characterization of the reactions was originally done with purified proteins in solution). Factor XI binds to the platelet glycoprotein (GP) Ib:IX:V complex, where it can be activated by cleavage either by thrombin (generated by reactions of the common pathway) or by activated factor XII (generated in the first part of the intrinsic pathway). Activated factor XI in turn catalyzes the activation of factor IX. Simultaneously, factor VIII, complexed with vWF, is cleaved by thrombin, activating it and causing its release from vWF. Activated factors VIII and IX form a complex on the platelet surface that very efficiently converts factor X to activated factor X. (Activated factors X and V then form a complex that efficiently activates thrombin.)<p>While these two groups of events can be viewed as forming a single functional pathway (e.g., Davie et al. 1991), human clinical genetic data cast doubt on this view. Individuals deficient in kininogen, prekallikrein, or factor XII proteins exhibit normal blood clot formation in vivo. In contrast, deficiencies of factor XI can be associated with failure of blood clotting under some conditions, and deficiencies of vWF, factor VIII, or factor IX cause severe abnormalities - von Willebrand disease, hemophilia A, and hemophilia B, respectively. These data suggest that while the second group of events is essential for normal clot formation in vivo, the first group has a different function (e.g., Schmaier 2004).<p>Finally, reactions neutralize proteins activated in the first part of the intrinsic pathway. Kallikrein forms stable complexes with either C1 inhibitor (C1Inh) or with alpha2-macroglobulin, and factor XIIa forms stable complexes with C1Inh. The relevance of these neutralization events to the regulation of blood clotting is unclear, however. The physiological abnormalities observed in individuals who lack C1Inh appear to be due entirely to abnormalities of complement activation; blood clotting appears to proceed normally. This observation is consistent with the hypothesis, above, that factor XIIa plays a limited role in normal blood clotting under physiological conditions.",
+        "literatureReference": [
+          140914,
+          158226,
+          140839,
+          158249
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9779329,
+        "displayName": "Update Tracker - [Pathway:140837] Intrinsic Pathway of Fibrin Clot Formation - v65:[addHasEvent, updateContainedRLE]",
+        "action": [
+          "addHasEvent",
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          140837
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9846741,
+        "displayName": "Update Tracker - [Pathway:140837] Intrinsic Pathway of Fibrin Clot Formation - v84:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          140837
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9785623,
+        "displayName": "Update Tracker - [Pathway:140837] Intrinsic Pathway of Fibrin Clot Formation - v51:[addHasEvent, updateContainedRLE]",
+        "action": [
+          "addHasEvent",
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          140837
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9777243,
+        "displayName": "Update Tracker - [Pathway:140837] Intrinsic Pathway of Fibrin Clot Formation - v72:[modifyText, updateContainedRLE]",
+        "action": [
+          "modifyText",
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          140837
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9777496,
+        "displayName": "Update Tracker - [Pathway:140837] Intrinsic Pathway of Fibrin Clot Formation - v71:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          140837
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9779921,
+        "displayName": "Update Tracker - [Pathway:140837] Intrinsic Pathway of Fibrin Clot Formation - v64:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          140837
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9864200,
+        "displayName": "Update Tracker - [Pathway:140837] Intrinsic Pathway of Fibrin Clot Formation - v88:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          140837
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9777018,
+        "displayName": "Update Tracker - [Pathway:140837] Intrinsic Pathway of Fibrin Clot Formation - v73:[addHasEvent]",
+        "action": [
+          "addHasEvent"
+        ],
+        "updatedInstance": [
+          140837
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9786302,
+        "displayName": "Update Tracker - [Pathway:140837] Intrinsic Pathway of Fibrin Clot Formation - v50:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          140837
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9791874,
+        "displayName": "Update Tracker - [Pathway:140837] Intrinsic Pathway of Fibrin Clot Formation - v25:[removeHasEvent, updateContainedRLE]",
+        "action": [
+          "removeHasEvent",
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          140837
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9787490,
+        "displayName": "Update Tracker - [Pathway:140837] Intrinsic Pathway of Fibrin Clot Formation - v45:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          140837
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9780369,
+        "displayName": "Update Tracker - [Pathway:140837] Intrinsic Pathway of Fibrin Clot Formation - v63:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          140837
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9780635,
+        "displayName": "Update Tracker - [Pathway:140837] Intrinsic Pathway of Fibrin Clot Formation - v62:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          140837
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9775586,
+        "displayName": "Update Tracker - [Pathway:140837] Intrinsic Pathway of Fibrin Clot Formation - v78:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          140837
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9778999,
+        "displayName": "Update Tracker - [Pathway:140837] Intrinsic Pathway of Fibrin Clot Formation - v66:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          140837
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2023-03-29",
+    "hasEvent": [
+      {
+        "dbId": 158354,
+        "displayName": "kininogen + C1q binding protein tetramer -> kininogen:C1q binding protein tetramer",
+        "stId": "R-HSA-158354",
+        "stIdVersion": "R-HSA-158354.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "kininogen + C1q binding protein tetramer -> kininogen:C1q binding protein tetramer"
+        ],
+        "releaseDate": "2005-04-11",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140837
+        ],
+        "literatureReference": [
+          {
+            "dbId": 158381,
+            "displayName": "Human high molecular weight kininogen. Studies of structure-function relationships and of proteolysis of the molecule occurring during contact activation of plasma.",
+            "title": "Human high molecular weight kininogen. Studies of structure-function relationships and of proteolysis of the molecule occurring during contact activation of plasma.",
+            "journal": "J Biol Chem",
+            "pages": "12020-7",
+            "pubMedIdentifier": 500690,
+            "volume": 254,
+            "year": 1979,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/500690",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 158256,
+            "displayName": "Factor XII interacts with the multiprotein assembly of urokinase plasminogen activator receptor, gC1qR, and cytokeratin 1 on endothelial cell membranes",
+            "title": "Factor XII interacts with the multiprotein assembly of urokinase plasminogen activator receptor, gC1qR, and cytokeratin 1 on endothelial cell membranes",
+            "journal": "Blood",
+            "pages": "3585-96",
+            "pubMedIdentifier": 11986212,
+            "volume": 99,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11986212",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 158165,
+            "displayName": "Isolation, cDNA cloning, and overexpression of a 33-kD cell surface glycoprotein that binds to the globular \"heads\" of C1q",
+            "title": "Isolation, cDNA cloning, and overexpression of a 33-kD cell surface glycoprotein that binds to the globular &quot;heads&quot; of C1q",
+            "journal": "J Exp Med",
+            "pages": "1809-21",
+            "pubMedIdentifier": 8195709,
+            "volume": 179,
+            "year": 1994,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8195709",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 158240,
+            "displayName": "Identification of the zinc-dependent endothelial cell binding protein for high molecular weight kininogen and factor XII: identity with the receptor that binds to the globular \"heads\" of C1q (gC1q-R)",
+            "title": "Identification of the zinc-dependent endothelial cell binding protein for high molecular weight kininogen and factor XII: identity with the receptor that binds to the globular &quot;heads&quot; of C1q (gC1q-R)",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "8552-7",
+            "pubMedIdentifier": 8710908,
+            "volume": 93,
+            "year": 1996,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8710908",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "regulatedBy": [
+          {
+            "dbId": 158223,
+            "displayName": "Requirement by 'Zn2+ [extracellular region]'",
+            "stId": "R-HSA-158223",
+            "stIdVersion": "R-HSA-158223.1",
+            "regulatedEntity": [
+              158354
+            ],
+            "schemaClass": "Requirement",
+            "className": "Requirement"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 158218,
+        "displayName": "prekallikrein + kininogen:C1q binding protein tetramer -> prekallikrein:kininogen:C1q binding protein tetramer",
+        "stId": "R-HSA-158218",
+        "stIdVersion": "R-HSA-158218.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "prekallikrein + kininogen:C1q binding protein tetramer -> prekallikrein:kininogen:C1q binding protein tetramer"
+        ],
+        "releaseDate": "2005-04-11",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140837
+        ],
+        "literatureReference": [
+          {
+            "dbId": 158182,
+            "displayName": "High molecular weight kininogen regulates prekallikrein assembly and activation on endothelial cells: a novel mechanism for contact activation",
+            "title": "High molecular weight kininogen regulates prekallikrein assembly and activation on endothelial cells: a novel mechanism for contact activation",
+            "journal": "Blood",
+            "pages": "516-28",
+            "pubMedIdentifier": 9427705,
+            "volume": 91,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9427705",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 158187,
+            "displayName": "High molecular weight kininogen peptides inhibit the formation of kallikrein on endothelial cell surfaces and subsequent urokinase-dependent plasmin formation",
+            "title": "High molecular weight kininogen peptides inhibit the formation of kallikrein on endothelial cell surfaces and subsequent urokinase-dependent plasmin formation",
+            "journal": "Blood",
+            "pages": "690-7",
+            "pubMedIdentifier": 9226169,
+            "volume": 90,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9226169",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 158228,
+            "displayName": "Human plasma prekallikrein, a zymogen to a serine protease that contains four tandem repeats",
+            "title": "Human plasma prekallikrein, a zymogen to a serine protease that contains four tandem repeats",
+            "journal": "Biochemistry",
+            "pages": "2410-7",
+            "pubMedIdentifier": 3521732,
+            "volume": 25,
+            "year": 1986,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/3521732",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 158116,
+            "displayName": "The relative priority of prekallikrein and factors XI/XIa assembly on cultured endothelial cells",
+            "title": "The relative priority of prekallikrein and factors XI/XIa assembly on cultured endothelial cells",
+            "journal": "J Biol Chem",
+            "pages": "43983-90",
+            "pubMedIdentifier": 12944405,
+            "volume": 278,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12944405",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 158251,
+        "displayName": "prekallikrein:kininogen:C1q binding protein tetramer -> kallikrein:kininogen:C1q binding protein tetramer",
+        "stId": "R-HSA-158251",
+        "stIdVersion": "R-HSA-158251.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "prekallikrein:kininogen:C1q binding protein tetramer -> kallikrein:kininogen:C1q binding protein tetramer"
+        ],
+        "releaseDate": "2005-04-11",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140837
+        ],
+        "literatureReference": [
+          {
+            "dbId": 158237,
+            "displayName": "Identification and characterization of prolylcarboxypeptidase as an endothelial cell prekallikrein activator",
+            "title": "Identification and characterization of prolylcarboxypeptidase as an endothelial cell prekallikrein activator",
+            "journal": "J Biol Chem",
+            "pages": "17962-9",
+            "pubMedIdentifier": 11830581,
+            "volume": 277,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11830581",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 158200,
+            "displayName": "Sequencing and cloning of human prolylcarboxypeptidase (angiotensinase C). Similarity to both serine carboxypeptidase and prolylendopeptidase families.",
+            "title": "Sequencing and cloning of human prolylcarboxypeptidase (angiotensinase C). Similarity to both serine carboxypeptidase and prolylendopeptidase families.",
+            "journal": "J Biol Chem",
+            "pages": "16631-8",
+            "pubMedIdentifier": 8344943,
+            "volume": 268,
+            "year": 1993,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8344943",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 158389,
+            "displayName": "Purification and properties of prolylcarboxypeptidase (angiotensinase C) from human kidney",
+            "title": "Purification and properties of prolylcarboxypeptidase (angiotensinase C) from human kidney",
+            "journal": "J Biol Chem",
+            "pages": "5927-31",
+            "pubMedIdentifier": 28321,
+            "volume": 253,
+            "year": 1978,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28321",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 158148,
+            "displayName": "Identification of prolylcarboxypeptidase as the cell matrix-associated prekallikrein activator",
+            "title": "Identification of prolylcarboxypeptidase as the cell matrix-associated prekallikrein activator",
+            "journal": "FEBS Lett",
+            "pages": "167-70",
+            "pubMedIdentifier": 12123826,
+            "volume": 523,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12123826",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 158358,
+            "displayName": "Recombinant prolylcarboxypeptidase activates plasma prekallikrein",
+            "title": "Recombinant prolylcarboxypeptidase activates plasma prekallikrein",
+            "journal": "Blood",
+            "pages": "4554-61",
+            "pubMedIdentifier": 14996700,
+            "volume": 103,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14996700",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 158311,
+        "displayName": "kallikrein:kininogen:C1q binding protein tetramer -> kallikrein + activated kininogen:C1q binding protein tetramer + bradykinin",
+        "stId": "R-HSA-158311",
+        "stIdVersion": "R-HSA-158311.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "kallikrein:kininogen:C1q binding protein tetramer -> kallikrein + activated kininogen:C1q binding protein tetramer + bradykinin"
+        ],
+        "releaseDate": "2005-04-11",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140837
+        ],
+        "literatureReference": [
+          {
+            "dbId": 158413,
+            "displayName": "Completion of the primary structure of human high-molecular-mass kininogen. The amino acid sequence of the entire heavy chain and evidence for its evolution by gene triplication.",
+            "title": "Completion of the primary structure of human high-molecular-mass kininogen. The amino acid sequence of the entire heavy chain and evidence for its evolution by gene triplication.",
+            "journal": "Eur J Biochem",
+            "pages": "471-8",
+            "pubMedIdentifier": 3484703,
+            "volume": 154,
+            "year": 1986,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/3484703",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          158381,
+          {
+            "dbId": 158183,
+            "displayName": "The amino acid sequence of the light chain of human high-molecular-mass kininogen",
+            "title": "The amino acid sequence of the light chain of human high-molecular-mass kininogen",
+            "journal": "Eur J Biochem",
+            "pages": "307-14",
+            "pubMedIdentifier": 4054110,
+            "volume": 152,
+            "year": 1985,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/4054110",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          158182
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 158313,
+        "displayName": "factor XII -> factor XIIa",
+        "stId": "R-HSA-158313",
+        "stIdVersion": "R-HSA-158313.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "factor XII -> factor XIIa"
+        ],
+        "releaseDate": "2005-04-11",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140837
+        ],
+        "literatureReference": [
+          158249,
+          {
+            "dbId": 158349,
+            "displayName": "Factor XII-dependent contact activation on endothelial cells and binding proteins gC1qR and cytokeratin 1",
+            "title": "Factor XII-dependent contact activation on endothelial cells and binding proteins gC1qR and cytokeratin 1",
+            "journal": "Thromb Haemost",
+            "pages": "119-24",
+            "pubMedIdentifier": 11204562,
+            "volume": 85,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11204562",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 158281,
+            "displayName": "Activation and function of human Hageman factor. The role of high molecular weight kininogen and prekallikrein.",
+            "title": "Activation and function of human Hageman factor. The role of high molecular weight kininogen and prekallikrein.",
+            "journal": "J Clin Invest",
+            "pages": "18-31",
+            "pubMedIdentifier": 874082,
+            "volume": 60,
+            "year": 1977,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/874082",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 158362,
+            "displayName": "Mechanisms for the involvement of high molecular weight kininogen in surface-dependent reactions of Hageman factor",
+            "title": "Mechanisms for the involvement of high molecular weight kininogen in surface-dependent reactions of Hageman factor",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "2554-8",
+            "pubMedIdentifier": 1066663,
+            "volume": 73,
+            "year": 1976,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/1066663",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 158378,
+            "displayName": "Amino acid sequence of human beta-factor XIIa",
+            "title": "Amino acid sequence of human beta-factor XIIa",
+            "journal": "J Biol Chem",
+            "pages": "10924-33",
+            "pubMedIdentifier": 6604055,
+            "volume": 258,
+            "year": 1983,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/6604055",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 158373,
+            "displayName": "Autoactivation of human Hageman factor. Demonstration utilizing a synthetic substrate.",
+            "title": "Autoactivation of human Hageman factor. Demonstration utilizing a synthetic substrate.",
+            "journal": "J Biol Chem",
+            "pages": "7281-6",
+            "pubMedIdentifier": 7391081,
+            "volume": 255,
+            "year": 1980,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7391081",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          158256,
+          {
+            "dbId": 158291,
+            "displayName": "Amino acid sequence of the heavy chain of human alpha-factor XIIa (activated Hageman factor)",
+            "title": "Amino acid sequence of the heavy chain of human alpha-factor XIIa (activated Hageman factor)",
+            "journal": "J Biol Chem",
+            "pages": "5328-41",
+            "pubMedIdentifier": 3886654,
+            "volume": 260,
+            "year": 1985,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/3886654",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "regulatedBy": [
+          {
+            "dbId": 158654,
+            "displayName": "Positive regulation by 'KNG1(19-644) [plasma membrane]'",
+            "stId": "R-HSA-158654",
+            "stIdVersion": "R-HSA-158654.1",
+            "regulatedEntity": [
+              158313
+            ],
+            "schemaClass": "PositiveRegulation",
+            "className": "PositiveRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 158145,
+        "displayName": "factor XI + platelet glycoprotein (GP) Ib:IX:V complex -> factor XI:platelet glycoprotein (GP) Ib:IX:V complex",
+        "stId": "R-HSA-158145",
+        "stIdVersion": "R-HSA-158145.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "factor XI + platelet glycoprotein (GP) Ib:IX:V complex -> factor XI:platelet glycoprotein (GP) Ib:IX:V complex"
+        ],
+        "releaseDate": "2005-04-11",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140837
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9860379,
+            "displayName": "Role of platelets in regulating activated coagulation factor XI activity",
+            "title": "Role of platelets in regulating activated coagulation factor XI activity",
+            "journal": "Am J Physiol Cell Physiol",
+            "pages": "C365-C374",
+            "pubMedIdentifier": 33471623,
+            "volume": 320,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33471623",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9653848,
+            "displayName": "An update on factor XI structure and function",
+            "title": "An update on factor XI structure and function",
+            "journal": "Thromb. Res.",
+            "pages": "94-105",
+            "pubMedIdentifier": 29223926,
+            "volume": 161,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29223926",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 158342,
+            "displayName": "Binding of coagulation factor XI to washed human platelets",
+            "title": "Binding of coagulation factor XI to washed human platelets",
+            "journal": "Biochemistry",
+            "pages": "3884-90",
+            "pubMedIdentifier": 3017409,
+            "volume": 25,
+            "year": 1986,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/3017409",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9860375,
+            "displayName": "Identification of a binding site for glycoprotein Ibalpha in the Apple 3 domain of factor XI",
+            "title": "Identification of a binding site for glycoprotein Ibalpha in the Apple 3 domain of factor XI",
+            "journal": "J Biol Chem",
+            "pages": "45470-6",
+            "pubMedIdentifier": 15317813,
+            "volume": 279,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15317813",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 158300,
+        "displayName": "factor XI:platelet glycoprotein (GP) Ib:IX:V complex -> factor XIa:platelet glycoprotein (GP) Ib:IX:V complex (XIIa catalyst)",
+        "stId": "R-HSA-158300",
+        "stIdVersion": "R-HSA-158300.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "factor XI:platelet glycoprotein (GP) Ib:IX:V complex -> factor XIa:platelet glycoprotein (GP) Ib:IX:V complex (XIIa catalyst)"
+        ],
+        "releaseDate": "2005-04-11",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140837
+        ],
+        "literatureReference": [
+          {
+            "dbId": 158206,
+            "displayName": "Human blood coagulation factor XI. Purification, properties, and mechanism of activation by activated factor XII.",
+            "title": "Human blood coagulation factor XI. Purification, properties, and mechanism of activation by activated factor XII.",
+            "journal": "J Biol Chem",
+            "pages": "6432-7",
+            "pubMedIdentifier": 893417,
+            "volume": 252,
+            "year": 1977,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/893417",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9857836,
+            "displayName": "A role for factor XIIa-mediated factor XI activation in thrombus formation in vivo",
+            "title": "A role for factor XIIa-mediated factor XI activation in thrombus formation in vivo",
+            "journal": "Blood",
+            "pages": "3981-9",
+            "pubMedIdentifier": 20634381,
+            "volume": 116,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20634381",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 158171,
+            "displayName": "Location of the disulfide bonds in human coagulation factor XI: the presence of tandem apple domains",
+            "title": "Location of the disulfide bonds in human coagulation factor XI: the presence of tandem apple domains",
+            "journal": "Biochemistry",
+            "pages": "2056-60",
+            "pubMedIdentifier": 1998667,
+            "volume": 30,
+            "year": 1991,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/1998667",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 158259,
+            "displayName": "Activation of human factor XI (plasma thromboplastin antecedent) by factor XIIa (activated Hageman factor)",
+            "title": "Activation of human factor XI (plasma thromboplastin antecedent) by factor XIIa (activated Hageman factor)",
+            "journal": "Biochemistry",
+            "pages": "5831-9",
+            "pubMedIdentifier": 588558,
+            "volume": 16,
+            "year": 1977,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/588558",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 158419,
+        "displayName": "factor XI:platelet glycoprotein (GP) Ib:IX:V complex -> factor XIa:platelet glycoprotein (GP) Ib:IX:V complex (thrombin catalyst)",
+        "stId": "R-HSA-158419",
+        "stIdVersion": "R-HSA-158419.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "factor XI:platelet glycoprotein (GP) Ib:IX:V complex -> factor XIa:platelet glycoprotein (GP) Ib:IX:V complex (thrombin catalyst)"
+        ],
+        "releaseDate": "2005-04-11",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140837
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9934201,
+            "displayName": "Thrombin activation of the factor XI dimer is a multistaged process for each subunit",
+            "title": "Thrombin activation of the factor XI dimer is a multistaged process for each subunit",
+            "journal": "J Thromb Haemost",
+            "pages": "1336-1346",
+            "pubMedIdentifier": 38242207,
+            "volume": 22,
+            "year": 2024,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/38242207",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9934220,
+            "displayName": "Factor XI contributes to thrombin generation in the absence of factor XII",
+            "title": "Factor XI contributes to thrombin generation in the absence of factor XII",
+            "journal": "Blood",
+            "pages": "452-8",
+            "pubMedIdentifier": 19351955,
+            "volume": 114,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19351955",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 158341,
+            "displayName": "Activation of human blood coagulation factor XI independent of factor XII. Factor XI is activated by thrombin and factor XIa in the presence of negatively charged surfaces.",
+            "title": "Activation of human blood coagulation factor XI independent of factor XII. Factor XI is activated by thrombin and factor XIa in the presence of negatively charged surfaces.",
+            "journal": "J Biol Chem",
+            "pages": "7353-8",
+            "pubMedIdentifier": 2019570,
+            "volume": 266,
+            "year": 1991,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/2019570",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 158132,
+            "displayName": "Thrombin activates factor XI on activated platelets in the absence of factor XII",
+            "title": "Thrombin activates factor XI on activated platelets in the absence of factor XII",
+            "journal": "Arterioscler Thromb Vasc Biol",
+            "pages": "170-7",
+            "pubMedIdentifier": 9888880,
+            "volume": 19,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9888880",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 158151,
+            "displayName": "Factor XII-independent activation of factor XI in plasma: effects of sulfatides on tissue factor-induced coagulation",
+            "title": "Factor XII-independent activation of factor XI in plasma: effects of sulfatides on tissue factor-induced coagulation",
+            "journal": "Blood",
+            "pages": "813-9",
+            "pubMedIdentifier": 8338946,
+            "volume": 82,
+            "year": 1993,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8338946",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "regulatedBy": [
+          {
+            "dbId": 5607787,
+            "displayName": "Negative regulation by 'SERPINE2:GAG:activated thrombin (factor IIa) [plasma membrane]'",
+            "stId": "R-HSA-5607787",
+            "stIdVersion": "R-HSA-5607787.1",
+            "regulatedEntity": [
+              158419
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          },
+          {
+            "dbId": 5607094,
+            "displayName": "Negative regulation by 'Extracellular thrombin inactivating complexes [extracellular region]'",
+            "stId": "R-HSA-5607094",
+            "stIdVersion": "R-HSA-5607094.2",
+            "regulatedEntity": [
+              158419
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          },
+          {
+            "dbId": 9015384,
+            "displayName": "Negative regulation by 'Factor IIa inhibitors:IIa [extracellular region]'",
+            "stId": "R-HSA-9015384",
+            "stIdVersion": "R-HSA-9015384.3",
+            "regulatedEntity": [
+              158419
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9670673,
+        "displayName": "FIX is secreted",
+        "stId": "R-HSA-9670673",
+        "stIdVersion": "R-HSA-9670673.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "FIX is secreted"
+        ],
+        "releaseDate": "2020-06-10",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140837
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9670652,
+            "displayName": "Biology of factor IX",
+            "title": "Biology of factor IX",
+            "journal": "Blood Coagul. Fibrinolysis",
+            "pages": "953-73",
+            "pubMedIdentifier": 8148489,
+            "volume": 4,
+            "year": 1993,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8148489",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9670687,
+            "displayName": "Expression, purification, and characterization of recombinant gamma-carboxylated factor IX synthesized in Chinese hamster ovary cells",
+            "title": "Expression, purification, and characterization of recombinant gamma-carboxylated factor IX synthesized in Chinese hamster ovary cells",
+            "journal": "J. Biol. Chem.",
+            "pages": "9622-8",
+            "pubMedIdentifier": 3733688,
+            "volume": 261,
+            "year": 1986,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/3733688",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "uncertain",
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 158333,
+        "displayName": "factor IX -> factor IXa + factor IX activation peptide (factor XIa catalyst)",
+        "stId": "R-HSA-158333",
+        "stIdVersion": "R-HSA-158333.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "factor IX -> factor IXa + factor IX activation peptide (factor XIa catalyst)",
+          "activation of factor IX (factor XIa catalyst)"
+        ],
+        "releaseDate": "2005-04-11",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140837
+        ],
+        "literatureReference": [
+          9653848,
+          {
+            "dbId": 158184,
+            "displayName": "Model for a factor IX activation complex on blood platelets: dimeric conformation of factor XIa is essential",
+            "title": "Model for a factor IX activation complex on blood platelets: dimeric conformation of factor XIa is essential",
+            "journal": "Blood",
+            "pages": "3117-22",
+            "pubMedIdentifier": 11342438,
+            "volume": 97,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11342438",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9671235,
+            "displayName": "A sequential mechanism for exosite-mediated factor IX activation by factor XIa",
+            "title": "A sequential mechanism for exosite-mediated factor IX activation by factor XIa",
+            "journal": "J. Biol. Chem.",
+            "pages": "38200-9",
+            "pubMedIdentifier": 22961984,
+            "volume": 287,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22961984",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "regulatedBy": [
+          {
+            "dbId": 158643,
+            "displayName": "Positive regulation by 'Ca2+ [extracellular region]'",
+            "stId": "R-HSA-158643",
+            "stIdVersion": "R-HSA-158643.1",
+            "regulatedEntity": [
+              158333
+            ],
+            "schemaClass": "PositiveRegulation",
+            "className": "PositiveRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9661625,
+        "displayName": "FVIII is secreted",
+        "stId": "R-HSA-9661625",
+        "stIdVersion": "R-HSA-9661625.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "FVIII is secreted"
+        ],
+        "releaseDate": "2020-06-10",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140837
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9661577,
+            "displayName": "Synthesis, processing, and secretion of recombinant human factor VIII expressed in mammalian cells",
+            "title": "Synthesis, processing, and secretion of recombinant human factor VIII expressed in mammalian cells",
+            "journal": "J. Biol. Chem.",
+            "pages": "6352-62",
+            "pubMedIdentifier": 3129422,
+            "volume": 263,
+            "year": 1988,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/3129422",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9661684,
+            "displayName": "The life cycle of coagulation factor VIII in view of its structure and function",
+            "title": "The life cycle of coagulation factor VIII in view of its structure and function",
+            "journal": "Blood",
+            "pages": "3983-96",
+            "pubMedIdentifier": 9834200,
+            "volume": 92,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9834200",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9661556,
+            "displayName": "Expression of the blood-clotting factor-VIII cDNA is repressed by a transcriptional silencer located in its coding region",
+            "title": "Expression of the blood-clotting factor-VIII cDNA is repressed by a transcriptional silencer located in its coding region",
+            "journal": "Blood",
+            "pages": "2447-54",
+            "pubMedIdentifier": 7727775,
+            "volume": 85,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7727775",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9661655,
+            "displayName": "Factor VIII Is Synthesized in Human Endothelial Cells, Packaged in Weibel-Palade Bodies and Secreted Bound to ULVWF Strings",
+            "title": "Factor VIII Is Synthesized in Human Endothelial Cells, Packaged in Weibel-Palade Bodies and Secreted Bound to ULVWF Strings",
+            "journal": "PLoS ONE",
+            "pages": "e0140740",
+            "pubMedIdentifier": 26473492,
+            "volume": 10,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/26473492",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9661682,
+            "displayName": "Biosynthesis, assembly and secretion of coagulation factor VIII",
+            "title": "Biosynthesis, assembly and secretion of coagulation factor VIII",
+            "journal": "Blood Coagul. Fibrinolysis",
+            "pages": "S3-14",
+            "pubMedIdentifier": 9607108,
+            "volume": 8,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9607108",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "uncertain",
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 158118,
+        "displayName": "factor VIII + von Willebrand factor multimer -> factor VIII:von Willibrand factor multimer",
+        "stId": "R-HSA-158118",
+        "stIdVersion": "R-HSA-158118.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "factor VIII + von Willebrand factor multimer -> factor VIII:von Willibrand factor multimer"
+        ],
+        "releaseDate": "2005-04-11",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140837
+        ],
+        "literatureReference": [
+          {
+            "dbId": 158205,
+            "displayName": "The affinity and stoichiometry of binding of human factor VIII to von Willebrand factor",
+            "title": "The affinity and stoichiometry of binding of human factor VIII to von Willebrand factor",
+            "journal": "Blood",
+            "pages": "3150-7",
+            "pubMedIdentifier": 7756647,
+            "volume": 85,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7756647",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9668008,
+            "displayName": "Visualization of an N-terminal fragment of von Willebrand factor in complex with factor VIII",
+            "title": "Visualization of an N-terminal fragment of von Willebrand factor in complex with factor VIII",
+            "journal": "Blood",
+            "pages": "939-42",
+            "pubMedIdentifier": 26065653,
+            "volume": 126,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/26065653",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 158117,
+            "displayName": "Amino acid sequence of human von Willebrand factor",
+            "title": "Amino acid sequence of human von Willebrand factor",
+            "journal": "Biochemistry",
+            "pages": "3171-84",
+            "pubMedIdentifier": 3524673,
+            "volume": 25,
+            "year": 1986,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/3524673",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 158420,
+            "displayName": "Differential proteolytic activation of factor VIII-von Willebrand factor complex by thrombin",
+            "title": "Differential proteolytic activation of factor VIII-von Willebrand factor complex by thrombin",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "6508-12",
+            "pubMedIdentifier": 2505252,
+            "volume": 86,
+            "year": 1989,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/2505252",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 158273,
+            "displayName": "Structure of human factor VIII",
+            "title": "Structure of human factor VIII",
+            "journal": "Nature",
+            "pages": "337-42",
+            "pubMedIdentifier": 6438527,
+            "volume": 312,
+            "year": 1984,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/6438527",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 158401,
+            "displayName": "Proteolytic processing of human factor VIII. Correlation of specific cleavages by thrombin, factor Xa, and activated protein C with activation and inactivation of factor VIII coagulant activity.",
+            "title": "Proteolytic processing of human factor VIII. Correlation of specific cleavages by thrombin, factor Xa, and activated protein C with activation and inactivation of factor VIII coagulant activity.",
+            "journal": "Biochemistry",
+            "pages": "505-12",
+            "pubMedIdentifier": 3082357,
+            "volume": 25,
+            "year": 1986,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/3082357",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9661680,
+            "displayName": "Mapping the interaction between factor VIII and von Willebrand factor by electron microscopy and mass spectrometry",
+            "title": "Mapping the interaction between factor VIII and von Willebrand factor by electron microscopy and mass spectrometry",
+            "journal": "Blood",
+            "pages": "935-8",
+            "pubMedIdentifier": 26065652,
+            "volume": 126,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/26065652",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 158352,
+            "displayName": "Association of the factor VIII light chain with von Willebrand factor",
+            "title": "Association of the factor VIII light chain with von Willebrand factor",
+            "journal": "J Biol Chem",
+            "pages": "10451-5",
+            "pubMedIdentifier": 3134349,
+            "volume": 263,
+            "year": 1988,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/3134349",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9667090,
+            "displayName": "Interaction Between the a3 Region of Factor VIII and the TIL'E' Domains of the von Willebrand Factor",
+            "title": "Interaction Between the a3 Region of Factor VIII and the TIL'E' Domains of the von Willebrand Factor",
+            "journal": "Biophys. J.",
+            "pages": "479-489",
+            "pubMedIdentifier": 31349985,
+            "volume": 117,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/31349985",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9015379,
+        "displayName": "Factor IIa inhibitors (compounds) binds IIa",
+        "stId": "R-HSA-9015379",
+        "stIdVersion": "R-HSA-9015379.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Factor IIa inhibitors (compounds) binds IIa"
+        ],
+        "releaseDate": "2018-06-12",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140837
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9603708,
+            "displayName": "Inhibition of the thrombin-platelet reactions by DuP 714",
+            "title": "Inhibition of the thrombin-platelet reactions by DuP 714",
+            "journal": "Biochem. Biophys. Res. Commun.",
+            "pages": "1500-8",
+            "pubMedIdentifier": 1930190,
+            "volume": 179,
+            "year": 1991,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/1930190",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9603313,
+            "displayName": "Novastan (brand of argatroban): a small-molecule, direct thrombin inhibitor",
+            "title": "Novastan (brand of argatroban): a small-molecule, direct thrombin inhibitor",
+            "journal": "Semin. Thromb. Hemost.",
+            "pages": "503-16",
+            "pubMedIdentifier": 9469622,
+            "volume": 23,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9469622",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9603680,
+            "displayName": "Effects of melagatran, a new low-molecular-weight thrombin inhibitor, on thrombin and fibrinolytic enzymes",
+            "title": "Effects of melagatran, a new low-molecular-weight thrombin inhibitor, on thrombin and fibrinolytic enzymes",
+            "journal": "Thromb. Haemost.",
+            "pages": "110-8",
+            "pubMedIdentifier": 9459334,
+            "volume": 79,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9459334",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9015355,
+            "displayName": "In-vitro profile and ex-vivo anticoagulant activity of the direct thrombin inhibitor dabigatran and its orally active prodrug, dabigatran etexilate",
+            "title": "In-vitro profile and ex-vivo anticoagulant activity of the direct thrombin inhibitor dabigatran and its orally active prodrug, dabigatran etexilate",
+            "journal": "Thromb. Haemost.",
+            "pages": "155-62",
+            "pubMedIdentifier": 17598008,
+            "volume": 98,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17598008",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9015353,
+            "displayName": "The pharmacokinetics, pharmacodynamics and tolerability of dabigatran etexilate, a new oral direct thrombin inhibitor, in healthy male subjects",
+            "title": "The pharmacokinetics, pharmacodynamics and tolerability of dabigatran etexilate, a new oral direct thrombin inhibitor, in healthy male subjects",
+            "journal": "Br J Clin Pharmacol",
+            "pages": "292-303",
+            "pubMedIdentifier": 17506785,
+            "volume": 64,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17506785",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9603302,
+        "displayName": "Factor IIa inhibitors (peptide) bind IIa",
+        "stId": "R-HSA-9603302",
+        "stIdVersion": "R-HSA-9603302.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Factor IIa inhibitors (peptide) bind IIa"
+        ],
+        "releaseDate": "2018-06-12",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140837
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9603309,
+            "displayName": "Bivalirudin: a direct thrombin inhibitor",
+            "title": "Bivalirudin: a direct thrombin inhibitor",
+            "journal": "Clin Ther",
+            "pages": "38-58",
+            "pubMedIdentifier": 11833835,
+            "volume": 24,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11833835",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9603304,
+            "displayName": "Desirudin: a review of the pharmacology and clinical application for the prevention of deep vein thrombosis",
+            "title": "Desirudin: a review of the pharmacology and clinical application for the prevention of deep vein thrombosis",
+            "journal": "Expert Rev Cardiovasc Ther",
+            "pages": "1101-9",
+            "pubMedIdentifier": 21932952,
+            "volume": 9,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21932952",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9603314,
+            "displayName": "Clot-bound thrombin is protected from inhibition by heparin-antithrombin III but is susceptible to inactivation by antithrombin III-independent inhibitors",
+            "title": "Clot-bound thrombin is protected from inhibition by heparin-antithrombin III but is susceptible to inactivation by antithrombin III-independent inhibitors",
+            "journal": "J. Clin. Invest.",
+            "pages": "385-91",
+            "pubMedIdentifier": 2384594,
+            "volume": 86,
+            "year": 1990,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/2384594",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 158137,
+        "displayName": "factor VIII:von Willibrand factor multimer -> factor VIIIa + factor VIIIa B A3 acidic polypeptide + von Willibrand factor multimer",
+        "stId": "R-HSA-158137",
+        "stIdVersion": "R-HSA-158137.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "factor VIII:von Willibrand factor multimer -> factor VIIIa + factor VIIIa B A3 acidic polypeptide + von Willibrand factor multimer"
+        ],
+        "releaseDate": "2005-04-11",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140837
+        ],
+        "literatureReference": [
+          158420,
+          158401,
+          158352,
+          {
+            "dbId": 158397,
+            "displayName": "In situ-generated thrombin is the only enzyme that effectively activates factor VIII and factor V in thromboplastin-activated plasma",
+            "title": "In situ-generated thrombin is the only enzyme that effectively activates factor VIII and factor V in thromboplastin-activated plasma",
+            "journal": "Blood",
+            "pages": "1021-4",
+            "pubMedIdentifier": 2502206,
+            "volume": 74,
+            "year": 1989,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/2502206",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "regulatedBy": [
+          {
+            "dbId": 5607784,
+            "displayName": "Negative regulation by 'SERPINE2:GAG:activated thrombin (factor IIa) [plasma membrane]'",
+            "stId": "R-HSA-5607784",
+            "stIdVersion": "R-HSA-5607784.1",
+            "regulatedEntity": [
+              158137
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          },
+          {
+            "dbId": 5607097,
+            "displayName": "Negative regulation by 'Extracellular thrombin inactivating complexes [extracellular region]'",
+            "stId": "R-HSA-5607097",
+            "stIdVersion": "R-HSA-5607097.1",
+            "regulatedEntity": [
+              158137
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          },
+          {
+            "dbId": 9015345,
+            "displayName": "Negative regulation by 'Factor IIa inhibitors:IIa [extracellular region]'",
+            "stId": "R-HSA-9015345",
+            "stIdVersion": "R-HSA-9015345.3",
+            "regulatedEntity": [
+              158137
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5607043,
+        "displayName": "factor VIIIa associates with cell membrane",
+        "stId": "R-HSA-5607043",
+        "stIdVersion": "R-HSA-5607043.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "factor VIIIa associates with cell membrane"
+        ],
+        "releaseDate": "2014-12-11",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140837
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5607048,
+            "displayName": "Activation of factor VIII by thrombin increases its affinity for binding to synthetic phospholipid membranes and activated platelets",
+            "title": "Activation of factor VIII by thrombin increases its affinity for binding to synthetic phospholipid membranes and activated platelets",
+            "journal": "J. Biol. Chem.",
+            "pages": "27918-26",
+            "pubMedIdentifier": 9774404,
+            "volume": 273,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9774404",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9929781,
+            "displayName": "Structural insights into blood coagulation factor VIII: Procoagulant complexes, membrane binding, and antibody inhibition",
+            "title": "Structural insights into blood coagulation factor VIII: Procoagulant complexes, membrane binding, and antibody inhibition",
+            "journal": "J Thromb Haemost",
+            "pages": "1957-1970",
+            "pubMedIdentifier": 35722946,
+            "volume": 20,
+            "year": 2022,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/35722946",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5607060,
+            "displayName": "Binding of human factor VIII to phospholipid vesicles",
+            "title": "Binding of human factor VIII to phospholipid vesicles",
+            "journal": "J. Biol. Chem.",
+            "pages": "815-22",
+            "pubMedIdentifier": 2104832,
+            "volume": 265,
+            "year": 1990,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/2104832",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "systematicName": "factor VIIIa translocates from extracellular region to plasma membrane",
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5607023,
+        "displayName": "factor IXa associates with cell membrane",
+        "stId": "R-HSA-5607023",
+        "stIdVersion": "R-HSA-5607023.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "factor IXa associates with cell membrane"
+        ],
+        "releaseDate": "2014-12-11",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140837
+        ],
+        "literatureReference": [
+          158342,
+          {
+            "dbId": 5606994,
+            "displayName": "Binding of human blood-coagulation Factors IXa and X to phospholipid membranes",
+            "title": "Binding of human blood-coagulation Factors IXa and X to phospholipid membranes",
+            "journal": "Biochem. J.",
+            "pages": "599-605",
+            "pubMedIdentifier": 6334516,
+            "volume": 223,
+            "year": 1984,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/6334516",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "systematicName": "factor IXa translocates from extracellular region to plasma membrane",
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 158278,
+        "displayName": "factor VIIIa + factor IXa -> factor VIIIa:factor IXa",
+        "stId": "R-HSA-158278",
+        "stIdVersion": "R-HSA-158278.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "factor VIIIa + factor IXa -> factor VIIIa:factor IXa"
+        ],
+        "releaseDate": "2005-04-11",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140837
+        ],
+        "literatureReference": [
+          {
+            "dbId": 158379,
+            "displayName": "Activation of the factor VIIIa-factor IXa enzyme complex of blood coagulation by membranes containing phosphatidyl-L-serine",
+            "title": "Activation of the factor VIIIa-factor IXa enzyme complex of blood coagulation by membranes containing phosphatidyl-L-serine",
+            "journal": "J Biol Chem",
+            "pages": "11120-5",
+            "pubMedIdentifier": 8626656,
+            "volume": 271,
+            "year": 1996,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8626656",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9672417,
+            "displayName": "Structural basis of the cofactor- and substrate-assisted activation of human coagulation factor IXa",
+            "title": "Structural basis of the cofactor- and substrate-assisted activation of human coagulation factor IXa",
+            "journal": "Structure",
+            "pages": "1669-1678",
+            "pubMedIdentifier": 20004170,
+            "volume": 17,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20004170",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "regulatedBy": [
+          {
+            "dbId": 158645,
+            "displayName": "Positive regulation by 'Ca2+ [extracellular region]'",
+            "stId": "R-HSA-158645",
+            "stIdVersion": "R-HSA-158645.1",
+            "regulatedEntity": [
+              158278
+            ],
+            "schemaClass": "PositiveRegulation",
+            "className": "PositiveRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 158164,
+        "displayName": "factor X -> factor Xa + factor X activation peptide (VIIIa:IXa catalyst)",
+        "stId": "R-HSA-158164",
+        "stIdVersion": "R-HSA-158164.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "factor X -> factor Xa + factor X activation peptide (VIIIa:IXa catalyst)",
+          "activation of factor X by VIIIa:IXa"
+        ],
+        "releaseDate": "2005-04-11",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140837
+        ],
+        "literatureReference": [
+          {
+            "dbId": 158365,
+            "displayName": "Kinetics of coagulation factor X activation by platelet-bound factor IXa",
+            "title": "Kinetics of coagulation factor X activation by platelet-bound factor IXa",
+            "journal": "Biochemistry",
+            "pages": "2606-11",
+            "pubMedIdentifier": 2110473,
+            "volume": 29,
+            "year": 1990,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/2110473",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "regulatedBy": [
+          {
+            "dbId": 9669964,
+            "displayName": "Negative regulation by 'FVIIIa:FIXa:PROS1 [plasma membrane]'",
+            "regulatedEntity": [
+              158164
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9670014,
+        "displayName": "Factor VIIIa dissociates ",
+        "stId": "R-HSA-9670014",
+        "stIdVersion": "R-HSA-9670014.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Factor VIIIa dissociates "
+        ],
+        "releaseDate": "2020-06-10",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140837
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9670024,
+            "displayName": "Characterization of the interaction between the A2 subunit and A1/A3-C1-C2 dimer in human factor VIIIa",
+            "title": "Characterization of the interaction between the A2 subunit and A1/A3-C1-C2 dimer in human factor VIIIa",
+            "journal": "J. Biol. Chem.",
+            "pages": "13246-50",
+            "pubMedIdentifier": 1618828,
+            "volume": 267,
+            "year": 1992,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/1618828",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5607045,
+            "displayName": "Human factor VIIIa subunit structure. Reconstruction of factor VIIIa from the isolated A1/A3-C1-C2 dimer and A2 subunit",
+            "title": "Human factor VIIIa subunit structure. Reconstruction of factor VIIIa from the isolated A1/A3-C1-C2 dimer and A2 subunit",
+            "journal": "J. Biol. Chem.",
+            "pages": "8957-62",
+            "pubMedIdentifier": 1902833,
+            "volume": 266,
+            "year": 1991,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/1902833",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "dissociation",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9650473,
+        "displayName": "SERPING1 is secreted",
+        "stId": "R-HSA-9650473",
+        "stIdVersion": "R-HSA-9650473.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SERPING1 is secreted"
+        ],
+        "releaseDate": "2020-06-10",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140837
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9650524,
+            "displayName": "Analysis of serpin secretion, misfolding, and surveillance in the endoplasmic reticulum",
+            "title": "Analysis of serpin secretion, misfolding, and surveillance in the endoplasmic reticulum",
+            "journal": "Meth. Enzymol.",
+            "pages": "1-16",
+            "pubMedIdentifier": 21683246,
+            "volume": 499,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21683246",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9650369,
+            "displayName": "Biosynthesis of complement C1 inhibitor by Hep G2 cells. Reactivity of different glycosylated forms of the inhibitor with C1s",
+            "title": "Biosynthesis of complement C1 inhibitor by Hep G2 cells. Reactivity of different glycosylated forms of the inhibitor with C1s",
+            "journal": "Biochem. J.",
+            "pages": "93-8",
+            "pubMedIdentifier": 3099750,
+            "volume": 237,
+            "year": 1986,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/3099750",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "uncertain",
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 158399,
+        "displayName": "kallikrein binds SERPING1",
+        "stId": "R-HSA-158399",
+        "stIdVersion": "R-HSA-158399.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "kallikrein binds SERPING1",
+          "kallikrein + C1Inh -> kallikrein:C1Inh"
+        ],
+        "releaseDate": "2005-04-11",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140837
+        ],
+        "literatureReference": [
+          {
+            "dbId": 158405,
+            "displayName": "Distribution of plasma kallikrein between C-1 inactivator and alpha 2-macroglobulin in plasma utilizing a new assay for alpha 2-macroglobulin-kallikrein complexes",
+            "title": "Distribution of plasma kallikrein between C-1 inactivator and alpha 2-macroglobulin in plasma utilizing a new assay for alpha 2-macroglobulin-kallikrein complexes",
+            "journal": "J Biol Chem",
+            "pages": "4257-63",
+            "pubMedIdentifier": 2579948,
+            "volume": 260,
+            "year": 1985,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/2579948",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 158222,
+            "displayName": "Human C1 inhibitor: primary structure, cDNA cloning, and chromosomal localization",
+            "title": "Human C1 inhibitor: primary structure, cDNA cloning, and chromosomal localization",
+            "journal": "Biochemistry",
+            "pages": "4292-301",
+            "pubMedIdentifier": 3756141,
+            "volume": 25,
+            "year": 1986,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/3756141",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 158369,
+            "displayName": "The inhibition of plasmin, plasma kallikrein, plasma permeability factor, and the C'1r subcomponent of the first component of complement by serum C'1 esterase inhibitor",
+            "title": "The inhibition of plasmin, plasma kallikrein, plasma permeability factor, and the C'1r subcomponent of the first component of complement by serum C'1 esterase inhibitor",
+            "journal": "J Exp Med",
+            "pages": "315-31",
+            "pubMedIdentifier": 4178758,
+            "volume": 129,
+            "year": 1969,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/4178758",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 158357,
+        "displayName": "factor XIIa binds SERPING1",
+        "stId": "R-HSA-158357",
+        "stIdVersion": "R-HSA-158357.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "factor XIIa binds SERPING1",
+          "factor XIIa + C1Inh -> factor XIIa:C1Inh"
+        ],
+        "releaseDate": "2005-04-11",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140837
+        ],
+        "literatureReference": [
+          158222,
+          {
+            "dbId": 158168,
+            "displayName": "The regulation of human factor XIIa by plasma proteinase inhibitors",
+            "title": "The regulation of human factor XIIa by plasma proteinase inhibitors",
+            "journal": "J Biol Chem",
+            "pages": "1723-9",
+            "pubMedIdentifier": 2578463,
+            "volume": 260,
+            "year": 1985,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/2578463",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 158371,
+            "displayName": "Inhibition by C1INH of Hagemann factor fragment activation of coagulation, fibrinolysis, and kinin generation",
+            "title": "Inhibition by C1INH of Hagemann factor fragment activation of coagulation, fibrinolysis, and kinin generation",
+            "journal": "J Clin Invest",
+            "pages": "1402-9",
+            "pubMedIdentifier": 4703226,
+            "volume": 52,
+            "year": 1973,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/4703226",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 158340,
+        "displayName": "kallikrein + alpha2-macroglobulin -> kallikrein:alpha2-macrogloulin",
+        "stId": "R-HSA-158340",
+        "stIdVersion": "R-HSA-158340.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "kallikrein + alpha2-macroglobulin -> kallikrein:alpha2-macrogloulin"
+        ],
+        "releaseDate": "2005-04-11",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140837
+        ],
+        "literatureReference": [
+          158405,
+          {
+            "dbId": 158326,
+            "displayName": "Primary structure of human alpha 2-macroglobulin. V. The complete structure.",
+            "title": "Primary structure of human alpha 2-macroglobulin. V. The complete structure.",
+            "journal": "J Biol Chem",
+            "pages": "8318-27",
+            "pubMedIdentifier": 6203908,
+            "volume": 259,
+            "year": 1984,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/6203908",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

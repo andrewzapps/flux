@@ -1,0 +1,484 @@
+{
+  "pathway_id": "R-HSA-9670615",
+  "details": {
+    "dbId": 9670615,
+    "displayName": "Defective Inhibition of DNA Recombination at Telomere Due to ATRX Mutations",
+    "stId": "R-HSA-9670615",
+    "stIdVersion": "R-HSA-9670615.2",
+    "created": {
+      "dbId": 9670612,
+      "displayName": "Orlic-Milacic, Marija, 2019-12-11",
+      "dateTime": "2019-12-11 15:21:08",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 9830342,
+      "displayName": "Matthews, Lisa, 2023-03-08",
+      "dateTime": "2023-03-08 14:40:28",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": true,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "Defective Inhibition of DNA Recombination at Telomere Due to ATRX Mutations"
+    ],
+    "releaseDate": "2020-12-08",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 9686443,
+        "displayName": "Orlic-Milacic, Marija, 2020-04-30",
+        "dateTime": "2020-04-30 20:52:34",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "crossReference": [
+      {
+        "dbId": 12000628,
+        "displayName": "Mondo:0004992",
+        "databaseName": "Mondo",
+        "identifier": "0004992",
+        "url": "https://monarchinitiative.org/MONDO:0004992",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "disease": [
+      {
+        "dbId": 1500689,
+        "displayName": "cancer",
+        "databaseName": "DOID",
+        "definition": "A disease of cellular proliferation that is malignant and primary, characterized by uncontrolled cellular proliferation, local cell invasion and metastasis.",
+        "identifier": "162",
+        "name": [
+          "cancer"
+        ],
+        "synonym": [
+          "malignant tumor",
+          "malignant neoplasm",
+          "primary cancer"
+        ],
+        "url": "https://www.ebi.ac.uk/ols/ontologies/doid/terms?obo_id=DOID:162",
+        "className": "Disease",
+        "schemaClass": "Disease"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 9706939,
+        "displayName": "Orlic-Milacic, Marija, 2020-11-09",
+        "dateTime": "2020-11-09 19:14:22",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 9707388,
+        "displayName": "Orlic-Milacic, Marija, 2020-11-16",
+        "dateTime": "2020-11-16 19:00:27",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 9670621,
+        "displayName": "Defective Inhibition of DNA Recombination at Telomere",
+        "stId": "R-HSA-9670621",
+        "stIdVersion": "R-HSA-9670621.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "Defective Inhibition of DNA Recombination at Telomere"
+        ],
+        "releaseDate": "2020-12-08",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9006820,
+            "displayName": "The Role of ATRX in the Alternative Lengthening of Telomeres (ALT) Phenotype",
+            "title": "The Role of ATRX in the Alternative Lengthening of Telomeres (ALT) Phenotype",
+            "journal": "Genes (Basel)",
+            "pubMedIdentifier": 27657132,
+            "volume": 7,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27657132",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9673025,
+            "displayName": "Alternative mechanisms of telomere lengthening: permissive mutations, DNA repair proteins and tumorigenic progression",
+            "title": "Alternative mechanisms of telomere lengthening: permissive mutations, DNA repair proteins and tumorigenic progression",
+            "journal": "Mutat. Res.",
+            "pages": "142-50",
+            "pubMedIdentifier": 23219603,
+            "volume": 743,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23219603",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9006808,
+            "displayName": "Molecular mechanisms of activity and derepression of alternative lengthening of telomeres",
+            "title": "Molecular mechanisms of activity and derepression of alternative lengthening of telomeres",
+            "journal": "Nat. Struct. Mol. Biol.",
+            "pages": "875-80",
+            "pubMedIdentifier": 26581522,
+            "volume": 22,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/26581522",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9706920,
+            "displayName": "Frequent ATRX, CIC, FUBP1 and IDH1 mutations refine the classification of malignant gliomas",
+            "title": "Frequent ATRX, CIC, FUBP1 and IDH1 mutations refine the classification of malignant gliomas",
+            "journal": "Oncotarget",
+            "pages": "709-22",
+            "pubMedIdentifier": 22869205,
+            "volume": 3,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22869205",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9706908,
+            "displayName": "Integrated molecular characterization of chondrosarcoma reveals critical determinants of disease progression",
+            "title": "Integrated molecular characterization of chondrosarcoma reveals critical determinants of disease progression",
+            "journal": "Nat Commun",
+            "pages": "4622",
+            "pubMedIdentifier": 31604924,
+            "volume": 10,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/31604924",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "hasEvent": [
+          9670615
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "literatureReference": [
+      9006820,
+      9673025,
+      {
+        "dbId": 9706933,
+        "displayName": "Altered telomeres in tumors with ATRX and DAXX mutations",
+        "title": "Altered telomeres in tumors with ATRX and DAXX mutations",
+        "journal": "Science",
+        "pages": "425",
+        "pubMedIdentifier": 21719641,
+        "volume": 333,
+        "year": 2011,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/21719641",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      9006808
+    ],
+    "reviewed": [
+      {
+        "dbId": 9707389,
+        "displayName": "Reddel, Roger R, 2020-11-13",
+        "dateTime": "2020-11-13 00:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 9706941,
+        "displayName": "Meeker, Alan K, 2020-11-05",
+        "dateTime": "2020-11-05 00:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 9673072,
+        "displayName": "Many tumors that are positive for markers of alternative len...",
+        "text": "Many tumors that are positive for markers of alternative lengthening of telomeres (ALT) harbor loss-of-function mutations in the ATRX gene, encoding a chromatin remodeling protein ATRX. ATRX is thought to act together with DAXX and histone H3F3A to inhibit DNA recombination at telomere ends. For review, please refer to Heaphy et al. 2011, Gocha et al. 2014, Pickett and Reddel 2015, Amorim et al. 2016.",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "hasDiagram": true,
+    "hasEHLD": false,
+    "hasEvent": [
+      {
+        "dbId": 9670619,
+        "displayName": "Defective ATRX does not bind DAXX",
+        "stId": "R-HSA-9670619",
+        "stIdVersion": "R-HSA-9670619.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Defective ATRX does not bind DAXX"
+        ],
+        "releaseDate": "2020-12-08",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "eventOf": [
+          9670615
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9672765,
+            "displayName": "Structural basis for DAXX interaction with ATRX",
+            "title": "Structural basis for DAXX interaction with ATRX",
+            "journal": "Protein Cell",
+            "pages": "767-771",
+            "pubMedIdentifier": 28875424,
+            "volume": 8,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28875424",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9671773,
+            "displayName": "A novel transcription regulatory complex containing death domain-associated protein and the ATR-X syndrome protein",
+            "title": "A novel transcription regulatory complex containing death domain-associated protein and the ATR-X syndrome protein",
+            "journal": "J. Biol. Chem.",
+            "pages": "20369-77",
+            "pubMedIdentifier": 14990586,
+            "volume": 279,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14990586",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9671768,
+            "displayName": "DAXX/ATRX, MEN1, and mTOR pathway genes are frequently altered in pancreatic neuroendocrine tumors",
+            "title": "DAXX/ATRX, MEN1, and mTOR pathway genes are frequently altered in pancreatic neuroendocrine tumors",
+            "journal": "Science",
+            "pages": "1199-203",
+            "pubMedIdentifier": 21252315,
+            "volume": 331,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21252315",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "FailedReaction"
+      }
+    ],
+    "normalPathway": {
+      "dbId": 157579,
+      "displayName": "Telomere Maintenance",
+      "stId": "R-HSA-157579",
+      "stIdVersion": "R-HSA-157579.7",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 6,
+      "name": [
+        "Telomere Maintenance",
+        "Maintenance of Telomeres"
+      ],
+      "releaseDate": "2006-08-02",
+      "speciesName": "Homo sapiens",
+      "literatureReference": [
+        {
+          "dbId": 177805,
+          "displayName": "Shelterin: the protein complex that shapes and safeguards human telomeres",
+          "title": "Shelterin: the protein complex that shapes and safeguards human telomeres",
+          "journal": "Genes Dev",
+          "pages": "2100-10",
+          "pubMedIdentifier": 16166375,
+          "volume": 19,
+          "year": 2005,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/16166375",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 171036,
+          "displayName": "Getting to the end: telomerase access in yeast and humans",
+          "title": "Getting to the end: telomerase access in yeast and humans",
+          "journal": "Nat Rev Mol Cell Biol",
+          "pages": "948-59",
+          "pubMedIdentifier": 14685173,
+          "volume": 4,
+          "year": 2003,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/14685173",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 177199,
+          "displayName": "A theory of marginotomy. The incomplete copying of template margin in enzymic synthesis of polynucleotides and biological significance of the phenomenon.",
+          "title": "A theory of marginotomy. The incomplete copying of template margin in enzymic synthesis of polynucleotides and biological significance of the phenomenon.",
+          "journal": "J Theor Biol",
+          "pages": "181-90",
+          "pubMedIdentifier": 4754905,
+          "volume": 41,
+          "year": 1973,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/4754905",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 177806,
+          "displayName": "Origin of concatemeric T7 DNA",
+          "title": "Origin of concatemeric T7 DNA",
+          "journal": "Nat New Biol",
+          "pages": "197-201",
+          "pubMedIdentifier": 4507727,
+          "volume": 239,
+          "year": 1972,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/4507727",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 171307,
+          "displayName": "Identification of a specific telomere terminal transferase activity in Tetrahymena extracts",
+          "title": "Identification of a specific telomere terminal transferase activity in Tetrahymena extracts",
+          "journal": "Cell",
+          "pages": "405-13",
+          "pubMedIdentifier": 3907856,
+          "volume": 43,
+          "year": 1985,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/3907856",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 163093,
+          "displayName": "Regulation of telomerase by telomeric proteins",
+          "title": "Regulation of telomerase by telomeric proteins",
+          "journal": "Annu Rev Biochem",
+          "pages": "177-208",
+          "pubMedIdentifier": 15189140,
+          "volume": 73,
+          "year": 2004,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/15189140",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 171313,
+          "displayName": "A telomeric sequence in the RNA of Tetrahymena telomerase required for telomere repeat synthesis",
+          "title": "A telomeric sequence in the RNA of Tetrahymena telomerase required for telomere repeat synthesis",
+          "journal": "Nature",
+          "pages": "331-7",
+          "pubMedIdentifier": 2463488,
+          "volume": 337,
+          "year": 1989,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/2463488",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 171312,
+          "displayName": "A tandemly repeated sequence at the termini of the extrachromosomal ribosomal RNA genes in Tetrahymena",
+          "title": "A tandemly repeated sequence at the termini of the extrachromosomal ribosomal RNA genes in Tetrahymena",
+          "journal": "J Mol Biol",
+          "pages": "33-53",
+          "pubMedIdentifier": 642006,
+          "volume": 120,
+          "year": 1978,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/642006",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        }
+      ],
+      "species": [
+        48887
+      ],
+      "doi": "10.3180/R-HSA-157579.4",
+      "hasDiagram": true,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2020-06-17",
+      "diseasePathways": [
+        9670615
+      ],
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

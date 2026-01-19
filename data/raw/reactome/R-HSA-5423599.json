@@ -1,0 +1,676 @@
+{
+  "pathway_id": "R-HSA-5423599",
+  "details": {
+    "dbId": 5423599,
+    "displayName": "Diseases of Mismatch Repair (MMR)",
+    "stId": "R-HSA-5423599",
+    "stIdVersion": "R-HSA-5423599.5",
+    "created": {
+      "dbId": 5423598,
+      "displayName": "Gillespie, Marc E, 2014-05-09",
+      "dateTime": "2014-05-09 16:57:11",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 9847082,
+      "displayName": "Weiser, Joel, 2023-10-12",
+      "dateTime": "2023-10-12 00:40:25",
+      "note": "Pathway updated date",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": true,
+    "isInferred": false,
+    "maxDepth": 3,
+    "name": [
+      "Diseases of Mismatch Repair (MMR)"
+    ],
+    "releaseDate": "2017-03-27",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 5338612,
+        "displayName": "Gillespie, Marc E, 2014-03-03",
+        "dateTime": "2014-03-03 23:33:31",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "crossReference": [
+      {
+        "dbId": 12000628,
+        "displayName": "Mondo:0004992",
+        "databaseName": "Mondo",
+        "identifier": "0004992",
+        "url": "https://monarchinitiative.org/MONDO:0004992",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "disease": [
+      {
+        "dbId": 1500689,
+        "displayName": "cancer",
+        "databaseName": "DOID",
+        "definition": "A disease of cellular proliferation that is malignant and primary, characterized by uncontrolled cellular proliferation, local cell invasion and metastasis.",
+        "identifier": "162",
+        "name": [
+          "cancer"
+        ],
+        "synonym": [
+          "malignant tumor",
+          "malignant neoplasm",
+          "primary cancer"
+        ],
+        "url": "https://www.ebi.ac.uk/ols/ontologies/doid/terms?obo_id=DOID:162",
+        "className": "Disease",
+        "schemaClass": "Disease"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 8980077,
+        "displayName": "Gillespie, Marc E, 2017-02-27",
+        "dateTime": "2017-02-27 21:36:20",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 9675135,
+        "displayName": "Diseases of DNA repair",
+        "stId": "R-HSA-9675135",
+        "stIdVersion": "R-HSA-9675135.6",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 5,
+        "name": [
+          "Diseases of DNA repair"
+        ],
+        "releaseDate": "2020-03-17",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12000840,
+            "displayName": "Mondo:0003847",
+            "databaseName": "Mondo",
+            "identifier": "0003847",
+            "url": "https://monarchinitiative.org/MONDO:0003847",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9616004,
+            "displayName": "Architecture of inherited susceptibility to common cancer",
+            "title": "Architecture of inherited susceptibility to common cancer",
+            "journal": "Nat. Rev. Cancer",
+            "pages": "353-61",
+            "pubMedIdentifier": 20414203,
+            "volume": 10,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20414203",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9676741,
+            "displayName": "DNA Damage and Associated DNA Repair Defects in Disease and Premature Aging",
+            "title": "DNA Damage and Associated DNA Repair Defects in Disease and Premature Aging",
+            "journal": "Am. J. Hum. Genet.",
+            "pages": "237-257",
+            "pubMedIdentifier": 31374202,
+            "volume": 105,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/31374202",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9616000,
+            "displayName": "Balancing repair and tolerance of DNA damage caused by alkylating agents",
+            "title": "Balancing repair and tolerance of DNA damage caused by alkylating agents",
+            "journal": "Nat. Rev. Cancer",
+            "pages": "104-20",
+            "pubMedIdentifier": 22237395,
+            "volume": 12,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22237395",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9616030,
+            "displayName": "Base excision repair capacity in informing healthspan",
+            "title": "Base excision repair capacity in informing healthspan",
+            "journal": "Carcinogenesis",
+            "pages": "2643-52",
+            "pubMedIdentifier": 25355293,
+            "volume": 35,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25355293",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9676760,
+            "displayName": "Approaches to diagnose DNA mismatch repair gene defects in cancer",
+            "title": "Approaches to diagnose DNA mismatch repair gene defects in cancer",
+            "journal": "DNA Repair (Amst.)",
+            "pages": "147-154",
+            "pubMedIdentifier": 26708048,
+            "volume": 38,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/26708048",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9707262,
+            "displayName": "Genetic diversity of tumors with mismatch repair deficiency influences anti-PD-1 immunotherapy response",
+            "title": "Genetic diversity of tumors with mismatch repair deficiency influences anti-PD-1 immunotherapy response",
+            "journal": "Science",
+            "pages": "485-491",
+            "pubMedIdentifier": 31048490,
+            "volume": 364,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/31048490",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9616021,
+            "displayName": "Polymorphisms in base excision repair genes: Breast cancer risk and individual radiosensitivity",
+            "title": "Polymorphisms in base excision repair genes: Breast cancer risk and individual radiosensitivity",
+            "journal": "World J Clin Oncol",
+            "pages": "874-82",
+            "pubMedIdentifier": 25493225,
+            "volume": 5,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25493225",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9676756,
+            "displayName": "Clinical Management and Tumor Surveillance Recommendations of Inherited Mismatch Repair Deficiency in Childhood",
+            "title": "Clinical Management and Tumor Surveillance Recommendations of Inherited Mismatch Repair Deficiency in Childhood",
+            "journal": "Clin. Cancer Res.",
+            "pages": "e32-e37",
+            "pubMedIdentifier": 28572265,
+            "volume": 23,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28572265",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9707154,
+            "displayName": "DNA strand break repair and human genetic disease",
+            "title": "DNA strand break repair and human genetic disease",
+            "journal": "Annu Rev Genomics Hum Genet",
+            "pages": "37-55",
+            "pubMedIdentifier": 17887919,
+            "volume": 8,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17887919",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9676757,
+            "displayName": "Review: Clinical aspects of hereditary DNA Mismatch repair gene mutations",
+            "title": "Review: Clinical aspects of hereditary DNA Mismatch repair gene mutations",
+            "journal": "DNA Repair (Amst.)",
+            "pages": "155-162",
+            "pubMedIdentifier": 26746812,
+            "volume": 38,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/26746812",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9616017,
+            "displayName": "Single nucleotide polymorphisms in DNA glycosylases: From function to disease",
+            "title": "Single nucleotide polymorphisms in DNA glycosylases: From function to disease",
+            "journal": "Free Radic. Biol. Med.",
+            "pages": "278-291",
+            "pubMedIdentifier": 27932076,
+            "volume": 107,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27932076",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9707158,
+            "displayName": "DNA double-strand break repair pathway choice - from basic biology to clinical exploitation",
+            "title": "DNA double-strand break repair pathway choice - from basic biology to clinical exploitation",
+            "journal": "Cell Cycle",
+            "pages": "1423-1434",
+            "pubMedIdentifier": 31116084,
+            "volume": 18,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/31116084",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9707157,
+            "displayName": "Monogenic Diseases of DNA Repair",
+            "title": "Monogenic Diseases of DNA Repair",
+            "journal": "N Engl J Med",
+            "pages": "1868-1876",
+            "pubMedIdentifier": 29117491,
+            "volume": 377,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29117491",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9676755,
+            "displayName": "DNA mismatch repair in cancer",
+            "title": "DNA mismatch repair in cancer",
+            "journal": "Pharmacol. Ther.",
+            "pages": "45-62",
+            "pubMedIdentifier": 29669262,
+            "volume": 189,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29669262",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2022-12-07",
+        "hasEvent": [
+          5423599
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "figure": [
+      {
+        "dbId": 9767667,
+        "displayName": "/figures/ehld/R-HSA-5423599.svg",
+        "url": "/figures/ehld/R-HSA-5423599.svg",
+        "className": "Figure",
+        "schemaClass": "Figure"
+      }
+    ],
+    "literatureReference": [
+      {
+        "dbId": 5633013,
+        "displayName": "Molecular models for the tissue specificity of DNA mismatch repair-deficient carcinogenesis",
+        "title": "Molecular models for the tissue specificity of DNA mismatch repair-deficient carcinogenesis",
+        "journal": "Nucleic Acids Res.",
+        "pages": "840-52",
+        "pubMedIdentifier": 16464822,
+        "volume": 34,
+        "year": 2006,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/16464822",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 8944056,
+        "displayName": "Arora, Sanjeevani, 2016-11-01",
+        "dateTime": "2016-11-01 21:23:01",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 5633010,
+        "displayName": "Defects in mammalian DNA mismatch repair (MMR) genes (MLH1, ...",
+        "text": "Defects in mammalian DNA mismatch repair (MMR) genes (MLH1, PMS2, MSH2, and MSH6) are characterized by microsatellite instability and reduced fidelity during replication and repair steps. The MMR proteins interact with each other to execute steps within the mismatch repair pathway. Defective variants of these proteins are associated with nonpolyposis colorectal cancer. The MutS proteins are thought to directly contact double-stranded DNA, scanning along the genomic DNA for mismatches analogous to a \"sliding clamp\" until they encounter a base pair containing a mismatch. The MutS proteins interact with multiple proteins including other MLH and MutL, the later have significant amino acid identify and structural similarity to the MLH proteins, as well as RPA, EXO1, RFC, possibly HMGB1, and other less well-characterized proteins.<br><br>With respect to the mutator function, the MSH2/MutSaplha heterodimer is thought primarily to repair single-base substitutions and 1 bp insertiondeletion mutations, while MSH2/MutSbeta is thought primarily to repair 1-4 bp insertiondeletion mutations. The MLH and MutL heterodimer proteins interact with heterodimers of MutS proteins to help catalyze different functions. MLH1:MutLalpha is the primary complex that interacts with both MutS alpha and beta complex in mechanisms thought to be relevant to cancer prevention. Recent studies suggest that MLH1:MLH3 may also contributes to some of these processes as well, but in all mechanisms tested to a lesser degree than MLH1:PMS2.<br><br>Heterozygous mutations in the MLH1 gene result in hereditary nonpolyposis colorectal cancer-2 (Papadopoulos et al., 1994).<br><br>Variants of the MSH2 gene are associated with hereditary nonpolyposis colorectal cancer. Alteration of MSH2 is also involved in Muir-Torre syndrome and mismatch repair cancer syndrome (Fishel et al. 1993).<br><br>Defects in the MSH3 gene are a cause of susceptibility to endometrial cancer (Risinger et al. 1996).<br><br>Defects in the MSH6 gene are less common than MLH1 and MSH2 defects. They have been mostly observed in atypical HNPCC families and are characterized by a weaker family history of tumor development, higher age at disease onset, and low degrees of microsatellite instability (MSI) (Lucci-Cordisco et al. 2001).<br><br>Mutations in the PMS2 gene are associated with hereditary nonpolyposis colorectal cancer, Turcot syndrome, and are a cause of supratentorial primitive neuroectodermal tumors. Heterozygous truncating mutations in PMS2 play a role in a small subset of hereditary nonpolyposis colorectal carcinoma (Lynch syndrome, HNPCC-like) families. PMS2 mutations lead to microsatellite instability with carriers showing a microsatellite instability high phenotype and loss of PMS2 protein expression in all tumors (Hamilton et al. 1995, Hendriks et al. 2006).",
+        "literatureReference": [
+          {
+            "dbId": 5444524,
+            "displayName": "Mutation of a mutL homolog in hereditary colon cancer",
+            "title": "Mutation of a mutL homolog in hereditary colon cancer",
+            "journal": "Science",
+            "pages": "1625-9",
+            "pubMedIdentifier": 8128251,
+            "volume": 263,
+            "year": 1994,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8128251",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5578670,
+            "displayName": "Mutation of MSH3 in endometrial cancer and evidence for its functional role in heteroduplex repair",
+            "title": "Mutation of MSH3 in endometrial cancer and evidence for its functional role in heteroduplex repair",
+            "journal": "Nat. Genet.",
+            "pages": "102-5",
+            "pubMedIdentifier": 8782829,
+            "volume": 14,
+            "year": 1996,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8782829",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5656428,
+            "displayName": "Extensive somatic microsatellite mutations in normal human tissue",
+            "title": "Extensive somatic microsatellite mutations in normal human tissue",
+            "journal": "Cancer Res.",
+            "pages": "4541-4",
+            "pubMedIdentifier": 11389087,
+            "volume": 61,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11389087",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 3642271,
+            "displayName": "The human mutator gene homolog MSH2 and its association with hereditary nonpolyposis colon cancer",
+            "title": "The human mutator gene homolog MSH2 and its association with hereditary nonpolyposis colon cancer",
+            "journal": "Cell",
+            "pages": "1027-38",
+            "pubMedIdentifier": 8252616,
+            "volume": 75,
+            "year": 1993,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8252616",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5659934,
+            "displayName": "Mutations of the 'minor' mismatch repair gene MSH6 in typical and atypical hereditary nonpolyposis colorectal cancer",
+            "title": "Mutations of the 'minor' mismatch repair gene MSH6 in typical and atypical hereditary nonpolyposis colorectal cancer",
+            "journal": "Fam. Cancer",
+            "pages": "93-9",
+            "pubMedIdentifier": 14574004,
+            "volume": 1,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14574004",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5632960,
+            "displayName": "The molecular basis of Turcot's syndrome",
+            "title": "The molecular basis of Turcot's syndrome",
+            "journal": "N. Engl. J. Med.",
+            "pages": "839-47",
+            "pubMedIdentifier": 7661930,
+            "volume": 332,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7661930",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5632983,
+            "displayName": "Heterozygous mutations in PMS2 cause hereditary nonpolyposis colorectal carcinoma (Lynch syndrome)",
+            "title": "Heterozygous mutations in PMS2 cause hereditary nonpolyposis colorectal carcinoma (Lynch syndrome)",
+            "journal": "Gastroenterology",
+            "pages": "312-22",
+            "pubMedIdentifier": 16472587,
+            "volume": 130,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16472587",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9774996,
+        "displayName": "Update Tracker - [Pathway:5423599] Diseases of Mismatch Repair (MMR) - v80:[modifyText]",
+        "action": [
+          "modifyText"
+        ],
+        "updatedInstance": [
+          5423599
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9778913,
+        "displayName": "Update Tracker - [Pathway:5423599] Diseases of Mismatch Repair (MMR) - v67:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          5423599
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "doi": "10.3180/R-HSA-5423599.1",
+    "hasDiagram": true,
+    "hasEHLD": true,
+    "lastUpdatedDate": "2022-04-07",
+    "hasEvent": [
+      {
+        "dbId": 5545483,
+        "displayName": "Defective Mismatch Repair Associated With MLH1",
+        "stId": "R-HSA-5545483",
+        "stIdVersion": "R-HSA-5545483.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Defective Mismatch Repair Associated With MLH1"
+        ],
+        "releaseDate": "2017-03-27",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "eventOf": [
+          5423599
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5575583,
+            "displayName": "Mismatch repair genes hMLH1 and hMSH2 and colorectal cancer: a HuGE review",
+            "title": "Mismatch repair genes hMLH1 and hMSH2 and colorectal cancer: a HuGE review",
+            "journal": "Am. J. Epidemiol.",
+            "pages": "885-902",
+            "pubMedIdentifier": 12419761,
+            "volume": 156,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12419761",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 5632928,
+        "displayName": "Defective Mismatch Repair Associated With MSH2",
+        "stId": "R-HSA-5632928",
+        "stIdVersion": "R-HSA-5632928.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Defective Mismatch Repair Associated With MSH2"
+        ],
+        "releaseDate": "2017-03-27",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "eventOf": [
+          5423599
+        ],
+        "literatureReference": [
+          3642271,
+          5575583
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 5632927,
+        "displayName": "Defective Mismatch Repair Associated With MSH3",
+        "stId": "R-HSA-5632927",
+        "stIdVersion": "R-HSA-5632927.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Defective Mismatch Repair Associated With MSH3"
+        ],
+        "releaseDate": "2017-03-27",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "eventOf": [
+          5423599
+        ],
+        "literatureReference": [
+          5578670
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 5632968,
+        "displayName": "Defective Mismatch Repair Associated With MSH6",
+        "stId": "R-HSA-5632968",
+        "stIdVersion": "R-HSA-5632968.3",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Defective Mismatch Repair Associated With MSH6"
+        ],
+        "releaseDate": "2017-03-27",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "eventOf": [
+          5423599
+        ],
+        "literatureReference": [
+          5575583
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2018-12-13",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 5632987,
+        "displayName": "Defective Mismatch Repair Associated With PMS2",
+        "stId": "R-HSA-5632987",
+        "stIdVersion": "R-HSA-5632987.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Defective Mismatch Repair Associated With PMS2"
+        ],
+        "releaseDate": "2017-03-27",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "eventOf": [
+          5423599
+        ],
+        "literatureReference": [
+          5632960,
+          5632983
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

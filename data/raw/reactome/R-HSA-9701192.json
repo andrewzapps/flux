@@ -1,0 +1,489 @@
+{
+  "pathway_id": "R-HSA-9701192",
+  "details": {
+    "dbId": 9701192,
+    "displayName": "Defective homologous recombination repair (HRR) due to BRCA1 loss of function",
+    "stId": "R-HSA-9701192",
+    "stIdVersion": "R-HSA-9701192.4",
+    "created": {
+      "dbId": 9701191,
+      "displayName": "Orlic-Milacic, Marija, 2020-09-24",
+      "dateTime": "2020-09-24 15:43:28",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 9830342,
+      "displayName": "Matthews, Lisa, 2023-03-08",
+      "dateTime": "2023-03-08 14:40:28",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": true,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "Defective homologous recombination repair (HRR) due to BRCA1 loss of function"
+    ],
+    "releaseDate": "2021-09-15",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 9704911,
+        "displayName": "Orlic-Milacic, Marija, 2020-10-15",
+        "dateTime": "2020-10-15 11:35:36",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "crossReference": [
+      {
+        "dbId": 12000628,
+        "displayName": "Mondo:0004992",
+        "databaseName": "Mondo",
+        "identifier": "0004992",
+        "url": "https://monarchinitiative.org/MONDO:0004992",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "disease": [
+      {
+        "dbId": 1500689,
+        "displayName": "cancer",
+        "databaseName": "DOID",
+        "definition": "A disease of cellular proliferation that is malignant and primary, characterized by uncontrolled cellular proliferation, local cell invasion and metastasis.",
+        "identifier": "162",
+        "name": [
+          "cancer"
+        ],
+        "synonym": [
+          "malignant tumor",
+          "malignant neoplasm",
+          "primary cancer"
+        ],
+        "url": "https://www.ebi.ac.uk/ols/ontologies/doid/terms?obo_id=DOID:162",
+        "className": "Disease",
+        "schemaClass": "Disease"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 9750880,
+        "displayName": "Orlic-Milacic, Marija, 2021-08-17",
+        "dateTime": "2021-08-17 00:57:10",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 9675136,
+        "displayName": "Diseases of DNA Double-Strand Break Repair",
+        "stId": "R-HSA-9675136",
+        "stIdVersion": "R-HSA-9675136.4",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "Diseases of DNA Double-Strand Break Repair"
+        ],
+        "releaseDate": "2020-12-08",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9707154,
+            "displayName": "DNA strand break repair and human genetic disease",
+            "title": "DNA strand break repair and human genetic disease",
+            "journal": "Annu Rev Genomics Hum Genet",
+            "pages": "37-55",
+            "pubMedIdentifier": 17887919,
+            "volume": 8,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17887919",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9707158,
+            "displayName": "DNA double-strand break repair pathway choice - from basic biology to clinical exploitation",
+            "title": "DNA double-strand break repair pathway choice - from basic biology to clinical exploitation",
+            "journal": "Cell Cycle",
+            "pages": "1423-1434",
+            "pubMedIdentifier": 31116084,
+            "volume": 18,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/31116084",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9707157,
+            "displayName": "Monogenic Diseases of DNA Repair",
+            "title": "Monogenic Diseases of DNA Repair",
+            "journal": "N Engl J Med",
+            "pages": "1868-1876",
+            "pubMedIdentifier": 29117491,
+            "volume": 377,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29117491",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2022-12-07",
+        "hasEvent": [
+          9701192
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "literatureReference": [
+      {
+        "dbId": 9750875,
+        "displayName": "A Multiplex Homology-Directed DNA Repair Assay Reveals the Impact of More Than 1,000 BRCA1 Missense Substitution Variants on Protein Function",
+        "title": "A Multiplex Homology-Directed DNA Repair Assay Reveals the Impact of More Than 1,000 BRCA1 Missense Substitution Variants on Protein Function",
+        "journal": "Am J Hum Genet",
+        "pages": "498-508",
+        "pubMedIdentifier": 30219179,
+        "volume": 103,
+        "year": 2018,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/30219179",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5685672,
+        "displayName": "Enhancement of RAD51 recombinase activity by the tumor suppressor PALB2",
+        "title": "Enhancement of RAD51 recombinase activity by the tumor suppressor PALB2",
+        "journal": "Nat. Struct. Mol. Biol.",
+        "pages": "1255-9",
+        "pubMedIdentifier": 20871616,
+        "volume": 17,
+        "year": 2010,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/20871616",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9751001,
+        "displayName": "A high-throughput functional complementation assay for classification of BRCA1 missense variants",
+        "title": "A high-throughput functional complementation assay for classification of BRCA1 missense variants",
+        "journal": "Cancer Discov",
+        "pages": "1142-55",
+        "pubMedIdentifier": 23867111,
+        "volume": 3,
+        "year": 2013,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/23867111",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5685691,
+        "displayName": "PALB2 links BRCA1 and BRCA2 in the DNA-damage response",
+        "title": "PALB2 links BRCA1 and BRCA2 in the DNA-damage response",
+        "journal": "Curr. Biol.",
+        "pages": "524-9",
+        "pubMedIdentifier": 19268590,
+        "volume": 19,
+        "year": 2009,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/19268590",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 517915,
+        "displayName": "PALB2 is an integral component of the BRCA complex required for homologous recombination repair",
+        "title": "PALB2 is an integral component of the BRCA complex required for homologous recombination repair",
+        "journal": "Proc Natl Acad Sci U S A",
+        "pages": "7155-60",
+        "pubMedIdentifier": 19369211,
+        "volume": 106,
+        "year": 2009,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/19369211",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5685679,
+        "displayName": "Promotion of homologous recombination and genomic stability by RAD51AP1 via RAD51 recombinase enhancement",
+        "title": "Promotion of homologous recombination and genomic stability by RAD51AP1 via RAD51 recombinase enhancement",
+        "journal": "Mol. Cell",
+        "pages": "482-90",
+        "pubMedIdentifier": 17996711,
+        "volume": 28,
+        "year": 2007,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/17996711",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 83608,
+        "displayName": "Rad51 recombinase and recombination mediators.",
+        "title": "Rad51 recombinase and recombination mediators.",
+        "journal": "J Biol Chem",
+        "pages": "42729-32",
+        "pubMedIdentifier": 12912992,
+        "volume": 278,
+        "year": 2003,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/12912992",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5685664,
+        "displayName": "Cooperation of breast cancer proteins PALB2 and piccolo BRCA2 in stimulating homologous recombination",
+        "title": "Cooperation of breast cancer proteins PALB2 and piccolo BRCA2 in stimulating homologous recombination",
+        "journal": "Nat. Struct. Mol. Biol.",
+        "pages": "1247-54",
+        "pubMedIdentifier": 20871615,
+        "volume": 17,
+        "year": 2010,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/20871615",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9750864,
+        "displayName": "BRCA1 RING function is essential for tumor suppression but dispensable for therapy resistance",
+        "title": "BRCA1 RING function is essential for tumor suppression but dispensable for therapy resistance",
+        "journal": "Cancer Cell",
+        "pages": "797-809",
+        "pubMedIdentifier": 22172724,
+        "volume": 20,
+        "year": 2011,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/22172724",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9750855,
+        "displayName": "BRCA1 accelerates CtIP-mediated DNA-end resection",
+        "title": "BRCA1 accelerates CtIP-mediated DNA-end resection",
+        "journal": "Cell Rep",
+        "pages": "451-9",
+        "pubMedIdentifier": 25310973,
+        "volume": 9,
+        "year": 2014,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/25310973",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5685687,
+        "displayName": "RAD51AP1 is a structure-specific DNA binding protein that stimulates joint molecule formation during RAD51-mediated homologous recombination",
+        "title": "RAD51AP1 is a structure-specific DNA binding protein that stimulates joint molecule formation during RAD51-mediated homologous recombination",
+        "journal": "Mol. Cell",
+        "pages": "468-81",
+        "pubMedIdentifier": 17996710,
+        "volume": 28,
+        "year": 2007,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/17996710",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 9750919,
+        "displayName": "Montalban, Gemma, 2021-08-09",
+        "dateTime": "2021-08-09 00:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 9750917,
+        "displayName": "Masson, Jean-Yves, 2021-08-09",
+        "dateTime": "2021-08-09 00:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 9702084,
+        "displayName": "In addition to its role in DNA double-strand break (DSB) sig...",
+        "text": "In addition to its role in DNA double-strand break (DSB) signaling, BRCA1 plays an important role in homologous recombination repair (HRR) of DSBs by directly promoting recruitment of PALB2 and indirectly BRCA2 to DSB repair sites. In addition, BRCA1 increases the speed and processivity of DNA end resection which consists of 5′–3′ nucleolytic degradation of DSBs (Cruz-Garcia et al. 2014). The direct BRCA1 interaction with PALB2 helps to fine-tune the localization of BRCA2 and RAD51 at DSBs (Zhang et al. 2009, Sy et al. 2009). PALB2 simultaneously interacts with RAD51, BRCA2 and RAD51AP1 (Modesti et al. 2007, Wiese et al. 2007, Buisson et al. 2010, Dray et al. 2010). PALB2 and RAD51AP1 synergistically stimulate RAD51 recombinase activity, thus enhancing RAD51-mediated strand exchange (branch migration) and promoting the formation of D-loop structures (synaptic complex assembly). A D-loop structure is formed when complementary duplex DNA (sister chromatid arm) is progressively invaded by the RAD51 nucleoprotein filament, with base pairing of the invading ssDNA and the complementary sister chromatid DNA strand (Sung et al. 2003).<br><br>The N-terminal region of BRCA1 contains the RING domain (residues 7-98), required for the heterodimerization of BRCA1 with BARD1. BRCA1:BARD1 heterodimer has E3 ubiquitin ligase activity which is important for DNA repair (Drost et al. 2011). Several missense mutations within the RING domain have been linked to increased risks of developing breast/ovarian cancers (Bouwman et al. 2013; Starita et al. 2018). BRCA1 mutant proteins impaired in BARD1 binding are annotated in the pathway \"Defective DNA double strand break response due to BRCA1 loss of function\".<br><br>The C-terminal region of BRCA1 which contains two coiled coil domains (residues 1397-1424) and two BRCT domains (residues 1642-1736 for BRCT 1; residues 1756-1855 for BRCT 2) is involved in PALB2 binding, with the second coiled coil domain being essential (Sy et al. 2009). Several cancer-associated BRCA1 missense mutants that affect the C-terminal region were shown to have reduced ability to bind PALB2 (Sy et al. 2009). In addition, many nonsense and frameshift mutations in BRCA1 reported in cancer result in truncated proteins that lack the PALB2-binding domain.",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "doi": "10.3180/R-HSA-9701192.1",
+    "hasDiagram": true,
+    "hasEHLD": false,
+    "hasEvent": [
+      {
+        "dbId": 9701199,
+        "displayName": "Defective D-loop formation mediated by PALB2, BRCA2 and RAD51 due to loss-of-function of BRCA1 in PALB2 binding",
+        "stId": "R-HSA-9701199",
+        "stIdVersion": "R-HSA-9701199.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Defective D-loop formation mediated by PALB2, BRCA2 and RAD51 due to loss-of-function of BRCA1 in PALB2 binding"
+        ],
+        "releaseDate": "2021-09-15",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "eventOf": [
+          9701192
+        ],
+        "literatureReference": [
+          517915,
+          {
+            "dbId": 9750881,
+            "displayName": "ClinVar: improving access to variant interpretations and supporting evidence",
+            "title": "ClinVar: improving access to variant interpretations and supporting evidence",
+            "journal": "Nucleic Acids Res",
+            "pages": "D1062-D1067",
+            "pubMedIdentifier": 29165669,
+            "volume": 46,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29165669",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9646518,
+            "displayName": "COSMIC: somatic cancer genetics at high-resolution",
+            "title": "COSMIC: somatic cancer genetics at high-resolution",
+            "journal": "Nucleic Acids Res.",
+            "pages": "D777-D783",
+            "pubMedIdentifier": 27899578,
+            "volume": 45,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27899578",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9750886,
+            "displayName": "Ablation of the Brca1-Palb2 Interaction Phenocopies Fanconi Anemia in Mice",
+            "title": "Ablation of the Brca1-Palb2 Interaction Phenocopies Fanconi Anemia in Mice",
+            "journal": "Cancer Res",
+            "pages": "4172-4184",
+            "pubMedIdentifier": 32732220,
+            "volume": 80,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/32732220",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "FailedReaction"
+      }
+    ],
+    "normalPathway": {
+      "dbId": 5693567,
+      "displayName": "HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)",
+      "stId": "R-HSA-5693567",
+      "stIdVersion": "R-HSA-5693567.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 5,
+      "name": [
+        "HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)"
+      ],
+      "releaseDate": "2003-11-03",
+      "speciesName": "Homo sapiens",
+      "literatureReference": [
+        {
+          "dbId": 5686229,
+          "displayName": "The DNA damage response: making it safe to play with knives",
+          "title": "The DNA damage response: making it safe to play with knives",
+          "journal": "Mol. Cell",
+          "pages": "179-204",
+          "pubMedIdentifier": 20965415,
+          "volume": 40,
+          "year": 2010,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/20965415",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        }
+      ],
+      "species": [
+        48887
+      ],
+      "hasDiagram": true,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2022-04-07",
+      "diseasePathways": [
+        9701192
+      ],
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

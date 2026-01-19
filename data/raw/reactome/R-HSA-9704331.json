@@ -1,0 +1,696 @@
+{
+  "pathway_id": "R-HSA-9704331",
+  "details": {
+    "dbId": 9704331,
+    "displayName": "Defective HDR through Homologous Recombination Repair (HRR) due to PALB2 loss of BRCA1 binding function",
+    "stId": "R-HSA-9704331",
+    "stIdVersion": "R-HSA-9704331.4",
+    "created": {
+      "dbId": 9704329,
+      "displayName": "Orlic-Milacic, Marija, 2020-10-07",
+      "dateTime": "2020-10-07 18:32:53",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 9847082,
+      "displayName": "Weiser, Joel, 2023-10-12",
+      "dateTime": "2023-10-12 00:40:25",
+      "note": "Pathway updated date",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": true,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "Defective HDR through Homologous Recombination Repair (HRR) due to PALB2 loss of BRCA1 binding function"
+    ],
+    "releaseDate": "2021-06-09",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 9704652,
+        "displayName": "Orlic-Milacic, Marija, 2020-10-09",
+        "dateTime": "2020-10-09 21:23:04",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "crossReference": [
+      {
+        "dbId": 12000628,
+        "displayName": "Mondo:0004992",
+        "databaseName": "Mondo",
+        "identifier": "0004992",
+        "url": "https://monarchinitiative.org/MONDO:0004992",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "disease": [
+      {
+        "dbId": 1500689,
+        "displayName": "cancer",
+        "databaseName": "DOID",
+        "definition": "A disease of cellular proliferation that is malignant and primary, characterized by uncontrolled cellular proliferation, local cell invasion and metastasis.",
+        "identifier": "162",
+        "name": [
+          "cancer"
+        ],
+        "synonym": [
+          "malignant tumor",
+          "malignant neoplasm",
+          "primary cancer"
+        ],
+        "url": "https://www.ebi.ac.uk/ols/ontologies/doid/terms?obo_id=DOID:162",
+        "className": "Disease",
+        "schemaClass": "Disease"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 9724778,
+        "displayName": "Orlic-Milacic, Marija, 2021-03-25",
+        "dateTime": "2021-03-25 14:55:57",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 9749764,
+        "displayName": "Orlic-Milacic, Marija, 2021-08-05",
+        "dateTime": "2021-08-05 04:21:41",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 9701193,
+        "displayName": "Defective homologous recombination repair (HRR) due to PALB2 loss of function",
+        "stId": "R-HSA-9701193",
+        "stIdVersion": "R-HSA-9701193.6",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "Defective homologous recombination repair (HRR) due to PALB2 loss of function"
+        ],
+        "releaseDate": "2021-06-09",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "literatureReference": [
+          {
+            "dbId": 517915,
+            "displayName": "PALB2 is an integral component of the BRCA complex required for homologous recombination repair",
+            "title": "PALB2 is an integral component of the BRCA complex required for homologous recombination repair",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "7155-60",
+            "pubMedIdentifier": 19369211,
+            "volume": 106,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19369211",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9724030,
+            "displayName": "Compromised BRCA1-PALB2 interaction is associated with breast cancer risk",
+            "title": "Compromised BRCA1-PALB2 interaction is associated with breast cancer risk",
+            "journal": "Oncogene",
+            "pages": "4161-4170",
+            "pubMedIdentifier": 28319063,
+            "volume": 36,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28319063",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9749724,
+            "displayName": "PALB2 self-interaction controls homologous recombination",
+            "title": "PALB2 self-interaction controls homologous recombination",
+            "journal": "Nucleic Acids Res",
+            "pages": "10312-23",
+            "pubMedIdentifier": 22941656,
+            "volume": 40,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22941656",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5685672,
+            "displayName": "Enhancement of RAD51 recombinase activity by the tumor suppressor PALB2",
+            "title": "Enhancement of RAD51 recombinase activity by the tumor suppressor PALB2",
+            "journal": "Nat. Struct. Mol. Biol.",
+            "pages": "1255-9",
+            "pubMedIdentifier": 20871616,
+            "volume": 17,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20871616",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9724009,
+            "displayName": "Penetrance analysis of the PALB2 c.1592delT founder mutation",
+            "title": "Penetrance analysis of the PALB2 c.1592delT founder mutation",
+            "journal": "Clin Cancer Res",
+            "pages": "4667-71",
+            "pubMedIdentifier": 18628482,
+            "volume": 14,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18628482",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9704776,
+            "displayName": "Biallelic mutations in PALB2 cause Fanconi anemia subtype FA-N and predispose to childhood cancer",
+            "title": "Biallelic mutations in PALB2 cause Fanconi anemia subtype FA-N and predispose to childhood cancer",
+            "journal": "Nat Genet",
+            "pages": "162-4",
+            "pubMedIdentifier": 17200671,
+            "volume": 39,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17200671",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9704840,
+            "displayName": "Molecular Mechanisms of PALB2 Function and Its Role in Breast Cancer Management",
+            "title": "Molecular Mechanisms of PALB2 Function and Its Role in Breast Cancer Management",
+            "journal": "Front Oncol",
+            "pages": "301",
+            "pubMedIdentifier": 32185139,
+            "volume": 10,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/32185139",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9704847,
+            "displayName": "PALB2: the hub of a network of tumor suppressors involved in DNA damage responses",
+            "title": "PALB2: the hub of a network of tumor suppressors involved in DNA damage responses",
+            "journal": "Biochim Biophys Acta",
+            "pages": "263-75",
+            "pubMedIdentifier": 24998779,
+            "volume": 1846,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24998779",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9704846,
+            "displayName": "PALB2/FANCN: recombining cancer and Fanconi anemia",
+            "title": "PALB2/FANCN: recombining cancer and Fanconi anemia",
+            "journal": "Cancer Res",
+            "pages": "7353-9",
+            "pubMedIdentifier": 20858716,
+            "volume": 70,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20858716",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9724045,
+            "displayName": "PALB2 connects BRCA1 and BRCA2 in the G2/M checkpoint response",
+            "title": "PALB2 connects BRCA1 and BRCA2 in the G2/M checkpoint response",
+            "journal": "Oncogene",
+            "pages": "1585-1596",
+            "pubMedIdentifier": 30337689,
+            "volume": 38,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/30337689",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9724035,
+            "displayName": "Breast-cancer risk in families with mutations in PALB2",
+            "title": "Breast-cancer risk in families with mutations in PALB2",
+            "journal": "N Engl J Med",
+            "pages": "1651-2",
+            "pubMedIdentifier": 25337756,
+            "volume": 371,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25337756",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5685664,
+            "displayName": "Cooperation of breast cancer proteins PALB2 and piccolo BRCA2 in stimulating homologous recombination",
+            "title": "Cooperation of breast cancer proteins PALB2 and piccolo BRCA2 in stimulating homologous recombination",
+            "journal": "Nat. Struct. Mol. Biol.",
+            "pages": "1247-54",
+            "pubMedIdentifier": 20871615,
+            "volume": 17,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20871615",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9704832,
+            "displayName": "Exploring the roles of PALB2 at the crossroads of DNA repair and cancer",
+            "title": "Exploring the roles of PALB2 at the crossroads of DNA repair and cancer",
+            "journal": "Biochem J",
+            "pages": "331-42",
+            "pubMedIdentifier": 24870022,
+            "volume": 460,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24870022",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9724038,
+            "displayName": "The Tumor Suppressor PALB2: Inside Out",
+            "title": "The Tumor Suppressor PALB2: Inside Out",
+            "journal": "Trends Biochem Sci",
+            "pages": "226-240",
+            "pubMedIdentifier": 30638972,
+            "volume": 44,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/30638972",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9724005,
+            "displayName": "Cancer Risks Associated With Germline <i>PALB2</i> Pathogenic Variants: An International Study of 524 Families",
+            "title": "Cancer Risks Associated With Germline <i>PALB2</i> Pathogenic Variants: An International Study of 524 Families",
+            "journal": "J Clin Oncol",
+            "pages": "674-685",
+            "pubMedIdentifier": 31841383,
+            "volume": 38,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/31841383",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5685831,
+            "displayName": "Breast cancer-associated missense mutants of the PALB2 WD40 domain, which directly binds RAD51C, RAD51 and BRCA2, disrupt DNA repair",
+            "title": "Breast cancer-associated missense mutants of the PALB2 WD40 domain, which directly binds RAD51C, RAD51 and BRCA2, disrupt DNA repair",
+            "journal": "Oncogene",
+            "pages": "4803-12",
+            "pubMedIdentifier": 24141787,
+            "volume": 33,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24141787",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9749727,
+            "displayName": "Cancer-causing mutations in the tumor suppressor PALB2 reveal a novel cancer mechanism using a hidden nuclear export signal in the WD40 repeat motif",
+            "title": "Cancer-causing mutations in the tumor suppressor PALB2 reveal a novel cancer mechanism using a hidden nuclear export signal in the WD40 repeat motif",
+            "journal": "Nucleic Acids Res",
+            "pages": "2644-2657",
+            "pubMedIdentifier": 28158555,
+            "volume": 45,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28158555",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9704828,
+            "displayName": "The Role of PALB2 in the DNA Damage Response and Cancer Predisposition",
+            "title": "The Role of PALB2 in the DNA Damage Response and Cancer Predisposition",
+            "journal": "Int J Mol Sci",
+            "pubMedIdentifier": 28858227,
+            "volume": 18,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28858227",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9704369,
+            "displayName": "A recurrent mutation in PALB2 in Finnish cancer families",
+            "title": "A recurrent mutation in PALB2 in Finnish cancer families",
+            "journal": "Nature",
+            "pages": "316-9",
+            "pubMedIdentifier": 17287723,
+            "volume": 446,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17287723",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9749719,
+            "displayName": "PALB2 Variants: Protein Domains and Cancer Susceptibility",
+            "title": "PALB2 Variants: Protein Domains and Cancer Susceptibility",
+            "journal": "Trends Cancer",
+            "pages": "188-197",
+            "pubMedIdentifier": 33139182,
+            "volume": 7,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33139182",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/R-HSA-9701193.2",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-09-15",
+        "hasEvent": [
+          9704331
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "literatureReference": [
+      517915,
+      9724030,
+      9749724,
+      {
+        "dbId": 9724060,
+        "displayName": "Functional Characterization of <i>PALB2</i> Variants of Uncertain Significance: Toward Cancer Risk and Therapy Response Prediction",
+        "title": "Functional Characterization of <i>PALB2</i> Variants of Uncertain Significance: Toward Cancer Risk and Therapy Response Prediction",
+        "journal": "Front Mol Biosci",
+        "pages": "169",
+        "pubMedIdentifier": 33195396,
+        "volume": 7,
+        "year": 2020,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/33195396",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9749735,
+        "displayName": "Coupling of Homologous Recombination and the Checkpoint by ATR",
+        "title": "Coupling of Homologous Recombination and the Checkpoint by ATR",
+        "journal": "Mol Cell",
+        "pages": "336-346",
+        "pubMedIdentifier": 28089683,
+        "volume": 65,
+        "year": 2017,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/28089683",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 9749768,
+        "displayName": "Milano de Souza, Larissa, 2021-07-25",
+        "dateTime": "2021-07-25 00:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 9724719,
+        "displayName": "Winqvist, Robert, 2021-02-25",
+        "dateTime": "2021-02-25 00:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 9749767,
+        "displayName": "Masson, Jean-Yves, 2021-07-25",
+        "dateTime": "2021-07-25 00:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 9724724,
+        "displayName": "Pospiech, Helmut, 2021-02-25",
+        "dateTime": "2021-02-25 00:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 9704384,
+        "displayName": "Mutations in the N-terminal coiled-coil domain of PALB2 (ami...",
+        "text": "Mutations in the N-terminal coiled-coil domain of PALB2 (amino acids 9-44), involved in self-interaction and BRCA1 binding, impair the interaction of PALB2 with BRCA1 (Sy et al. 2009, Foo et al. 2017, Boonen et al. 2020). Phosphorylation of PALB2 by ATR on serine residue S59 promotes BRCA1-PALB2 interaction and the localization of PALB2 to DNA damage sites (Buisson et al. 2017). Mutations in the coiled-coil domain can also affect PALB2 self-interaction, recruitment to double-strand break sites, homologous recombination repair, and RAD51 foci formation (Buisson and Masson 2012).  PALB2 missense mutants that do not bind to BRCA1 can still be recruited to DNA double-strand break repair (DSBR) sites, probably through interaction with other proteins involved in DSBR, but they are unable to restore efficient gene conversion in PALB2-deficient cells and they render cells hypersensitive to the DNA damaging agent mitomycin C (Sy et al. 2009). Some variants in this region are also sensitive to PARP inhibitors (Foo et al. 2017).",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9775705,
+        "displayName": "Update Tracker - [Pathway:9704331] Defective HDR through Homologous Recombination Repair (HRR) due to PALB2 loss of BRCA1 binding function - v78:[addLiteratureReference, modifyText, updateContainedRLE]",
+        "action": [
+          "addLiteratureReference",
+          "modifyText",
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          9704331
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": true,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2021-09-15",
+    "hasEvent": [
+      {
+        "dbId": 9704330,
+        "displayName": "Defective D-loop formation mediated by PALB2, BRCA2 and RAD51 due to loss-of-function of PALB2 in BRCA1 binding",
+        "stId": "R-HSA-9704330",
+        "stIdVersion": "R-HSA-9704330.3",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Defective D-loop formation mediated by PALB2, BRCA2 and RAD51 due to loss-of-function of PALB2 in BRCA1 binding"
+        ],
+        "releaseDate": "2021-06-09",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "eventOf": [
+          9704331
+        ],
+        "literatureReference": [
+          517915,
+          9724030,
+          9724060,
+          {
+            "dbId": 9724154,
+            "displayName": "LOVD v.2.0: the next generation in gene variant databases",
+            "title": "LOVD v.2.0: the next generation in gene variant databases",
+            "journal": "Hum Mutat",
+            "pages": "557-63",
+            "pubMedIdentifier": 21520333,
+            "volume": 32,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21520333",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9724063,
+            "displayName": "Antiparallel Coiled-Coil Interactions Mediate the Homodimerization of the DNA Damage-Repair Protein PALB2",
+            "title": "Antiparallel Coiled-Coil Interactions Mediate the Homodimerization of the DNA Damage-Repair Protein PALB2",
+            "journal": "Biochemistry",
+            "pages": "6581-6591",
+            "pubMedIdentifier": 30289697,
+            "volume": 57,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/30289697",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9663864,
+            "displayName": "ClinGen Allele Registry links information about genetic variants",
+            "title": "ClinGen Allele Registry links information about genetic variants",
+            "journal": "Hum. Mutat.",
+            "pages": "1690-1701",
+            "pubMedIdentifier": 30311374,
+            "volume": 39,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/30311374",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9724158,
+            "displayName": "Functional analysis of genetic variants in the high-risk breast cancer susceptibility gene PALB2",
+            "title": "Functional analysis of genetic variants in the high-risk breast cancer susceptibility gene PALB2",
+            "journal": "Nat Commun",
+            "pages": "5296",
+            "pubMedIdentifier": 31757951,
+            "volume": 10,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/31757951",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9724157,
+            "displayName": "Functional characterization of 84 PALB2 variants of uncertain significance",
+            "title": "Functional characterization of 84 PALB2 variants of uncertain significance",
+            "journal": "Genet Med",
+            "pages": "622-632",
+            "pubMedIdentifier": 31636395,
+            "volume": 22,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/31636395",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9724146,
+            "displayName": "A global functional analysis of missense mutations reveals two major hotspots in the PALB2 tumor suppressor",
+            "title": "A global functional analysis of missense mutations reveals two major hotspots in the PALB2 tumor suppressor",
+            "journal": "Nucleic Acids Res",
+            "pages": "10662-10677",
+            "pubMedIdentifier": 31586400,
+            "volume": 47,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/31586400",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9724151,
+            "displayName": "https://databases.lovd.nl/shared/genes/PALB2",
+            "title": "Global Variome shared LOVD PALB2 (partner and localizer of BRCA2)",
+            "uniformResourceLocator": "https://databases.lovd.nl/shared/genes/PALB2",
+            "className": "URL",
+            "schemaClass": "URL"
+          },
+          {
+            "dbId": 9749749,
+            "displayName": "PALB2 functionally connects the breast cancer susceptibility proteins BRCA1 and BRCA2",
+            "title": "PALB2 functionally connects the breast cancer susceptibility proteins BRCA1 and BRCA2",
+            "journal": "Mol Cancer Res",
+            "pages": "1110-8",
+            "pubMedIdentifier": 19584259,
+            "volume": 7,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19584259",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "FailedReaction"
+      }
+    ],
+    "normalPathway": {
+      "dbId": 5693567,
+      "displayName": "HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)",
+      "stId": "R-HSA-5693567",
+      "stIdVersion": "R-HSA-5693567.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 5,
+      "name": [
+        "HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)"
+      ],
+      "releaseDate": "2003-11-03",
+      "speciesName": "Homo sapiens",
+      "literatureReference": [
+        {
+          "dbId": 5686229,
+          "displayName": "The DNA damage response: making it safe to play with knives",
+          "title": "The DNA damage response: making it safe to play with knives",
+          "journal": "Mol. Cell",
+          "pages": "179-204",
+          "pubMedIdentifier": 20965415,
+          "volume": 40,
+          "year": 2010,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/20965415",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        }
+      ],
+      "species": [
+        48887
+      ],
+      "hasDiagram": true,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2022-04-07",
+      "diseasePathways": [
+        9704331
+      ],
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

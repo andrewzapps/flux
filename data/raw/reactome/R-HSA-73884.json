@@ -1,0 +1,1049 @@
+{
+  "pathway_id": "R-HSA-73884",
+  "details": {
+    "dbId": 73884,
+    "displayName": "Base Excision Repair",
+    "stId": "R-HSA-73884",
+    "stIdVersion": "R-HSA-73884.4",
+    "created": {
+      "dbId": 110568,
+      "displayName": "Matthews, L, 2004-02-03 00:30:00",
+      "dateTime": "2004-02-03 05:30:00",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 11082479,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 09:17:55",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 5,
+    "name": [
+      "Base Excision Repair"
+    ],
+    "releaseDate": "2004-03-06",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      110568,
+      {
+        "dbId": 5654671,
+        "displayName": "Orlic-Milacic, Marija, 2014-12-03",
+        "dateTime": "2014-12-04 02:06:57",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 73956,
+        "displayName": "Joshi-Tope, G, 2003-07-14 15:01:00",
+        "dateTime": "2003-07-14 19:01:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      110568,
+      5654671,
+      73956
+    ],
+    "eventOf": [
+      {
+        "dbId": 73894,
+        "displayName": "DNA Repair",
+        "stId": "R-HSA-73894",
+        "stIdVersion": "R-HSA-73894.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 8,
+        "name": [
+          "DNA Repair"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 110557,
+            "displayName": "Quality control by DNA repair",
+            "title": "Quality control by DNA repair",
+            "journal": "Science",
+            "pages": "1897-905",
+            "pubMedIdentifier": 10583946,
+            "volume": 286,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10583946",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 6783908,
+            "displayName": "DNA repair dysregulation from cancer driver to therapeutic target",
+            "title": "DNA repair dysregulation from cancer driver to therapeutic target",
+            "journal": "Nat. Rev. Cancer",
+            "pages": "801-17",
+            "pubMedIdentifier": 23175119,
+            "volume": 12,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23175119",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2021-09-15",
+        "hasEvent": [
+          73884
+        ],
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      }
+    ],
+    "figure": [
+      {
+        "dbId": 9628900,
+        "displayName": "/figures/ehld/R-HSA-73884.svg",
+        "url": "/figures/ehld/R-HSA-73884.svg",
+        "className": "Figure",
+        "schemaClass": "Figure"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 17135,
+      "displayName": "base-excision repair",
+      "accession": "0006284",
+      "databaseName": "GO",
+      "definition": "In base excision repair, an altered base is removed by a DNA glycosylase enzyme, followed by excision of the resulting sugar phosphate. The small gap left in the DNA helix is filled in by the sequential action of DNA polymerase and DNA ligase.",
+      "name": "base-excision repair",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0006284",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 111244,
+        "displayName": "A quantitative model of human DNA base excision repair. I. Mechanistic insights",
+        "title": "A quantitative model of human DNA base excision repair. I. Mechanistic insights",
+        "journal": "Nucleic Acids Res",
+        "pages": "1817-25",
+        "pubMedIdentifier": 11937636,
+        "volume": 30,
+        "year": 2002,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/11937636",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      110557
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 11102031,
+        "displayName": "Base Excision Repair",
+        "stId": "R-PFA-73884",
+        "stIdVersion": "R-PFA-73884.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "Base Excision Repair"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Plasmodium falciparum",
+        "inferredFrom": [
+          73884
+        ],
+        "species": [
+          {
+            "dbId": 170928,
+            "displayName": "Plasmodium falciparum",
+            "name": [
+              "Plasmodium falciparum",
+              "malaria parasite P. falciparum"
+            ],
+            "taxId": "5833",
+            "abbreviation": "PFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11080739,
+        "displayName": "Base Excision Repair",
+        "stId": "R-SCE-73884",
+        "stIdVersion": "R-SCE-73884.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "Base Excision Repair"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          73884
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11052576,
+        "displayName": "Base Excision Repair",
+        "stId": "R-SPO-73884",
+        "stIdVersion": "R-SPO-73884.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "Base Excision Repair"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          73884
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11023302,
+        "displayName": "Base Excision Repair",
+        "stId": "R-DDI-73884",
+        "stIdVersion": "R-DDI-73884.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "Base Excision Repair"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          73884
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10968312,
+        "displayName": "Base Excision Repair",
+        "stId": "R-CEL-73884",
+        "stIdVersion": "R-CEL-73884.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "Base Excision Repair"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          73884
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10885917,
+        "displayName": "Base Excision Repair",
+        "stId": "R-DME-73884",
+        "stIdVersion": "R-DME-73884.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "Base Excision Repair"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          73884
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10801158,
+        "displayName": "Base Excision Repair",
+        "stId": "R-GGA-73884",
+        "stIdVersion": "R-GGA-73884.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "Base Excision Repair"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          73884
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10704899,
+        "displayName": "Base Excision Repair",
+        "stId": "R-XTR-73884",
+        "stIdVersion": "R-XTR-73884.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "Base Excision Repair"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          73884
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10624465,
+        "displayName": "Base Excision Repair",
+        "stId": "R-DRE-73884",
+        "stIdVersion": "R-DRE-73884.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "Base Excision Repair"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          73884
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10533144,
+        "displayName": "Base Excision Repair",
+        "stId": "R-SSC-73884",
+        "stIdVersion": "R-SSC-73884.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "Base Excision Repair"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          73884
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10421049,
+        "displayName": "Base Excision Repair",
+        "stId": "R-BTA-73884",
+        "stIdVersion": "R-BTA-73884.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "Base Excision Repair"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          73884
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10307618,
+        "displayName": "Base Excision Repair",
+        "stId": "R-CFA-73884",
+        "stIdVersion": "R-CFA-73884.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "Base Excision Repair"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          73884
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10201601,
+        "displayName": "Base Excision Repair",
+        "stId": "R-RNO-73884",
+        "stIdVersion": "R-RNO-73884.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "Base Excision Repair"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          73884
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10086189,
+        "displayName": "Base Excision Repair",
+        "stId": "R-MMU-73884",
+        "stIdVersion": "R-MMU-73884.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "Base Excision Repair"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          73884
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 5673689,
+        "displayName": "Borowiec, James, 2014-12-22",
+        "dateTime": "2014-12-22 05:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "revised": [
+      5654671
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 73968,
+        "displayName": "Of the three major pathways involved in the repair of nucleo...",
+        "text": "Of the three major pathways involved in the repair of nucleotide damage in DNA, base excision repair (BER) involves the greatest number of individual enzymatic activities. This is the consequence of the numerous individual glycosylases, each of which recognizes and removes a specific modified base(s) from DNA. BER is responsible for the repair of the most prevalent types of DNA lesions, oxidatively damaged DNA bases, which arise as a consequence of reactive oxygen species generated by normal mitochondrial metabolism or by oxidative free radicals resulting from ionizing radiation, lipid peroxidation or activated phagocytic cells. BER is a two-step process initiated by one of the DNA glycosylases that recognizes a specific modified base(s) and removes that base through the catalytic cleavage of the glycosydic bond, leaving an abasic site without disruption of the phosphate-sugar DNA backbone. Subsequently, abasic sites are resolved by a series of enzymes that cleave the backbone, insert the replacement residue(s), and ligate the DNA strand. BER may occur by either a single-nucleotide replacement pathway or a multiple-nucleotide patch replacement pathway, depending on the structure of the terminal sugar phosphate residue. The glycosylases found in human cells recognize \"foreign adducts\" and not standard functional modifications such as DNA methylation (Lindahl and Wood 1999, Sokhansanj et al. 2002).",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9784970,
+        "displayName": "Update Tracker - [Pathway:73884] Base Excision Repair - v52:[modifyText, updateContainedPathway, updateIndirectRLE]",
+        "action": [
+          "modifyText",
+          "updateContainedPathway",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          73884
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9778143,
+        "displayName": "Update Tracker - [Pathway:73884] Base Excision Repair - v68:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          73884
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9775660,
+        "displayName": "Update Tracker - [Pathway:73884] Base Excision Repair - v78:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          73884
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9789626,
+        "displayName": "Update Tracker - [Pathway:73884] Base Excision Repair - v37:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          73884
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9786496,
+        "displayName": "Update Tracker - [Pathway:73884] Base Excision Repair - v49:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          73884
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9791990,
+        "displayName": "Update Tracker - [Pathway:73884] Base Excision Repair - v24:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          73884
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "doi": "10.3180/REACT_1104.3",
+    "hasDiagram": true,
+    "hasEHLD": true,
+    "lastUpdatedDate": "2021-09-15",
+    "hasEvent": [
+      {
+        "dbId": 73929,
+        "displayName": "Base-Excision Repair, AP Site Formation",
+        "stId": "R-HSA-73929",
+        "stIdVersion": "R-HSA-73929.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "Base-Excision Repair, AP Site Formation"
+        ],
+        "releaseDate": "2004-03-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          73884
+        ],
+        "literatureReference": [
+          111244,
+          110557
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-09-15",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 73933,
+        "displayName": "Resolution of Abasic Sites (AP sites)",
+        "stId": "R-HSA-73933",
+        "stIdVersion": "R-HSA-73933.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "Resolution of Abasic Sites (AP sites)"
+        ],
+        "releaseDate": "2004-03-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          73884
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5651927,
+            "displayName": "The human checkpoint sensor Rad9-Rad1-Hus1 interacts with and stimulates NEIL1 glycosylase",
+            "title": "The human checkpoint sensor Rad9-Rad1-Hus1 interacts with and stimulates NEIL1 glycosylase",
+            "journal": "Nucleic Acids Res.",
+            "pages": "2463-72",
+            "pubMedIdentifier": 17395641,
+            "volume": 35,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17395641",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5649874,
+            "displayName": "DNA polymerase beta -mediated long patch base excision repair. Poly(ADP-ribose)polymerase-1 stimulates strand displacement DNA synthesis",
+            "title": "DNA polymerase beta -mediated long patch base excision repair. Poly(ADP-ribose)polymerase-1 stimulates strand displacement DNA synthesis",
+            "journal": "J. Biol. Chem.",
+            "pages": "32411-4",
+            "pubMedIdentifier": 11440997,
+            "volume": 276,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11440997",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5649714,
+            "displayName": "NEIL2-initiated, APE-independent repair of oxidized bases in DNA: Evidence for a repair complex in human cells",
+            "title": "NEIL2-initiated, APE-independent repair of oxidized bases in DNA: Evidence for a repair complex in human cells",
+            "journal": "DNA Repair (Amst.)",
+            "pages": "1439-48",
+            "pubMedIdentifier": 16982218,
+            "volume": 5,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16982218",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5637648,
+            "displayName": "Incision activity of human apurinic endonuclease (Ape) at abasic site analogs in DNA",
+            "title": "Incision activity of human apurinic endonuclease (Ape) at abasic site analogs in DNA",
+            "journal": "J. Biol. Chem.",
+            "pages": "16002-7",
+            "pubMedIdentifier": 7608159,
+            "volume": 270,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7608159",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5651761,
+            "displayName": "Long patch base excision repair proceeds via coordinated stimulation of the multienzyme DNA repair complex",
+            "title": "Long patch base excision repair proceeds via coordinated stimulation of the multienzyme DNA repair complex",
+            "journal": "J. Biol. Chem.",
+            "pages": "15158-72",
+            "pubMedIdentifier": 19329425,
+            "volume": 284,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19329425",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 176142,
+            "displayName": "The human Rad9-Rad1-Hus1 checkpoint complex stimulates flap endonuclease 1",
+            "title": "The human Rad9-Rad1-Hus1 checkpoint complex stimulates flap endonuclease 1",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "16762-7",
+            "pubMedIdentifier": 15556996,
+            "volume": 101,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15556996",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 111248,
+            "displayName": "Second pathway for completion of human DNA base excision-repair: reconstitution with purified proteins and requirement for DNase IV (FEN1).",
+            "title": "Second pathway for completion of human DNA base excision-repair: reconstitution with purified proteins and requirement for DNase IV (FEN1).",
+            "journal": "EMBO J",
+            "pages": "3341-8",
+            "pubMedIdentifier": 9214649,
+            "volume": 16,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9214649",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5649703,
+            "displayName": "AP endonuclease-independent DNA base excision repair in human cells",
+            "title": "AP endonuclease-independent DNA base excision repair in human cells",
+            "journal": "Mol. Cell",
+            "pages": "209-20",
+            "pubMedIdentifier": 15260972,
+            "volume": 15,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15260972",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 111250,
+            "displayName": "Dynamics of the interaction of human apurinic endonuclease (Ape1) with its substrate and product.",
+            "title": "Dynamics of the interaction of human apurinic endonuclease (Ape1) with its substrate and product.",
+            "journal": "J Biol Chem",
+            "pages": "30352-9",
+            "pubMedIdentifier": 9804798,
+            "volume": 273,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9804798",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 111255,
+            "displayName": "Interaction of human apurinic endonuclease and DNA polymerase beta in the base excision repair pathway.",
+            "title": "Interaction of human apurinic endonuclease and DNA polymerase beta in the base excision repair pathway.",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "7166-9",
+            "pubMedIdentifier": 9207062,
+            "volume": 94,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9207062",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 111257,
+            "displayName": "Reconstitution of DNA base excision-repair with purified human proteins: interaction between DNA polymerase beta and the XRCC1 protein.",
+            "title": "Reconstitution of DNA base excision-repair with purified human proteins: interaction between DNA polymerase beta and the XRCC1 protein.",
+            "journal": "EMBO J",
+            "pages": "6662-70",
+            "pubMedIdentifier": 8978692,
+            "volume": 15,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8978692",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5651823,
+            "displayName": "Interaction of human AP endonuclease 1 with flap endonuclease 1 and proliferating cell nuclear antigen involved in long-patch base excision repair",
+            "title": "Interaction of human AP endonuclease 1 with flap endonuclease 1 and proliferating cell nuclear antigen involved in long-patch base excision repair",
+            "journal": "Biochemistry",
+            "pages": "12639-44",
+            "pubMedIdentifier": 11601988,
+            "volume": 40,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11601988",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5651919,
+            "displayName": "The human checkpoint sensor and alternative DNA clamp Rad9-Rad1-Hus1 modulates the activity of DNA ligase I, a component of the long-patch base excision repair machinery",
+            "title": "The human checkpoint sensor and alternative DNA clamp Rad9-Rad1-Hus1 modulates the activity of DNA ligase I, a component of the long-patch base excision repair machinery",
+            "journal": "Biochem. J.",
+            "pages": "13-7",
+            "pubMedIdentifier": 15871698,
+            "volume": 389,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15871698",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2018-06-13",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

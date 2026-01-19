@@ -1,0 +1,973 @@
+{
+  "pathway_id": "R-HSA-1566977",
+  "details": {
+    "dbId": 1566977,
+    "displayName": "Fibronectin matrix formation",
+    "stId": "R-HSA-1566977",
+    "stIdVersion": "R-HSA-1566977.5",
+    "created": {
+      "dbId": 1566968,
+      "displayName": "Jupe, S, 2011-09-06",
+      "dateTime": "2011-09-06 20:26:13",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 10971231,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 06:54:57",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "Fibronectin matrix formation"
+    ],
+    "releaseDate": "2013-03-12",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 1442471,
+        "displayName": "Jupe, S, 2011-07-12",
+        "dateTime": "2011-07-12 17:03:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 984,
+        "displayName": "extracellular region",
+        "accession": "0005576",
+        "databaseName": "GO",
+        "definition": "The space external to the outermost structure of a cell. For cells without external protective or external encapsulating structures this refers to space outside of the plasma membrane. This term covers the host cell environment outside an intracellular parasite.",
+        "name": "extracellular region",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005576",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      1442471
+    ],
+    "eventOf": [
+      {
+        "dbId": 1474244,
+        "displayName": "Extracellular matrix organization",
+        "stId": "R-HSA-1474244",
+        "stIdVersion": "R-HSA-1474244.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 5,
+        "name": [
+          "Extracellular matrix organization"
+        ],
+        "releaseDate": "2012-03-13",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 2060893,
+            "displayName": "Functional structure and composition of the extracellular matrix",
+            "title": "Functional structure and composition of the extracellular matrix",
+            "journal": "J Pathol",
+            "pages": "423-8",
+            "pubMedIdentifier": 12845610,
+            "volume": 200,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12845610",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2060902,
+            "displayName": "Extracellular matrix degradation and remodeling in development and disease",
+            "title": "Extracellular matrix degradation and remodeling in development and disease",
+            "journal": "Cold Spring Harb Perspect Biol",
+            "pubMedIdentifier": 21917992,
+            "volume": 3,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21917992",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2060897,
+            "displayName": "The extracellular matrix at a glance",
+            "title": "The extracellular matrix at a glance",
+            "journal": "J Cell Sci",
+            "pages": "4195-200",
+            "pubMedIdentifier": 21123617,
+            "volume": 123,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21123617",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2020-09-24",
+        "hasEvent": [
+          1566977
+        ],
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 20745,
+      "displayName": "extracellular matrix organization",
+      "accession": "0030198",
+      "databaseName": "GO",
+      "definition": "A process that is carried out at the cellular level which results in the assembly, arrangement of constituent parts, or disassembly of an extracellular matrix.",
+      "name": "extracellular matrix organization",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0030198",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 2327725,
+        "displayName": "Assembly of fibronectin extracellular matrix",
+        "title": "Assembly of fibronectin extracellular matrix",
+        "journal": "Annu. Rev. Cell Dev. Biol.",
+        "pages": "397-419",
+        "pubMedIdentifier": 20690820,
+        "volume": 26,
+        "year": 2010,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/20690820",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 11024560,
+        "displayName": "Fibronectin matrix formation",
+        "stId": "R-DDI-1566977",
+        "stIdVersion": "R-DDI-1566977.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Fibronectin matrix formation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          1566977
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10968902,
+        "displayName": "Fibronectin matrix formation",
+        "stId": "R-CEL-1566977",
+        "stIdVersion": "R-CEL-1566977.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Fibronectin matrix formation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          1566977
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10802026,
+        "displayName": "Fibronectin matrix formation",
+        "stId": "R-GGA-1566977",
+        "stIdVersion": "R-GGA-1566977.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Fibronectin matrix formation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          1566977
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10705843,
+        "displayName": "Fibronectin matrix formation",
+        "stId": "R-XTR-1566977",
+        "stIdVersion": "R-XTR-1566977.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Fibronectin matrix formation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          1566977
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10625513,
+        "displayName": "Fibronectin matrix formation",
+        "stId": "R-DRE-1566977",
+        "stIdVersion": "R-DRE-1566977.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Fibronectin matrix formation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          1566977
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10534238,
+        "displayName": "Fibronectin matrix formation",
+        "stId": "R-SSC-1566977",
+        "stIdVersion": "R-SSC-1566977.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Fibronectin matrix formation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          1566977
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10422177,
+        "displayName": "Fibronectin matrix formation",
+        "stId": "R-BTA-1566977",
+        "stIdVersion": "R-BTA-1566977.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Fibronectin matrix formation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          1566977
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10308694,
+        "displayName": "Fibronectin matrix formation",
+        "stId": "R-CFA-1566977",
+        "stIdVersion": "R-CFA-1566977.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Fibronectin matrix formation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          1566977
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10202753,
+        "displayName": "Fibronectin matrix formation",
+        "stId": "R-RNO-1566977",
+        "stIdVersion": "R-RNO-1566977.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Fibronectin matrix formation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          1566977
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10087341,
+        "displayName": "Fibronectin matrix formation",
+        "stId": "R-MMU-1566977",
+        "stIdVersion": "R-MMU-1566977.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Fibronectin matrix formation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          1566977
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 9953420,
+        "displayName": "May, Bruce, 2025-06-02",
+        "dateTime": "2025-06-02 14:16:20",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 3095962,
+        "displayName": "Reinhardt, Dieter P, 2013-02-08",
+        "dateTime": "2013-02-08 22:18:35",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 1566970,
+        "displayName": "Fibronectin (FN1) is found in the extracellular matrix (ECM)...",
+        "text": "Fibronectin (FN1) is found in the extracellular matrix (ECM) of all cells as linear and branched networks that surround and connect neighbouring cells (Singh et al. 2010). Prior to matrix formation FN1 exists as a protein dimer. Often the two peptide chains represent differentially-spliced variants. The chains are linked by a pair of C-terminal disulfide bonds which are essential for subsequent multimerization (Schwarzbaur 1991). FN1 monomers have a molecular weight of 230-270 kDa depending on alternative splicing and contain three types of repeating unit, I, II, and III. I and II are stabilized by intra-chain disulfide bonds. The absence of disulfide bonds in type III modules allows them to partially unfold under applied force (Erickson 2002). Three regions of variable splicing occur along the length of the FN1 monomer (Mao & Schwarzbauer 2005). One or both of the 'extra' type III modules EIIIA and EIIIB may be present in cellular FN1, but never in plasma FN1. A variable (V) region exists between the 14th and 15th type III module. This contains the binding site for alpha4 beta1 and alpha4beta7 integrins. It is present in most cellular FN1, occasionally in plasma FN1. The modules are arranged into several functional and protein-binding domains. There are four FN1-binding domains (Mao & Schwarzbauer 2005). One of these domains (I1-5), referred to as the 'assembly domain', is required for the initiation of FN1 matrix assembly. Modules III9-10 correspond to the 'cell-binding domain' of FN1. The Arg-Gly-Asp (RGD) integrin binding sequence located in III10 is the primary site of FN1 to cell attachment, mediated predominantly by alpha5 beta1 and alphaV beta3 integrins. The 'synergy site' in III9 modulates FN1's association with alpha5 beta1 integrins.  FN1 also contains interaction domains for fibrin (I1-5, I10-12), collagen (I6-9, II1-2), fibulin-1 (III13-14), heparin, syndecan (III12-14) and fibrillin-1 (I6-9) (Mao & Schwartzbauer 2005, Sabatier et al. 2009).<br><br> FN1 dimer binding to alpha5beta1 integrin stimulates self-association. Binding is thought to lead to a conformational change in FN1 that triggers the addition of further FN1 dimers (Singh et al. 2010). I1-5 functions as a unit that is the primary FN1 matrix assembly domain (Sottile et al. 1991) but other units are likely to be involved (Singh et al. 2010), the process is not fully understood.<br><br>Several ECM proteins appear to require the FN1 matrix for their own assembly. Fibrillin-1 containing microfibrils are formed when fibrillin-1 multimers bind to the FN1 matrix (Sabatier et al. 2009). FN1 polymerization promotes the deposition of type I and type III collagen (Sottile and Hocking 2002, Velling et al. 2002). Inhibition of FN1 polymerization increases its turnover and a concomitant loss of collagen types I and III from the ECM (Sottile and Hocking 2002, Sottile et al. 2007). FN1 is regulated by matrix metalloproteinases, particularly MMP14 (Shi & Sottile 2011).",
+        "literatureReference": [
+          2327725,
+          {
+            "dbId": 2485114,
+            "displayName": "Fibronectin polymerization regulates the composition and stability of extracellular matrix fibrils and cell-matrix adhesions",
+            "title": "Fibronectin polymerization regulates the composition and stability of extracellular matrix fibrils and cell-matrix adhesions",
+            "journal": "Mol. Biol. Cell",
+            "pages": "3546-59",
+            "pubMedIdentifier": 12388756,
+            "volume": 13,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12388756",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1566969,
+            "displayName": "Modulatory roles for integrin activation and the synergy site of fibronectin during matrix assembly",
+            "title": "Modulatory roles for integrin activation and the synergy site of fibronectin during matrix assembly",
+            "journal": "Mol Biol Cell",
+            "pages": "2563-73",
+            "pubMedIdentifier": 9398676,
+            "volume": 8,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9398676",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2327704,
+            "displayName": "Fibrillin assembly requires fibronectin",
+            "title": "Fibrillin assembly requires fibronectin",
+            "journal": "Mol. Biol. Cell",
+            "pages": "846-58",
+            "pubMedIdentifier": 19037100,
+            "volume": 20,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19037100",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2485117,
+            "displayName": "MT1-MMP regulates the turnover and endocytosis of extracellular matrix fibronectin",
+            "title": "MT1-MMP regulates the turnover and endocytosis of extracellular matrix fibronectin",
+            "journal": "J. Cell. Sci.",
+            "pages": "4039-50",
+            "pubMedIdentifier": 22159414,
+            "volume": 124,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22159414",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1566975,
+            "displayName": "Fibronectin fibrillogenesis, a cell-mediated matrix assembly process",
+            "title": "Fibronectin fibrillogenesis, a cell-mediated matrix assembly process",
+            "journal": "Matrix Biol",
+            "pages": "389-99",
+            "pubMedIdentifier": 16061370,
+            "volume": 24,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16061370",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2327685,
+            "displayName": "Five type I modules of fibronectin form a functional unit that binds to fibroblasts and Staphylococcus aureus",
+            "title": "Five type I modules of fibronectin form a functional unit that binds to fibroblasts and Staphylococcus aureus",
+            "journal": "J. Biol. Chem.",
+            "pages": "12840-3",
+            "pubMedIdentifier": 1677003,
+            "volume": 266,
+            "year": 1991,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/1677003",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2327831,
+            "displayName": "Identification of the fibronectin sequences required for assembly of a fibrillar matrix",
+            "title": "Identification of the fibronectin sequences required for assembly of a fibrillar matrix",
+            "journal": "J. Cell Biol.",
+            "pages": "1463-73",
+            "pubMedIdentifier": 2045422,
+            "volume": 113,
+            "year": 1991,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/2045422",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2485143,
+            "displayName": "Polymerization of type I and III collagens is dependent on fibronectin and enhanced by integrins alpha 11beta 1 and alpha 2beta 1",
+            "title": "Polymerization of type I and III collagens is dependent on fibronectin and enhanced by integrins alpha 11beta 1 and alpha 2beta 1",
+            "journal": "J. Biol. Chem.",
+            "pages": "37377-81",
+            "pubMedIdentifier": 12145303,
+            "volume": 277,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12145303",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2485109,
+            "displayName": "Fibronectin-dependent collagen I deposition modulates the cell response to fibronectin",
+            "title": "Fibronectin-dependent collagen I deposition modulates the cell response to fibronectin",
+            "journal": "Am. J. Physiol., Cell Physiol.",
+            "pages": "C1934-46",
+            "pubMedIdentifier": 17928541,
+            "volume": 293,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17928541",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1566983,
+            "displayName": "Stretching fibronectin",
+            "title": "Stretching fibronectin",
+            "journal": "J Muscle Res Cell Motil",
+            "pages": "575-80",
+            "pubMedIdentifier": 12785106,
+            "volume": 23,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12785106",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "previousReviewStatus": {
+      "dbId": 9821384,
+      "displayName": "two stars",
+      "definition": "structure updated after externally and internally reviewed",
+      "name": [
+        "two stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9786973,
+        "displayName": "Update Tracker - [Pathway:1566977] Fibronectin matrix formation - v46:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          1566977
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9953707,
+        "displayName": "Update Tracker - [Pathway:1566977] Fibronectin matrix formation - v93:[removeHasEvent]",
+        "action": [
+          "removeHasEvent"
+        ],
+        "updatedInstance": [
+          1566977
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9786153,
+        "displayName": "Update Tracker - [Pathway:1566977] Fibronectin matrix formation - v50:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          1566977
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "doi": "10.3180/REACT_160131.1",
+    "hasDiagram": true,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2014-10-08",
+    "hasEvent": [
+      {
+        "dbId": 2545196,
+        "displayName": "FN1 dimerizes",
+        "stId": "R-HSA-2545196",
+        "stIdVersion": "R-HSA-2545196.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "FN1 dimerizes",
+          "Fibronectin dimerizes"
+        ],
+        "releaseDate": "2013-03-12",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1566977
+        ],
+        "literatureReference": [
+          2327831
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 202723,
+        "displayName": "Integrin alpha5beta1 binds FN1 dimer",
+        "stId": "R-HSA-202723",
+        "stIdVersion": "R-HSA-202723.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Integrin alpha5beta1 binds FN1 dimer"
+        ],
+        "releaseDate": "2007-12-11",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1566977
+        ],
+        "literatureReference": [
+          {
+            "dbId": 216910,
+            "displayName": "Integrin alpha8beta1-fibronectin interactions promote cell survival via PI3 kinase pathway",
+            "title": "Integrin alpha8beta1-fibronectin interactions promote cell survival via PI3 kinase pathway",
+            "journal": "Biochem Biophys Res Commun",
+            "pages": "305-11",
+            "pubMedIdentifier": 15721307,
+            "volume": 329,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15721307",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 202729,
+            "displayName": "beta 1 integrin function in vivo: adhesion, migration and more",
+            "title": "beta 1 integrin function in vivo: adhesion, migration and more",
+            "journal": "Cancer Metastasis Rev",
+            "pages": "403-11",
+            "pubMedIdentifier": 16258728,
+            "volume": 24,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16258728",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 202737,
+            "displayName": "GPI-anchored CEA family glycoproteins CEA and CEACAM6 mediate their biological effects through enhanced integrin alpha5beta1-fibronectin interaction",
+            "title": "GPI-anchored CEA family glycoproteins CEA and CEACAM6 mediate their biological effects through enhanced integrin alpha5beta1-fibronectin interaction",
+            "journal": "J Cell Physiol",
+            "pages": "757-65",
+            "pubMedIdentifier": 17167768,
+            "volume": 210,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17167768",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 203265,
+            "displayName": "The alpha v beta 1 integrin functions as a fibronectin receptor but does not support fibronectin matrix assembly and cell migration on fibronectin",
+            "title": "The alpha v beta 1 integrin functions as a fibronectin receptor but does not support fibronectin matrix assembly and cell migration on fibronectin",
+            "journal": "J Cell Biol",
+            "pages": "235-42",
+            "pubMedIdentifier": 8314844,
+            "volume": 122,
+            "year": 1993,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8314844",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "regulatedBy": [
+          {
+            "dbId": 202743,
+            "displayName": "Positive regulation by 'CEACAM heterodimer [plasma membrane]'",
+            "stId": "R-HSA-202743",
+            "stIdVersion": "R-HSA-202743.1",
+            "regulatedEntity": [
+              202723
+            ],
+            "schemaClass": "PositiveRegulation",
+            "className": "PositiveRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 2327746,
+        "displayName": "FN1 aggregation",
+        "stId": "R-HSA-2327746",
+        "stIdVersion": "R-HSA-2327746.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "FN1 aggregation",
+          "Fibronectin aggregation"
+        ],
+        "releaseDate": "2013-03-12",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1566977
+        ],
+        "literatureReference": [
+          2327725,
+          {
+            "dbId": 2426451,
+            "displayName": "Fibronectin in extended and compact conformations. Electron microscopy and sedimentation analysis",
+            "title": "Fibronectin in extended and compact conformations. Electron microscopy and sedimentation analysis",
+            "journal": "J. Biol. Chem.",
+            "pages": "14539-44",
+            "pubMedIdentifier": 6643500,
+            "volume": 258,
+            "year": 1983,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/6643500",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "uncertain",
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 2327733,
+        "displayName": "FN1 binds Collagen types I-V, VII",
+        "stId": "R-HSA-2327733",
+        "stIdVersion": "R-HSA-2327733.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "FN1 binds Collagen types I-V, VII",
+          "Fibronectin binds Collagen types I-IV, VII"
+        ],
+        "releaseDate": "2013-09-18",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1566977
+        ],
+        "literatureReference": [
+          {
+            "dbId": 2327742,
+            "displayName": "Interaction of fibronectin with C1q and collagen. Effects of ionic strength and denaturation of the collagenous component",
+            "title": "Interaction of fibronectin with C1q and collagen. Effects of ionic strength and denaturation of the collagenous component",
+            "journal": "Eur. J. Biochem.",
+            "pages": "219-24",
+            "pubMedIdentifier": 3872795,
+            "volume": 148,
+            "year": 1985,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/3872795",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

@@ -1,0 +1,1123 @@
+{
+  "pathway_id": "R-HSA-68952",
+  "details": {
+    "dbId": 68952,
+    "displayName": "DNA replication initiation",
+    "stId": "R-HSA-68952",
+    "stIdVersion": "R-HSA-68952.4",
+    "created": {
+      "dbId": 68951,
+      "displayName": "Davey, MJ, O'Donnell, M, 2003-06-05 08:03:13",
+      "dateTime": "2003-06-05 12:03:13",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 11082479,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 09:17:55",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "DNA replication initiation"
+    ],
+    "releaseDate": "2004-07-06",
+    "speciesName": "Homo sapiens",
+    "compartment": [
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 69239,
+        "displayName": "Synthesis of DNA",
+        "stId": "R-HSA-69239",
+        "stIdVersion": "R-HSA-69239.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 6,
+        "name": [
+          "Synthesis of DNA"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-12-08",
+        "hasEvent": [
+          68952
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "figure": [
+      {
+        "dbId": 68953,
+        "displayName": "/figures/2.3.1a.jpg",
+        "url": "/figures/2.3.1a.jpg",
+        "className": "Figure",
+        "schemaClass": "Figure"
+      }
+    ],
+    "precedingEvent": [
+      {
+        "dbId": 68962,
+        "displayName": "Activation of the pre-replicative complex",
+        "stId": "R-HSA-68962",
+        "stIdVersion": "R-HSA-68962.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Activation of the pre-replicative complex"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "followingEvent": [
+          68952
+        ],
+        "literatureReference": [
+          {
+            "dbId": 68992,
+            "displayName": "The Orc4p and Orc5p subunits of the Xenopus and human origin recognition complex are related to Orc1p and Cdc6p",
+            "title": "The Orc4p and Orc5p subunits of the Xenopus and human origin recognition complex are related to Orc1p and Cdc6p.",
+            "journal": "J Biol Chem",
+            "pages": "32421-9",
+            "pubMedIdentifier": 9829972,
+            "volume": 273,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9829972",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 68964,
+            "displayName": "Coordinate binding of ATP and origin DNA regulates the ATPase activity of the origin recognition complex.",
+            "title": "Coordinate binding of ATP and origin DNA regulates the ATPase activity of the origin recognition complex.",
+            "journal": "Cell",
+            "pages": "493-502",
+            "pubMedIdentifier": 9038340,
+            "volume": 88,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9038340",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 68967,
+            "displayName": "ATP bound to the origin recognition complex is important for preRC formation",
+            "title": "ATP bound to the origin recognition complex is important for preRC formation.",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "8361-7",
+            "pubMedIdentifier": 11459976,
+            "volume": 98,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11459976",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 68999,
+            "displayName": "Orc6 involved in DNA replication, chromosome segregation, and cytokinesis",
+            "title": "Orc6 involved in DNA replication, chromosome segregation, and cytokinesis.",
+            "journal": "Science",
+            "pages": "1026-31",
+            "pubMedIdentifier": 12169736,
+            "volume": 297,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12169736",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 68998,
+            "displayName": "Identification of HsORC4, a member of the human origin of replication recognition complex",
+            "title": "Identification of HsORC4, a member of the human origin of replication recognition complex.",
+            "journal": "J Biol Chem",
+            "pages": "28247-51",
+            "pubMedIdentifier": 9353276,
+            "volume": 272,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9353276",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 68968,
+            "displayName": "Regulation of origin recognition complex conformation and ATPase activity: differential effects of single-stranded and double-stranded DNA binding",
+            "title": "Regulation of origin recognition complex conformation and ATPase activity: differential effects of single-stranded and double-stranded DNA binding.",
+            "journal": "EMBO J",
+            "pages": "4774-82",
+            "pubMedIdentifier": 10970868,
+            "volume": 19,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10970868",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 68971,
+            "displayName": "Conserved initiator proteins in eukaryotes",
+            "title": "Conserved initiator proteins in eukaryotes.",
+            "journal": "Science",
+            "pages": "1667-71",
+            "pubMedIdentifier": 7502077,
+            "volume": 270,
+            "year": 1996,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7502077",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 68973,
+            "displayName": "Mouse and human homologues of the yeast origin of replication recognition complex subunit ORC2 and chromosomal localization of the cognate human gene ORC2L",
+            "title": "Nuclear organization of DNA replication initiation proteins in mammalian cells.",
+            "journal": "J Biol Chem",
+            "pages": "10354-61",
+            "pubMedIdentifier": 11779870,
+            "volume": 277,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11779870",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 68692,
+            "displayName": "ATPase switches controlling DNA replication initiation.",
+            "title": "ATPase switches controlling DNA replication initiation.",
+            "journal": "Curr Opin Cell Biol",
+            "pages": "280-5",
+            "pubMedIdentifier": 10801458,
+            "volume": 12,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10801458",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 68983,
+            "displayName": "latheo encodes a subunit of the origin recognition complex and disrupts neuronal proliferation and adult olfactory memory when mutant",
+            "title": "latheo encodes a subunit of the origin recognition complex and disrupts neuronal proliferation and adult olfactory memory when mutant.",
+            "journal": "Neuron",
+            "pages": "45-54",
+            "pubMedIdentifier": 10402192,
+            "volume": 23,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10402192",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 68406,
+            "displayName": "Architecture of the human origin recognition complex",
+            "title": "Architecture of the human origin recognition complex.",
+            "journal": "J Biol Chem",
+            "pages": "29067-71",
+            "pubMedIdentifier": 11395502,
+            "volume": 276,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11395502",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 68604,
+            "displayName": "ORC5L, a new member of the human origin recognition complex, is deleted in uterine leiomyomas and malignant myeloid diseases",
+            "title": "ORC5L, a new member of the human origin recognition complex, is deleted in uterine leiomyomas and malignant myeloid diseases.",
+            "journal": "J Biol Chem",
+            "pages": "27137-45",
+            "pubMedIdentifier": 9765232,
+            "volume": 273,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9765232",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 68414,
+            "displayName": "Assembly of the human origin recognition complex",
+            "title": "Assembly of the human origin recognition complex.",
+            "journal": "J Biol Chem",
+            "pages": "26666-73",
+            "pubMedIdentifier": 11323433,
+            "volume": 276,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11323433",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-12-08",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "followingEvent": [
+      {
+        "dbId": 69052,
+        "displayName": "Switching of origins to a post-replicative state",
+        "stId": "R-HSA-69052",
+        "stIdVersion": "R-HSA-69052.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "Switching of origins to a post-replicative state"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "precedingEvent": [
+          68952
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/REACT_2148.1",
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-12-08",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 69017,
+        "displayName": "CDK-mediated phosphorylation and removal of Cdc6",
+        "stId": "R-HSA-69017",
+        "stIdVersion": "R-HSA-69017.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "CDK-mediated phosphorylation and removal of Cdc6"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "precedingEvent": [
+          68952
+        ],
+        "literatureReference": [
+          {
+            "dbId": 68941,
+            "displayName": "DNA replication in eukaryotic cells",
+            "title": "DNA replication in eukaryotic cells.",
+            "journal": "Annu Rev Biochem",
+            "pages": "333-74",
+            "pubMedIdentifier": 12045100,
+            "volume": 71,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12045100",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 68410,
+            "displayName": "Chromatin association of human origin recognition complex, cdc6, and minichromosome maintenance proteins during the cell cycle: assembly of prereplication complexes in late mitosis",
+            "title": "Chromatin association of human origin recognition complex, cdc6, and minichromosome maintenance proteins during the cell cycle: assembly of prereplication complexes in late mitosis.",
+            "journal": "Mol Cell Biol",
+            "pages": "8602-12",
+            "pubMedIdentifier": 11046155,
+            "volume": 20,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11046155",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2018-03-26",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 68949,
+        "displayName": "Orc1 removal from chromatin",
+        "stId": "R-HSA-68949",
+        "stIdVersion": "R-HSA-68949.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Orc1 removal from chromatin"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "precedingEvent": [
+          68952
+        ],
+        "literatureReference": [
+          {
+            "dbId": 68587,
+            "displayName": "Human origin recognition complex large subunit is degraded by ubiquitin-mediated proteolysis after initiation of DNA replication",
+            "title": "Human origin recognition complex large subunit is degraded by ubiquitin-mediated proteolysis after initiation of DNA replication.",
+            "journal": "Mol Cell",
+            "pages": "481-91",
+            "pubMedIdentifier": 11931757,
+            "volume": 9,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11931757",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 69334,
+            "displayName": "Identification of a binding region for human Origin Recognition Complex proteins 1 and 2 that coincides with an origin of DNA replication",
+            "title": "Identification of a binding region for human origin recognition complex proteins 1 and 2 that coincides with an origin of DNA replication.",
+            "journal": "Mol Cell Biol",
+            "pages": "1036-48",
+            "pubMedIdentifier": 11809796,
+            "volume": 22,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11809796",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 68628,
+            "displayName": "The human origin recognition complex protein 1 dissociates from chromatin during S phase in HeLa cells",
+            "title": "Forearm blood flow during body temperature transients produced by leg exercise.",
+            "journal": "J Appl Physiol",
+            "pages": "58-63",
+            "pubMedIdentifier": 1110244,
+            "volume": 38,
+            "year": 1975,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/1110244",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 68612,
+            "displayName": "Mammalian Orc1 protein is selectively released from chromatin and ubiquitinated during the S-to-M transition in the cell division cycle",
+            "title": "Mammalian Orc1 protein is selectively released from chromatin and ubiquitinated during the S-to-M transition in the cell division cycle.",
+            "journal": "Mol Cell Biol",
+            "pages": "105-16",
+            "pubMedIdentifier": 11739726,
+            "volume": 22,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11739726",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2018-03-26",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 7971,
+      "displayName": "DNA replication initiation",
+      "accession": "0006270",
+      "databaseName": "GO",
+      "definition": "The process in which DNA-dependent DNA replication is started; it begins when specific sequences, known as origins of replication, are recognized and bound by the origin recognition complex, followed by DNA unwinding.",
+      "name": "DNA replication initiation",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0006270",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 69327,
+        "displayName": "DNA primases",
+        "title": "DNA primases.",
+        "journal": "Annu Rev Biochem",
+        "pages": "39-80",
+        "pubMedIdentifier": 11395402,
+        "volume": 70,
+        "year": 2002,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/11395402",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 69330,
+        "displayName": "DNA primase from KB cells. Characterization of a primase activity tightly associated with immunoaffinity-purified DNA polymerase-alpha",
+        "title": "DNA primase from KB cells. Characterization of a primase activity tightly associated with immunoaffinity-purified DNA polymerase-alpha.",
+        "journal": "J Biol Chem",
+        "pages": "1854-65",
+        "pubMedIdentifier": 6693436,
+        "volume": 259,
+        "year": 1984,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/6693436",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10085911,
+        "displayName": "DNA replication initiation",
+        "stId": "R-MMU-68952",
+        "stIdVersion": "R-MMU-68952.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "DNA replication initiation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          68952
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10307340,
+        "displayName": "DNA replication initiation",
+        "stId": "R-CFA-68952",
+        "stIdVersion": "R-CFA-68952.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "DNA replication initiation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          68952
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10420773,
+        "displayName": "DNA replication initiation",
+        "stId": "R-BTA-68952",
+        "stIdVersion": "R-BTA-68952.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "DNA replication initiation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          68952
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10532866,
+        "displayName": "DNA replication initiation",
+        "stId": "R-SSC-68952",
+        "stIdVersion": "R-SSC-68952.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "DNA replication initiation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          68952
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10624223,
+        "displayName": "DNA replication initiation",
+        "stId": "R-DRE-68952",
+        "stIdVersion": "R-DRE-68952.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "DNA replication initiation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          68952
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10885469,
+        "displayName": "DNA replication initiation",
+        "stId": "R-DME-68952",
+        "stIdVersion": "R-DME-68952.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "DNA replication initiation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          68952
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11101801,
+        "displayName": "DNA replication initiation",
+        "stId": "R-PFA-68952",
+        "stIdVersion": "R-PFA-68952.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "DNA replication initiation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Plasmodium falciparum",
+        "inferredFrom": [
+          68952
+        ],
+        "species": [
+          {
+            "dbId": 170928,
+            "displayName": "Plasmodium falciparum",
+            "name": [
+              "Plasmodium falciparum",
+              "malaria parasite P. falciparum"
+            ],
+            "taxId": "5833",
+            "abbreviation": "PFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10800704,
+        "displayName": "DNA replication initiation",
+        "stId": "R-GGA-68952",
+        "stIdVersion": "R-GGA-68952.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "DNA replication initiation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          68952
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10967874,
+        "displayName": "DNA replication initiation",
+        "stId": "R-CEL-68952",
+        "stIdVersion": "R-CEL-68952.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "DNA replication initiation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          68952
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11052240,
+        "displayName": "DNA replication initiation",
+        "stId": "R-SPO-68952",
+        "stIdVersion": "R-SPO-68952.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "DNA replication initiation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          68952
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11080417,
+        "displayName": "DNA replication initiation",
+        "stId": "R-SCE-68952",
+        "stIdVersion": "R-SCE-68952.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "DNA replication initiation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          68952
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11023082,
+        "displayName": "DNA replication initiation",
+        "stId": "R-DDI-68952",
+        "stIdVersion": "R-DDI-68952.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "DNA replication initiation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          68952
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10201323,
+        "displayName": "DNA replication initiation",
+        "stId": "R-RNO-68952",
+        "stIdVersion": "R-RNO-68952.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "DNA replication initiation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          68952
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 69326,
+        "displayName": "DNA polymerases are not capable of de novo DNA synthesis and...",
+        "text": "DNA polymerases are not capable of de novo DNA synthesis and require synthesis of a primer, usually by a DNA-dependent RNA polymerase (primase) to begin DNA synthesis. In eukaryotic cells, the primer is synthesized by DNA polymerase alpha:primase. First, the DNA primase portion of this complex synthesizes approximately 6-10 nucleotides of RNA primer and then the DNA polymerase portion synthesizes an additional 20 nucleotides of DNA (Frick & Richardson 2002; Wang et al 1984).",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9781075,
+        "displayName": "Update Tracker - [Pathway:68952] DNA replication initiation - v61:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          68952
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9775327,
+        "displayName": "Update Tracker - [Pathway:68952] DNA replication initiation - v79:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          68952
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9789243,
+        "displayName": "Update Tracker - [Pathway:68952] DNA replication initiation - v38:[addLiteratureReference, modifyText]",
+        "action": [
+          "addLiteratureReference",
+          "modifyText"
+        ],
+        "updatedInstance": [
+          68952
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "doi": "10.3180/REACT_2244.1",
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2021-12-08",
+    "hasEvent": [
+      {
+        "dbId": 68913,
+        "displayName": "The primase component of DNA polymerase:primase synthesizes a 6-10 nucleotide RNA primer at the origin",
+        "stId": "R-HSA-68913",
+        "stIdVersion": "R-HSA-68913.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "The primase component of DNA polymerase:primase synthesizes a 6-10 nucleotide RNA primer at the origin"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          68952
+        ],
+        "literatureReference": [
+          69330
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 68950,
+        "displayName": "The polymerase component of DNA polymerase alpha:primase synthesizes a 20-nucleotide primer at the origin",
+        "stId": "R-HSA-68950",
+        "stIdVersion": "R-HSA-68950.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "The polymerase component of DNA polymerase alpha:primase synthesizes a 20-nucleotide primer at the origin"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          68952
+        ],
+        "literatureReference": [
+          {
+            "dbId": 8984377,
+            "displayName": "Purification of a DNA polymerase-DNA primase complex from calf thymus glands",
+            "title": "Purification of a DNA polymerase-DNA primase complex from calf thymus glands",
+            "journal": "J. Biol. Chem.",
+            "pages": "14679-87",
+            "pubMedIdentifier": 6094569,
+            "volume": 259,
+            "year": 1984,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/6094569",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

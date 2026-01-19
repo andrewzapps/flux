@@ -1,0 +1,1935 @@
+{
+  "pathway_id": "R-HSA-1592389",
+  "details": {
+    "dbId": 1592389,
+    "displayName": "Activation of Matrix Metalloproteinases",
+    "stId": "R-HSA-1592389",
+    "stIdVersion": "R-HSA-1592389.4",
+    "created": {
+      "dbId": 1592294,
+      "displayName": "Jupe, S, 2011-09-09",
+      "dateTime": "2011-09-09 19:07:48",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 10889020,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 05:10:51",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "Activation of Matrix Metalloproteinases"
+    ],
+    "releaseDate": "2012-03-13",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      1592294
+    ],
+    "edited": [
+      {
+        "dbId": 2129374,
+        "displayName": "Jupe, S, 2012-02-21",
+        "dateTime": "2012-02-21 22:14:28",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 1474228,
+        "displayName": "Degradation of the extracellular matrix",
+        "stId": "R-HSA-1474228",
+        "stIdVersion": "R-HSA-1474228.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "Degradation of the extracellular matrix"
+        ],
+        "releaseDate": "2012-03-13",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 2060902,
+            "displayName": "Extracellular matrix degradation and remodeling in development and disease",
+            "title": "Extracellular matrix degradation and remodeling in development and disease",
+            "journal": "Cold Spring Harb Perspect Biol",
+            "pubMedIdentifier": 21917992,
+            "volume": 3,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21917992",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/REACT_118572.5",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2020-03-16",
+        "hasEvent": [
+          1592389
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 261789,
+      "displayName": "extracellular matrix disassembly",
+      "accession": "0022617",
+      "databaseName": "GO",
+      "definition": "A process that results in the breakdown of the extracellular matrix.",
+      "name": "extracellular matrix disassembly",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0022617",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 2157522,
+        "displayName": "Updated biological roles for matrix metalloproteinases and new \"intracellular\" substrates revealed by degradomics",
+        "title": "Updated biological roles for matrix metalloproteinases and new \"intracellular\" substrates revealed by degradomics",
+        "journal": "Biochemistry",
+        "pages": "10830-45",
+        "pubMedIdentifier": 19817485,
+        "volume": 48,
+        "year": 2009,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/19817485",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 2157525,
+        "displayName": "Matrix metalloproteinase proteomics: substrates, targets, and therapy",
+        "title": "Matrix metalloproteinase proteomics: substrates, targets, and therapy",
+        "journal": "Curr Opin Cell Biol",
+        "pages": "645-53",
+        "pubMedIdentifier": 19616423,
+        "volume": 21,
+        "year": 2009,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/19616423",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 2157477,
+        "displayName": "Matrix metalloproteinases: what do they not do? New substrates and biological roles identified by murine models and proteomics",
+        "title": "Matrix metalloproteinases: what do they not do? New substrates and biological roles identified by murine models and proteomics",
+        "journal": "Biochim Biophys Acta",
+        "pages": "39-54",
+        "pubMedIdentifier": 19800373,
+        "volume": 1803,
+        "year": 2010,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/19800373",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 2157512,
+        "displayName": "The biochemical, biological, and pathological kaleidoscope of cell surface substrates processed by matrix metalloproteinases",
+        "title": "The biochemical, biological, and pathological kaleidoscope of cell surface substrates processed by matrix metalloproteinases",
+        "journal": "Crit Rev Biochem Mol Biol",
+        "pages": "113-85",
+        "pubMedIdentifier": 17562450,
+        "volume": 42,
+        "year": 2007,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/17562450",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 1474202,
+        "displayName": "Matrix Metalloproteinases and TIMPs Woessner, J 0 19 850268 0 ",
+        "title": "Matrix Metalloproteinases and TIMPs",
+        "year": 2000,
+        "isbn": "0 19 850268 0",
+        "className": "Book",
+        "schemaClass": "Book"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10423089,
+        "displayName": "Activation of Matrix Metalloproteinases",
+        "stId": "R-BTA-1592389",
+        "stIdVersion": "R-BTA-1592389.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of Matrix Metalloproteinases"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          1592389
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10088267,
+        "displayName": "Activation of Matrix Metalloproteinases",
+        "stId": "R-MMU-1592389",
+        "stIdVersion": "R-MMU-1592389.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of Matrix Metalloproteinases"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          1592389
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10203671,
+        "displayName": "Activation of Matrix Metalloproteinases",
+        "stId": "R-RNO-1592389",
+        "stIdVersion": "R-RNO-1592389.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of Matrix Metalloproteinases"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          1592389
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10309600,
+        "displayName": "Activation of Matrix Metalloproteinases",
+        "stId": "R-CFA-1592389",
+        "stIdVersion": "R-CFA-1592389.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of Matrix Metalloproteinases"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          1592389
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10535128,
+        "displayName": "Activation of Matrix Metalloproteinases",
+        "stId": "R-SSC-1592389",
+        "stIdVersion": "R-SSC-1592389.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of Matrix Metalloproteinases"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          1592389
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10626307,
+        "displayName": "Activation of Matrix Metalloproteinases",
+        "stId": "R-DRE-1592389",
+        "stIdVersion": "R-DRE-1592389.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of Matrix Metalloproteinases"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          1592389
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10706659,
+        "displayName": "Activation of Matrix Metalloproteinases",
+        "stId": "R-XTR-1592389",
+        "stIdVersion": "R-XTR-1592389.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of Matrix Metalloproteinases"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          1592389
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10802900,
+        "displayName": "Activation of Matrix Metalloproteinases",
+        "stId": "R-GGA-1592389",
+        "stIdVersion": "R-GGA-1592389.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of Matrix Metalloproteinases"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          1592389
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10887341,
+        "displayName": "Activation of Matrix Metalloproteinases",
+        "stId": "R-DME-1592389",
+        "stIdVersion": "R-DME-1592389.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of Matrix Metalloproteinases"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          1592389
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10969574,
+        "displayName": "Activation of Matrix Metalloproteinases",
+        "stId": "R-CEL-1592389",
+        "stIdVersion": "R-CEL-1592389.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of Matrix Metalloproteinases"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          1592389
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 2157511,
+        "displayName": "Overall, CM, 2012-02-28",
+        "dateTime": "2012-02-28 20:32:47",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 2157481,
+        "displayName": "Butler, GS, 2012-02-28",
+        "dateTime": "2012-02-28 20:30:50",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 1604781,
+        "displayName": "The matrix metalloproteinases (MMPs), previously known as ma...",
+        "text": "The matrix metalloproteinases (MMPs), previously known as matrixins, are classically known to be involved in the turnover of extracellular matrix (ECM) components. However, recent high throughput proteomics analyses have revealed that ~80% of MMP substrates are non-ECM proteins including cytokines, growth factor binding protiens, and receptors. It is now clear that MMPs regulate ECM turnover not only by cleaving ECM components, but also by the regulation of cell signalling, and that some MMPs are beneficial and may be drug anti-targets. Thus, MMPs have important roles in many processes including embryo development, morphogenesis, tissue homeostasis and remodeling. They are implicated in several diseases such as arthritis, periodontitis, glomerulonephritis, atherosclerosis, tissue ulceration, and cancer cell invasion and metastasis. All MMPs are synthesized as preproenzymes. Alternate splice forms are known, leading to nuclear localization of select MMPs. Most are secreted from the cell, or in the case of membrane type (MT) MMPs become plasma membrane associated, as  inactive proenzymes. Their subsequent activation is a key regulatory step, with requirements specific to MMP subtype.",
+        "literatureReference": [
+          1474202
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9788157,
+        "displayName": "Update Tracker - [Pathway:1592389] Activation of Matrix Metalloproteinases - v43:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          1592389
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9783269,
+        "displayName": "Update Tracker - [Pathway:1592389] Activation of Matrix Metalloproteinases - v57:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          1592389
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9788414,
+        "displayName": "Update Tracker - [Pathway:1592389] Activation of Matrix Metalloproteinases - v42:[modifyText]",
+        "action": [
+          "modifyText"
+        ],
+        "updatedInstance": [
+          1592389
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9788543,
+        "displayName": "Update Tracker - [Pathway:1592389] Activation of Matrix Metalloproteinases - v41:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          1592389
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": true,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2016-06-27",
+    "hasEvent": [
+      {
+        "dbId": 1592316,
+        "displayName": "Initial activation of proMMP1",
+        "stId": "R-HSA-1592316",
+        "stIdVersion": "R-HSA-1592316.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Initial activation of proMMP1"
+        ],
+        "releaseDate": "2012-03-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1592389
+        ],
+        "literatureReference": [
+          {
+            "dbId": 1592407,
+            "displayName": "Mechanisms of activation of tissue procollagenase by matrix metalloproteinase 3 (stromelysin)",
+            "title": "Mechanisms of activation of tissue procollagenase by matrix metalloproteinase 3 (stromelysin)",
+            "journal": "Biochemistry",
+            "pages": "10261-70",
+            "pubMedIdentifier": 2176865,
+            "volume": 29,
+            "year": 1990,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/2176865",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 1602473,
+        "displayName": "Autocatalytic activation of MMP1",
+        "stId": "R-HSA-1602473",
+        "stIdVersion": "R-HSA-1602473.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Autocatalytic activation of MMP1"
+        ],
+        "releaseDate": "2012-03-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1592389
+        ],
+        "literatureReference": [
+          1592407
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 1592297,
+        "displayName": "Full activation of MMP1",
+        "stId": "R-HSA-1592297",
+        "stIdVersion": "R-HSA-1592297.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Full activation of MMP1"
+        ],
+        "releaseDate": "2012-03-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1592389
+        ],
+        "literatureReference": [
+          {
+            "dbId": 1592283,
+            "displayName": "Reciprocated matrix metalloproteinase activation: a process performed by interstitial collagenase and progelatinase A",
+            "title": "Reciprocated matrix metalloproteinase activation: a process performed by interstitial collagenase and progelatinase A",
+            "journal": "Biochemistry",
+            "pages": "14419-25",
+            "pubMedIdentifier": 7981201,
+            "volume": 33,
+            "year": 1994,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7981201",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1592306,
+            "displayName": "The role of matrix metalloproteinase 3 in the stepwise activation of human rheumatoid synovial procollagenase",
+            "title": "The role of matrix metalloproteinase 3 in the stepwise activation of human rheumatoid synovial procollagenase",
+            "journal": "Biol Chem Hoppe Seyler",
+            "pages": "305-10",
+            "pubMedIdentifier": 2169257,
+            "volume": 371,
+            "year": 1990,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/2169257",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1592369,
+            "displayName": "Activation mechanisms of the precursors of matrix metalloproteinases 1, 2 and 3",
+            "title": "Activation mechanisms of the precursors of matrix metalloproteinases 1, 2 and 3",
+            "journal": "Matrix Suppl",
+            "pages": "237-44",
+            "pubMedIdentifier": 1480033,
+            "volume": 1,
+            "year": 1992,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/1480033",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 1602454,
+        "displayName": "proMMP9 binds TIMP1",
+        "stId": "R-HSA-1602454",
+        "stIdVersion": "R-HSA-1602454.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "proMMP9 binds TIMP1"
+        ],
+        "releaseDate": "2012-03-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1592389
+        ],
+        "literatureReference": [
+          {
+            "dbId": 1602465,
+            "displayName": "SV40-transformed human lung fibroblasts secrete a 92-kDa type IV collagenase which is identical to that secreted by normal human macrophages",
+            "title": "SV40-transformed human lung fibroblasts secrete a 92-kDa type IV collagenase which is identical to that secreted by normal human macrophages",
+            "journal": "J Biol Chem",
+            "pages": "17213-21",
+            "pubMedIdentifier": 2551898,
+            "volume": 264,
+            "year": 1989,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/2551898",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 1592349,
+        "displayName": "MMP14 (MT1-MMP) binds TIMP2",
+        "stId": "R-HSA-1592349",
+        "stIdVersion": "R-HSA-1592349.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "MMP14 (MT1-MMP) binds TIMP2"
+        ],
+        "releaseDate": "2012-03-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1592389
+        ],
+        "literatureReference": [
+          {
+            "dbId": 1602453,
+            "displayName": "Mechanism of cell surface activation of 72-kDa type IV collagenase. Isolation of the activated form of the membrane metalloprotease",
+            "title": "Mechanism of cell surface activation of 72-kDa type IV collagenase. Isolation of the activated form of the membrane metalloprotease",
+            "journal": "J Biol Chem",
+            "pages": "5331-8",
+            "pubMedIdentifier": 7890645,
+            "volume": 270,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7890645",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 1604350,
+        "displayName": "MMP14:TIMP2 binds proMMP2",
+        "stId": "R-HSA-1604350",
+        "stIdVersion": "R-HSA-1604350.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "MMP14:TIMP2 binds proMMP2"
+        ],
+        "releaseDate": "2012-03-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1592389
+        ],
+        "literatureReference": [
+          {
+            "dbId": 1592295,
+            "displayName": "TIMP-2 promotes activation of progelatinase A by membrane-type 1 matrix metalloproteinase immobilized on agarose beads",
+            "title": "TIMP-2 promotes activation of progelatinase A by membrane-type 1 matrix metalloproteinase immobilized on agarose beads",
+            "journal": "J Biol Chem",
+            "pages": "16098-103",
+            "pubMedIdentifier": 9632662,
+            "volume": 273,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9632662",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1592332,
+            "displayName": "The TIMP2 membrane type 1 metalloproteinase \"receptor\" regulates the concentration and efficient activation of progelatinase A. A kinetic study",
+            "title": "The TIMP2 membrane type 1 metalloproteinase \"receptor\" regulates the concentration and efficient activation of progelatinase A. A kinetic study",
+            "journal": "J Biol Chem",
+            "pages": "871-80",
+            "pubMedIdentifier": 9422744,
+            "volume": 273,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9422744",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 1604359,
+        "displayName": "Initial activation of proMMP2 by MMP1, 7",
+        "stId": "R-HSA-1604359",
+        "stIdVersion": "R-HSA-1604359.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Initial activation of proMMP2 by MMP1, 7"
+        ],
+        "releaseDate": "2012-03-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1592389
+        ],
+        "literatureReference": [
+          {
+            "dbId": 1604342,
+            "displayName": "Human progelatinase A can be activated by matrilysin",
+            "title": "Human progelatinase A can be activated by matrilysin",
+            "journal": "FEBS Lett",
+            "pages": "14-6",
+            "pubMedIdentifier": 8194591,
+            "volume": 345,
+            "year": 1994,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8194591",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1454834,
+            "displayName": "A matrix metalloproteinase expressed on the surface of invasive tumour cells",
+            "title": "A matrix metalloproteinase expressed on the surface of invasive tumour cells",
+            "journal": "Nature",
+            "pages": "61-5",
+            "pubMedIdentifier": 8015608,
+            "volume": 370,
+            "year": 1994,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8015608",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          1592283
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 1604360,
+        "displayName": "Initial activation of proMMP2 by MMP14",
+        "stId": "R-HSA-1604360",
+        "stIdVersion": "R-HSA-1604360.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Initial activation of proMMP2 by MMP14"
+        ],
+        "releaseDate": "2012-03-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1592389
+        ],
+        "literatureReference": [
+          {
+            "dbId": 1602463,
+            "displayName": "Plasma membrane-dependent activation of the 72-kDa type IV collagenase is prevented by complex formation with TIMP-2",
+            "title": "Plasma membrane-dependent activation of the 72-kDa type IV collagenase is prevented by complex formation with TIMP-2",
+            "journal": "J Biol Chem",
+            "pages": "14033-9",
+            "pubMedIdentifier": 8314771,
+            "volume": 268,
+            "year": 1993,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8314771",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1602452,
+            "displayName": "Intermolecular autolytic cleavage can contribute to the activation of progelatinase A by cell membranes",
+            "title": "Intermolecular autolytic cleavage can contribute to the activation of progelatinase A by cell membranes",
+            "journal": "J Biol Chem",
+            "pages": "30479-85",
+            "pubMedIdentifier": 8530478,
+            "volume": 270,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8530478",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "regulatedBy": [
+          {
+            "dbId": 8862662,
+            "displayName": "Negative regulation by 'SPOCK3 [extracellular region]'",
+            "stId": "R-HSA-8862662",
+            "stIdVersion": "R-HSA-8862662.2",
+            "regulatedEntity": [
+              1604360
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 1592278,
+        "displayName": "Autocatalytic activation of proMMP2",
+        "stId": "R-HSA-1592278",
+        "stIdVersion": "R-HSA-1592278.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Autocatalytic activation of proMMP2"
+        ],
+        "releaseDate": "2012-03-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1592389
+        ],
+        "literatureReference": [
+          1602463,
+          1602452
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "regulatedBy": [
+          {
+            "dbId": 2225580,
+            "displayName": "Negative regulation by 'COL18A1(1572-11754) [extracellular region]'",
+            "stId": "R-HSA-2225580",
+            "stIdVersion": "R-HSA-2225580.1",
+            "regulatedEntity": [
+              1592278
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 1604368,
+        "displayName": "Autocatalytic activation of bound proMMP2",
+        "stId": "R-HSA-1604368",
+        "stIdVersion": "R-HSA-1604368.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Autocatalytic activation of bound proMMP2"
+        ],
+        "releaseDate": "2012-03-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1592389
+        ],
+        "literatureReference": [
+          {
+            "dbId": 1604354,
+            "displayName": "Matrix metalloproteinase 2 from human rheumatoid synovial fibroblasts. Purification and activation of the precursor and enzymic properties",
+            "title": "Matrix metalloproteinase 2 from human rheumatoid synovial fibroblasts. Purification and activation of the precursor and enzymic properties",
+            "journal": "Eur J Biochem",
+            "pages": "721-30",
+            "pubMedIdentifier": 2269296,
+            "volume": 194,
+            "year": 1990,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/2269296",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          1602463
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 1592371,
+        "displayName": "Initial activation of proMMP3",
+        "stId": "R-HSA-1592371",
+        "stIdVersion": "R-HSA-1592371.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Initial activation of proMMP3"
+        ],
+        "releaseDate": "2012-03-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1592389
+        ],
+        "literatureReference": [
+          {
+            "dbId": 1592352,
+            "displayName": "Activation of precursors for matrix metalloproteinases 1 (interstitial collagenase) and 3 (stromelysin) by rat mast-cell proteinases I and II",
+            "title": "Activation of precursors for matrix metalloproteinases 1 (interstitial collagenase) and 3 (stromelysin) by rat mast-cell proteinases I and II",
+            "journal": "Biochem J",
+            "pages": "301-6",
+            "pubMedIdentifier": 7826345,
+            "volume": 305,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7826345",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1592432,
+            "displayName": "The precursor of a metalloendopeptidase from human rheumatoid synovial fibroblasts. Purification and mechanisms of activation by endopeptidases and 4-aminophenylmercuric acetate",
+            "title": "The precursor of a metalloendopeptidase from human rheumatoid synovial fibroblasts. Purification and mechanisms of activation by endopeptidases and 4-aminophenylmercuric acetate",
+            "journal": "Biochem J",
+            "pages": "731-41",
+            "pubMedIdentifier": 3058116,
+            "volume": 254,
+            "year": 1988,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/3058116",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 1604731,
+        "displayName": "Autocatalytic activation of MMP3",
+        "stId": "R-HSA-1604731",
+        "stIdVersion": "R-HSA-1604731.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Autocatalytic activation of MMP3"
+        ],
+        "releaseDate": "2012-03-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1592389
+        ],
+        "literatureReference": [
+          {
+            "dbId": 1592335,
+            "displayName": "Stepwise activation mechanisms of the precursor of matrix metalloproteinase 3 (stromelysin) by proteinases and (4-aminophenyl)mercuric acetate",
+            "title": "Stepwise activation mechanisms of the precursor of matrix metalloproteinase 3 (stromelysin) by proteinases and (4-aminophenyl)mercuric acetate",
+            "journal": "Biochemistry",
+            "pages": "5783-9",
+            "pubMedIdentifier": 2383557,
+            "volume": 29,
+            "year": 1990,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/2383557",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1592346,
+            "displayName": "Substrate specificities and activation mechanisms of matrix metalloproteinases",
+            "title": "Substrate specificities and activation mechanisms of matrix metalloproteinases",
+            "journal": "Biochem Soc Trans",
+            "pages": "715-8",
+            "pubMedIdentifier": 1783204,
+            "volume": 19,
+            "year": 1991,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/1783204",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 1592362,
+        "displayName": "Activation of proMMP7 by MMP3",
+        "stId": "R-HSA-1592362",
+        "stIdVersion": "R-HSA-1592362.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Activation of proMMP7 by MMP3"
+        ],
+        "releaseDate": "2012-03-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1592389
+        ],
+        "literatureReference": [
+          {
+            "dbId": 1592330,
+            "displayName": "Matrix metalloproteinase 7 (matrilysin) from human rectal carcinoma cells. Activation of the precursor, interaction with other matrix metalloproteinases and enzymic properties",
+            "title": "Matrix metalloproteinase 7 (matrilysin) from human rectal carcinoma cells. Activation of the precursor, interaction with other matrix metalloproteinases and enzymic properties",
+            "journal": "J Biol Chem",
+            "pages": "6691-7",
+            "pubMedIdentifier": 7896811,
+            "volume": 270,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7896811",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 1604712,
+        "displayName": "Initial activation of proMMP7 by trypsin",
+        "stId": "R-HSA-1604712",
+        "stIdVersion": "R-HSA-1604712.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Initial activation of proMMP7 by trypsin"
+        ],
+        "releaseDate": "2012-03-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1592389
+        ],
+        "literatureReference": [
+          {
+            "dbId": 1592345,
+            "displayName": "Biochemical characterization of matrilysin. Activation conforms to the stepwise mechanisms proposed for other matrix metalloproteinases",
+            "title": "Biochemical characterization of matrilysin. Activation conforms to the stepwise mechanisms proposed for other matrix metalloproteinases",
+            "journal": "Biochemistry",
+            "pages": "8500-7",
+            "pubMedIdentifier": 1390635,
+            "volume": 31,
+            "year": 1992,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/1390635",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 1604763,
+        "displayName": "Autocatalytic activation of MMP7",
+        "stId": "R-HSA-1604763",
+        "stIdVersion": "R-HSA-1604763.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Autocatalytic activation of MMP7"
+        ],
+        "releaseDate": "2012-03-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1592389
+        ],
+        "literatureReference": [
+          1592345
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "regulatedBy": [
+          {
+            "dbId": 1604786,
+            "displayName": "Positive regulation by 'Highly sulphated glycosaminoglycans [extracellular region]'",
+            "stId": "R-HSA-1604786",
+            "stIdVersion": "R-HSA-1604786.1",
+            "regulatedEntity": [
+              1604763
+            ],
+            "schemaClass": "PositiveRegulation",
+            "className": "PositiveRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 1592398,
+        "displayName": "Activation of proMMP8",
+        "stId": "R-HSA-1592398",
+        "stIdVersion": "R-HSA-1592398.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Activation of proMMP8"
+        ],
+        "releaseDate": "2012-03-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1592389
+        ],
+        "literatureReference": [
+          {
+            "dbId": 1592357,
+            "displayName": "Characterization and activation of procollagenase from human polymorphonuclear leucocytes. N-terminal sequence determination of the proenzyme and various proteolytically activated forms",
+            "title": "Characterization and activation of procollagenase from human polymorphonuclear leucocytes. N-terminal sequence determination of the proenzyme and various proteolytically activated forms",
+            "journal": "Eur J Biochem",
+            "pages": "295-300",
+            "pubMedIdentifier": 2159879,
+            "volume": 189,
+            "year": 1990,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/2159879",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1592299,
+            "displayName": "Activation of neutrophil collagenase by cathepsin G",
+            "title": "Activation of neutrophil collagenase by cathepsin G",
+            "journal": "Inflammation",
+            "pages": "245-58",
+            "pubMedIdentifier": 2546891,
+            "volume": 13,
+            "year": 1989,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/2546891",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 1592436,
+        "displayName": "Initial activation of proMMP9 by MMPs",
+        "stId": "R-HSA-1592436",
+        "stIdVersion": "R-HSA-1592436.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Initial activation of proMMP9 by MMPs"
+        ],
+        "releaseDate": "2012-03-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1592389
+        ],
+        "literatureReference": [
+          {
+            "dbId": 1592439,
+            "displayName": "Matrix metalloproteinase 3 (stromelysin) activates the precursor for the human matrix metalloproteinase 9",
+            "title": "Matrix metalloproteinase 3 (stromelysin) activates the precursor for the human matrix metalloproteinase 9",
+            "journal": "J Biol Chem",
+            "pages": "3581-4",
+            "pubMedIdentifier": 1371271,
+            "volume": 267,
+            "year": 1992,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/1371271",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1592427,
+            "displayName": "Activation of progelatinase B (MMP-9) by gelatinase A (MMP-2)",
+            "title": "Activation of progelatinase B (MMP-9) by gelatinase A (MMP-2)",
+            "journal": "Cancer Res",
+            "pages": "2548-55",
+            "pubMedIdentifier": 7780967,
+            "volume": 55,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7780967",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1592463,
+            "displayName": "Activation of progelatinase B (proMMP-9) by active collagenase-3 (MMP-13)",
+            "title": "Activation of progelatinase B (proMMP-9) by active collagenase-3 (MMP-13)",
+            "journal": "Eur J Biochem",
+            "pages": "369-73",
+            "pubMedIdentifier": 9346290,
+            "volume": 248,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9346290",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1592461,
+            "displayName": "Activation of the precursor of human stromelysin 2 and its interactions with other matrix metalloproteinases",
+            "title": "Activation of the precursor of human stromelysin 2 and its interactions with other matrix metalloproteinases",
+            "journal": "Eur J Biochem",
+            "pages": "67-75",
+            "pubMedIdentifier": 9578462,
+            "volume": 253,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9578462",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1592429,
+            "displayName": "Interaction of 92-kDa type IV collagenase with the tissue inhibitor of metalloproteinases prevents dimerization, complex formation with interstitial collagenase, and activation of the proenzyme with stromelysin",
+            "title": "Interaction of 92-kDa type IV collagenase with the tissue inhibitor of metalloproteinases prevents dimerization, complex formation with interstitial collagenase, and activation of the proenzyme with stromelysin",
+            "journal": "J Biol Chem",
+            "pages": "4583-91",
+            "pubMedIdentifier": 1311314,
+            "volume": 267,
+            "year": 1992,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/1311314",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1592445,
+            "displayName": "Proteolytic and non-proteolytic activation of human neutrophil progelatinase B",
+            "title": "Proteolytic and non-proteolytic activation of human neutrophil progelatinase B",
+            "journal": "Biochim Biophys Acta",
+            "pages": "99-108",
+            "pubMedIdentifier": 7669817,
+            "volume": 1251,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7669817",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          1592330
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 1604690,
+        "displayName": "Activation of MMP9 intermediate form by MMPs",
+        "stId": "R-HSA-1604690",
+        "stIdVersion": "R-HSA-1604690.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Activation of MMP9 intermediate form by MMPs"
+        ],
+        "releaseDate": "2012-03-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1592389
+        ],
+        "literatureReference": [
+          1592439,
+          1592427
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 1604722,
+        "displayName": "Activation of proMMP9 by proteases",
+        "stId": "R-HSA-1604722",
+        "stIdVersion": "R-HSA-1604722.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Activation of proMMP9 by proteases"
+        ],
+        "releaseDate": "2012-03-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1592389
+        ],
+        "literatureReference": [
+          {
+            "dbId": 1592455,
+            "displayName": "Tissue kallikrein effectively activates latent matrix degrading metalloenzymes",
+            "title": "Tissue kallikrein effectively activates latent matrix degrading metalloenzymes",
+            "journal": "Adv Exp Med Biol",
+            "pages": "545-8",
+            "pubMedIdentifier": 2557753,
+            "volume": 247,
+            "year": 1989,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/2557753",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1592452,
+            "displayName": "Activation of type IV procollagenases by human tumor-associated trypsin-2",
+            "title": "Activation of type IV procollagenases by human tumor-associated trypsin-2",
+            "journal": "J Biol Chem",
+            "pages": "21067-74",
+            "pubMedIdentifier": 9261109,
+            "volume": 272,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9261109",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1592448,
+            "displayName": "Presence of a gelatin-specific proteinase and its latent form in human leucocytes",
+            "title": "Presence of a gelatin-specific proteinase and its latent form in human leucocytes",
+            "journal": "Biochim Biophys Acta",
+            "pages": "510-23",
+            "pubMedIdentifier": 4216367,
+            "volume": 370,
+            "year": 1974,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/4216367",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1592430,
+            "displayName": "The latent collagenase and gelatinase of human polymorphonuclear neutrophil leucocytes",
+            "title": "The latent collagenase and gelatinase of human polymorphonuclear neutrophil leucocytes",
+            "journal": "Biochem J",
+            "pages": "517-25",
+            "pubMedIdentifier": 6263256,
+            "volume": 192,
+            "year": 1980,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/6263256",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "regulatedBy": [
+          {
+            "dbId": 2225579,
+            "displayName": "Negative regulation by 'COL18A1(1572-11754) [extracellular region]'",
+            "stId": "R-HSA-2225579",
+            "stIdVersion": "R-HSA-2225579.1",
+            "regulatedEntity": [
+              1604722
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 1602458,
+        "displayName": "Activation of proMMP10",
+        "stId": "R-HSA-1602458",
+        "stIdVersion": "R-HSA-1602458.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Activation of proMMP10"
+        ],
+        "releaseDate": "2012-03-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1592389
+        ],
+        "literatureReference": [
+          1474202
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 1602484,
+        "displayName": "Activation of proMMP11 by FURIN",
+        "stId": "R-HSA-1602484",
+        "stIdVersion": "R-HSA-1602484.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Activation of proMMP11 by FURIN"
+        ],
+        "releaseDate": "2012-03-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1592389
+        ],
+        "literatureReference": [
+          {
+            "dbId": 1602481,
+            "displayName": "Characterization of structural determinants and molecular mechanisms involved in pro-stromelysin-3 activation by 4-aminophenylmercuric acetate and furin-type convertases",
+            "title": "Characterization of structural determinants and molecular mechanisms involved in pro-stromelysin-3 activation by 4-aminophenylmercuric acetate and furin-type convertases",
+            "journal": "Biochem J",
+            "pages": "953-8",
+            "pubMedIdentifier": 8645182,
+            "volume": 315,
+            "year": 1996,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8645182",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1602480,
+            "displayName": "Furin-dependent intracellular activation of the human stromelysin-3 zymogen",
+            "title": "Furin-dependent intracellular activation of the human stromelysin-3 zymogen",
+            "journal": "Nature",
+            "pages": "244-7",
+            "pubMedIdentifier": 7746327,
+            "volume": 375,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7746327",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 1602488,
+        "displayName": "Initial activation of proMMP13 by plasmin and trypsin",
+        "stId": "R-HSA-1602488",
+        "stIdVersion": "R-HSA-1602488.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Initial activation of proMMP13 by plasmin and trypsin"
+        ],
+        "releaseDate": "2012-03-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1592389
+        ],
+        "literatureReference": [
+          {
+            "dbId": 1602462,
+            "displayName": "Cellular mechanisms for human procollagenase-3 (MMP-13) activation. Evidence that MT1-MMP (MMP-14) and gelatinase a (MMP-2) are able to generate active enzyme",
+            "title": "Cellular mechanisms for human procollagenase-3 (MMP-13) activation. Evidence that MT1-MMP (MMP-14) and gelatinase a (MMP-2) are able to generate active enzyme",
+            "journal": "J Biol Chem",
+            "pages": "17124-31",
+            "pubMedIdentifier": 8663255,
+            "volume": 271,
+            "year": 1996,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8663255",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 1604752,
+        "displayName": "Initial activation of proMMP13 by MMP3",
+        "stId": "R-HSA-1604752",
+        "stIdVersion": "R-HSA-1604752.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Initial activation of proMMP13 by MMP3"
+        ],
+        "releaseDate": "2012-03-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1592389
+        ],
+        "literatureReference": [
+          {
+            "dbId": 1458404,
+            "displayName": "Biochemical characterization of human collagenase-3",
+            "title": "Biochemical characterization of human collagenase-3",
+            "journal": "J Biol Chem",
+            "pages": "1544-50",
+            "pubMedIdentifier": 8576151,
+            "volume": 271,
+            "year": 1996,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8576151",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 1604741,
+        "displayName": "Initial activation of proMMP13 by MMP14 (MT1-MMP)",
+        "stId": "R-HSA-1604741",
+        "stIdVersion": "R-HSA-1604741.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Initial activation of proMMP13 by MMP14 (MT1-MMP)"
+        ],
+        "releaseDate": "2012-03-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1592389
+        ],
+        "literatureReference": [
+          1602462
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 1604732,
+        "displayName": "Autocatalytic activation of proMMP13",
+        "stId": "R-HSA-1604732",
+        "stIdVersion": "R-HSA-1604732.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Autocatalytic activation of proMMP13"
+        ],
+        "releaseDate": "2012-03-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1592389
+        ],
+        "literatureReference": [
+          1458404,
+          1602462
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "regulatedBy": [
+          {
+            "dbId": 2225577,
+            "displayName": "Negative regulation by 'COL18A1(1572-11754) [extracellular region]'",
+            "stId": "R-HSA-2225577",
+            "stIdVersion": "R-HSA-2225577.1",
+            "regulatedEntity": [
+              1604732
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 1602466,
+        "displayName": "Activation of MT-MMPs by FURIN",
+        "stId": "R-HSA-1602466",
+        "stIdVersion": "R-HSA-1602466.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Activation of MT-MMPs by FURIN"
+        ],
+        "releaseDate": "2012-03-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1592389
+        ],
+        "literatureReference": [
+          {
+            "dbId": 1602482,
+            "displayName": "Activation of a recombinant membrane type 1-matrix metalloproteinase (MT1-MMP) by furin and its interaction with tissue inhibitor of metalloproteinases (TIMP)-2",
+            "title": "Activation of a recombinant membrane type 1-matrix metalloproteinase (MT1-MMP) by furin and its interaction with tissue inhibitor of metalloproteinases (TIMP)-2",
+            "journal": "FEBS Lett",
+            "pages": "101-4",
+            "pubMedIdentifier": 8804434,
+            "volume": 393,
+            "year": 1996,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8804434",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1604750,
+            "displayName": "Activation of membrane-type matrix metalloproteinase 3 zymogen by the proprotein convertase furin in the trans-Golgi network",
+            "title": "Activation of membrane-type matrix metalloproteinase 3 zymogen by the proprotein convertase furin in the trans-Golgi network",
+            "journal": "Cancer Res",
+            "pages": "675-81",
+            "pubMedIdentifier": 11830519,
+            "volume": 62,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11830519",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1602459,
+            "displayName": "Transmembrane-deletion mutants of the membrane-type matrix metalloproteinase-1 process progelatinase A and express intrinsic matrix-degrading activity",
+            "title": "Transmembrane-deletion mutants of the membrane-type matrix metalloproteinase-1 process progelatinase A and express intrinsic matrix-degrading activity",
+            "journal": "J Biol Chem",
+            "pages": "9135-40",
+            "pubMedIdentifier": 8621565,
+            "volume": 271,
+            "year": 1996,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8621565",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 1605825,
+        "displayName": "MT-MMPs are sorted to the plasma membrane",
+        "stId": "R-HSA-1605825",
+        "stIdVersion": "R-HSA-1605825.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "MT-MMPs are sorted to the plasma membrane"
+        ],
+        "releaseDate": "2012-03-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1592389
+        ],
+        "literatureReference": [
+          1602482,
+          1604750,
+          1602459
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

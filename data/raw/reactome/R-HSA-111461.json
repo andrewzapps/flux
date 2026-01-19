@@ -1,0 +1,907 @@
+{
+  "pathway_id": "R-HSA-111461",
+  "details": {
+    "dbId": 111461,
+    "displayName": "Cytochrome c-mediated apoptotic response",
+    "stId": "R-HSA-111461",
+    "stIdVersion": "R-HSA-111461.5",
+    "created": {
+      "dbId": 111451,
+      "displayName": "Alnemri, E, 2004-02-17 00:23:30",
+      "dateTime": "2004-02-17 05:23:30",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 10804804,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 03:56:12",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 4,
+    "name": [
+      "Cytochrome c-mediated apoptotic response"
+    ],
+    "releaseDate": "2004-10-27",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 139820,
+        "displayName": "Matthews, L, 2004-08-06 15:00:00",
+        "dateTime": "2004-08-06 19:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 70101,
+        "displayName": "cytosol",
+        "accession": "0005829",
+        "databaseName": "GO",
+        "definition": "The part of the cytoplasm that does not contain organelles but which does contain other particulate matter, such as protein complexes.",
+        "name": "cytosol",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005829",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 111471,
+        "displayName": "Apoptotic factor-mediated response",
+        "stId": "R-HSA-111471",
+        "stIdVersion": "R-HSA-111471.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 5,
+        "name": [
+          "Apoptotic factor-mediated response"
+        ],
+        "releaseDate": "2018-12-13",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12838864,
+            "displayName": "BioModels Database:BIOMD0000000256",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000256",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000256",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838758,
+            "displayName": "BioModels Database:BIOMD0000000220",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000220",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000220",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "literatureReference": [
+          {
+            "dbId": 140365,
+            "displayName": "Toxic proteins released from mitochondria in cell death",
+            "title": "Toxic proteins released from mitochondria in cell death",
+            "journal": "Oncogene",
+            "pages": "2861-74",
+            "pubMedIdentifier": 15077149,
+            "volume": 23,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15077149",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 140369,
+            "displayName": "IAP proteins: blocking the road to death's door",
+            "title": "IAP proteins: blocking the road to death's door",
+            "journal": "Nat Rev Mol Cell Biol",
+            "pages": "401-10",
+            "pubMedIdentifier": 12042762,
+            "volume": 3,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12042762",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-03-24",
+        "hasEvent": [
+          111461
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "figure": [
+      {
+        "dbId": 114493,
+        "displayName": "/figures/cytoC_mediated_response.jpg",
+        "url": "/figures/cytoC_mediated_response.jpg",
+        "className": "Figure",
+        "schemaClass": "Figure"
+      }
+    ],
+    "precedingEvent": [
+      {
+        "dbId": 114284,
+        "displayName": "Release of Cytochrome c from mitochondria",
+        "stId": "R-HSA-114284",
+        "stIdVersion": "R-HSA-114284.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Release of Cytochrome c from mitochondria"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "followingEvent": [
+          111461
+        ],
+        "literatureReference": [
+          {
+            "dbId": 114473,
+            "displayName": "Direct interaction between survivin and Smac/DIABLO is essential for the anti-apoptotic activity of survivin during taxol-induced apoptosis.",
+            "title": "Direct interaction between survivin and Smac/DIABLO is essential for the anti-apoptotic activity of survivin during taxol-induced apoptosis.",
+            "journal": "J Biol Chem",
+            "pages": "23130-40",
+            "pubMedIdentifier": 12660240,
+            "volume": 278,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12660240",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 114466,
+            "displayName": "Mitochondrial release of AIF and EndoG requires caspase activation downstream of Bax/Bak-mediated permeabilization.",
+            "title": "Mitochondrial release of AIF and EndoG requires caspase activation downstream of Bax/Bak-mediated permeabilization.",
+            "journal": "EMBO J",
+            "pages": "4385-99",
+            "pubMedIdentifier": 12941691,
+            "volume": 22,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12941691",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "regulatedBy": [
+          {
+            "dbId": 9710345,
+            "displayName": "Positive regulation by 'GSDME:cardiolipin [mitochondrial outer membrane]'",
+            "regulatedEntity": [
+              114284
+            ],
+            "schemaClass": "PositiveRegulation",
+            "className": "PositiveRegulation"
+          },
+          {
+            "dbId": 9029247,
+            "displayName": "Positive regulation by 'Activated BAX,BAK oligomers [mitochondrial outer membrane]'",
+            "stId": "R-HSA-9029247",
+            "stIdVersion": "R-HSA-9029247.1",
+            "regulatedEntity": [
+              114284
+            ],
+            "schemaClass": "PositiveRegulation",
+            "className": "PositiveRegulation"
+          },
+          {
+            "dbId": 9710343,
+            "displayName": "Positive regulation by 'GSDMD(1-275):cardiolipin [mitochondrial outer membrane]'",
+            "regulatedEntity": [
+              114284
+            ],
+            "schemaClass": "PositiveRegulation",
+            "className": "PositiveRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "literatureReference": [
+      {
+        "dbId": 141212,
+        "displayName": "Apo cytochrome c inhibits caspases by preventing apoptosome formation",
+        "title": "Apo cytochrome c inhibits caspases by preventing apoptosome formation",
+        "journal": "Biochem Biophys Res Commun",
+        "pages": "944-50",
+        "pubMedIdentifier": 15184073,
+        "volume": 319,
+        "year": 2004,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/15184073",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10886017,
+        "displayName": "Cytochrome c-mediated apoptotic response",
+        "stId": "R-DME-111461",
+        "stIdVersion": "R-DME-111461.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Cytochrome c-mediated apoptotic response"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          111461
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10801254,
+        "displayName": "Cytochrome c-mediated apoptotic response",
+        "stId": "R-GGA-111461",
+        "stIdVersion": "R-GGA-111461.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Cytochrome c-mediated apoptotic response"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          111461
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10705167,
+        "displayName": "Cytochrome c-mediated apoptotic response",
+        "stId": "R-XTR-111461",
+        "stIdVersion": "R-XTR-111461.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Cytochrome c-mediated apoptotic response"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          111461
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10624797,
+        "displayName": "Cytochrome c-mediated apoptotic response",
+        "stId": "R-DRE-111461",
+        "stIdVersion": "R-DRE-111461.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Cytochrome c-mediated apoptotic response"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          111461
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10533476,
+        "displayName": "Cytochrome c-mediated apoptotic response",
+        "stId": "R-SSC-111461",
+        "stIdVersion": "R-SSC-111461.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Cytochrome c-mediated apoptotic response"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          111461
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10421387,
+        "displayName": "Cytochrome c-mediated apoptotic response",
+        "stId": "R-BTA-111461",
+        "stIdVersion": "R-BTA-111461.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Cytochrome c-mediated apoptotic response"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          111461
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10307920,
+        "displayName": "Cytochrome c-mediated apoptotic response",
+        "stId": "R-CFA-111461",
+        "stIdVersion": "R-CFA-111461.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Cytochrome c-mediated apoptotic response"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          111461
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10201941,
+        "displayName": "Cytochrome c-mediated apoptotic response",
+        "stId": "R-RNO-111461",
+        "stIdVersion": "R-RNO-111461.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Cytochrome c-mediated apoptotic response"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          111461
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10086531,
+        "displayName": "Cytochrome c-mediated apoptotic response",
+        "stId": "R-MMU-111461",
+        "stIdVersion": "R-MMU-111461.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Cytochrome c-mediated apoptotic response"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          111461
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 9620504,
+        "displayName": "Matthews, Lisa, 2018-09-25",
+        "dateTime": "2018-09-25 05:24:58",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 165094,
+        "displayName": "Vaux, D, 0000-00-00 00:00:00",
+        "dateTime": "2025-11-12 02:04:42",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "revised": [
+      {
+        "dbId": 9628285,
+        "displayName": "Shamovsky, Veronica, 2018-11-07",
+        "dateTime": "2018-11-07 22:57:07",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 140362,
+        "displayName": "Upon its release from the mitochondrial intermembrane space,...",
+        "text": "Upon its release from the mitochondrial intermembrane space, cytochrome c (CYSC) binds to and causes an ATP-mediated conformational change in the cytoplasmic adaptor protein apoptotic protease‑activating factor 1 (APAF1). This conformational change triggers the formation of procaspase-9-activating oligomeric protein complex named apoptosome. The active caspase‑9 holoenzyme activates downstream effector caspases‑3 and ‑7. The activated effector caspases then cleave various cellular proteins.",
+        "literatureReference": [
+          {
+            "dbId": 140363,
+            "displayName": "The expanding role of mitochondria in apoptosis.",
+            "title": "The expanding role of mitochondria in apoptosis.",
+            "journal": "Genes Dev",
+            "pages": "2922-33",
+            "pubMedIdentifier": 11711427,
+            "volume": 15,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11711427",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9783892,
+        "displayName": "Update Tracker - [Pathway:111461] Cytochrome c-mediated apoptotic response - v55:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          111461
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9792121,
+        "displayName": "Update Tracker - [Pathway:111461] Cytochrome c-mediated apoptotic response - v23:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          111461
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9787843,
+        "displayName": "Update Tracker - [Pathway:111461] Cytochrome c-mediated apoptotic response - v44:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          111461
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9791804,
+        "displayName": "Update Tracker - [Pathway:111461] Cytochrome c-mediated apoptotic response - v25:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          111461
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9791943,
+        "displayName": "Update Tracker - [Pathway:111461] Cytochrome c-mediated apoptotic response - v24:[updateContainedPathway, updateIndirectRLE]",
+        "action": [
+          "updateContainedPathway",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          111461
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9778824,
+        "displayName": "Update Tracker - [Pathway:111461] Cytochrome c-mediated apoptotic response - v67:[modifyText, updateContainedPathway, updateIndirectRLE]",
+        "action": [
+          "modifyText",
+          "updateContainedPathway",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          111461
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2018-12-13",
+    "hasEvent": [
+      {
+        "dbId": 111458,
+        "displayName": "Formation of apoptosome",
+        "stId": "R-HSA-111458",
+        "stIdVersion": "R-HSA-111458.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "Formation of apoptosome"
+        ],
+        "releaseDate": "2004-10-27",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12838864,
+          12838758
+        ],
+        "eventOf": [
+          111461
+        ],
+        "literatureReference": [
+          {
+            "dbId": 6804572,
+            "displayName": "Apoptosome structure, assembly, and procaspase activation",
+            "title": "Apoptosome structure, assembly, and procaspase activation",
+            "journal": "Structure",
+            "pages": "501-15",
+            "pubMedIdentifier": 23561633,
+            "volume": 21,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23561633",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9627385,
+            "displayName": "A near atomic structure of the active human apoptosome",
+            "title": "A near atomic structure of the active human apoptosome",
+            "journal": "Elife",
+            "pubMedIdentifier": 27697150,
+            "volume": 5,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27697150",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9627349,
+            "displayName": "Atomic structure of the apoptosome: mechanism of cytochrome c- and dATP-mediated activation of Apaf-1",
+            "title": "Atomic structure of the apoptosome: mechanism of cytochrome c- and dATP-mediated activation of Apaf-1",
+            "journal": "Genes Dev.",
+            "pages": "2349-61",
+            "pubMedIdentifier": 26543158,
+            "volume": 29,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/26543158",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9627431,
+            "displayName": "Molecular determinants of caspase-9 activation by the Apaf-1 apoptosome",
+            "title": "Molecular determinants of caspase-9 activation by the Apaf-1 apoptosome",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "16254-61",
+            "pubMedIdentifier": 25313070,
+            "volume": 111,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25313070",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9627410,
+            "displayName": "New insights into apoptosome structure and function",
+            "title": "New insights into apoptosome structure and function",
+            "journal": "Cell Death Differ.",
+            "pages": "1194-1208",
+            "pubMedIdentifier": 29765111,
+            "volume": 25,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29765111",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2023-03-29",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 111459,
+        "displayName": "Activation of caspases through apoptosome-mediated cleavage",
+        "stId": "R-HSA-111459",
+        "stIdVersion": "R-HSA-111459.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Activation of caspases through apoptosome-mediated cleavage"
+        ],
+        "releaseDate": "2004-10-27",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12838864,
+          12838758,
+          {
+            "dbId": 12838760,
+            "displayName": "BioModels Database:BIOMD0000000407",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000407",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000407",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          111461
+        ],
+        "literatureReference": [
+          {
+            "dbId": 141214,
+            "displayName": "Cytochrome c and dATP-dependent formation of Apaf-1/caspase-9 complex initiates an apoptotic protease cascade.",
+            "title": "Cytochrome c and dATP-dependent formation of Apaf-1/caspase-9 complex initiates an apoptotic protease cascade.",
+            "journal": "Cell",
+            "pages": "479-89",
+            "pubMedIdentifier": 9390557,
+            "volume": 91,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9390557",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 141216,
+            "displayName": "Ordering the cytochrome c-initiated caspase cascade: hierarchical activation of caspases-2, -3, -6, -7, -8, and -10 in a caspase-9-dependent manner",
+            "title": "Ordering the cytochrome c-initiated caspase cascade: hierarchical activation of caspases-2, -3, -6, -7, -8, and -10 in a caspase-9-dependent manner",
+            "journal": "J Cell Biol",
+            "pages": "281-92",
+            "pubMedIdentifier": 9922454,
+            "volume": 144,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9922454",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2018-12-13",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

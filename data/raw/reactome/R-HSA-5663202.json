@@ -1,0 +1,2661 @@
+{
+  "pathway_id": "R-HSA-5663202",
+  "details": {
+    "dbId": 5663202,
+    "displayName": "Diseases of signal transduction by growth factor receptors and second messengers",
+    "stId": "R-HSA-5663202",
+    "stIdVersion": "R-HSA-5663202.13",
+    "created": {
+      "dbId": 5663200,
+      "displayName": "D'Eustachio, Peter, 2015-01-15",
+      "dateTime": "2015-01-16 03:40:17",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 9863571,
+      "displayName": "Rothfels, Karen, 2024-03-04",
+      "dateTime": "2024-03-04 15:38:08",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": true,
+    "isInferred": false,
+    "maxDepth": 6,
+    "name": [
+      "Diseases of signal transduction by growth factor receptors and second messengers"
+    ],
+    "releaseDate": "2014-12-11",
+    "speciesName": "Homo sapiens",
+    "crossReference": [
+      {
+        "dbId": 12000659,
+        "displayName": "Mondo:0000001",
+        "databaseName": "Mondo",
+        "identifier": "0000001",
+        "url": "https://monarchinitiative.org/MONDO:0000001",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "disease": [
+      {
+        "dbId": 5662932,
+        "displayName": "disease",
+        "databaseName": "DOID",
+        "definition": "A disease is a disposition (i) to undergo pathological processes that (ii) exists in an organism because of one or more disorders in that organism.",
+        "identifier": "4",
+        "name": [
+          "disease"
+        ],
+        "url": "https://www.ebi.ac.uk/ols/ontologies/doid/terms?obo_id=DOID:4",
+        "className": "Disease",
+        "schemaClass": "Disease"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 1643685,
+        "displayName": "Disease",
+        "stId": "R-HSA-1643685",
+        "stIdVersion": "R-HSA-1643685.19",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 11,
+        "name": [
+          "Disease"
+        ],
+        "releaseDate": "2011-12-06",
+        "releaseStatus": "UPDATED",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000659
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2023-06-07",
+        "hasEvent": [
+          5663202
+        ],
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      }
+    ],
+    "figure": [
+      {
+        "dbId": 9698289,
+        "displayName": "/figures/ehld/R-HSA-5663202.svg",
+        "url": "/figures/ehld/R-HSA-5663202.svg",
+        "className": "Figure",
+        "schemaClass": "Figure"
+      }
+    ],
+    "literatureReference": [
+      {
+        "dbId": 5663203,
+        "displayName": "The evolution of signalling pathways in animal development",
+        "title": "The evolution of signalling pathways in animal development",
+        "journal": "Nat. Rev. Genet.",
+        "pages": "39-49",
+        "pubMedIdentifier": 12509752,
+        "volume": 4,
+        "year": 2003,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/12509752",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 9855942,
+        "displayName": "D'Eustachio, Peter, 2023-12-08",
+        "dateTime": "2023-12-08 16:17:02",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 5663198,
+        "displayName": "Signaling processes are central to human physiology (e.g., P...",
+        "text": "Signaling processes are central to human physiology (e.g., Pires-da Silva & Sommer 2003), and their disruption by either germ-line and somatic mutation can lead to serious disease. Here, the molecular consequences of mutations affecting visual signal transduction and signaling by diverse growth factors are annotated.",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "previousReviewStatus": {
+      "dbId": 9821384,
+      "displayName": "two stars",
+      "definition": "structure updated after externally and internally reviewed",
+      "name": [
+        "two stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9835723,
+        "displayName": "Update Tracker - [Pathway:5663202] Diseases of signal transduction by growth factor receptors and second messengers - v85:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          5663202
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9782832,
+        "displayName": "Update Tracker - [Pathway:5663202] Diseases of signal transduction by growth factor receptors and second messengers - v58:[addHasEvent]",
+        "action": [
+          "addHasEvent"
+        ],
+        "updatedInstance": [
+          5663202
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9775341,
+        "displayName": "Update Tracker - [Pathway:5663202] Diseases of signal transduction by growth factor receptors and second messengers - v79:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          5663202
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9777425,
+        "displayName": "Update Tracker - [Pathway:5663202] Diseases of signal transduction by growth factor receptors and second messengers - v71:[addHasEvent]",
+        "action": [
+          "addHasEvent"
+        ],
+        "updatedInstance": [
+          5663202
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9776927,
+        "displayName": "Update Tracker - [Pathway:5663202] Diseases of signal transduction by growth factor receptors and second messengers - v73:[addHasEvent, updateContainedPathway]",
+        "action": [
+          "addHasEvent",
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          5663202
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9784604,
+        "displayName": "Update Tracker - [Pathway:5663202] Diseases of signal transduction by growth factor receptors and second messengers - v53:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          5663202
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9777185,
+        "displayName": "Update Tracker - [Pathway:5663202] Diseases of signal transduction by growth factor receptors and second messengers - v72:[add_removeHasEvent, updateContainedPathway]",
+        "action": [
+          "add_removeHasEvent",
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          5663202
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9776620,
+        "displayName": "Update Tracker - [Pathway:5663202] Diseases of signal transduction by growth factor receptors and second messengers - v75:[addHasEvent, updateContainedPathway]",
+        "action": [
+          "addHasEvent",
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          5663202
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9777590,
+        "displayName": "Update Tracker - [Pathway:5663202] Diseases of signal transduction by growth factor receptors and second messengers - v70:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          5663202
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9776135,
+        "displayName": "Update Tracker - [Pathway:5663202] Diseases of signal transduction by growth factor receptors and second messengers - v77:[addHasEvent, updateContainedPathway]",
+        "action": [
+          "addHasEvent",
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          5663202
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9784039,
+        "displayName": "Update Tracker - [Pathway:5663202] Diseases of signal transduction by growth factor receptors and second messengers - v55:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          5663202
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9864086,
+        "displayName": "Update Tracker - [Pathway:5663202] Diseases of signal transduction by growth factor receptors and second messengers - v88:[addHasEvent]",
+        "action": [
+          "addHasEvent"
+        ],
+        "updatedInstance": [
+          5663202
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9783510,
+        "displayName": "Update Tracker - [Pathway:5663202] Diseases of signal transduction by growth factor receptors and second messengers - v56:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          5663202
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9853268,
+        "displayName": "Update Tracker - [Pathway:5663202] Diseases of signal transduction by growth factor receptors and second messengers - v87:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          5663202
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9776713,
+        "displayName": "Update Tracker - [Pathway:5663202] Diseases of signal transduction by growth factor receptors and second messengers - v74:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          5663202
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": true,
+    "hasEHLD": true,
+    "lastUpdatedDate": "2023-06-07",
+    "hasEvent": [
+      {
+        "dbId": 1643713,
+        "displayName": "Signaling by EGFR in Cancer",
+        "stId": "R-HSA-1643713",
+        "stIdVersion": "R-HSA-1643713.4",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "Signaling by EGFR in Cancer"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12000628,
+            "displayName": "Mondo:0004992",
+            "databaseName": "Mondo",
+            "identifier": "0004992",
+            "url": "https://monarchinitiative.org/MONDO:0004992",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          5663202
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2023-03-29",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 1226099,
+        "displayName": "Signaling by FGFR in disease",
+        "stId": "R-HSA-1226099",
+        "stIdVersion": "R-HSA-1226099.7",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 5,
+        "name": [
+          "Signaling by FGFR in disease"
+        ],
+        "releaseDate": "2012-06-12",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12000709,
+            "displayName": "Mondo:0005497",
+            "databaseName": "Mondo",
+            "identifier": "0005497",
+            "url": "https://monarchinitiative.org/MONDO:0005497",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          5663202
+        ],
+        "literatureReference": [
+          {
+            "dbId": 2033248,
+            "displayName": "Frequent translocation t(4;14)(p16.3;q32.3) in multiple myeloma is associated with increased expression and activating mutations of fibroblast growth factor receptor 3",
+            "title": "Frequent translocation t(4;14)(p16.3;q32.3) in multiple myeloma is associated with increased expression and activating mutations of fibroblast growth factor receptor 3",
+            "journal": "Nat Genet",
+            "pages": "260-4",
+            "pubMedIdentifier": 9207791,
+            "volume": 16,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9207791",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2032929,
+            "displayName": "Graded activation of fibroblast growth factor receptor 3 by mutations causing achondroplasia and thanatophoric dysplasia",
+            "title": "Graded activation of fibroblast growth factor receptor 3 by mutations causing achondroplasia and thanatophoric dysplasia",
+            "journal": "Nat Genet",
+            "pages": "233-7",
+            "pubMedIdentifier": 8640234,
+            "volume": 13,
+            "year": 1996,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8640234",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2029799,
+            "displayName": "Activating mutations in the extracellular domain of the fibroblast growth factor receptor 2 function by disruption of the disulfide bond in the third immunoglobulin-like domain",
+            "title": "Activating mutations in the extracellular domain of the fibroblast growth factor receptor 2 function by disruption of the disulfide bond in the third immunoglobulin-like domain",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "4567-72",
+            "pubMedIdentifier": 9539778,
+            "volume": 95,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9539778",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1307938,
+            "displayName": "Fibroblast growth factor signalling: from development to cancer",
+            "title": "Fibroblast growth factor signalling: from development to cancer",
+            "journal": "Nat Rev Cancer",
+            "pages": "116-29",
+            "pubMedIdentifier": 20094046,
+            "volume": 10,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20094046",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1982006,
+            "displayName": "8p11 myeloproliferative syndrome: a review",
+            "title": "8p11 myeloproliferative syndrome: a review",
+            "journal": "Hum Pathol",
+            "pages": "461-76",
+            "pubMedIdentifier": 20226962,
+            "volume": 41,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20226962",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2023811,
+            "displayName": "AZD2171 shows potent antitumor activity against gastric cancer over-expressing fibroblast growth factor receptor 2/keratinocyte growth factor receptor",
+            "title": "AZD2171 shows potent antitumor activity against gastric cancer over-expressing fibroblast growth factor receptor 2/keratinocyte growth factor receptor",
+            "journal": "Clin Cancer Res",
+            "pages": "3051-7",
+            "pubMedIdentifier": 17505008,
+            "volume": 13,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17505008",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1614274,
+            "displayName": "Targeting mutant fibroblast growth factor receptors in cancer",
+            "title": "Targeting mutant fibroblast growth factor receptors in cancer",
+            "journal": "Trends Mol Med",
+            "pages": "283-92",
+            "pubMedIdentifier": 21367659,
+            "volume": 17,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21367659",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2045061,
+            "displayName": "FGFR activation in skeletal disorders: too much of a good thing",
+            "title": "FGFR activation in skeletal disorders: too much of a good thing",
+            "journal": "Trends Genet",
+            "pages": "178-82",
+            "pubMedIdentifier": 9154000,
+            "volume": 13,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9154000",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2045065,
+            "displayName": "Fibroblast growth factor receptors: lessons from the genes",
+            "title": "Fibroblast growth factor receptors: lessons from the genes",
+            "journal": "Trends Biochem Sci",
+            "pages": "59-62",
+            "pubMedIdentifier": 9538690,
+            "volume": 23,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9538690",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2045066,
+            "displayName": "Fibroblast growth factors and their receptors in cancer",
+            "title": "Fibroblast growth factors and their receptors in cancer",
+            "journal": "Biochem J",
+            "pages": "199-213",
+            "pubMedIdentifier": 21711248,
+            "volume": 437,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21711248",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2023821,
+            "displayName": "FGFR2-amplified gastric cancer cell lines require FGFR2 and Erbb3 signaling for growth and survival",
+            "title": "FGFR2-amplified gastric cancer cell lines require FGFR2 and Erbb3 signaling for growth and survival",
+            "journal": "Cancer Res",
+            "pages": "2340-8",
+            "pubMedIdentifier": 18381441,
+            "volume": 68,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18381441",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2018765,
+            "displayName": "Constitutive activation of fibroblast growth factor receptor 3 by mutations responsible for the lethal skeletal dysplasia thanatophoric dysplasia type I",
+            "title": "Constitutive activation of fibroblast growth factor receptor 3 by mutations responsible for the lethal skeletal dysplasia thanatophoric dysplasia type I",
+            "journal": "Cell Growth Differ",
+            "pages": "71-8",
+            "pubMedIdentifier": 9438390,
+            "volume": 9,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9438390",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1982028,
+            "displayName": "Frequent and focal FGFR1 amplification associates with therapeutically tractable FGFR1 dependency in squamous cell lung cancer",
+            "title": "Frequent and focal FGFR1 amplification associates with therapeutically tractable FGFR1 dependency in squamous cell lung cancer",
+            "journal": "Sci Transl Med",
+            "pages": "62ra93",
+            "pubMedIdentifier": 21160078,
+            "volume": 2,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21160078",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1226112,
+            "displayName": "Frequent activating mutations of FGFR3 in human bladder and cervix carcinomas",
+            "title": "Frequent activating mutations of FGFR3 in human bladder and cervix carcinomas",
+            "journal": "Nat Genet",
+            "pages": "18-20",
+            "pubMedIdentifier": 10471491,
+            "volume": 23,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10471491",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2045069,
+            "displayName": "Identical mutations in three different fibroblast growth factor receptor genes in autosomal dominant craniosynostosis syndromes",
+            "title": "Identical mutations in three different fibroblast growth factor receptor genes in autosomal dominant craniosynostosis syndromes",
+            "journal": "Nat Genet",
+            "pages": "174-6",
+            "pubMedIdentifier": 8841188,
+            "volume": 14,
+            "year": 1996,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8841188",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2045070,
+            "displayName": "Ligand-independent activation of fibroblast growth factor receptors by point mutations in the extracellular, transmembrane, and kinase domains",
+            "title": "Ligand-independent activation of fibroblast growth factor receptors by point mutations in the extracellular, transmembrane, and kinase domains",
+            "journal": "J Biol Chem",
+            "pages": "25049-57",
+            "pubMedIdentifier": 8798788,
+            "volume": 271,
+            "year": 1996,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8798788",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2032916,
+            "displayName": "A novel skeletal dysplasia with developmental delay and acanthosis nigricans is caused by a Lys650Met mutation in the fibroblast growth factor receptor 3 gene",
+            "title": "A novel skeletal dysplasia with developmental delay and acanthosis nigricans is caused by a Lys650Met mutation in the fibroblast growth factor receptor 3 gene",
+            "journal": "Am J Hum Genet",
+            "pages": "722-31",
+            "pubMedIdentifier": 10053006,
+            "volume": 64,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10053006",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2046359,
+            "displayName": "Syndromic craniosynostosis: from history to hydrogen bonds",
+            "title": "Syndromic craniosynostosis: from history to hydrogen bonds",
+            "journal": "Orthod Craniofac Res",
+            "pages": "67-81",
+            "pubMedIdentifier": 17552943,
+            "volume": 10,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17552943",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2011995,
+            "displayName": "FGFR1 amplification drives endocrine therapy resistance and is a therapeutic target in breast cancer",
+            "title": "FGFR1 amplification drives endocrine therapy resistance and is a therapeutic target in breast cancer",
+            "journal": "Cancer Res",
+            "pages": "2085-94",
+            "pubMedIdentifier": 20179196,
+            "volume": 70,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20179196",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1637853,
+            "displayName": "Novel fibroblast growth factor receptor 3 (FGFR3) mutations in bladder cancer previously identified in non-lethal skeletal disorders",
+            "title": "Novel fibroblast growth factor receptor 3 (FGFR3) mutations in bladder cancer previously identified in non-lethal skeletal disorders",
+            "journal": "Eur J Hum Genet",
+            "pages": "819-24",
+            "pubMedIdentifier": 12461689,
+            "volume": 10,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12461689",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1637852,
+            "displayName": "Constitutive activation of fibroblast growth factor receptor 3 by the transmembrane domain point mutation found in achondroplasia",
+            "title": "Constitutive activation of fibroblast growth factor receptor 3 by the transmembrane domain point mutation found in achondroplasia",
+            "journal": "EMBO J",
+            "pages": "520-7",
+            "pubMedIdentifier": 8599935,
+            "volume": 15,
+            "year": 1996,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8599935",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2032923,
+            "displayName": "Constitutive receptor activation by Crouzon syndrome mutations in fibroblast growth factor receptor (FGFR)2 and FGFR2/Neu chimeras",
+            "title": "Constitutive receptor activation by Crouzon syndrome mutations in fibroblast growth factor receptor (FGFR)2 and FGFR2/Neu chimeras",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "7894-9",
+            "pubMedIdentifier": 8755573,
+            "volume": 93,
+            "year": 1996,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8755573",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2032925,
+            "displayName": "Deregulated FGFR3 mutants in multiple myeloma cell lines with t(4;14): comparative analysis of Y373C, K650E and the novel G384D mutations",
+            "title": "Deregulated FGFR3 mutants in multiple myeloma cell lines with t(4;14): comparative analysis of Y373C, K650E and the novel G384D mutations",
+            "journal": "Oncogene",
+            "pages": "3553-62",
+            "pubMedIdentifier": 11429702,
+            "volume": 20,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11429702",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2033245,
+            "displayName": "High incidence of translocations t(11;14)(q13;q32) and t(4;14)(p16;q32) in patients with plasma cell malignancies",
+            "title": "High incidence of translocations t(11;14)(q13;q32) and t(4;14)(p16;q32) in patients with plasma cell malignancies",
+            "journal": "Cancer Res",
+            "pages": "5640-5",
+            "pubMedIdentifier": 9865713,
+            "volume": 58,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9865713",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2046366,
+            "displayName": "FGFR3-related dwarfism and cell signaling",
+            "title": "FGFR3-related dwarfism and cell signaling",
+            "journal": "J Bone Miner Metab",
+            "pages": "9-15",
+            "pubMedIdentifier": 19066716,
+            "volume": 27,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19066716",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2032927,
+            "displayName": "Distinct missense mutations of the FGFR3 lys650 codon modulate receptor kinase activation and the severity of the skeletal dysplasia phenotype",
+            "title": "Distinct missense mutations of the FGFR3 lys650 codon modulate receptor kinase activation and the severity of the skeletal dysplasia phenotype",
+            "journal": "Am J Hum Genet",
+            "pages": "1411-21",
+            "pubMedIdentifier": 11055896,
+            "volume": 67,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11055896",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/R-HSA-1226099.3",
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2021-12-08",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 1227990,
+        "displayName": "Signaling by ERBB2 in Cancer",
+        "stId": "R-HSA-1227990",
+        "stIdVersion": "R-HSA-1227990.6",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "Signaling by ERBB2 in Cancer"
+        ],
+        "releaseDate": "2019-12-10",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "eventOf": [
+          5663202
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9646445,
+            "displayName": "Combined Blockade of Activating <i>ERBB2</i> Mutations and ER Results in Synthetic Lethality of ER+/HER2 Mutant Breast Cancer",
+            "title": "Combined Blockade of Activating <i>ERBB2</i> Mutations and ER Results in Synthetic Lethality of ER+/HER2 Mutant Breast Cancer",
+            "journal": "Clin. Cancer Res.",
+            "pages": "277-289",
+            "pubMedIdentifier": 30314968,
+            "volume": 25,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/30314968",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9649445,
+            "displayName": "High-Throughput Functional Evaluation of Variants of Unknown Significance in <i>ERBB2</i>",
+            "title": "High-Throughput Functional Evaluation of Variants of Unknown Significance in <i>ERBB2</i>",
+            "journal": "Clin. Cancer Res.",
+            "pages": "5112-5122",
+            "pubMedIdentifier": 29967253,
+            "volume": 24,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29967253",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9634497,
+            "displayName": "HER2 Transmembrane Domain (TMD) Mutations (V659/G660) That Stabilize Homo- and Heterodimerization Are Rare Oncogenic Drivers in Lung Adenocarcinoma That Respond to Afatinib",
+            "title": "HER2 Transmembrane Domain (TMD) Mutations (V659/G660) That Stabilize Homo- and Heterodimerization Are Rare Oncogenic Drivers in Lung Adenocarcinoma That Respond to Afatinib",
+            "journal": "J Thorac Oncol",
+            "pages": "446-457",
+            "pubMedIdentifier": 27903463,
+            "volume": 12,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27903463",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9652195,
+            "displayName": "Human breast cancer cells harboring a gatekeeper T798M mutation in HER2 overexpress EGFR ligands and are sensitive to dual inhibition of EGFR and HER2",
+            "title": "Human breast cancer cells harboring a gatekeeper T798M mutation in HER2 overexpress EGFR ligands and are sensitive to dual inhibition of EGFR and HER2",
+            "journal": "Clin. Cancer Res.",
+            "pages": "5390-401",
+            "pubMedIdentifier": 23948973,
+            "volume": 19,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23948973",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9646435,
+            "displayName": "Activating HER2 mutations in HER2 gene amplification negative breast cancer",
+            "title": "Activating HER2 mutations in HER2 gene amplification negative breast cancer",
+            "journal": "Cancer Discov",
+            "pages": "224-37",
+            "pubMedIdentifier": 23220880,
+            "volume": 3,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23220880",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9634493,
+            "displayName": "In situ detection of HER2:HER2 and HER2:HER3 protein-protein interactions demonstrates prognostic significance in early breast cancer",
+            "title": "In situ detection of HER2:HER2 and HER2:HER3 protein-protein interactions demonstrates prognostic significance in early breast cancer",
+            "journal": "Breast Cancer Res. Treat.",
+            "pages": "463-70",
+            "pubMedIdentifier": 21638049,
+            "volume": 132,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21638049",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9666750,
+            "displayName": "Emergence of <i>ERBB2</i> Mutation as a Biomarker and an Actionable Target in Solid Cancers",
+            "title": "Emergence of <i>ERBB2</i> Mutation as a Biomarker and an Actionable Target in Solid Cancers",
+            "journal": "Oncologist",
+            "pubMedIdentifier": 31292270,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/31292270",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1227966,
+            "displayName": "Comparison of 3D and 2D tumor models reveals enhanced HER2 activation in 3D associated with an increased response to trastuzumab",
+            "title": "Comparison of 3D and 2D tumor models reveals enhanced HER2 activation in 3D associated with an increased response to trastuzumab",
+            "journal": "Oncogene",
+            "pages": "461-8",
+            "pubMedIdentifier": 18978815,
+            "volume": 28,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18978815",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9646964,
+            "displayName": "Tumor driven by gain-of-function HER2 H878Y mutant is highly sensitive to HER2 inhibitor",
+            "title": "Tumor driven by gain-of-function HER2 H878Y mutant is highly sensitive to HER2 inhibitor",
+            "journal": "Oncotarget",
+            "pages": "31628-39",
+            "pubMedIdentifier": 26375550,
+            "volume": 6,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/26375550",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9665365,
+            "displayName": "Functional analysis of receptor tyrosine kinase mutations in lung cancer identifies oncogenic extracellular domain mutations of ERBB2",
+            "title": "Functional analysis of receptor tyrosine kinase mutations in lung cancer identifies oncogenic extracellular domain mutations of ERBB2",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "14476-81",
+            "pubMedIdentifier": 22908275,
+            "volume": 109,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22908275",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9649397,
+            "displayName": "Differential sensitivity of ERBB2 kinase domain mutations towards lapatinib",
+            "title": "Differential sensitivity of ERBB2 kinase domain mutations towards lapatinib",
+            "journal": "PLoS ONE",
+            "pages": "e26760",
+            "pubMedIdentifier": 22046346,
+            "volume": 6,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22046346",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9646647,
+            "displayName": "Carboxyl group footprinting mass spectrometry and molecular dynamics identify key interactions in the HER2-HER3 receptor tyrosine kinase interface",
+            "title": "Carboxyl group footprinting mass spectrometry and molecular dynamics identify key interactions in the HER2-HER3 receptor tyrosine kinase interface",
+            "journal": "J. Biol. Chem.",
+            "pages": "25254-64",
+            "pubMedIdentifier": 23843458,
+            "volume": 288,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23843458",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9666001,
+            "displayName": "Actionable Activating Oncogenic ERBB2/HER2 Transmembrane and Juxtamembrane Domain Mutations",
+            "title": "Actionable Activating Oncogenic ERBB2/HER2 Transmembrane and Juxtamembrane Domain Mutations",
+            "journal": "Cancer Cell",
+            "pages": "792-806.e5",
+            "pubMedIdentifier": 30449325,
+            "volume": 34,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/30449325",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9647026,
+            "displayName": "An Acquired <i>HER2</i><sup>T798I</sup> Gatekeeper Mutation Induces Resistance to Neratinib in a Patient with HER2 Mutant-Driven Breast Cancer",
+            "title": "An Acquired <i>HER2</i><sup>T798I</sup> Gatekeeper Mutation Induces Resistance to Neratinib in a Patient with HER2 Mutant-Driven Breast Cancer",
+            "journal": "Cancer Discov",
+            "pages": "575-585",
+            "pubMedIdentifier": 28274957,
+            "volume": 7,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28274957",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9646962,
+            "displayName": "Phosphorylation of mutationally introduced tyrosine in the activation loop of HER2 confers gain-of-function activity",
+            "title": "Phosphorylation of mutationally introduced tyrosine in the activation loop of HER2 confers gain-of-function activity",
+            "journal": "PLoS ONE",
+            "pages": "e0123623",
+            "pubMedIdentifier": 25853726,
+            "volume": 10,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25853726",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/R-HSA-1227990.2",
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2023-06-07",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 2219528,
+        "displayName": "PI3K/AKT Signaling in Cancer",
+        "stId": "R-HSA-2219528",
+        "stIdVersion": "R-HSA-2219528.4",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "PI3K/AKT Signaling in Cancer"
+        ],
+        "releaseDate": "2012-09-18",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "eventOf": [
+          5663202
+        ],
+        "literatureReference": [
+          {
+            "dbId": 2399870,
+            "displayName": "Targeting the phosphoinositide 3-kinase pathway in cancer",
+            "title": "Targeting the phosphoinositide 3-kinase pathway in cancer",
+            "journal": "Nat Rev Drug Discov",
+            "pages": "627-44",
+            "pubMedIdentifier": 19644473,
+            "volume": 8,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19644473",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2318613,
+            "displayName": "PTEN loss in the continuum of common cancers, rare syndromes and mouse models",
+            "title": "PTEN loss in the continuum of common cancers, rare syndromes and mouse models",
+            "journal": "Nat. Rev. Cancer",
+            "pages": "289-301",
+            "pubMedIdentifier": 21430697,
+            "volume": 11,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21430697",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1889775,
+            "displayName": "Functional evaluation of PTEN missense mutations using in vitro phosphoinositide phosphatase assay",
+            "title": "Functional evaluation of PTEN missense mutations using in vitro phosphoinositide phosphatase assay",
+            "journal": "Cancer Res",
+            "pages": "3147-51",
+            "pubMedIdentifier": 10866302,
+            "volume": 60,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10866302",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2399575,
+            "displayName": "The oncogenic properties of mutant p110alpha and p110beta phosphatidylinositol 3-kinases in human mammary epithelial cells",
+            "title": "The oncogenic properties of mutant p110alpha and p110beta phosphatidylinositol 3-kinases in human mammary epithelial cells",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "18443-8",
+            "pubMedIdentifier": 16339315,
+            "volume": 102,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16339315",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2317361,
+            "displayName": "PTEN1 is frequently mutated in primary endometrial carcinomas",
+            "title": "PTEN1 is frequently mutated in primary endometrial carcinomas",
+            "journal": "Nat. Genet.",
+            "pages": "143-4",
+            "pubMedIdentifier": 9326929,
+            "volume": 17,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9326929",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2399690,
+            "displayName": "PIK3R1 (p85?) is somatically mutated at high frequency in primary endometrial cancer",
+            "title": "PIK3R1 (p85?) is somatically mutated at high frequency in primary endometrial cancer",
+            "journal": "Cancer Res.",
+            "pages": "4061-7",
+            "pubMedIdentifier": 21478295,
+            "volume": 71,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21478295",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2399562,
+            "displayName": "The structure of a human p110alpha/p85alpha complex elucidates the effects of oncogenic PI3Kalpha mutations",
+            "title": "The structure of a human p110alpha/p85alpha complex elucidates the effects of oncogenic PI3Kalpha mutations",
+            "journal": "Science",
+            "pages": "1744-8",
+            "pubMedIdentifier": 18079394,
+            "volume": 318,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18079394",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1500571,
+            "displayName": "A transforming mutation in the pleckstrin homology domain of AKT1 in cancer",
+            "title": "A transforming mutation in the pleckstrin homology domain of AKT1 in cancer",
+            "journal": "Nature",
+            "pages": "439-44",
+            "pubMedIdentifier": 17611497,
+            "volume": 448,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17611497",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2219532,
+            "displayName": "Molecular mechanism of an oncogenic mutation that alters membrane targeting: Glu17Lys modifies the PIP lipid specificity of the AKT1 PH domain",
+            "title": "Molecular mechanism of an oncogenic mutation that alters membrane targeting: Glu17Lys modifies the PIP lipid specificity of the AKT1 PH domain",
+            "journal": "Biochemistry",
+            "pages": "12260-9",
+            "pubMedIdentifier": 18954143,
+            "volume": 47,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18954143",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2399688,
+            "displayName": "Somatic mutations in p85alpha promote tumorigenesis through class IA PI3K activation",
+            "title": "Somatic mutations in p85alpha promote tumorigenesis through class IA PI3K activation",
+            "journal": "Cancer Cell",
+            "pages": "463-74",
+            "pubMedIdentifier": 19962665,
+            "volume": 16,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19962665",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2399592,
+            "displayName": "Mechanism of two classes of cancer mutations in the phosphoinositide 3-kinase catalytic subunit",
+            "title": "Mechanism of two classes of cancer mutations in the phosphoinositide 3-kinase catalytic subunit",
+            "journal": "Science",
+            "pages": "239-42",
+            "pubMedIdentifier": 17626883,
+            "volume": 317,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17626883",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1495994,
+            "displayName": "AKT/PKB signaling: navigating downstream",
+            "title": "AKT/PKB signaling: navigating downstream",
+            "journal": "Cell",
+            "pages": "1261-74",
+            "pubMedIdentifier": 17604717,
+            "volume": 129,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17604717",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2458350,
+            "displayName": "Hot-spot mutations in p110alpha of phosphatidylinositol 3-kinase (pI3K): differential interactions with the regulatory subunit p85 and with RAS",
+            "title": "Hot-spot mutations in p110alpha of phosphatidylinositol 3-kinase (pI3K): differential interactions with the regulatory subunit p85 and with RAS",
+            "journal": "Cell Cycle",
+            "pages": "596-600",
+            "pubMedIdentifier": 20009532,
+            "volume": 9,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20009532",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2318761,
+            "displayName": "The PTEN-regulating microRNA miR-26a is amplified in high-grade glioma and facilitates gliomagenesis in vivo",
+            "title": "The PTEN-regulating microRNA miR-26a is amplified in high-grade glioma and facilitates gliomagenesis in vivo",
+            "journal": "Genes Dev.",
+            "pages": "1327-37",
+            "pubMedIdentifier": 19487573,
+            "volume": 23,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19487573",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2399617,
+            "displayName": "Mutations in the catalytic subunit of class IA PI3K confer leukemogenic potential to hematopoietic cells",
+            "title": "Mutations in the catalytic subunit of class IA PI3K confer leukemogenic potential to hematopoietic cells",
+            "journal": "Oncogene",
+            "pages": "4096-106",
+            "pubMedIdentifier": 18317450,
+            "volume": 27,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18317450",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2318432,
+            "displayName": "Mutation spectrum and genotype-phenotype analyses in Cowden disease and Bannayan-Zonana syndrome, two hamartoma syndromes with germline PTEN mutation",
+            "title": "Mutation spectrum and genotype-phenotype analyses in Cowden disease and Bannayan-Zonana syndrome, two hamartoma syndromes with germline PTEN mutation",
+            "journal": "Hum. Mol. Genet.",
+            "pages": "507-15",
+            "pubMedIdentifier": 9467011,
+            "volume": 7,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9467011",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2317505,
+            "displayName": "Crystal structure of the PTEN tumor suppressor: implications for its phosphoinositide phosphatase activity and membrane association",
+            "title": "Crystal structure of the PTEN tumor suppressor: implications for its phosphoinositide phosphatase activity and membrane association",
+            "journal": "Cell",
+            "pages": "323-34",
+            "pubMedIdentifier": 10555148,
+            "volume": 99,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10555148",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2399685,
+            "displayName": "Cancer-derived mutations in the regulatory subunit p85alpha of phosphoinositide 3-kinase function through the catalytic subunit p110alpha",
+            "title": "Cancer-derived mutations in the regulatory subunit p85alpha of phosphoinositide 3-kinase function through the catalytic subunit p110alpha",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "15547-52",
+            "pubMedIdentifier": 20713702,
+            "volume": 107,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20713702",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/REACT_147723.1",
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2022-04-07",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 2644603,
+        "displayName": "Signaling by NOTCH1 in Cancer",
+        "stId": "R-HSA-2644603",
+        "stIdVersion": "R-HSA-2644603.5",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "Signaling by NOTCH1 in Cancer"
+        ],
+        "releaseDate": "2013-03-12",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "eventOf": [
+          5663202
+        ],
+        "literatureReference": [
+          {
+            "dbId": 1485609,
+            "displayName": "Activating mutations of NOTCH1 in human T cell acute lymphoblastic leukemia",
+            "title": "Activating mutations of NOTCH1 in human T cell acute lymphoblastic leukemia",
+            "journal": "Science",
+            "pages": "269-71",
+            "pubMedIdentifier": 15472075,
+            "volume": 306,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15472075",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2105564,
+            "displayName": "Notch 1 activation in the molecular pathogenesis of T-cell acute lymphoblastic leukaemia",
+            "title": "Notch 1 activation in the molecular pathogenesis of T-cell acute lymphoblastic leukaemia",
+            "journal": "Nat Rev Cancer",
+            "pages": "347-59",
+            "pubMedIdentifier": 16612405,
+            "volume": 6,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16612405",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1602435,
+            "displayName": "The SCFFBW7 ubiquitin ligase complex as a tumor suppressor in T cell leukemia",
+            "title": "The SCFFBW7 ubiquitin ligase complex as a tumor suppressor in T cell leukemia",
+            "journal": "J Exp Med",
+            "pages": "1825-35",
+            "pubMedIdentifier": 17646408,
+            "volume": 204,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17646408",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2064869,
+            "displayName": "SEL-10 is an inhibitor of notch signaling that targets notch for ubiquitin-mediated protein degradation",
+            "title": "SEL-10 is an inhibitor of notch signaling that targets notch for ubiquitin-mediated protein degradation",
+            "journal": "Mol Cell Biol",
+            "pages": "7403-15",
+            "pubMedIdentifier": 11585921,
+            "volume": 21,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11585921",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2672402,
+            "displayName": "Mastermind critically regulates Notch-mediated lymphoid cell fate decisions",
+            "title": "Mastermind critically regulates Notch-mediated lymphoid cell fate decisions",
+            "journal": "Blood",
+            "pages": "1696-702",
+            "pubMedIdentifier": 15187027,
+            "volume": 104,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15187027",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 351516,
+            "displayName": "Mastermind recruits CycC:CDK8 to phosphorylate the Notch ICD and coordinate activation with turnover",
+            "title": "Mastermind recruits CycC:CDK8 to phosphorylate the Notch ICD and coordinate activation with turnover",
+            "journal": "Mol Cell",
+            "pages": "509-20",
+            "pubMedIdentifier": 15546612,
+            "volume": 16,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15546612",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2957845,
+            "displayName": "Notch inhibition as a promising new approach to cancer therapy",
+            "title": "Notch inhibition as a promising new approach to cancer therapy",
+            "journal": "Adv. Exp. Med. Biol.",
+            "pages": "305-19",
+            "pubMedIdentifier": 22399357,
+            "volume": 727,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22399357",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1602315,
+            "displayName": "FBW7 mutations in leukemic cells mediate NOTCH pathway activation and resistance to gamma-secretase inhibitors",
+            "title": "FBW7 mutations in leukemic cells mediate NOTCH pathway activation and resistance to gamma-secretase inhibitors",
+            "journal": "J Exp Med",
+            "pages": "1813-24",
+            "pubMedIdentifier": 17646409,
+            "volume": 204,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17646409",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2691227,
+            "displayName": "Leukemia-associated mutations within the NOTCH1 heterodimerization domain fall into at least two distinct mechanistic classes",
+            "title": "Leukemia-associated mutations within the NOTCH1 heterodimerization domain fall into at least two distinct mechanistic classes",
+            "journal": "Mol. Cell. Biol.",
+            "pages": "4642-51",
+            "pubMedIdentifier": 16738328,
+            "volume": 26,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16738328",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2064850,
+            "displayName": "The Notch intracellular domain is ubiquitinated and negatively regulated by the mammalian Sel-10 homolog",
+            "title": "The Notch intracellular domain is ubiquitinated and negatively regulated by the mammalian Sel-10 homolog",
+            "journal": "J Biol Chem",
+            "pages": "35847-53",
+            "pubMedIdentifier": 11461910,
+            "volume": 276,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11461910",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2672421,
+            "displayName": "Deficient T cell fate specification in mice with an induced inactivation of Notch1",
+            "title": "Deficient T cell fate specification in mice with an induced inactivation of Notch1",
+            "journal": "Immunity",
+            "pages": "547-58",
+            "pubMedIdentifier": 10367900,
+            "volume": 10,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10367900",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2672416,
+            "displayName": "Notch signaling controls the generation and differentiation of early T lineage progenitors",
+            "title": "Notch signaling controls the generation and differentiation of early T lineage progenitors",
+            "journal": "Nat. Immunol.",
+            "pages": "663-70",
+            "pubMedIdentifier": 15951813,
+            "volume": 6,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15951813",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2672399,
+            "displayName": "Requirement for Notch1 signals at sequential early stages of intrathymic T cell development",
+            "title": "Requirement for Notch1 signals at sequential early stages of intrathymic T cell development",
+            "journal": "Nat. Immunol.",
+            "pages": "671-9",
+            "pubMedIdentifier": 15951812,
+            "volume": 6,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15951812",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2870255,
+            "displayName": "FBXW7/hCDC4 is a general tumor suppressor in human cancer",
+            "title": "FBXW7/hCDC4 is a general tumor suppressor in human cancer",
+            "journal": "Cancer Res.",
+            "pages": "9006-12",
+            "pubMedIdentifier": 17909001,
+            "volume": 67,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17909001",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2672396,
+            "displayName": "Notch activity influences the alphabeta versus gammadelta T cell lineage decision",
+            "title": "Notch activity influences the alphabeta versus gammadelta T cell lineage decision",
+            "journal": "Cell",
+            "pages": "833-43",
+            "pubMedIdentifier": 9118226,
+            "volume": 88,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9118226",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2025693,
+            "displayName": "TAN-1, the human homolog of the Drosophila notch gene, is broken by chromosomal translocations in T lymphoblastic neoplasms",
+            "title": "TAN-1, the human homolog of the Drosophila notch gene, is broken by chromosomal translocations in T lymphoblastic neoplasms",
+            "journal": "Cell",
+            "pages": "649-61",
+            "pubMedIdentifier": 1831692,
+            "volume": 66,
+            "year": 1991,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/1831692",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/REACT_160214.1",
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2015-03-23",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 3304351,
+        "displayName": "Signaling by TGF-beta Receptor Complex in Cancer",
+        "stId": "R-HSA-3304351",
+        "stIdVersion": "R-HSA-3304351.4",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "Signaling by TGF-beta Receptor Complex in Cancer"
+        ],
+        "releaseDate": "2013-09-18",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "eventOf": [
+          5663202
+        ],
+        "literatureReference": [
+          {
+            "dbId": 1484105,
+            "displayName": "E2F4/5 and p107 as Smad cofactors linking the TGFbeta receptor to c-myc repression",
+            "title": "E2F4/5 and p107 as Smad cofactors linking the TGFbeta receptor to c-myc repression",
+            "journal": "Cell",
+            "pages": "19-32",
+            "pubMedIdentifier": 12150994,
+            "volume": 110,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12150994",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 3697988,
+            "displayName": "Loss of TGFbeta signaling destabilizes homeostasis and promotes squamous cell carcinomas in stratified epithelia",
+            "title": "Loss of TGFbeta signaling destabilizes homeostasis and promotes squamous cell carcinomas in stratified epithelia",
+            "journal": "Cancer Cell",
+            "pages": "313-27",
+            "pubMedIdentifier": 17936557,
+            "volume": 12,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17936557",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 3662220,
+            "displayName": "Transforming growth factor beta type I receptor kinase mutant associated with metastatic breast cancer",
+            "title": "Transforming growth factor beta type I receptor kinase mutant associated with metastatic breast cancer",
+            "journal": "Cancer Res.",
+            "pages": "4805-10",
+            "pubMedIdentifier": 9809982,
+            "volume": 58,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9809982",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 3697984,
+            "displayName": "4E-BP1 is a target of Smad4 essential for TGFbeta-mediated inhibition of cell proliferation",
+            "title": "4E-BP1 is a target of Smad4 essential for TGFbeta-mediated inhibition of cell proliferation",
+            "journal": "EMBO J.",
+            "pages": "3514-22",
+            "pubMedIdentifier": 19834456,
+            "volume": 28,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19834456",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 3697993,
+            "displayName": "Transforming growth factor beta induces the cyclin-dependent kinase inhibitor p21 through a p53-independent mechanism",
+            "title": "Transforming growth factor beta induces the cyclin-dependent kinase inhibitor p21 through a p53-independent mechanism",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "5545-9",
+            "pubMedIdentifier": 7777546,
+            "volume": 92,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7777546",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 3662201,
+            "displayName": "Novel inactivating mutations of transforming growth factor-beta type I receptor gene in head-and-neck cancer metastases",
+            "title": "Novel inactivating mutations of transforming growth factor-beta type I receptor gene in head-and-neck cancer metastases",
+            "journal": "Int. J. Cancer",
+            "pages": "653-61",
+            "pubMedIdentifier": 11477574,
+            "volume": 93,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11477574",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 3656346,
+            "displayName": "Multiple self-healing squamous epithelioma is caused by a disease-specific spectrum of mutations in TGFBR1",
+            "title": "Multiple self-healing squamous epithelioma is caused by a disease-specific spectrum of mutations in TGFBR1",
+            "journal": "Nat. Genet.",
+            "pages": "365-9",
+            "pubMedIdentifier": 21358634,
+            "volume": 43,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21358634",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 3642171,
+            "displayName": "Inactivation of the type II TGF-beta receptor in colon cancer cells with microsatellite instability",
+            "title": "Inactivation of the type II TGF-beta receptor in colon cancer cells with microsatellite instability",
+            "journal": "Science",
+            "pages": "1336-8",
+            "pubMedIdentifier": 7761852,
+            "volume": 268,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7761852",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 3697971,
+            "displayName": "TGFbeta1 inhibits the formation of benign skin tumors, but enhances progression to invasive spindle carcinomas in transgenic mice",
+            "title": "TGFbeta1 inhibits the formation of benign skin tumors, but enhances progression to invasive spindle carcinomas in transgenic mice",
+            "journal": "Cell",
+            "pages": "531-42",
+            "pubMedIdentifier": 8752208,
+            "volume": 86,
+            "year": 1996,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8752208",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 3318552,
+            "displayName": "Microsatellite instability and mutations of the transforming growth factor beta type II receptor gene in colorectal cancer",
+            "title": "Microsatellite instability and mutations of the transforming growth factor beta type II receptor gene in colorectal cancer",
+            "journal": "Cancer Res.",
+            "pages": "5548-50",
+            "pubMedIdentifier": 7585632,
+            "volume": 55,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7585632",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 3640895,
+            "displayName": "Mutational inactivation of transforming growth factor beta receptor type II in microsatellite stable colon cancers",
+            "title": "Mutational inactivation of transforming growth factor beta receptor type II in microsatellite stable colon cancers",
+            "journal": "Cancer Res.",
+            "pages": "320-4",
+            "pubMedIdentifier": 9927040,
+            "volume": 59,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9927040",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 3318202,
+            "displayName": "A structural basis for mutational inactivation of the tumour suppressor Smad4",
+            "title": "A structural basis for mutational inactivation of the tumour suppressor Smad4",
+            "journal": "Nature",
+            "pages": "87-93",
+            "pubMedIdentifier": 9214508,
+            "volume": 388,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9214508",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 3318554,
+            "displayName": "Missense mutations of the transforming growth factor beta type II receptor in human head and neck squamous carcinoma cells",
+            "title": "Missense mutations of the transforming growth factor beta type II receptor in human head and neck squamous carcinoma cells",
+            "journal": "Cancer Res.",
+            "pages": "3982-7",
+            "pubMedIdentifier": 7664267,
+            "volume": 55,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7664267",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 3662224,
+            "displayName": "Transforming growth factor-beta receptor type I gene is frequently mutated in ovarian carcinomas",
+            "title": "Transforming growth factor-beta receptor type I gene is frequently mutated in ovarian carcinomas",
+            "journal": "Cancer Res.",
+            "pages": "4679-82",
+            "pubMedIdentifier": 11406536,
+            "volume": 61,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11406536",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 182566,
+            "displayName": "p15INK4B is a potential effector of TGF-beta-induced cell cycle arrest",
+            "title": "p15INK4B is a potential effector of TGF-beta-induced cell cycle arrest",
+            "journal": "Nature",
+            "pages": "257-61",
+            "pubMedIdentifier": 8078588,
+            "volume": 371,
+            "year": 1994,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8078588",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 3304374,
+            "displayName": "SMAD2, SMAD3 and SMAD4 mutations in colorectal cancer",
+            "title": "SMAD2, SMAD3 and SMAD4 mutations in colorectal cancer",
+            "journal": "Cancer Res.",
+            "pages": "725-35",
+            "pubMedIdentifier": 23139211,
+            "volume": 73,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23139211",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 3318353,
+            "displayName": "DPC4, a candidate tumor suppressor gene at human chromosome 18q21.1",
+            "title": "DPC4, a candidate tumor suppressor gene at human chromosome 18q21.1",
+            "journal": "Science",
+            "pages": "350-3",
+            "pubMedIdentifier": 8553070,
+            "volume": 271,
+            "year": 1996,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8553070",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 3697977,
+            "displayName": "Reversible inhibition of normal human prokeratinocyte proliferation by type beta transforming growth factor-growth inhibitor in serum-free medium",
+            "title": "Reversible inhibition of normal human prokeratinocyte proliferation by type beta transforming growth factor-growth inhibitor in serum-free medium",
+            "journal": "Cancer Res.",
+            "pages": "2068-71",
+            "pubMedIdentifier": 2418960,
+            "volume": 46,
+            "year": 1986,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/2418960",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 3321779,
+            "displayName": "Regulation of EMT by TGF? in cancer",
+            "title": "Regulation of EMT by TGF? in cancer",
+            "journal": "FEBS Lett.",
+            "pages": "1959-70",
+            "pubMedIdentifier": 22710176,
+            "volume": 586,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22710176",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/REACT_169122.1",
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2020-09-24",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 4791275,
+        "displayName": "Signaling by WNT in cancer",
+        "stId": "R-HSA-4791275",
+        "stIdVersion": "R-HSA-4791275.5",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "Signaling by WNT in cancer"
+        ],
+        "releaseDate": "2014-06-10",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "eventOf": [
+          5663202
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5251469,
+            "displayName": "AXIN1 mutations in hepatocellular carcinomas, and growth suppression in cancer cells by virus-mediated transfer of AXIN1",
+            "title": "AXIN1 mutations in hepatocellular carcinomas, and growth suppression in cancer cells by virus-mediated transfer of AXIN1",
+            "journal": "Nat. Genet.",
+            "pages": "245-50",
+            "pubMedIdentifier": 10700176,
+            "volume": 24,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10700176",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5251485,
+            "displayName": "Genetic alterations associated with hepatocellular carcinomas define distinct pathways of hepatocarcinogenesis",
+            "title": "Genetic alterations associated with hepatocellular carcinomas define distinct pathways of hepatocarcinogenesis",
+            "journal": "Gastroenterology",
+            "pages": "1763-73",
+            "pubMedIdentifier": 11375957,
+            "volume": 120,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11375957",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5246620,
+            "displayName": "Wnt signaling in cancer",
+            "title": "Wnt signaling in cancer",
+            "journal": "Cold Spring Harb Perspect Biol",
+            "pubMedIdentifier": 22438566,
+            "volume": 4,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22438566",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5262587,
+            "displayName": "Wnt signaling in oncogenesis and embryogenesis--a look outside the nucleus",
+            "title": "Wnt signaling in oncogenesis and embryogenesis--a look outside the nucleus",
+            "journal": "Science",
+            "pages": "1606-9",
+            "pubMedIdentifier": 10733430,
+            "volume": 287,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10733430",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5577023,
+            "displayName": "Mutations in the APC gene and their implications for protein structure and function",
+            "title": "Mutations in the APC gene and their implications for protein structure and function",
+            "journal": "Curr. Opin. Genet. Dev.",
+            "pages": "66-71",
+            "pubMedIdentifier": 7749328,
+            "volume": 5,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7749328",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5577026,
+            "displayName": "Mode of proviral activation of a putative mammary oncogene (int-1) on mouse chromosome 15",
+            "title": "Mode of proviral activation of a putative mammary oncogene (int-1) on mouse chromosome 15",
+            "journal": "Nature",
+            "pages": "131-6",
+            "pubMedIdentifier": 6318122,
+            "volume": 307,
+            "year": 1984,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/6318122",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5251476,
+            "displayName": "Colorectal cancer and genetic alterations in the Wnt pathway",
+            "title": "Colorectal cancer and genetic alterations in the Wnt pathway",
+            "journal": "Oncogene",
+            "pages": "7531-7",
+            "pubMedIdentifier": 17143297,
+            "volume": 25,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17143297",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2130275,
+            "displayName": "Wilms tumor suppressor WTX negatively regulates WNT/beta-catenin signaling",
+            "title": "Wilms tumor suppressor WTX negatively regulates WNT/beta-catenin signaling",
+            "journal": "Science",
+            "pages": "1043-6",
+            "pubMedIdentifier": 17510365,
+            "volume": 316,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17510365",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5251458,
+            "displayName": "Wilms tumor genetics: mutations in WT1, WTX, and CTNNB1 account for only about one-third of tumors",
+            "title": "Wilms tumor genetics: mutations in WT1, WTX, and CTNNB1 account for only about one-third of tumors",
+            "journal": "Genes Chromosomes Cancer",
+            "pages": "461-70",
+            "pubMedIdentifier": 18311776,
+            "volume": 47,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18311776",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/REACT_228331.1",
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2019-12-10",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 5387390,
+        "displayName": "Hh mutants abrogate ligand secretion",
+        "stId": "R-HSA-5387390",
+        "stIdVersion": "R-HSA-5387390.6",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "Hh mutants abrogate ligand secretion"
+        ],
+        "releaseDate": "2014-06-10",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12000720,
+            "displayName": "Mondo:0016296",
+            "databaseName": "Mondo",
+            "identifier": "0016296",
+            "url": "https://monarchinitiative.org/MONDO:0016296",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          5663202
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5483228,
+            "displayName": "Loss of Function Mutation in the Palmitoyl-Transferase HHAT Leads to Syndromic 46,XY Disorder of Sex Development by Impeding Hedgehog Protein Palmitoylation and Signaling",
+            "title": "Loss of Function Mutation in the Palmitoyl-Transferase HHAT Leads to Syndromic 46,XY Disorder of Sex Development by Impeding Hedgehog Protein Palmitoylation and Signaling",
+            "journal": "PLoS Genet.",
+            "pages": "e1004340",
+            "pubMedIdentifier": 24784881,
+            "volume": 10,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24784881",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5358454,
+            "displayName": "The molecular genetics of holoprosencephaly",
+            "title": "The molecular genetics of holoprosencephaly",
+            "journal": "Am J Med Genet C Semin Med Genet",
+            "pages": "52-61",
+            "pubMedIdentifier": 20104595,
+            "volume": 154,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20104595",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5358247,
+            "displayName": "The mutational spectrum of holoprosencephaly-associated changes within the SHH gene in humans predicts loss-of-function through either key structural alterations of the ligand or its altered synthesis",
+            "title": "The mutational spectrum of holoprosencephaly-associated changes within the SHH gene in humans predicts loss-of-function through either key structural alterations of the ligand or its altered synthesis",
+            "journal": "Hum. Mutat.",
+            "pages": "E921-35",
+            "pubMedIdentifier": 19603532,
+            "volume": 30,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19603532",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5358208,
+            "displayName": "A review of hedgehog signaling in cranial bone development",
+            "title": "A review of hedgehog signaling in cranial bone development",
+            "journal": "Front Physiol",
+            "pages": "61",
+            "pubMedIdentifier": 23565096,
+            "volume": 4,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23565096",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/REACT_264623.2",
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2019-03-25",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 6802957,
+        "displayName": "Oncogenic MAPK signaling",
+        "stId": "R-HSA-6802957",
+        "stIdVersion": "R-HSA-6802957.9",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 5,
+        "name": [
+          "Oncogenic MAPK signaling"
+        ],
+        "releaseDate": "2016-09-19",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "eventOf": [
+          5663202
+        ],
+        "literatureReference": [
+          {
+            "dbId": 6799065,
+            "displayName": "Regulation of RAF protein kinases in ERK signalling",
+            "title": "Regulation of RAF protein kinases in ERK signalling",
+            "journal": "Nat. Rev. Mol. Cell Biol.",
+            "pages": "281-98",
+            "pubMedIdentifier": 25907612,
+            "volume": 16,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25907612",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 6790393,
+            "displayName": "RAS oncogenes: weaving a tumorigenic web",
+            "title": "RAS oncogenes: weaving a tumorigenic web",
+            "journal": "Nat. Rev. Cancer",
+            "pages": "761-74",
+            "pubMedIdentifier": 21993244,
+            "volume": 11,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21993244",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5658403,
+            "displayName": "An expanding role for RAS GTPase activating proteins (RAS GAPs) in cancer",
+            "title": "An expanding role for RAS GTPase activating proteins (RAS GAPs) in cancer",
+            "journal": "Adv Biol Regul",
+            "pages": "1-14",
+            "pubMedIdentifier": 24814062,
+            "volume": 55,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24814062",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 6790435,
+            "displayName": "Tumor adaptation and resistance to RAF inhibitors",
+            "title": "Tumor adaptation and resistance to RAF inhibitors",
+            "journal": "Nat. Med.",
+            "pages": "1401-9",
+            "pubMedIdentifier": 24202393,
+            "volume": 19,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24202393",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 6790227,
+            "displayName": "A comprehensive survey of Ras mutations in cancer",
+            "title": "A comprehensive survey of Ras mutations in cancer",
+            "journal": "Cancer Res.",
+            "pages": "2457-67",
+            "pubMedIdentifier": 22589270,
+            "volume": 72,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22589270",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 6790420,
+            "displayName": "Targeting RAS-ERK signalling in cancer: promises and challenges",
+            "title": "Targeting RAS-ERK signalling in cancer: promises and challenges",
+            "journal": "Nat Rev Drug Discov",
+            "pages": "928-42",
+            "pubMedIdentifier": 25435214,
+            "volume": 13,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25435214",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 6799045,
+            "displayName": "Dragging ras back in the ring",
+            "title": "Dragging ras back in the ring",
+            "journal": "Cancer Cell",
+            "pages": "272-81",
+            "pubMedIdentifier": 24651010,
+            "volume": 25,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24651010",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/R-HSA-6802957.5",
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2021-12-08",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 9669938,
+        "displayName": "Signaling by KIT in disease",
+        "stId": "R-HSA-9669938",
+        "stIdVersion": "R-HSA-9669938.5",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "Signaling by KIT in disease"
+        ],
+        "releaseDate": "2020-06-10",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "eventOf": [
+          5663202
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9669228,
+            "displayName": "Receptor tyrosine kinase (c-Kit) inhibitors: a potential therapeutic target in cancer cells",
+            "title": "Receptor tyrosine kinase (c-Kit) inhibitors: a potential therapeutic target in cancer cells",
+            "journal": "Drug Des Devel Ther",
+            "pages": "2443-59",
+            "pubMedIdentifier": 27536065,
+            "volume": 10,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27536065",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9669245,
+            "displayName": "Stem cell factor receptor/c-Kit: from basic science to clinical implications",
+            "title": "Stem cell factor receptor/c-Kit: from basic science to clinical implications",
+            "journal": "Physiol. Rev.",
+            "pages": "1619-49",
+            "pubMedIdentifier": 23073628,
+            "volume": 92,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23073628",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9679965,
+            "displayName": "ETV1 is a lineage survival factor that cooperates with KIT in gastrointestinal stromal tumours",
+            "title": "ETV1 is a lineage survival factor that cooperates with KIT in gastrointestinal stromal tumours",
+            "journal": "Nature",
+            "pages": "849-53",
+            "pubMedIdentifier": 20927104,
+            "volume": 467,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20927104",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9669259,
+            "displayName": "The role of small molecule Kit protein-tyrosine kinase inhibitors in the treatment of neoplastic disorders",
+            "title": "The role of small molecule Kit protein-tyrosine kinase inhibitors in the treatment of neoplastic disorders",
+            "journal": "Pharmacol. Res.",
+            "pages": "35-52",
+            "pubMedIdentifier": 29704617,
+            "volume": 133,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29704617",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9669122,
+            "displayName": "Gain-of-function mutations of c-kit in human gastrointestinal stromal tumors",
+            "title": "Gain-of-function mutations of c-kit in human gastrointestinal stromal tumors",
+            "journal": "Science",
+            "pages": "577-80",
+            "pubMedIdentifier": 9438854,
+            "volume": 279,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9438854",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/R-HSA-9669938.1",
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2021-12-08",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 9671555,
+        "displayName": "Signaling by PDGFR in disease",
+        "stId": "R-HSA-9671555",
+        "stIdVersion": "R-HSA-9671555.4",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "Signaling by PDGFR in disease"
+        ],
+        "releaseDate": "2020-03-17",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "eventOf": [
+          5663202
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9673580,
+            "displayName": "The platelet-derived growth factors (PDGFs) and their receptors (PDGFRs) are major players in oncogenesis, drug resistance, and attractive oncologic targets in cancer",
+            "title": "The platelet-derived growth factors (PDGFs) and their receptors (PDGFRs) are major players in oncogenesis, drug resistance, and attractive oncologic targets in cancer",
+            "journal": "Growth Factors",
+            "pages": "64-71",
+            "pubMedIdentifier": 27170215,
+            "volume": 34,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27170215",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9673534,
+            "displayName": "Integrated genomic analysis identifies clinically relevant subtypes of glioblastoma characterized by abnormalities in PDGFRA, IDH1, EGFR, and NF1",
+            "title": "Integrated genomic analysis identifies clinically relevant subtypes of glioblastoma characterized by abnormalities in PDGFRA, IDH1, EGFR, and NF1",
+            "journal": "Cancer Cell",
+            "pages": "98-110",
+            "pubMedIdentifier": 20129251,
+            "volume": 17,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20129251",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9673583,
+            "displayName": "The role of small molecule platelet-derived growth factor receptor (PDGFR) inhibitors in the treatment of neoplastic disorders",
+            "title": "The role of small molecule platelet-derived growth factor receptor (PDGFR) inhibitors in the treatment of neoplastic disorders",
+            "journal": "Pharmacol. Res.",
+            "pages": "65-83",
+            "pubMedIdentifier": 29408302,
+            "volume": 129,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29408302",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9673557,
+            "displayName": "Platelet-derived growth factor receptors (PDGFRs) fusion genes involvement in hematological malignancies",
+            "title": "Platelet-derived growth factor receptors (PDGFRs) fusion genes involvement in hematological malignancies",
+            "journal": "Crit. Rev. Oncol. Hematol.",
+            "pages": "20-34",
+            "pubMedIdentifier": 28010895,
+            "volume": 109,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28010895",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9673542,
+            "displayName": "PDGF signaling in cells and mice",
+            "title": "PDGF signaling in cells and mice",
+            "journal": "Cytokine Growth Factor Rev.",
+            "pages": "205-13",
+            "pubMedIdentifier": 15207812,
+            "volume": 15,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15207812",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9671447,
+            "displayName": "Structural and clinical consequences of activation loop mutations in class III receptor tyrosine kinases",
+            "title": "Structural and clinical consequences of activation loop mutations in class III receptor tyrosine kinases",
+            "journal": "Pharmacol. Ther.",
+            "pages": "123-134",
+            "pubMedIdentifier": 29964125,
+            "volume": 191,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29964125",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9671911,
+            "displayName": "PDGFRA mutations in gastrointestinal stromal tumors: frequency, spectrum and in vitro sensitivity to imatinib",
+            "title": "PDGFRA mutations in gastrointestinal stromal tumors: frequency, spectrum and in vitro sensitivity to imatinib",
+            "journal": "J. Clin. Oncol.",
+            "pages": "5357-64",
+            "pubMedIdentifier": 15928335,
+            "volume": 23,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15928335",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9673553,
+            "displayName": "PDGFRA gene rearrangements are frequent genetic events in PDGFRA-amplified glioblastomas",
+            "title": "PDGFRA gene rearrangements are frequent genetic events in PDGFRA-amplified glioblastomas",
+            "journal": "Genes Dev.",
+            "pages": "2205-18",
+            "pubMedIdentifier": 20889717,
+            "volume": 24,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20889717",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/R-HSA-9671555.1",
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 9682385,
+        "displayName": "FLT3 signaling in disease",
+        "stId": "R-HSA-9682385",
+        "stIdVersion": "R-HSA-9682385.3",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "FLT3 signaling in disease"
+        ],
+        "releaseDate": "2020-12-08",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "eventOf": [
+          5663202
+        ],
+        "literatureReference": [
+          9671447,
+          {
+            "dbId": 9697839,
+            "displayName": "FMS-like Tyrosine Kinase 3/FLT3: From Basic Science to Clinical Implications",
+            "title": "FMS-like Tyrosine Kinase 3/FLT3: From Basic Science to Clinical Implications",
+            "journal": "Physiol. Rev.",
+            "pages": "1433-1466",
+            "pubMedIdentifier": 31066629,
+            "volume": 99,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/31066629",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9683353,
+            "displayName": "Targeting FLT3 mutations in AML: review of current knowledge and evidence",
+            "title": "Targeting FLT3 mutations in AML: review of current knowledge and evidence",
+            "journal": "Leukemia",
+            "pages": "299-312",
+            "pubMedIdentifier": 30651634,
+            "volume": 33,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/30651634",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9683367,
+            "displayName": "FLT3 ligand causes autocrine signaling in acute myeloid leukemia cells",
+            "title": "FLT3 ligand causes autocrine signaling in acute myeloid leukemia cells",
+            "journal": "Blood",
+            "pages": "267-74",
+            "pubMedIdentifier": 12969963,
+            "volume": 103,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12969963",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9683360,
+            "displayName": "Targeting Oncogenic Signaling in Mutant FLT3 Acute Myeloid Leukemia: The Path to Least Resistance",
+            "title": "Targeting Oncogenic Signaling in Mutant FLT3 Acute Myeloid Leukemia: The Path to Least Resistance",
+            "journal": "Int J Mol Sci",
+            "pubMedIdentifier": 30332834,
+            "volume": 19,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/30332834",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/R-HSA-9682385.1",
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 9700206,
+        "displayName": "Signaling by ALK in cancer",
+        "stId": "R-HSA-9700206",
+        "stIdVersion": "R-HSA-9700206.5",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "Signaling by ALK in cancer"
+        ],
+        "releaseDate": "2021-06-09",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "eventOf": [
+          5663202
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9701290,
+            "displayName": "Nucleophosmin-anaplastic lymphoma kinase: the ultimate oncogene and therapeutic target",
+            "title": "Nucleophosmin-anaplastic lymphoma kinase: the ultimate oncogene and therapeutic target",
+            "journal": "Blood",
+            "pages": "823-831",
+            "pubMedIdentifier": 27879258,
+            "volume": 129,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27879258",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9699768,
+            "displayName": "Role and targeting of anaplastic lymphoma kinase in cancer",
+            "title": "Role and targeting of anaplastic lymphoma kinase in cancer",
+            "journal": "Mol. Cancer",
+            "pages": "30",
+            "pubMedIdentifier": 29455642,
+            "volume": 17,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29455642",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9667881,
+            "displayName": "The anaplastic lymphoma kinase in the pathogenesis of cancer",
+            "title": "The anaplastic lymphoma kinase in the pathogenesis of cancer",
+            "journal": "Nat. Rev. Cancer",
+            "pages": "11-23",
+            "pubMedIdentifier": 18097461,
+            "volume": 8,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18097461",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9699682,
+            "displayName": "Fusion of a kinase gene, ALK, to a nucleolar protein gene, NPM, in non-Hodgkin's lymphoma",
+            "title": "Fusion of a kinase gene, ALK, to a nucleolar protein gene, NPM, in non-Hodgkin's lymphoma",
+            "journal": "Science",
+            "pages": "316-7",
+            "pubMedIdentifier": 7824924,
+            "volume": 267,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7824924",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9699633,
+            "displayName": "Anaplastic lymphoma kinase (ALK): structure, oncogenic activation, and pharmacological inhibition",
+            "title": "Anaplastic lymphoma kinase (ALK): structure, oncogenic activation, and pharmacological inhibition",
+            "journal": "Pharmacol. Res.",
+            "pages": "68-94",
+            "pubMedIdentifier": 23201355,
+            "volume": 68,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23201355",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9717296,
+            "displayName": "Hyperphosphorylation of a novel 80 kDa protein-tyrosine kinase similar to Ltk in a human Ki-1 lymphoma cell line, AMS3",
+            "title": "Hyperphosphorylation of a novel 80 kDa protein-tyrosine kinase similar to Ltk in a human Ki-1 lymphoma cell line, AMS3",
+            "journal": "Oncogene",
+            "pages": "1567-74",
+            "pubMedIdentifier": 8183550,
+            "volume": 9,
+            "year": 1994,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8183550",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9667872,
+            "displayName": "Mechanistic insight into ALK receptor tyrosine kinase in human cancer biology",
+            "title": "Mechanistic insight into ALK receptor tyrosine kinase in human cancer biology",
+            "journal": "Nat. Rev. Cancer",
+            "pages": "685-700",
+            "pubMedIdentifier": 24060861,
+            "volume": 13,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24060861",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/R-HSA-9700206.4",
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2021-12-08",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 9842640,
+        "displayName": "Signaling by LTK in cancer",
+        "stId": "R-HSA-9842640",
+        "stIdVersion": "R-HSA-9842640.1",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Signaling by LTK in cancer"
+        ],
+        "releaseDate": "2024-03-27",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12000667,
+            "displayName": "Mondo:0005233",
+            "databaseName": "Mondo",
+            "identifier": "0005233",
+            "url": "https://monarchinitiative.org/MONDO:0005233",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          5663202
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9842429,
+            "displayName": "ALK-activating homologous mutations in LTK induce cellular transformation",
+            "title": "ALK-activating homologous mutations in LTK induce cellular transformation",
+            "journal": "PLoS One",
+            "pages": "e31733",
+            "pubMedIdentifier": 22347506,
+            "volume": 7,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22347506",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9842438,
+            "displayName": "The CLIP1-LTK fusion is an oncogenic driver in non-small-cell lung cancer",
+            "title": "The CLIP1-LTK fusion is an oncogenic driver in non-small-cell lung cancer",
+            "journal": "Nature",
+            "pages": "319-323",
+            "pubMedIdentifier": 34819663,
+            "volume": 600,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/34819663",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9842422,
+            "displayName": "Identification of metastasis-associated receptor tyrosine kinases in non-small cell lung cancer",
+            "title": "Identification of metastasis-associated receptor tyrosine kinases in non-small cell lung cancer",
+            "journal": "Cancer Res",
+            "pages": "1778-82",
+            "pubMedIdentifier": 15753374,
+            "volume": 65,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15753374",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

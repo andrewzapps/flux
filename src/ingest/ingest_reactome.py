@@ -17,7 +17,7 @@ except (ImportError, SystemError):
 
 
 def main(
-    max_pathways: int = 200,
+    max_pathways: int = 15,
     skip_fetch: bool = False,
     skip_normalize: bool = False,
     skip_load: bool = False
@@ -74,11 +74,14 @@ def main(
         print(f"✓ Created {len(chunks)} semantic chunks with Ollama (mistral:7b)")
         print(f"✓ Chunks saved to {chunks_file}")
         
-        print("\n[Step 5] Loading documents into PostgreSQL...")
-        inserted, skipped = load_documents(documents_file)
-        print(f"✓ Inserted {inserted} documents into database")
-        if skipped > 0:
-            print(f"  (Skipped {skipped} due to errors)")
+        if documents_file.exists():
+            print("\n[Step 5] Loading documents into PostgreSQL...")
+            inserted, skipped = load_documents(documents_file)
+            print(f"✓ Inserted {inserted} documents into database")
+            if skipped > 0:
+                print(f"  (Skipped {skipped} due to errors)")
+        else:
+            print(f"\n[Step 5] Skipped: documents file not found: {documents_file}")
         
         if chunks_file.exists():
             print("\n[Step 6] Loading chunks into PostgreSQL...")
@@ -111,11 +114,14 @@ def main(
             print(f"✓ Created {len(chunks)} semantic chunks with Ollama (mistral:7b)")
         
         if not skip_load:
-            print("\n[Step 5] Loading documents into PostgreSQL...")
-            inserted, skipped = load_documents(documents_file)
-            print(f"✓ Inserted {inserted} documents")
+            if documents_file.exists():
+                print("\n[Step 5] Loading documents into PostgreSQL...")
+                inserted, skipped = load_documents(documents_file)
+                print(f"✓ Inserted {inserted} documents")
+            else:
+                print(f"\n[Step 5] Skipped: documents file not found: {documents_file}")
             
-            if not skip_normalize and chunks_file.exists():
+            if chunks_file.exists():
                 print("\n[Step 6] Loading chunks into PostgreSQL...")
                 chunk_inserted, chunk_skipped = load_chunks(chunks_file, generate_embeddings_flag=True)
                 print(f"✓ Inserted {chunk_inserted} chunks")
@@ -129,7 +135,7 @@ if __name__ == "__main__":
     import argparse
     
     parser = argparse.ArgumentParser(description="Ingest Reactome pathways into database")
-    parser.add_argument("--max-pathways", type=int, default=200, help="Maximum pathways to fetch")
+    parser.add_argument("--max-pathways", type=int, default=15, help="Maximum pathways to fetch")
     parser.add_argument("--skip-fetch", action="store_true", help="Skip API fetching")
     parser.add_argument("--skip-normalize", action="store_true", help="Skip normalization")
     parser.add_argument("--skip-load", action="store_true", help="Skip database loading")

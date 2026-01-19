@@ -1,0 +1,3133 @@
+{
+  "pathway_id": "R-HSA-1632852",
+  "details": {
+    "dbId": 1632852,
+    "displayName": "Macroautophagy",
+    "stId": "R-HSA-1632852",
+    "stIdVersion": "R-HSA-1632852.12",
+    "created": {
+      "dbId": 1632836,
+      "displayName": "Jassal, B, 2011-10-05",
+      "dateTime": "2011-10-05 14:23:46",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 11082479,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 09:17:55",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 5,
+    "name": [
+      "Macroautophagy"
+    ],
+    "releaseDate": "2015-06-17",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 5671581,
+        "displayName": "Jupe, Steve, 2015-02-02",
+        "dateTime": "2015-02-02 13:43:12",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 5692984,
+        "displayName": "Jupe, Steve, 2015-05-13",
+        "dateTime": "2015-05-13 16:58:13",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 9612973,
+        "displayName": "Autophagy",
+        "stId": "R-HSA-9612973",
+        "stIdVersion": "R-HSA-9612973.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 6,
+        "name": [
+          "Autophagy"
+        ],
+        "releaseDate": "2019-06-12",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 5679256,
+            "displayName": "A current perspective of autophagosome biogenesis",
+            "title": "A current perspective of autophagosome biogenesis",
+            "journal": "Cell Res.",
+            "pages": "58-68",
+            "pubMedIdentifier": 24296784,
+            "volume": 24,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24296784",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9645166,
+            "displayName": "An overview of autophagy: morphology, mechanism, and regulation",
+            "title": "An overview of autophagy: morphology, mechanism, and regulation",
+            "journal": "Antioxid. Redox Signal.",
+            "pages": "460-73",
+            "pubMedIdentifier": 23725295,
+            "volume": 20,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23725295",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2022-12-07",
+        "hasEvent": [
+          1632852
+        ],
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 20607,
+      "displayName": "macroautophagy",
+      "accession": "0016236",
+      "databaseName": "GO",
+      "definition": "The autophagic process that proceeds via the formation of an autophagosome.",
+      "name": "macroautophagy",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0016236",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      5679256
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 11102767,
+        "displayName": "Macroautophagy",
+        "stId": "R-PFA-1632852",
+        "stIdVersion": "R-PFA-1632852.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Macroautophagy"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Plasmodium falciparum",
+        "inferredFrom": [
+          1632852
+        ],
+        "species": [
+          {
+            "dbId": 170928,
+            "displayName": "Plasmodium falciparum",
+            "name": [
+              "Plasmodium falciparum",
+              "malaria parasite P. falciparum"
+            ],
+            "taxId": "5833",
+            "abbreviation": "PFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11081719,
+        "displayName": "Macroautophagy",
+        "stId": "R-SCE-1632852",
+        "stIdVersion": "R-SCE-1632852.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "Macroautophagy"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          1632852
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11053308,
+        "displayName": "Macroautophagy",
+        "stId": "R-SPO-1632852",
+        "stIdVersion": "R-SPO-1632852.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "Macroautophagy"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          1632852
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11024722,
+        "displayName": "Macroautophagy",
+        "stId": "R-DDI-1632852",
+        "stIdVersion": "R-DDI-1632852.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "Macroautophagy"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          1632852
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10969594,
+        "displayName": "Macroautophagy",
+        "stId": "R-CEL-1632852",
+        "stIdVersion": "R-CEL-1632852.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "Macroautophagy"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          1632852
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10887357,
+        "displayName": "Macroautophagy",
+        "stId": "R-DME-1632852",
+        "stIdVersion": "R-DME-1632852.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "Macroautophagy"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          1632852
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10802926,
+        "displayName": "Macroautophagy",
+        "stId": "R-GGA-1632852",
+        "stIdVersion": "R-GGA-1632852.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "Macroautophagy"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          1632852
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10706675,
+        "displayName": "Macroautophagy",
+        "stId": "R-XTR-1632852",
+        "stIdVersion": "R-XTR-1632852.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "Macroautophagy"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          1632852
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10626327,
+        "displayName": "Macroautophagy",
+        "stId": "R-DRE-1632852",
+        "stIdVersion": "R-DRE-1632852.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "Macroautophagy"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          1632852
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10088295,
+        "displayName": "Macroautophagy",
+        "stId": "R-MMU-1632852",
+        "stIdVersion": "R-MMU-1632852.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "Macroautophagy"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          1632852
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10203697,
+        "displayName": "Macroautophagy",
+        "stId": "R-RNO-1632852",
+        "stIdVersion": "R-RNO-1632852.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "Macroautophagy"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          1632852
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10309626,
+        "displayName": "Macroautophagy",
+        "stId": "R-CFA-1632852",
+        "stIdVersion": "R-CFA-1632852.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "Macroautophagy"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          1632852
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10423117,
+        "displayName": "Macroautophagy",
+        "stId": "R-BTA-1632852",
+        "stIdVersion": "R-BTA-1632852.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "Macroautophagy"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          1632852
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10535156,
+        "displayName": "Macroautophagy",
+        "stId": "R-SSC-1632852",
+        "stIdVersion": "R-SSC-1632852.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "Macroautophagy"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          1632852
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 6793656,
+        "displayName": "Klionsky, Daniel J, 2015-09-03",
+        "dateTime": "2015-09-03 18:05:20",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 9937563,
+        "displayName": "Khor, Bernard, 2025-02-01",
+        "dateTime": "2025-02-01 00:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 5693008,
+        "displayName": "Tooze, Sharon A, 2015-05-13",
+        "dateTime": "2015-05-13 17:29:47",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "revised": [
+      {
+        "dbId": 9665501,
+        "displayName": "Varusai, Thawfeek, 2019-10-31",
+        "dateTime": "2019-10-31 11:43:40",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 9638297,
+        "displayName": "Varusai, Thawfeek, 2019-03-05",
+        "dateTime": "2019-03-05 14:31:59",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 9937335,
+        "displayName": "Orlic-Milacic, Marija, 2025-01-30",
+        "dateTime": "2025-01-30 16:28:26",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 5665852,
+        "displayName": "Macroautophagy (hereafter referred to as autophagy) acts as ...",
+        "text": "Macroautophagy (hereafter referred to as autophagy) acts as a buffer against starvation by liberating building materials and energy sources from cellular components. It has additional roles in embryonic development, removal of apoptotic cells or organelles, antigen presentation, protection against toxins and as a degradation route for aggregate-prone proteins and infectious agents. The dysregulation of autophagy is involved in several human diseases, for example, Crohn's disease, cancer and neurodegeneration (Ravikumar et al. 2010).<br>Autophagy is highly conserved from yeast to humans; much of the machinery was first identified in yeast (see Klionsky et al. 2011). Initially, double-membraned cup-shaped structures called the isolation membrane or phagophore engulf portions of cytoplasm. The membranes fuse to form the autophagosome. In yeast cells, autophagosomes are formed at the phagophore assembly site (PAS) next to the vacuole. In mammals, autophagosomes appear throughout the cytoplasm then move along microtubules towards the microtubule-organising centre. This transport requires microtubules and the function of dynein motor proteins; depolymerization of microtubules or inhibition of dynein-dependent transport results in inhibition of autophagy (Kochl et al. 2006, Kimura et al. 2008). Autophagosomes fuse with lysosomes forming autolysosomes whose contents are degraded by lysosomal hydrolases (Mizushima et al. 2011).<br><br>The origins of the autophagosomal membrane and the  incorporation of existing membrane material have been extensively debated. The endoplasmic reticulum (ER), mitochondria, mitochondria-associated ER membranes (MAMs), the Golgi, the plasma membrane and recycling endosomes have all been implicated in the nucleation of the isolation membrane and subsequent growth of the membrane (Lamb et al. 2013). Recently 3D tomographic imaging of isolation membranes has shown the cup-shaped isolation membrane tightly sandwiched between two sheets of ER and physically connected to the ER through a narrow membrane tube (Hayashi-Nishino et al. 2009, Yla-Anttila et al. 2009). This suggests that isolation membrane formation and elongation are guided by adjacent ER sheets, supporting the now prevalent 'ER cradle' model, which suggests that the isolation membrane arises from the ER (Hayashi-Nishino et al. 2009, Shibutani & Yoshimori 2014).<br><br>Autophagy is tightly regulated. The induction of autophagy in response to starvation is partly mediated by inactivation of the mammalian target of rapamycin (mTOR) (Noda & Ohsumi 1998) and activation of Jun N-terminal kinase (JNK), while energy loss induces autophagy by activation of AMP kinase (AMPK). Other pathways regulating autophagy are regulated by calcium, cyclic AMP, calpains and the inositol trisphosphate (IP3) receptor (Rubinsztein et al. 2012). <br><br>In mammals, two complexes cooperatively produce the isolation membrane. The ULK complex consists of ULK1/2, ATG13, (FIP200) and ATG101 (Alers et al. 2012). The PIK3C3-containing Beclin-1 complex consists of PIK3C3 (Vps34), BECN1 (Beclin-1, Atg6), PIK3R4 (p150, Vps15) and ATG14 (Barkor) (Matsunaga et al. 2009, Zhong et al. 2009). A similar complex where ATG14 is replaced by UVRAG functions later in autophagosome maturation and endocytic traffic (Itakura et al. 2008, Liang et al. 2008). Binding of KIAA0226 to this complex negatively regulates the maturation process (Matsunaga et al. 2009). The ULK and Beclin-1 complexes are recruited to specific autophagosome nucleation regions where they stimulate phosphatidylinositol-3-phosphate (PI3P) production and facilitate the elongation and initial membrane curvature of the phagophore membrane (Carlsson & Simonsen 2015).<br><br>The ULK complex is considered the most upstream component of the mammalian autophagy pathway (Itakura & Mizushima 2010), acting as an integrator of the autophagy signals downstream of mTORC1. It is not fully understood how ULK1 is modulated in response to environmental cues. Phosphorylation plays an essential role (Dunlop & Tee 2013) but it is not clear how phosphorylation regulates ULK1 activities (Ravikumar et al. 2010). ULK1 kinase activity is required for autophagy, but the substrate(s) of ULK1 that mediate its autophagic function are not certain. ULK1 may also have kinase-independent functions in autophagy (Wong et al. 2013). <br><br> PIK3C3 (Vps34) is a class III phosphatidylinositol 3-kinase that produces PI3P. It is essential for the early stages of autophagy and colocalizes strongly with early autophagosome markers (Axe et al. 2008). BECN1 binds several further proteins that affect autophagosome formation. Partners that induce autophagy include AMBRA1 (Fimia et al. 2007), UVRAG (Liang et al. 2006) and SH3GLB1 (Takahashi et al. 2007). Binding of BCL2 or BCL2L1 (Bcl-xL) inhibit autophagy (Pattingre et al. 2005, Ciechomska et al. 2009). The inositol 1,4,5-trisphosphate receptor complex that binds BCL2 also interacts with BECN1, inhibiting autophagy (Vincencio et al. 2009). CISD2 (Nutrient-deprivation autophagy factor-1, NAF1), a component in the IP3R complex, interacts with BCL2 at the ER and stabilizes the BCL2-BECN1 interaction (Chang et al. 2010). Starvation leads to activation of c-Jun NH2-terminal kinase-1 (JNK1), which results in the phosphorylation of BCL2 and BCL2L1, which release their binding to BECN1 and thus induces autophagosome formation (Wei et al. 2008). <br><br>AMBRA1 can simultaneously bind dynein and the Beclin-1 complex.  During nutrient starvation, AMBRA1 is phosphorylated in a ULK1-dependent manner (Di Bartolomeo et al. 2010). This phosphorylation releases AMBRA1-associated Beclin-1 complexes from dynein and the microtubule network, freeing the complex to translocate to autophagy initiation sites (Di Bartolomeo et al. 2010). <br><br>A characteristic of this early phase of autophagosome formation is the formation of PI3P-enriched ER-associated structures called omegasomes (Axe et al. 2008) or cradles (Hayashi-Nishino et al. 2009). Omegasomes appear to concentrate at or near the connected mitochondria-associated ER membrane (Hamasaki et al. 2013). However, the phagophore also can incorporate existing material from other membrane sources such as ER exit sites (ERES), the ER-Golgi intermediate compartment (ERGIC), the Golgi, the plasma membrane and recycling endosomes (Carlsson & Simonsen 2015). Omegasomes lead to the formation of the isolation membrane or phagophore, which is thought to form de novo by an unknown mechanism (Simonsen & Stenmark 2008, Roberts & Ktistakis 2013). Phagophore expansion is probably mediated by membrane uptake from endomembranes and semi-autonomous organelles (Lamb et al. 2013, Shibutani & Yoshimori 2014).<br><br>ATG9 is a direct target of ULK1. In nutrient-rich conditions mammalian ATG9 is localized to the trans-Golgi network and endosomes (including early, late and recycling endosomes), whereas under starvation conditions it is localized to autophagosomes, in a process that is dependent on ULK1 (Young et al. 2006). ATG9 is believed to play a role in the delivery of vesicles derived from existing membranes to the expanding phagophore (Lamb et al. 2013). Yeast Atg9 forms a complex with Atg2 and Atg18 (Reggiori et al. 2004). <br><br>PI3P produced at the initiation site is sensed by WIPI2b, the mammalian homologue of Atg18 (Polson et al. 2010). WIPI2b then recruits Atg16L1 (Dooley et al. 2014). There are four WIPI proteins in mammalian cells (Proikas-Cezanne et al. 2015). They are all likely bind PI3P and be recruited to membranes but the function of WIPI1, 3 and 4 in autophagy is not yet clear. WIPI4 (WDR45) has been shown to bind Atg2 and to be involved in lipid droplet formation (Velikkakath et al. 2012); mutations in WIPI4 have been shown to cause a neurodegenerative disease (Saitsu et al. 2013).<br><br>The elongation of the membrane that will become the autophagosome is regulated by two ubiquitination-like reactions. First, the ubiquitin-like molecule ATG12 is conjugated to ATG5 by ATG7, which acts as an E1-like activating enzyme, and ATG10, which has a role similar to an E2 ubiquitin-conjugating enzyme. The ATG5:ATG12 complex then interacts non-covalently with ATG16L1. This complex associates with the forming autophagosome but dissociates from completed autophagosomes (Geng & Klionski 2008). The second ubiquitin-like reaction involves the conjugation of ubiquitin-like molecules of the LC3 family (Weidberg et al. 2010). LC3 proteins are conjugated through their C-terminal glycine residues with PE by the E1-like ATG7 and E2-like ATG3. This allows LC3 proteins to associate with the autophagosome membrane. <br><br>The ATG12:ATG5:ATG16L1 complex (Mizushima et al., 2011) acts as an E3 like enzyme for the conjugation of LC3 family proteins (mammalian homologues of yeast Atg8) to phosphatidylethanolamine (PE) (Hanada et al. 2007, Fujita et al. 2008). LC3 PE can be deconjugated by the protease ATG4 (Li et al. 2011, 2012). ATG4 is also responsible for priming LC3 proteins by cleaving the C terminus to expose a glycine residue (Kirisako et al, 2000, Scherz Shouval et al. 2007). LC3 proteins remain associated with autophagosomes until they fuse with lysosomes. The LC3-like proteins inside the resulting autolysosomes are degraded, while those on the cytoplasmic surface are delipidated and recycled. ATG5:ATG12:ATG16L1-positive LC3-negative vesicles represent pre-autophagosomal structures (pre-phagophores and possibly early phagophores), ATG5:ATG12:ATG16L1-positive LC3-positive structures can be considered to be phagophores, and ATG5:ATG12:ATG16L1-negative LC3-positive vesicles can be regarded as mature autophagosomes (Tandia et al. 2011).<br><br>Phagophore expansion is probably mediated by membrane uptake from endomembranes as well as from semiautonomous organelles (Lamb et al. 2013, Shibutani & Yoshimori 2014).<br><br>The mechanisms involved in the closure of the phagophore membrane are poorly understood. As the phagophore is a double-membraned structure, its closure involves the fusion of a narrow opening, a process that is distinct from other membrane fusion events (Carlsson & Simonsen 2015). The topology of the phagophore is similar to that of cytokinesis, viral budding or multivesicular body (MVB) formation. These processes rely on the Endosomal Sorting Complex Required for Transport (ESCRT) (Rusten et al. 2012). ESCRT and associated proteins facilitate membrane budding away from the cytosol and subsequent cleavage of the bud neck (Hurley & Hanson 2010). Several studies have shown that depletion of ESCRT subunits or the regulatory ATPase Vps4 causes an accumulation of autophagosomes (Filimonenko et al. 2007, Rusten et al. 2007) but it is not clear whether ESCRTs are required for autophagosome closure or for autophagosome to endosome fusion. UVRAG is also involved in the maturation step, recruiting proteins that bring about membrane fusion such as the class C Vps proteins, which activate Rab7 thereby promoting fusion with late endosomes and lysosomes (Liang et al. 2008).",
+        "literatureReference": [
+          5679256,
+          {
+            "dbId": 5665833,
+            "displayName": "Regulation of mammalian autophagy in physiology and pathophysiology",
+            "title": "Regulation of mammalian autophagy in physiology and pathophysiology",
+            "journal": "Physiol. Rev.",
+            "pages": "1383-435",
+            "pubMedIdentifier": 20959619,
+            "volume": 90,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20959619",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5692971,
+            "displayName": "De novo mutations in the autophagy gene WDR45 cause static encephalopathy of childhood with neurodegeneration in adulthood",
+            "title": "De novo mutations in the autophagy gene WDR45 cause static encephalopathy of childhood with neurodegeneration in adulthood",
+            "journal": "Nat. Genet.",
+            "pages": "445-9, 449e1",
+            "pubMedIdentifier": 23435086,
+            "volume": 45,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23435086",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5671850,
+            "displayName": "The reversible modification regulates the membrane-binding state of Apg8/Aut7 essential for autophagy and the cytoplasm to vacuole targeting pathway",
+            "title": "The reversible modification regulates the membrane-binding state of Apg8/Aut7 essential for autophagy and the cytoplasm to vacuole targeting pathway",
+            "journal": "J. Cell Biol.",
+            "pages": "263-76",
+            "pubMedIdentifier": 11038174,
+            "volume": 151,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11038174",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5671722,
+            "displayName": "Autophagy basics",
+            "title": "Autophagy basics",
+            "journal": "Microbiol. Immunol.",
+            "pages": "1-11",
+            "pubMedIdentifier": 21175768,
+            "volume": 55,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21175768",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5671594,
+            "displayName": "WIPI proteins: essential PtdIns3P effectors at the nascent autophagosome",
+            "title": "WIPI proteins: essential PtdIns3P effectors at the nascent autophagosome",
+            "journal": "J. Cell. Sci.",
+            "pages": "207-217",
+            "pubMedIdentifier": 25568150,
+            "volume": 128,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25568150",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5671725,
+            "displayName": "3D tomography reveals connections between the phagophore and endoplasmic reticulum",
+            "title": "3D tomography reveals connections between the phagophore and endoplasmic reticulum",
+            "journal": "Autophagy",
+            "pages": "1180-5",
+            "pubMedIdentifier": 19855179,
+            "volume": 5,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19855179",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5671852,
+            "displayName": "The Atg16L complex specifies the site of LC3 lipidation for membrane biogenesis in autophagy",
+            "title": "The Atg16L complex specifies the site of LC3 lipidation for membrane biogenesis in autophagy",
+            "journal": "Mol. Biol. Cell",
+            "pages": "2092-100",
+            "pubMedIdentifier": 18321988,
+            "volume": 19,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18321988",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5671727,
+            "displayName": "A subdomain of the endoplasmic reticulum forms a cradle for autophagosome formation",
+            "title": "A subdomain of the endoplasmic reticulum forms a cradle for autophagosome formation",
+            "journal": "Nat. Cell Biol.",
+            "pages": "1433-7",
+            "pubMedIdentifier": 19898463,
+            "volume": 11,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19898463",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5678294,
+            "displayName": "The autophagosome: origins unknown, biogenesis complex",
+            "title": "The autophagosome: origins unknown, biogenesis complex",
+            "journal": "Nat. Rev. Mol. Cell Biol.",
+            "pages": "759-74",
+            "pubMedIdentifier": 24201109,
+            "volume": 14,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24201109",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5671895,
+            "displayName": "Distinct regulation of autophagic activity by Atg14L and Rubicon associated with Beclin 1-phosphatidylinositol-3-kinase complex",
+            "title": "Distinct regulation of autophagic activity by Atg14L and Rubicon associated with Beclin 1-phosphatidylinositol-3-kinase complex",
+            "journal": "Nat. Cell Biol.",
+            "pages": "468-76",
+            "pubMedIdentifier": 19270693,
+            "volume": 11,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19270693",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5682399,
+            "displayName": "ESCRTs and Fab1 regulate distinct steps of autophagy",
+            "title": "ESCRTs and Fab1 regulate distinct steps of autophagy",
+            "journal": "Curr. Biol.",
+            "pages": "1817-25",
+            "pubMedIdentifier": 17935992,
+            "volume": 17,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17935992",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5672133,
+            "displayName": "The ULK1 complex: sensing nutrient signals for autophagy activation",
+            "title": "The ULK1 complex: sensing nutrient signals for autophagy activation",
+            "journal": "Autophagy",
+            "pages": "124-37",
+            "pubMedIdentifier": 23295650,
+            "volume": 9,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23295650",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1011609,
+            "displayName": "Phosphatidylinositol-3-OH kinases are Rab5 effectors",
+            "title": "Phosphatidylinositol-3-OH kinases are Rab5 effectors",
+            "journal": "Nat Cell Biol",
+            "pages": "249-52",
+            "pubMedIdentifier": 10559924,
+            "volume": 1,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10559924",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5671884,
+            "displayName": "Starvation and ULK1-dependent cycling of mammalian Atg9 between the TGN and endosomes",
+            "title": "Starvation and ULK1-dependent cycling of mammalian Atg9 between the TGN and endosomes",
+            "journal": "J. Cell. Sci.",
+            "pages": "3888-900",
+            "pubMedIdentifier": 16940348,
+            "volume": 119,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16940348",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5682379,
+            "displayName": "Shaping development with ESCRTs",
+            "title": "Shaping development with ESCRTs",
+            "journal": "Nat. Cell Biol.",
+            "pages": "38-45",
+            "pubMedIdentifier": 22193162,
+            "volume": 14,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22193162",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5682422,
+            "displayName": "Dynein-dependent movement of autophagosomes mediates efficient encounters with lysosomes",
+            "title": "Dynein-dependent movement of autophagosomes mediates efficient encounters with lysosomes",
+            "journal": "Cell Struct. Funct.",
+            "pages": "109-22",
+            "pubMedIdentifier": 18388399,
+            "volume": 33,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18388399",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5671676,
+            "displayName": "Bcl-2 antiapoptotic proteins inhibit Beclin 1-dependent autophagy",
+            "title": "Bcl-2 antiapoptotic proteins inhibit Beclin 1-dependent autophagy",
+            "journal": "Cell",
+            "pages": "927-39",
+            "pubMedIdentifier": 16179260,
+            "volume": 122,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16179260",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5679224,
+            "displayName": "The role of Atg proteins in autophagosome formation",
+            "title": "The role of Atg proteins in autophagosome formation",
+            "journal": "Annu. Rev. Cell Dev. Biol.",
+            "pages": "107-32",
+            "pubMedIdentifier": 21801009,
+            "volume": 27,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21801009",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5665894,
+            "displayName": "A comprehensive glossary of autophagy-related molecules and processes (2nd edition)",
+            "title": "A comprehensive glossary of autophagy-related molecules and processes (2nd edition)",
+            "journal": "Autophagy",
+            "pages": "1273-94",
+            "pubMedIdentifier": 21997368,
+            "volume": 7,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21997368",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5676007,
+            "displayName": "Mammalian Atg18 (WIPI2) localizes to omegasome-anchored phagophores and positively regulates LC3 lipidation",
+            "title": "Mammalian Atg18 (WIPI2) localizes to omegasome-anchored phagophores and positively regulates LC3 lipidation",
+            "journal": "Autophagy",
+            "pages": "506-22",
+            "pubMedIdentifier": 20505359,
+            "volume": 6,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20505359",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5679204,
+            "displayName": "Autophagosomes form at ER-mitochondria contact sites",
+            "title": "Autophagosomes form at ER-mitochondria contact sites",
+            "journal": "Nature",
+            "pages": "389-93",
+            "pubMedIdentifier": 23455425,
+            "volume": 495,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23455425",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5671908,
+            "displayName": "The Atg18-Atg2 complex is recruited to autophagic membranes via phosphatidylinositol 3-phosphate and exerts an essential function",
+            "title": "The Atg18-Atg2 complex is recruited to autophagic membranes via phosphatidylinositol 3-phosphate and exerts an essential function",
+            "journal": "J. Biol. Chem.",
+            "pages": "23972-80",
+            "pubMedIdentifier": 18586673,
+            "volume": 283,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18586673",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5679202,
+            "displayName": "WIPI2 links LC3 conjugation with PI3P, autophagosome formation, and pathogen clearance by recruiting Atg12-5-16L1",
+            "title": "WIPI2 links LC3 conjugation with PI3P, autophagosome formation, and pathogen clearance by recruiting Atg12-5-16L1",
+            "journal": "Mol. Cell",
+            "pages": "238-52",
+            "pubMedIdentifier": 24954904,
+            "volume": 55,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24954904",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5671905,
+            "displayName": "Beclin1-binding UVRAG targets the class C Vps complex to coordinate autophagosome maturation and endocytic trafficking",
+            "title": "Beclin1-binding UVRAG targets the class C Vps complex to coordinate autophagosome maturation and endocytic trafficking",
+            "journal": "Nat. Cell Biol.",
+            "pages": "776-87",
+            "pubMedIdentifier": 18552835,
+            "volume": 10,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18552835",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5671649,
+            "displayName": "Autophagic and tumour suppressor activity of a novel Beclin1-binding protein UVRAG",
+            "title": "Autophagic and tumour suppressor activity of a novel Beclin1-binding protein UVRAG",
+            "journal": "Nat. Cell Biol.",
+            "pages": "688-99",
+            "pubMedIdentifier": 16799551,
+            "volume": 8,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16799551",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5671662,
+            "displayName": "Antagonism of Beclin 1-dependent autophagy by BCL-2 at the endoplasmic reticulum requires NAF-1",
+            "title": "Antagonism of Beclin 1-dependent autophagy by BCL-2 at the endoplasmic reticulum requires NAF-1",
+            "journal": "EMBO J.",
+            "pages": "606-18",
+            "pubMedIdentifier": 20010695,
+            "volume": 29,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20010695",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5671663,
+            "displayName": "JNK1-mediated phosphorylation of Bcl-2 regulates starvation-induced autophagy",
+            "title": "JNK1-mediated phosphorylation of Bcl-2 regulates starvation-induced autophagy",
+            "journal": "Mol. Cell",
+            "pages": "678-88",
+            "pubMedIdentifier": 18570871,
+            "volume": 30,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18570871",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5665900,
+            "displayName": "Characterization of autophagosome formation site by a hierarchical analysis of mammalian Atg proteins",
+            "title": "Characterization of autophagosome formation site by a hierarchical analysis of mammalian Atg proteins",
+            "journal": "Autophagy",
+            "pages": "764-76",
+            "pubMedIdentifier": 20639694,
+            "volume": 6,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20639694",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5671914,
+            "displayName": "Beclin 1 forms two distinct phosphatidylinositol 3-kinase complexes with mammalian Atg14 and UVRAG",
+            "title": "Beclin 1 forms two distinct phosphatidylinositol 3-kinase complexes with mammalian Atg14 and UVRAG",
+            "journal": "Mol. Biol. Cell",
+            "pages": "5360-72",
+            "pubMedIdentifier": 18843052,
+            "volume": 19,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18843052",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5671658,
+            "displayName": "Bcl-2 complexed with Beclin-1 maintains full anti-apoptotic function",
+            "title": "Bcl-2 complexed with Beclin-1 maintains full anti-apoptotic function",
+            "journal": "Oncogene",
+            "pages": "2128-41",
+            "pubMedIdentifier": 19347031,
+            "volume": 28,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19347031",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5665899,
+            "displayName": "The kinase triad, AMPK, mTORC1 and ULK1, maintains energy and nutrient homoeostasis",
+            "title": "The kinase triad, AMPK, mTORC1 and ULK1, maintains energy and nutrient homoeostasis",
+            "journal": "Biochem. Soc. Trans.",
+            "pages": "939-43",
+            "pubMedIdentifier": 23863160,
+            "volume": 41,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23863160",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5671915,
+            "displayName": "Apg2p functions in autophagosome formation on the perivacuolar structure",
+            "title": "Apg2p functions in autophagosome formation on the perivacuolar structure",
+            "journal": "J. Biol. Chem.",
+            "pages": "30452-60",
+            "pubMedIdentifier": 11382761,
+            "volume": 276,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11382761",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5671657,
+            "displayName": "An enzymatic cascade of Rab5 effectors regulates phosphoinositide turnover in the endocytic pathway",
+            "title": "An enzymatic cascade of Rab5 effectors regulates phosphoinositide turnover in the endocytic pathway",
+            "journal": "J. Cell Biol.",
+            "pages": "607-18",
+            "pubMedIdentifier": 16103228,
+            "volume": 170,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16103228",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5671570,
+            "displayName": "Tor, a phosphatidylinositol kinase homologue, controls autophagy in yeast",
+            "title": "Tor, a phosphatidylinositol kinase homologue, controls autophagy in yeast",
+            "journal": "J. Biol. Chem.",
+            "pages": "3963-6",
+            "pubMedIdentifier": 9461583,
+            "volume": 273,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9461583",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5671826,
+            "displayName": "Kinetics comparisons of mammalian Atg4 homologues indicate selective preferences toward diverse Atg8 substrates",
+            "title": "Kinetics comparisons of mammalian Atg4 homologues indicate selective preferences toward diverse Atg8 substrates",
+            "journal": "J. Biol. Chem.",
+            "pages": "7327-38",
+            "pubMedIdentifier": 21177865,
+            "volume": 286,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21177865",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5692946,
+            "displayName": "Role of AMPK-mTOR-Ulk1/2 in the regulation of autophagy: cross talk, shortcuts, and feedbacks",
+            "title": "Role of AMPK-mTOR-Ulk1/2 in the regulation of autophagy: cross talk, shortcuts, and feedbacks",
+            "journal": "Mol. Cell. Biol.",
+            "pages": "2-11",
+            "pubMedIdentifier": 22025673,
+            "volume": 32,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22025673",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5671582,
+            "displayName": "Two Beclin 1-binding proteins, Atg14L and Rubicon, reciprocally regulate autophagy at different stages",
+            "title": "Two Beclin 1-binding proteins, Atg14L and Rubicon, reciprocally regulate autophagy at different stages",
+            "journal": "Nat. Cell Biol.",
+            "pages": "385-96",
+            "pubMedIdentifier": 19270696,
+            "volume": 11,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19270696",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5671838,
+            "displayName": "The Atg12-Atg5 conjugate has a novel E3-like activity for protein lipidation in autophagy",
+            "title": "The Atg12-Atg5 conjugate has a novel E3-like activity for protein lipidation in autophagy",
+            "journal": "J. Biol. Chem.",
+            "pages": "37298-302",
+            "pubMedIdentifier": 17986448,
+            "volume": 282,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17986448",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2404204,
+            "displayName": "Membrane budding and scission by the ESCRT machinery: it's all in the neck",
+            "title": "Membrane budding and scission by the ESCRT machinery: it's all in the neck",
+            "journal": "Nat. Rev. Mol. Cell Biol.",
+            "pages": "556-66",
+            "pubMedIdentifier": 20588296,
+            "volume": 11,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20588296",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1632851,
+            "displayName": "The dynamic interaction of AMBRA1 with the dynein motor complex regulates mammalian autophagy",
+            "title": "The dynamic interaction of AMBRA1 with the dynein motor complex regulates mammalian autophagy",
+            "journal": "J Cell Biol",
+            "pages": "155-68",
+            "pubMedIdentifier": 20921139,
+            "volume": 191,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20921139",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5692957,
+            "displayName": "Mammalian Atg2 proteins are essential for autophagosome formation and important for regulation of size and distribution of lipid droplets",
+            "title": "Mammalian Atg2 proteins are essential for autophagosome formation and important for regulation of size and distribution of lipid droplets",
+            "journal": "Mol. Biol. Cell",
+            "pages": "896-909",
+            "pubMedIdentifier": 22219374,
+            "volume": 23,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22219374",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5671832,
+            "displayName": "A high-throughput FRET-based assay for determination of Atg4 activity",
+            "title": "A high-throughput FRET-based assay for determination of Atg4 activity",
+            "journal": "Autophagy",
+            "pages": "401-12",
+            "pubMedIdentifier": 22302004,
+            "volume": 8,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22302004",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5692953,
+            "displayName": "The Atg1-Atg13 complex regulates Atg9 and Atg23 retrieval transport from the pre-autophagosomal structure",
+            "title": "The Atg1-Atg13 complex regulates Atg9 and Atg23 retrieval transport from the pre-autophagosomal structure",
+            "journal": "Dev. Cell",
+            "pages": "79-90",
+            "pubMedIdentifier": 14723849,
+            "volume": 6,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14723849",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5682436,
+            "displayName": "Microtubules facilitate autophagosome formation and fusion of autophagosomes with endosomes",
+            "title": "Microtubules facilitate autophagosome formation and fusion of autophagosomes with endosomes",
+            "journal": "Traffic",
+            "pages": "129-45",
+            "pubMedIdentifier": 16420522,
+            "volume": 7,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16420522",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5679234,
+            "displayName": "Membrane dynamics in autophagosome biogenesis",
+            "title": "Membrane dynamics in autophagosome biogenesis",
+            "journal": "J. Cell. Sci.",
+            "pages": "193-205",
+            "pubMedIdentifier": 25568151,
+            "volume": 128,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25568151",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5679232,
+            "displayName": "Self-eating from an ER-associated cup",
+            "title": "Self-eating from an ER-associated cup",
+            "journal": "J. Cell Biol.",
+            "pages": "621-2",
+            "pubMedIdentifier": 18725534,
+            "volume": 182,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18725534",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5682959,
+            "displayName": "Functional multivesicular bodies are required for autophagic clearance of protein aggregates associated with neurodegenerative disease",
+            "title": "Functional multivesicular bodies are required for autophagic clearance of protein aggregates associated with neurodegenerative disease",
+            "journal": "J. Cell Biol.",
+            "pages": "485-500",
+            "pubMedIdentifier": 17984323,
+            "volume": 179,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17984323",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5682957,
+            "displayName": "Autophagy modulation as a potential therapeutic target for diverse diseases",
+            "title": "Autophagy modulation as a potential therapeutic target for diverse diseases",
+            "journal": "Nat Rev Drug Discov",
+            "pages": "709-30",
+            "pubMedIdentifier": 22935804,
+            "volume": 11,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22935804",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5671690,
+            "displayName": "Bif-1 interacts with Beclin 1 through UVRAG and regulates autophagy and tumorigenesis",
+            "title": "Bif-1 interacts with Beclin 1 through UVRAG and regulates autophagy and tumorigenesis",
+            "journal": "Nat. Cell Biol.",
+            "pages": "1142-51",
+            "pubMedIdentifier": 17891140,
+            "volume": 9,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17891140",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5671605,
+            "displayName": "Ambra1 regulates autophagy and development of the nervous system",
+            "title": "Ambra1 regulates autophagy and development of the nervous system",
+            "journal": "Nature",
+            "pages": "1121-5",
+            "pubMedIdentifier": 17589504,
+            "volume": 447,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17589504",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5666226,
+            "displayName": "Autophagosome formation from membrane compartments enriched in phosphatidylinositol 3-phosphate and dynamically connected to the endoplasmic reticulum",
+            "title": "Autophagosome formation from membrane compartments enriched in phosphatidylinositol 3-phosphate and dynamically connected to the endoplasmic reticulum",
+            "journal": "J. Cell Biol.",
+            "pages": "685-701",
+            "pubMedIdentifier": 18725538,
+            "volume": 182,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18725538",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5671614,
+            "displayName": "The inositol 1,4,5-trisphosphate receptor regulates autophagy through its interaction with Beclin 1",
+            "title": "The inositol 1,4,5-trisphosphate receptor regulates autophagy through its interaction with Beclin 1",
+            "journal": "Cell Death Differ.",
+            "pages": "1006-17",
+            "pubMedIdentifier": 19325567,
+            "volume": 16,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19325567",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5671715,
+            "displayName": "The Atg8 and Atg12 ubiquitin-like conjugation systems in macroautophagy. 'Protein modifications: beyond the usual suspects' review series",
+            "title": "The Atg8 and Atg12 ubiquitin-like conjugation systems in macroautophagy. 'Protein modifications: beyond the usual suspects' review series",
+            "journal": "EMBO Rep.",
+            "pages": "859-64",
+            "pubMedIdentifier": 18704115,
+            "volume": 9,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18704115",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5671843,
+            "displayName": "LC3 and GATE-16/GABARAP subfamilies are both essential yet act differently in autophagosome biogenesis",
+            "title": "LC3 and GATE-16/GABARAP subfamilies are both essential yet act differently in autophagosome biogenesis",
+            "journal": "EMBO J.",
+            "pages": "1792-802",
+            "pubMedIdentifier": 20418806,
+            "volume": 29,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20418806",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5671840,
+            "displayName": "Reactive oxygen species are essential for autophagy and specifically regulate the activity of Atg4",
+            "title": "Reactive oxygen species are essential for autophagy and specifically regulate the activity of Atg4",
+            "journal": "EMBO J.",
+            "pages": "1749-60",
+            "pubMedIdentifier": 17347651,
+            "volume": 26,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17347651",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5679264,
+            "displayName": "Modulation of local PtdIns3P levels by the PI phosphatase MTMR3 regulates constitutive autophagy",
+            "title": "Modulation of local PtdIns3P levels by the PI phosphatase MTMR3 regulates constitutive autophagy",
+            "journal": "Traffic",
+            "pages": "468-78",
+            "pubMedIdentifier": 20059746,
+            "volume": 11,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20059746",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5679278,
+            "displayName": "Omegasomes: PI3P platforms that manufacture autophagosomes",
+            "title": "Omegasomes: PI3P platforms that manufacture autophagosomes",
+            "journal": "Essays Biochem.",
+            "pages": "17-27",
+            "pubMedIdentifier": 24070468,
+            "volume": 55,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24070468",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "previousReviewStatus": {
+      "dbId": 9821385,
+      "displayName": "four stars",
+      "definition": "structure upated after externally reviewed and then internally reviewed",
+      "name": [
+        "four stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "deleted": [
+      {
+        "dbId": 9820491,
+        "displayName": "Deletion of instance: 9627219",
+        "replacementInstances": [
+          1632852
+        ],
+        "deletedInstanceDbId": [
+          9627219
+        ],
+        "className": "Deleted",
+        "schemaClass": "Deleted"
+      }
+    ],
+    "updateTrackers": [
+      {
+        "dbId": 9776609,
+        "displayName": "Update Tracker - [Pathway:1632852] Macroautophagy - v75:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          1632852
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9846838,
+        "displayName": "Update Tracker - [Pathway:1632852] Macroautophagy - v83:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          1632852
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9780447,
+        "displayName": "Update Tracker - [Pathway:1632852] Macroautophagy - v63:[addHasEvent, updateContainedRLE]",
+        "action": [
+          "addHasEvent",
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          1632852
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9779057,
+        "displayName": "Update Tracker - [Pathway:1632852] Macroautophagy - v66:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          1632852
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9777440,
+        "displayName": "Update Tracker - [Pathway:1632852] Macroautophagy - v71:[add_removeHasEvent]",
+        "action": [
+          "add_removeHasEvent"
+        ],
+        "updatedInstance": [
+          1632852
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9864236,
+        "displayName": "Update Tracker - [Pathway:1632852] Macroautophagy - v88:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          1632852
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9782281,
+        "displayName": "Update Tracker - [Pathway:1632852] Macroautophagy - v59:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          1632852
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9777225,
+        "displayName": "Update Tracker - [Pathway:1632852] Macroautophagy - v72:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          1632852
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9777654,
+        "displayName": "Update Tracker - [Pathway:1632852] Macroautophagy - v70:[addHasEvent]",
+        "action": [
+          "addHasEvent"
+        ],
+        "updatedInstance": [
+          1632852
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9939812,
+        "displayName": "Update Tracker - [Pathway:1632852] Macroautophagy - v92:[removeHasEvent]",
+        "action": [
+          "removeHasEvent"
+        ],
+        "updatedInstance": [
+          1632852
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9777993,
+        "displayName": "Update Tracker - [Pathway:1632852] Macroautophagy - v68:[addHasEvent]",
+        "action": [
+          "addHasEvent"
+        ],
+        "updatedInstance": [
+          1632852
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "doi": "10.3180/R-HSA-1632852.11",
+    "hasDiagram": true,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2022-12-07",
+    "hasEvent": [
+      {
+        "dbId": 5672817,
+        "displayName": "Active MTORC1 binds the ULK1 complex",
+        "stId": "R-HSA-5672817",
+        "stIdVersion": "R-HSA-5672817.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Active MTORC1 binds the ULK1 complex"
+        ],
+        "releaseDate": "2015-06-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5671591,
+            "displayName": "Nutrient-dependent mTORC1 association with the ULK1-Atg13-FIP200 complex required for autophagy",
+            "title": "Nutrient-dependent mTORC1 association with the ULK1-Atg13-FIP200 complex required for autophagy",
+            "journal": "Mol. Biol. Cell",
+            "pages": "1981-91",
+            "pubMedIdentifier": 19211835,
+            "volume": 20,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19211835",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5672010,
+        "displayName": "Active MTORC1 phosphorylates ULK1",
+        "stId": "R-HSA-5672010",
+        "stIdVersion": "R-HSA-5672010.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Active MTORC1 phosphorylates ULK1"
+        ],
+        "releaseDate": "2015-06-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5665841,
+            "displayName": "AMPK and mTOR regulate autophagy through direct phosphorylation of Ulk1",
+            "title": "AMPK and mTOR regulate autophagy through direct phosphorylation of Ulk1",
+            "journal": "Nat. Cell Biol.",
+            "pages": "132-41",
+            "pubMedIdentifier": 21258367,
+            "volume": 13,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21258367",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5665936,
+            "displayName": "The autophagy initiating kinase ULK1 is regulated via opposing phosphorylation by AMPK and mTOR",
+            "title": "The autophagy initiating kinase ULK1 is regulated via opposing phosphorylation by AMPK and mTOR",
+            "journal": "Autophagy",
+            "pages": "643-4",
+            "pubMedIdentifier": 21460621,
+            "volume": 7,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21460621",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5673768,
+        "displayName": "p-AMPK:AMP phosphorylates Raptor in the MTORC1 complex",
+        "stId": "R-HSA-5673768",
+        "stIdVersion": "R-HSA-5673768.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "p-AMPK:AMP phosphorylates Raptor in the MTORC1 complex"
+        ],
+        "releaseDate": "2015-06-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "literatureReference": [
+          {
+            "dbId": 447068,
+            "displayName": "AMPK phosphorylation of raptor mediates a metabolic checkpoint",
+            "title": "AMPK phosphorylation of raptor mediates a metabolic checkpoint",
+            "journal": "Mol Cell",
+            "pages": "214-26",
+            "pubMedIdentifier": 18439900,
+            "volume": 30,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18439900",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5672017,
+        "displayName": "Rheb in the MTORC1 complex hydrolyses GTP",
+        "stId": "R-HSA-5672017",
+        "stIdVersion": "R-HSA-5672017.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Rheb in the MTORC1 complex hydrolyses GTP"
+        ],
+        "releaseDate": "2015-06-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "literatureReference": [
+          447068
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "regulatedBy": [
+          {
+            "dbId": 5672336,
+            "displayName": "Positive regulation by 'TSC1:p-S1387-TSC2 [cytosol]'",
+            "stId": "R-HSA-5672336",
+            "stIdVersion": "R-HSA-5672336.1",
+            "regulatedEntity": [
+              5672017
+            ],
+            "schemaClass": "PositiveRegulation",
+            "className": "PositiveRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5675790,
+        "displayName": "MTORC1 dissociates from ULK complex",
+        "stId": "R-HSA-5675790",
+        "stIdVersion": "R-HSA-5675790.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "MTORC1 dissociates from ULK complex"
+        ],
+        "releaseDate": "2015-06-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "literatureReference": [
+          5671591
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "dissociation",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5683925,
+        "displayName": "ULK1 is dephosphorylated",
+        "stId": "R-HSA-5683925",
+        "stIdVersion": "R-HSA-5683925.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "ULK1 is dephosphorylated"
+        ],
+        "releaseDate": "2015-06-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5672129,
+            "displayName": "Nutrient starvation elicits an acute autophagic response mediated by Ulk1 dephosphorylation and its subsequent dissociation from AMPK",
+            "title": "Nutrient starvation elicits an acute autophagic response mediated by Ulk1 dephosphorylation and its subsequent dissociation from AMPK",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "4788-93",
+            "pubMedIdentifier": 21383122,
+            "volume": 108,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21383122",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "uncertain",
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 5672011,
+        "displayName": "p-AMPK:AMP binds the ULK complex",
+        "stId": "R-HSA-5672011",
+        "stIdVersion": "R-HSA-5672011.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "p-AMPK:AMP binds the ULK complex"
+        ],
+        "releaseDate": "2015-06-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5672825,
+            "displayName": "Phosphorylation of ULK1 (hATG1) by AMP-activated protein kinase connects energy sensing to mitophagy",
+            "title": "Phosphorylation of ULK1 (hATG1) by AMP-activated protein kinase connects energy sensing to mitophagy",
+            "journal": "Science",
+            "pages": "456-61",
+            "pubMedIdentifier": 21205641,
+            "volume": 331,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21205641",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5665868,
+        "displayName": "AMPK (complex) phosphorylates ULK1 (complex)",
+        "stId": "R-HSA-5665868",
+        "stIdVersion": "R-HSA-5665868.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "AMPK (complex) phosphorylates ULK1 (complex)"
+        ],
+        "releaseDate": "2015-06-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "literatureReference": [
+          5665841
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5672008,
+        "displayName": "Thr-180 of ULK1 is phosphorylated",
+        "stId": "R-HSA-5672008",
+        "stIdVersion": "R-HSA-5672008.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Thr-180 of ULK1 is phosphorylated"
+        ],
+        "releaseDate": "2015-06-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5675851,
+            "displayName": "The serine/threonine kinase ULK1 is a target of multiple phosphorylation events",
+            "title": "The serine/threonine kinase ULK1 is a target of multiple phosphorylation events",
+            "journal": "Biochem. J.",
+            "pages": "283-91",
+            "pubMedIdentifier": 21819378,
+            "volume": 440,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21819378",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 5675868,
+        "displayName": "ULK1 phosphorylates ATG13 and RB1CC1",
+        "stId": "R-HSA-5675868",
+        "stIdVersion": "R-HSA-5675868.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "ULK1 phosphorylates ATG13 and RB1CC1"
+        ],
+        "releaseDate": "2015-06-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "literatureReference": [
+          5671591
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 1632843,
+        "displayName": "AMBRA1 binds DYNLL1,DYNLL2",
+        "stId": "R-HSA-1632843",
+        "stIdVersion": "R-HSA-1632843.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "AMBRA1 binds DYNLL1,DYNLL2"
+        ],
+        "releaseDate": "2015-06-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "literatureReference": [
+          1632851
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5678313,
+        "displayName": "AMBRA1:DYNLL1,DYNLL2 binds BECN1 complex",
+        "stId": "R-HSA-5678313",
+        "stIdVersion": "R-HSA-5678313.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "AMBRA1:DYNLL1,DYNLL2 binds BECN1 complex"
+        ],
+        "releaseDate": "2015-06-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "literatureReference": [
+          1632851
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 1632857,
+        "displayName": "ULK1 phosphorylates AMBRA1:BECN1 complex",
+        "stId": "R-HSA-1632857",
+        "stIdVersion": "R-HSA-1632857.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "ULK1 phosphorylates AMBRA1:BECN1 complex"
+        ],
+        "releaseDate": "2015-06-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "literatureReference": [
+          1632851
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5678315,
+        "displayName": "BECN1 complex, p-AMBRA1 dissociate from DYNLL1,DYNLL2",
+        "stId": "R-HSA-5678315",
+        "stIdVersion": "R-HSA-5678315.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "BECN1 complex, p-AMBRA1 dissociate from DYNLL1,DYNLL2"
+        ],
+        "releaseDate": "2015-06-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "literatureReference": [
+          1632851
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "dissociation",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5679239,
+        "displayName": "ULK complex translocates to the ER",
+        "stId": "R-HSA-5679239",
+        "stIdVersion": "R-HSA-5679239.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "ULK complex translocates to the ER"
+        ],
+        "releaseDate": "2015-06-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5679257,
+            "displayName": "Autophagosome formation--the role of ULK1 and Beclin1-PI3KC3 complexes in setting the stage",
+            "title": "Autophagosome formation--the role of ULK1 and Beclin1-PI3KC3 complexes in setting the stage",
+            "journal": "Semin. Cancer Biol.",
+            "pages": "301-9",
+            "pubMedIdentifier": 23727157,
+            "volume": 23,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23727157",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5679211,
+            "displayName": "Temporal analysis of recruitment of mammalian ATG proteins to the autophagosome formation site",
+            "title": "Temporal analysis of recruitment of mammalian ATG proteins to the autophagosome formation site",
+            "journal": "Autophagy",
+            "pages": "1491-9",
+            "pubMedIdentifier": 23884233,
+            "volume": 9,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23884233",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5679266,
+        "displayName": "Beclin-1 complex translocates to the ER",
+        "stId": "R-HSA-5679266",
+        "stIdVersion": "R-HSA-5679266.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Beclin-1 complex translocates to the ER"
+        ],
+        "releaseDate": "2015-06-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5676013,
+            "displayName": "Autophagy requires endoplasmic reticulum targeting of the PI3-kinase complex via Atg14L",
+            "title": "Autophagy requires endoplasmic reticulum targeting of the PI3-kinase complex via Atg14L",
+            "journal": "J. Cell Biol.",
+            "pages": "511-21",
+            "pubMedIdentifier": 20713597,
+            "volume": 190,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20713597",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5679205,
+        "displayName": "ULK1 phosphorylates Beclin-1",
+        "stId": "R-HSA-5679205",
+        "stIdVersion": "R-HSA-5679205.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "ULK1 phosphorylates Beclin-1"
+        ],
+        "releaseDate": "2015-06-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5679238,
+            "displayName": "ULK1 induces autophagy by phosphorylating Beclin-1 and activating VPS34 lipid kinase",
+            "title": "ULK1 induces autophagy by phosphorylating Beclin-1 and activating VPS34 lipid kinase",
+            "journal": "Nat. Cell Biol.",
+            "pages": "741-50",
+            "pubMedIdentifier": 23685627,
+            "volume": 15,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23685627",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5672012,
+        "displayName": "Beclin-1 complex phosphorylates PtdIns",
+        "stId": "R-HSA-5672012",
+        "stIdVersion": "R-HSA-5672012.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Beclin-1 complex phosphorylates PtdIns"
+        ],
+        "releaseDate": "2015-06-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "literatureReference": [
+          {
+            "dbId": 1675846,
+            "displayName": "A human phosphatidylinositol 3-kinase complex related to the yeast Vps34p-Vps15p protein sorting system",
+            "title": "A human phosphatidylinositol 3-kinase complex related to the yeast Vps34p-Vps15p protein sorting system",
+            "journal": "EMBO J",
+            "pages": "3339-48",
+            "pubMedIdentifier": 7628435,
+            "volume": 14,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7628435",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5682385,
+        "displayName": "The phagophore extends from the PIP3-enriched structure",
+        "stId": "R-HSA-5682385",
+        "stIdVersion": "R-HSA-5682385.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "The phagophore extends from the PIP3-enriched structure"
+        ],
+        "releaseDate": "2015-06-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "literatureReference": [
+          5671725,
+          5671727
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "uncertain",
+        "regulatedBy": [
+          {
+            "dbId": 5692985,
+            "displayName": "Positive regulation by 'ATG9A,(ATG9B) [phagophore assembly site membrane]'",
+            "stId": "R-HSA-5692985",
+            "stIdVersion": "R-HSA-5692985.1",
+            "regulatedEntity": [
+              5682385
+            ],
+            "schemaClass": "PositiveRegulation",
+            "className": "PositiveRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 5679206,
+        "displayName": "MTMR14, MTMR3 dephosphorylate PI3P",
+        "stId": "R-HSA-5679206",
+        "stIdVersion": "R-HSA-5679206.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "MTMR14, MTMR3 dephosphorylate PI3P"
+        ],
+        "releaseDate": "2015-06-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "literatureReference": [
+          5679264,
+          {
+            "dbId": 5679193,
+            "displayName": "Control of autophagy initiation by phosphoinositide 3-phosphatase Jumpy",
+            "title": "Control of autophagy initiation by phosphoinositide 3-phosphatase Jumpy",
+            "journal": "EMBO J.",
+            "pages": "2244-58",
+            "pubMedIdentifier": 19590496,
+            "volume": 28,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19590496",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5676229,
+        "displayName": "WIPIs bind PI3P",
+        "stId": "R-HSA-5676229",
+        "stIdVersion": "R-HSA-5676229.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "WIPIs bind PI3P"
+        ],
+        "releaseDate": "2015-06-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5671613,
+            "displayName": "Human WIPI-1 puncta-formation: a novel assay to assess mammalian autophagy",
+            "title": "Human WIPI-1 puncta-formation: a novel assay to assess mammalian autophagy",
+            "journal": "FEBS Lett.",
+            "pages": "3396-404",
+            "pubMedIdentifier": 17618624,
+            "volume": 581,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17618624",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5681980,
+        "displayName": "ATG12 binds ATG7 dimer",
+        "stId": "R-HSA-5681980",
+        "stIdVersion": "R-HSA-5681980.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "ATG12 binds ATG7 dimer"
+        ],
+        "releaseDate": "2015-06-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5682651,
+            "displayName": "The human homolog of Saccharomyces cerevisiae Apg7p is a Protein-activating enzyme for multiple substrates including human Apg12p, GATE-16, GABARAP, and MAP-LC3",
+            "title": "The human homolog of Saccharomyces cerevisiae Apg7p is a Protein-activating enzyme for multiple substrates including human Apg12p, GATE-16, GABARAP, and MAP-LC3",
+            "journal": "J. Biol. Chem.",
+            "pages": "1701-6",
+            "pubMedIdentifier": 11096062,
+            "volume": 276,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11096062",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9020616,
+        "displayName": "ATG12 forms a thioester bond with ATG7 dimer",
+        "stId": "R-HSA-9020616",
+        "stIdVersion": "R-HSA-9020616.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "ATG12 forms a thioester bond with ATG7 dimer"
+        ],
+        "releaseDate": "2017-12-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "literatureReference": [
+          5682651
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5682893,
+        "displayName": "ATG12:ATG7:CysO572-ATG7 binds ATG10",
+        "stId": "R-HSA-5682893",
+        "stIdVersion": "R-HSA-5682893.6",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "ATG12:ATG7:CysO572-ATG7 binds ATG10"
+        ],
+        "releaseDate": "2015-06-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5681999,
+        "displayName": "ATG10 transfers ATG12 from ATG7 to ATG10",
+        "stId": "R-HSA-5681999",
+        "stIdVersion": "R-HSA-5681999.6",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "ATG10 transfers ATG12 from ATG7 to ATG10"
+        ],
+        "releaseDate": "2015-06-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5683583,
+        "displayName": "ATG10:ATG12:ATG7 dimer dissociates",
+        "stId": "R-HSA-5683583",
+        "stIdVersion": "R-HSA-5683583.6",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "ATG10:ATG12:ATG7 dimer dissociates"
+        ],
+        "releaseDate": "2015-06-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "dissociation",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5682010,
+        "displayName": "ATG10:ATG12 binds ATG5",
+        "stId": "R-HSA-5682010",
+        "stIdVersion": "R-HSA-5682010.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "ATG10:ATG12 binds ATG5"
+        ],
+        "releaseDate": "2015-06-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5682662,
+            "displayName": "Structural insights into Atg10-mediated formation of the autophagy-essential Atg12-Atg5 conjugate",
+            "title": "Structural insights into Atg10-mediated formation of the autophagy-essential Atg12-Atg5 conjugate",
+            "journal": "Structure",
+            "pages": "1244-54",
+            "pubMedIdentifier": 22682742,
+            "volume": 20,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22682742",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5682902,
+            "displayName": "Stimulation of ATG12-ATG5 conjugation by ribonucleic acid",
+            "title": "Stimulation of ATG12-ATG5 conjugation by ribonucleic acid",
+            "journal": "Autophagy",
+            "pages": "10-6",
+            "pubMedIdentifier": 16963840,
+            "volume": 3,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16963840",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5683588,
+        "displayName": "ATG10 transfers ATG12 from ATG10 to ATG5",
+        "stId": "R-HSA-5683588",
+        "stIdVersion": "R-HSA-5683588.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "ATG10 transfers ATG12 from ATG10 to ATG5"
+        ],
+        "releaseDate": "2015-06-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "literatureReference": [
+          5682662,
+          5682902
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5682690,
+        "displayName": "ATG10 dissociates from ATG12:ATG5",
+        "stId": "R-HSA-5682690",
+        "stIdVersion": "R-HSA-5682690.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "ATG10 dissociates from ATG12:ATG5"
+        ],
+        "releaseDate": "2015-06-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "literatureReference": [
+          5682662,
+          5682902
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "dissociation",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5682012,
+        "displayName": "ATG5:ATG12 binds ATG16L1",
+        "stId": "R-HSA-5682012",
+        "stIdVersion": "R-HSA-5682012.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "ATG5:ATG12 binds ATG16L1"
+        ],
+        "releaseDate": "2015-06-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9936648,
+            "displayName": "<i>ATG5</i> cancer mutations and alternative mRNA splicing reveal a conjugation switch that regulates ATG12-ATG5-ATG16L1 complex assembly and autophagy",
+            "title": "<i>ATG5</i> cancer mutations and alternative mRNA splicing reveal a conjugation switch that regulates ATG12-ATG5-ATG16L1 complex assembly and autophagy",
+            "journal": "Cell Discov",
+            "pages": "42",
+            "pubMedIdentifier": 31636955,
+            "volume": 5,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/31636955",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9937328,
+            "displayName": "Insights into autophagosome maturation revealed by the structures of ATG5 with its interacting partners",
+            "title": "Insights into autophagosome maturation revealed by the structures of ATG5 with its interacting partners",
+            "journal": "Autophagy",
+            "pages": "75-87",
+            "pubMedIdentifier": 25484072,
+            "volume": 11,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25484072",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9937330,
+            "displayName": "Structure of the human ATG12~ATG5 conjugate required for LC3 lipidation in autophagy",
+            "title": "Structure of the human ATG12~ATG5 conjugate required for LC3 lipidation in autophagy",
+            "journal": "Nat Struct Mol Biol",
+            "pages": "59-66",
+            "pubMedIdentifier": 23202584,
+            "volume": 20,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23202584",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "regulatedBy": [
+          {
+            "dbId": 9936623,
+            "displayName": "Negative regulation by 'ATG16L2 [cytosol]'",
+            "regulatedEntity": [
+              5682012
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9936620,
+        "displayName": "ATG5:ATG12 binds ATG16L2",
+        "stId": "R-HSA-9936620",
+        "stIdVersion": "R-HSA-9936620.1",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "ATG5:ATG12 binds ATG16L2"
+        ],
+        "releaseDate": "2025-03-26",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "literatureReference": [
+          9936648
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5679255,
+        "displayName": "WIPI2 binds ATG12:ATG5:ATG16L",
+        "stId": "R-HSA-5679255",
+        "stIdVersion": "R-HSA-5679255.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "WIPI2 binds ATG12:ATG5:ATG16L"
+        ],
+        "releaseDate": "2015-06-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "literatureReference": [
+          5679202
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5681987,
+        "displayName": "LC3 is cleaved by ATG4",
+        "stId": "R-HSA-5681987",
+        "stIdVersion": "R-HSA-5681987.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "LC3 is cleaved by ATG4"
+        ],
+        "releaseDate": "2015-06-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "literatureReference": [
+          5671826,
+          {
+            "dbId": 5679283,
+            "displayName": "HsAtg4B/HsApg4B/autophagin-1 cleaves the carboxyl termini of three human Atg8 homologues and delipidates microtubule-associated protein light chain 3- and GABAA receptor-associated protein-phospholipid conjugates",
+            "title": "HsAtg4B/HsApg4B/autophagin-1 cleaves the carboxyl termini of three human Atg8 homologues and delipidates microtubule-associated protein light chain 3- and GABAA receptor-associated protein-phospholipid conjugates",
+            "journal": "J. Biol. Chem.",
+            "pages": "36268-76",
+            "pubMedIdentifier": 15187094,
+            "volume": 279,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15187094",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5682011,
+        "displayName": "LC3 binds ATG7 dimer",
+        "stId": "R-HSA-5682011",
+        "stIdVersion": "R-HSA-5682011.8",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "LC3 binds ATG7 dimer"
+        ],
+        "releaseDate": "2015-06-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5682890,
+            "displayName": "The FAP motif within human ATG7, an autophagy-related E1-like enzyme, is essential for the E2-substrate reaction of LC3 lipidation",
+            "title": "The FAP motif within human ATG7, an autophagy-related E1-like enzyme, is essential for the E2-substrate reaction of LC3 lipidation",
+            "journal": "Autophagy",
+            "pages": "88-97",
+            "pubMedIdentifier": 22170151,
+            "volume": 8,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22170151",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 5682896,
+        "displayName": "LC3:ATG7 dimer binds ATG3",
+        "stId": "R-HSA-5682896",
+        "stIdVersion": "R-HSA-5682896.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "LC3:ATG7 dimer binds ATG3"
+        ],
+        "releaseDate": "2015-06-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "literatureReference": [
+          5682890
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5681981,
+        "displayName": "ATG3 transfers LC3 from ATG7 to ATG3",
+        "stId": "R-HSA-5681981",
+        "stIdVersion": "R-HSA-5681981.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "ATG3 transfers LC3 from ATG7 to ATG3"
+        ],
+        "releaseDate": "2015-06-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "literatureReference": [
+          5682890,
+          {
+            "dbId": 5682386,
+            "displayName": "Human Apg3p/Aut1p homologue is an authentic E2 enzyme for multiple substrates, GATE-16, GABARAP, and MAP-LC3, and facilitates the conjugation of hApg12p to hApg5p",
+            "title": "Human Apg3p/Aut1p homologue is an authentic E2 enzyme for multiple substrates, GATE-16, GABARAP, and MAP-LC3, and facilitates the conjugation of hApg12p to hApg5p",
+            "journal": "J. Biol. Chem.",
+            "pages": "13739-44",
+            "pubMedIdentifier": 11825910,
+            "volume": 277,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11825910",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5679189,
+            "displayName": "Lipidation of the LC3/GABARAP family of autophagy proteins relies on a membrane-curvature-sensing domain in Atg3",
+            "title": "Lipidation of the LC3/GABARAP family of autophagy proteins relies on a membrane-curvature-sensing domain in Atg3",
+            "journal": "Nat. Cell Biol.",
+            "pages": "415-24",
+            "pubMedIdentifier": 24747438,
+            "volume": 16,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24747438",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5683593,
+        "displayName": "ATG7:ATG3:LC3 dissociates",
+        "stId": "R-HSA-5683593",
+        "stIdVersion": "R-HSA-5683593.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "ATG7:ATG3:LC3 dissociates"
+        ],
+        "releaseDate": "2015-06-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "literatureReference": [
+          5682890,
+          5682386,
+          5679189
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "dissociation",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5678490,
+        "displayName": "ATG16L1 complex transfers LC3 from ATG3 to PE",
+        "stId": "R-HSA-5678490",
+        "stIdVersion": "R-HSA-5678490.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "ATG16L1 complex transfers LC3 from ATG3 to PE"
+        ],
+        "releaseDate": "2015-06-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "literatureReference": [
+          5671852,
+          5682386
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5682377,
+        "displayName": "LC3 de-lipidation by ATG4",
+        "stId": "R-HSA-5682377",
+        "stIdVersion": "R-HSA-5682377.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "LC3 de-lipidation by ATG4"
+        ],
+        "releaseDate": "2015-06-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5682952,
+            "displayName": "The structure of Atg4B-LC3 complex reveals the mechanism of LC3 processing and delipidation during autophagy",
+            "title": "The structure of Atg4B-LC3 complex reveals the mechanism of LC3 processing and delipidation during autophagy",
+            "journal": "EMBO J.",
+            "pages": "1341-50",
+            "pubMedIdentifier": 19322194,
+            "volume": 28,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19322194",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5682388,
+        "displayName": "Autophagosome maturation",
+        "stId": "R-HSA-5682388",
+        "stIdVersion": "R-HSA-5682388.9",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Autophagosome maturation"
+        ],
+        "releaseDate": "2015-06-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "literatureReference": [
+          5679234
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "uncertain",
+        "regulatedBy": [
+          {
+            "dbId": 5683643,
+            "displayName": "Positive regulation by 'UVRAG complex [cytosol]'",
+            "stId": "R-HSA-5683643",
+            "stIdVersion": "R-HSA-5683643.1",
+            "regulatedEntity": [
+              5682388
+            ],
+            "schemaClass": "PositiveRegulation",
+            "className": "PositiveRegulation"
+          },
+          {
+            "dbId": 5683644,
+            "displayName": "Positive regulation by 'ESCRT-III [cytosol]'",
+            "stId": "R-HSA-5683644",
+            "stIdVersion": "R-HSA-5683644.1",
+            "regulatedEntity": [
+              5682388
+            ],
+            "schemaClass": "PositiveRegulation",
+            "className": "PositiveRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 9663891,
+        "displayName": "Selective autophagy",
+        "stId": "R-HSA-9663891",
+        "stIdVersion": "R-HSA-9663891.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "Selective autophagy"
+        ],
+        "releaseDate": "2019-12-10",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1632852
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9663894,
+            "displayName": "Cleaning House: Selective Autophagy of Organelles",
+            "title": "Cleaning House: Selective Autophagy of Organelles",
+            "journal": "Dev. Cell",
+            "pages": "10-22",
+            "pubMedIdentifier": 28399394,
+            "volume": 41,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28399394",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2023-09-13",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

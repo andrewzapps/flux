@@ -1,0 +1,579 @@
+{
+  "pathway_id": "R-HSA-9656249",
+  "details": {
+    "dbId": 9656249,
+    "displayName": "Defective Base Excision Repair Associated with OGG1",
+    "stId": "R-HSA-9656249",
+    "stIdVersion": "R-HSA-9656249.3",
+    "created": {
+      "dbId": 9656251,
+      "displayName": "Orlic-Milacic, Marija, 2019-07-30",
+      "dateTime": "2019-07-30 18:05:28",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 9830342,
+      "displayName": "Matthews, Lisa, 2023-03-08",
+      "dateTime": "2023-03-08 14:40:28",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": true,
+    "isInferred": false,
+    "maxDepth": 3,
+    "name": [
+      "Defective Base Excision Repair Associated with OGG1"
+    ],
+    "releaseDate": "2019-12-10",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      9656251
+    ],
+    "crossReference": [
+      {
+        "dbId": 12000640,
+        "displayName": "Mondo:0004975",
+        "databaseName": "Mondo",
+        "identifier": "0004975",
+        "url": "https://monarchinitiative.org/MONDO:0004975",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "disease": [
+      {
+        "dbId": 8863054,
+        "displayName": "Alzheimer's disease",
+        "databaseName": "DOID",
+        "definition": "A tauopathy that results in progressive memory loss, impaired thinking, disorientation, and changes in personality and mood starting and leads in advanced cases to a profound decline in cognitive and physical functioning and is marked histologically by the degeneration of brain neurons especially in the cerebral cortex and by the presence of neurofibrillary tangles and plaques containing beta-amyloid. It is characterized by memory lapses, confusion, emotional instability and progressive loss of mental ability.",
+        "identifier": "10652",
+        "name": [
+          "Alzheimer's disease"
+        ],
+        "synonym": [
+          "AD",
+          "Alzheimers dementia",
+          "Alzheimer disease"
+        ],
+        "url": "https://www.ebi.ac.uk/ols/ontologies/doid/terms?obo_id=DOID:10652",
+        "className": "Disease",
+        "schemaClass": "Disease"
+      },
+      {
+        "dbId": 1500689,
+        "displayName": "cancer",
+        "databaseName": "DOID",
+        "definition": "A disease of cellular proliferation that is malignant and primary, characterized by uncontrolled cellular proliferation, local cell invasion and metastasis.",
+        "identifier": "162",
+        "name": [
+          "cancer"
+        ],
+        "synonym": [
+          "malignant tumor",
+          "malignant neoplasm",
+          "primary cancer"
+        ],
+        "url": "https://www.ebi.ac.uk/ols/ontologies/doid/terms?obo_id=DOID:162",
+        "className": "Disease",
+        "schemaClass": "Disease"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 9663704,
+        "displayName": "Orlic-Milacic, Marija, 2019-10-10",
+        "dateTime": "2019-10-10 00:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 9605308,
+        "displayName": "Diseases of Base Excision Repair",
+        "stId": "R-HSA-9605308",
+        "stIdVersion": "R-HSA-9605308.6",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "Diseases of Base Excision Repair"
+        ],
+        "releaseDate": "2018-09-12",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12000628,
+            "displayName": "Mondo:0004992",
+            "databaseName": "Mondo",
+            "identifier": "0004992",
+            "url": "https://monarchinitiative.org/MONDO:0004992",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9616030,
+            "displayName": "Base excision repair capacity in informing healthspan",
+            "title": "Base excision repair capacity in informing healthspan",
+            "journal": "Carcinogenesis",
+            "pages": "2643-52",
+            "pubMedIdentifier": 25355293,
+            "volume": 35,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25355293",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9616021,
+            "displayName": "Polymorphisms in base excision repair genes: Breast cancer risk and individual radiosensitivity",
+            "title": "Polymorphisms in base excision repair genes: Breast cancer risk and individual radiosensitivity",
+            "journal": "World J Clin Oncol",
+            "pages": "874-82",
+            "pubMedIdentifier": 25493225,
+            "volume": 5,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25493225",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9616004,
+            "displayName": "Architecture of inherited susceptibility to common cancer",
+            "title": "Architecture of inherited susceptibility to common cancer",
+            "journal": "Nat. Rev. Cancer",
+            "pages": "353-61",
+            "pubMedIdentifier": 20414203,
+            "volume": 10,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20414203",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9616017,
+            "displayName": "Single nucleotide polymorphisms in DNA glycosylases: From function to disease",
+            "title": "Single nucleotide polymorphisms in DNA glycosylases: From function to disease",
+            "journal": "Free Radic. Biol. Med.",
+            "pages": "278-291",
+            "pubMedIdentifier": 27932076,
+            "volume": 107,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27932076",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9616000,
+            "displayName": "Balancing repair and tolerance of DNA damage caused by alkylating agents",
+            "title": "Balancing repair and tolerance of DNA damage caused by alkylating agents",
+            "journal": "Nat. Rev. Cancer",
+            "pages": "104-20",
+            "pubMedIdentifier": 22237395,
+            "volume": 12,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22237395",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2023-06-07",
+        "hasEvent": [
+          9656249
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "literatureReference": [
+      {
+        "dbId": 9663880,
+        "displayName": "Mmh/Ogg1 gene inactivation results in accumulation of 8-hydroxyguanine in mice",
+        "title": "Mmh/Ogg1 gene inactivation results in accumulation of 8-hydroxyguanine in mice",
+        "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+        "pages": "4156-61",
+        "pubMedIdentifier": 10725358,
+        "volume": 97,
+        "year": 2000,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/10725358",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9658842,
+        "displayName": "Repair of 8-oxo-7,8-dihydroguanine in prokaryotic and eukaryotic cells: Properties and biological roles of the Fpg and OGG1 DNA N-glycosylases",
+        "title": "Repair of 8-oxo-7,8-dihydroguanine in prokaryotic and eukaryotic cells: Properties and biological roles of the Fpg and OGG1 DNA N-glycosylases",
+        "journal": "Free Radic. Biol. Med.",
+        "pages": "179-201",
+        "pubMedIdentifier": 27903453,
+        "volume": 107,
+        "year": 2017,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/27903453",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9663879,
+        "displayName": "Accumulation of premutagenic DNA lesions in mice defective in removal of oxidative base damage",
+        "title": "Accumulation of premutagenic DNA lesions in mice defective in removal of oxidative base damage",
+        "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+        "pages": "13300-5",
+        "pubMedIdentifier": 10557315,
+        "volume": 96,
+        "year": 1999,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/10557315",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 9663702,
+        "displayName": "Vlahopoulos, Spiros, 2019-10-02",
+        "dateTime": "2019-10-02 00:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 9663703,
+        "displayName": "Boldogh, Istvan, 2019-10-08",
+        "dateTime": "2019-10-08 00:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 9658841,
+        "displayName": "OGG1 is the main DNA glycosylase responsible for removal of ...",
+        "text": "OGG1 is the main DNA glycosylase responsible for removal of 8-oxoguanine (8oxoG), the most frequent type of oxidative DNA damage, from DNA and initiation of the base excision repair (Klungland et al. 1999, Minowa et al. 2000). A frequent OGG1 polymorphism increases the risk of breast and lung cancer in affected individuals, and inactivating mutations in OGG1 have been reported in various cancer types and in Alzheimer's disease. Ogg1 knockout mice are predisposed to cancer. For review, please refer to Boiteux et al. 2017. ",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "doi": "10.3180/R-HSA-9656249.1",
+    "hasDiagram": true,
+    "hasEHLD": false,
+    "hasEvent": [
+      {
+        "dbId": 9656255,
+        "displayName": "Defective OGG1 Substrate Binding",
+        "stId": "R-HSA-9656255",
+        "stIdVersion": "R-HSA-9656255.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Defective OGG1 Substrate Binding"
+        ],
+        "releaseDate": "2019-12-10",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "eventOf": [
+          9656249
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9656282,
+            "displayName": "Identification and characterization of OGG1 mutations in patients with Alzheimer's disease",
+            "title": "Identification and characterization of OGG1 mutations in patients with Alzheimer's disease",
+            "journal": "Nucleic Acids Res.",
+            "pages": "2759-66",
+            "pubMedIdentifier": 17426120,
+            "volume": 35,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17426120",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 9656256,
+        "displayName": "Defective OGG1 Substrate Processing",
+        "stId": "R-HSA-9656256",
+        "stIdVersion": "R-HSA-9656256.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Defective OGG1 Substrate Processing"
+        ],
+        "releaseDate": "2019-12-10",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000640
+        ],
+        "eventOf": [
+          9656249
+        ],
+        "literatureReference": [
+          9656282,
+          {
+            "dbId": 9658493,
+            "displayName": "The R46Q, R131Q and R154H polymorphs of human DNA glycosylase/beta-lyase hOgg1 severely distort the active site and DNA recognition site but do not cause unfolding",
+            "title": "The R46Q, R131Q and R154H polymorphs of human DNA glycosylase/beta-lyase hOgg1 severely distort the active site and DNA recognition site but do not cause unfolding",
+            "journal": "J. Am. Chem. Soc.",
+            "pages": "9506-15",
+            "pubMedIdentifier": 19537786,
+            "volume": 131,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19537786",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9657087,
+            "displayName": "Leukemic cell line, KG-1 has a functional loss of hOGG1 enzyme due to a point mutation and 8-hydroxydeoxyguanosine can kill KG-1",
+            "title": "Leukemic cell line, KG-1 has a functional loss of hOGG1 enzyme due to a point mutation and 8-hydroxydeoxyguanosine can kill KG-1",
+            "journal": "Oncogene",
+            "pages": "4476-9",
+            "pubMedIdentifier": 11002420,
+            "volume": 19,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11002420",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9657114,
+            "displayName": "Alterations of the DNA repair gene OGG1 in human clear cell carcinomas of the kidney",
+            "title": "Alterations of the DNA repair gene OGG1 in human clear cell carcinomas of the kidney",
+            "journal": "Cancer Res.",
+            "pages": "4740-4",
+            "pubMedIdentifier": 10987279,
+            "volume": 60,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10987279",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9658804,
+            "displayName": "hOGG1-Cys326 variant cells are hypersensitive to DNA repair inhibition by nitric oxide",
+            "title": "hOGG1-Cys326 variant cells are hypersensitive to DNA repair inhibition by nitric oxide",
+            "journal": "Carcinogenesis",
+            "pages": "1426-33",
+            "pubMedIdentifier": 24632493,
+            "volume": 35,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24632493",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9657125,
+            "displayName": "Effect of single mutations in the OGG1 gene found in human tumors on the substrate specificity of the Ogg1 protein",
+            "title": "Effect of single mutations in the OGG1 gene found in human tumors on the substrate specificity of the Ogg1 protein",
+            "journal": "Nucleic Acids Res.",
+            "pages": "2672-8",
+            "pubMedIdentifier": 10908322,
+            "volume": 28,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10908322",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9657093,
+            "displayName": "A novel R229Q OGG1 polymorphism results in a thermolabile enzyme that sensitizes KG-1 leukemia cells to DNA damaging agents",
+            "title": "A novel R229Q OGG1 polymorphism results in a thermolabile enzyme that sensitizes KG-1 leukemia cells to DNA damaging agents",
+            "journal": "Cancer Detect. Prev.",
+            "pages": "237-43",
+            "pubMedIdentifier": 17651912,
+            "volume": 31,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17651912",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9658806,
+            "displayName": "Repair of oxidative DNA damage is delayed in the Ser326Cys polymorphic variant of the base excision repair protein OGG1",
+            "title": "Repair of oxidative DNA damage is delayed in the Ser326Cys polymorphic variant of the base excision repair protein OGG1",
+            "journal": "Mutagenesis",
+            "pages": "501-10",
+            "pubMedIdentifier": 22451681,
+            "volume": 27,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22451681",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9658807,
+            "displayName": "Excision of oxidatively damaged DNA bases by the human alpha-hOgg1 protein and the polymorphic alpha-hOgg1(Ser326Cys) protein which is frequently found in human populations",
+            "title": "Excision of oxidatively damaged DNA bases by the human alpha-hOgg1 protein and the polymorphic alpha-hOgg1(Ser326Cys) protein which is frequently found in human populations",
+            "journal": "Nucleic Acids Res.",
+            "pages": "4001-7",
+            "pubMedIdentifier": 10497264,
+            "volume": 27,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10497264",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9658759,
+            "displayName": "Mutations in OGG1, a gene involved in the repair of oxidative DNA damage, are found in human lung and kidney tumours",
+            "title": "Mutations in OGG1, a gene involved in the repair of oxidative DNA damage, are found in human lung and kidney tumours",
+            "journal": "Oncogene",
+            "pages": "3083-6",
+            "pubMedIdentifier": 9662341,
+            "volume": 16,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9662341",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5635975,
+            "displayName": "Structural basis for recognition and repair of the endogenous mutagen 8-oxoguanine in DNA",
+            "title": "Structural basis for recognition and repair of the endogenous mutagen 8-oxoguanine in DNA",
+            "journal": "Nature",
+            "pages": "859-66",
+            "pubMedIdentifier": 10706276,
+            "volume": 403,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10706276",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9657105,
+            "displayName": "Radiation sensitivity depends on OGG1 activity status in human leukemia cell lines",
+            "title": "Radiation sensitivity depends on OGG1 activity status in human leukemia cell lines",
+            "journal": "Free Radic. Biol. Med.",
+            "pages": "212-20",
+            "pubMedIdentifier": 11827746,
+            "volume": 32,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11827746",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 9657050,
+        "displayName": "Defective OGG1 Localization",
+        "stId": "R-HSA-9657050",
+        "stIdVersion": "R-HSA-9657050.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Defective OGG1 Localization"
+        ],
+        "releaseDate": "2019-12-10",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "eventOf": [
+          9656249
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9656957,
+            "displayName": "Expression and differential intracellular localization of two major forms of human 8-oxoguanine DNA glycosylase encoded by alternatively spliced OGG1 mRNAs",
+            "title": "Expression and differential intracellular localization of two major forms of human 8-oxoguanine DNA glycosylase encoded by alternatively spliced OGG1 mRNAs",
+            "journal": "Mol. Biol. Cell",
+            "pages": "1637-52",
+            "pubMedIdentifier": 10233168,
+            "volume": 10,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10233168",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9657046,
+            "displayName": "Mitochondrial targeting of human 8-oxoguanine DNA glycosylase hOGG1 is impaired by a somatic mutation found in kidney cancer",
+            "title": "Mitochondrial targeting of human 8-oxoguanine DNA glycosylase hOGG1 is impaired by a somatic mutation found in kidney cancer",
+            "journal": "DNA Repair (Amst.)",
+            "pages": "497-505",
+            "pubMedIdentifier": 12509224,
+            "volume": 1,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12509224",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

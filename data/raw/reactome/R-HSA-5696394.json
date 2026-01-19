@@ -1,0 +1,1297 @@
+{
+  "pathway_id": "R-HSA-5696394",
+  "details": {
+    "dbId": 5696394,
+    "displayName": "DNA Damage Recognition in GG-NER",
+    "stId": "R-HSA-5696394",
+    "stIdVersion": "R-HSA-5696394.2",
+    "created": {
+      "dbId": 5696396,
+      "displayName": "Orlic-Milacic, Marija, 2015-05-28",
+      "dateTime": "2015-05-28 23:48:35",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 12838712,
+      "displayName": "Weiser, Joel, 2025-10-24",
+      "dateTime": "2025-10-24 18:04:13",
+      "note": "BioModels reference database creation",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "DNA Damage Recognition in GG-NER"
+    ],
+    "releaseDate": "2004-03-06",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      5696396,
+      {
+        "dbId": 73956,
+        "displayName": "Joshi-Tope, G, 2003-07-14 15:01:00",
+        "dateTime": "2003-07-14 19:01:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 110275,
+        "displayName": "Hoeijmakers, JH, 2004-01-29 18:08:33",
+        "dateTime": "2004-01-29 23:08:33",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "crossReference": [
+      {
+        "dbId": 12838758,
+        "displayName": "BioModels Database:BIOMD0000000220",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000220",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000220",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838756,
+        "displayName": "BioModels Database:BIOMD0000000293",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000293",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000293",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      5696396
+    ],
+    "eventOf": [
+      {
+        "dbId": 5696399,
+        "displayName": "Global Genome Nucleotide Excision Repair (GG-NER)",
+        "stId": "R-HSA-5696399",
+        "stIdVersion": "R-HSA-5696399.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "Global Genome Nucleotide Excision Repair (GG-NER)"
+        ],
+        "releaseDate": "2004-03-06",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 6782731,
+            "displayName": "Understanding nucleotide excision repair and its roles in cancer and ageing",
+            "title": "Understanding nucleotide excision repair and its roles in cancer and ageing",
+            "journal": "Nat. Rev. Mol. Cell Biol.",
+            "pages": "465-81",
+            "pubMedIdentifier": 24954209,
+            "volume": 15,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24954209",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "hasEvent": [
+          5696394
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "followingEvent": [
+      {
+        "dbId": 5696395,
+        "displayName": "Formation of Incision Complex in GG-NER",
+        "stId": "R-HSA-5696395",
+        "stIdVersion": "R-HSA-5696395.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Formation of Incision Complex in GG-NER"
+        ],
+        "releaseDate": "2004-03-06",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12838758,
+          12838756
+        ],
+        "precedingEvent": [
+          5696394
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5689511,
+            "displayName": "The spacer region of XPG mediates recruitment to nucleotide excision repair complexes and determines substrate specificity",
+            "title": "The spacer region of XPG mediates recruitment to nucleotide excision repair complexes and determines substrate specificity",
+            "journal": "J. Biol. Chem.",
+            "pages": "7030-7",
+            "pubMedIdentifier": 15590680,
+            "volume": 280,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15590680",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 110564,
+            "displayName": "Sequential assembly of the nucleotide excision repair factors in vivo.",
+            "title": "Sequential assembly of the nucleotide excision repair factors in vivo.",
+            "journal": "Mol Cell",
+            "pages": "213-24",
+            "pubMedIdentifier": 11511374,
+            "volume": 8,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11511374",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5689491,
+            "displayName": "Recognition of helical kinks by xeroderma pigmentosum group A protein triggers DNA excision repair",
+            "title": "Recognition of helical kinks by xeroderma pigmentosum group A protein triggers DNA excision repair",
+            "journal": "Nat. Struct. Mol. Biol.",
+            "pages": "278-84",
+            "pubMedIdentifier": 16491090,
+            "volume": 13,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16491090",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5689523,
+            "displayName": "Recruitment of the nucleotide excision repair endonuclease XPG to sites of UV-induced dna damage depends on functional TFIIH",
+            "title": "Recruitment of the nucleotide excision repair endonuclease XPG to sites of UV-induced dna damage depends on functional TFIIH",
+            "journal": "Mol. Cell. Biol.",
+            "pages": "8868-79",
+            "pubMedIdentifier": 17000769,
+            "volume": 26,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17000769",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5689616,
+            "displayName": "Structural basis for the recruitment of ERCC1-XPF to nucleotide excision repair complexes by XPA",
+            "title": "Structural basis for the recruitment of ERCC1-XPF to nucleotide excision repair complexes by XPA",
+            "journal": "EMBO J.",
+            "pages": "4768-76",
+            "pubMedIdentifier": 17948053,
+            "volume": 26,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17948053",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5689311,
+            "displayName": "Distinct roles for the XPB/p52 and XPD/p44 subcomplexes of TFIIH in damaged DNA opening during nucleotide excision repair",
+            "title": "Distinct roles for the XPB/p52 and XPD/p44 subcomplexes of TFIIH in damaged DNA opening during nucleotide excision repair",
+            "journal": "Mol. Cell",
+            "pages": "245-56",
+            "pubMedIdentifier": 17466626,
+            "volume": 26,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17466626",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5689261,
+            "displayName": "The comings and goings of nucleotide excision repair factors on damaged DNA",
+            "title": "The comings and goings of nucleotide excision repair factors on damaged DNA",
+            "journal": "EMBO J.",
+            "pages": "5293-303",
+            "pubMedIdentifier": 14517266,
+            "volume": 22,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14517266",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5689611,
+            "displayName": "The XPA-binding domain of ERCC1 is required for nucleotide excision repair but not other DNA repair pathways",
+            "title": "The XPA-binding domain of ERCC1 is required for nucleotide excision repair but not other DNA repair pathways",
+            "journal": "J. Biol. Chem.",
+            "pages": "3705-12",
+            "pubMedIdentifier": 19940136,
+            "volume": 285,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19940136",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5689499,
+            "displayName": "DNA-binding polarity of human replication protein A positions nucleases in nucleotide excision repair",
+            "title": "DNA-binding polarity of human replication protein A positions nucleases in nucleotide excision repair",
+            "journal": "Genes Dev.",
+            "pages": "2598-609",
+            "pubMedIdentifier": 9716411,
+            "volume": 12,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9716411",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5696648,
+            "displayName": "Poly(ADP-ribose) contributes to an association between poly(ADP-ribose) polymerase-1 and xeroderma pigmentosum complementation group A in nucleotide excision repair",
+            "title": "Poly(ADP-ribose) contributes to an association between poly(ADP-ribose) polymerase-1 and xeroderma pigmentosum complementation group A in nucleotide excision repair",
+            "journal": "J. Biol. Chem.",
+            "pages": "39824-33",
+            "pubMedIdentifier": 23038248,
+            "volume": 287,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23038248",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 25103,
+      "displayName": "nucleotide-excision repair, DNA damage recognition",
+      "accession": "0000715",
+      "databaseName": "GO",
+      "definition": "The identification of lesions in DNA, such as pyrimidine-dimers, intrastrand cross-links, and bulky adducts. The wide range of substrate specificity suggests the repair complex recognizes distortions in the DNA helix.",
+      "name": "nucleotide-excision repair, DNA damage recognition",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0000715",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 5689289,
+        "displayName": "Nucleotide excision repair proteins rapidly accumulate but fail to persist in human XP-E (DDB2 mutant) cells",
+        "title": "Nucleotide excision repair proteins rapidly accumulate but fail to persist in human XP-E (DDB2 mutant) cells",
+        "journal": "Photochem. Photobiol.",
+        "pages": "729-33",
+        "pubMedIdentifier": 21388382,
+        "volume": 87,
+        "year": 2011,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/21388382",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5688105,
+        "displayName": "Two-stage dynamic DNA quality check by xeroderma pigmentosum group C protein",
+        "title": "Two-stage dynamic DNA quality check by xeroderma pigmentosum group C protein",
+        "journal": "EMBO J.",
+        "pages": "2387-99",
+        "pubMedIdentifier": 19609301,
+        "volume": 28,
+        "year": 2009,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/19609301",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5688943,
+        "displayName": "UV radiation-induced XPC translocation within chromatin is mediated by damaged-DNA binding protein, DDB2",
+        "title": "UV radiation-induced XPC translocation within chromatin is mediated by damaged-DNA binding protein, DDB2",
+        "journal": "Carcinogenesis",
+        "pages": "1033-43",
+        "pubMedIdentifier": 14742321,
+        "volume": 25,
+        "year": 2004,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/14742321",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5688947,
+        "displayName": "The UV-damaged DNA binding protein mediates efficient targeting of the nucleotide excision repair complex to UV-induced photo lesions",
+        "title": "The UV-damaged DNA binding protein mediates efficient targeting of the nucleotide excision repair complex to UV-induced photo lesions",
+        "journal": "DNA Repair (Amst.)",
+        "pages": "571-82",
+        "pubMedIdentifier": 15811629,
+        "volume": 4,
+        "year": 2005,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/15811629",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5688950,
+        "displayName": "In vivo recruitment of XPC to UV-induced cyclobutane pyrimidine dimers by the DDB2 gene product",
+        "title": "In vivo recruitment of XPC to UV-induced cyclobutane pyrimidine dimers by the DDB2 gene product",
+        "journal": "J. Biol. Chem.",
+        "pages": "46906-10",
+        "pubMedIdentifier": 12944386,
+        "volume": 278,
+        "year": 2003,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/12944386",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 11102813,
+        "displayName": "DNA Damage Recognition in GG-NER",
+        "stId": "R-PFA-5696394",
+        "stIdVersion": "R-PFA-5696394.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "DNA Damage Recognition in GG-NER"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Plasmodium falciparum",
+        "inferredFrom": [
+          5696394
+        ],
+        "species": [
+          {
+            "dbId": 170928,
+            "displayName": "Plasmodium falciparum",
+            "name": [
+              "Plasmodium falciparum",
+              "malaria parasite P. falciparum"
+            ],
+            "taxId": "5833",
+            "abbreviation": "PFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11053572,
+        "displayName": "DNA Damage Recognition in GG-NER",
+        "stId": "R-SPO-5696394",
+        "stIdVersion": "R-SPO-5696394.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "DNA Damage Recognition in GG-NER"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          5696394
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11024770,
+        "displayName": "DNA Damage Recognition in GG-NER",
+        "stId": "R-DDI-5696394",
+        "stIdVersion": "R-DDI-5696394.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "DNA Damage Recognition in GG-NER"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          5696394
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10970060,
+        "displayName": "DNA Damage Recognition in GG-NER",
+        "stId": "R-CEL-5696394",
+        "stIdVersion": "R-CEL-5696394.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "DNA Damage Recognition in GG-NER"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          5696394
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10887845,
+        "displayName": "DNA Damage Recognition in GG-NER",
+        "stId": "R-DME-5696394",
+        "stIdVersion": "R-DME-5696394.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "DNA Damage Recognition in GG-NER"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          5696394
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10803476,
+        "displayName": "DNA Damage Recognition in GG-NER",
+        "stId": "R-GGA-5696394",
+        "stIdVersion": "R-GGA-5696394.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "DNA Damage Recognition in GG-NER"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          5696394
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10707189,
+        "displayName": "DNA Damage Recognition in GG-NER",
+        "stId": "R-XTR-5696394",
+        "stIdVersion": "R-XTR-5696394.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "DNA Damage Recognition in GG-NER"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          5696394
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10626887,
+        "displayName": "DNA Damage Recognition in GG-NER",
+        "stId": "R-DRE-5696394",
+        "stIdVersion": "R-DRE-5696394.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "DNA Damage Recognition in GG-NER"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          5696394
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10535712,
+        "displayName": "DNA Damage Recognition in GG-NER",
+        "stId": "R-SSC-5696394",
+        "stIdVersion": "R-SSC-5696394.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "DNA Damage Recognition in GG-NER"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          5696394
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10423657,
+        "displayName": "DNA Damage Recognition in GG-NER",
+        "stId": "R-BTA-5696394",
+        "stIdVersion": "R-BTA-5696394.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "DNA Damage Recognition in GG-NER"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          5696394
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10310134,
+        "displayName": "DNA Damage Recognition in GG-NER",
+        "stId": "R-CFA-5696394",
+        "stIdVersion": "R-CFA-5696394.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "DNA Damage Recognition in GG-NER"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          5696394
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10204239,
+        "displayName": "DNA Damage Recognition in GG-NER",
+        "stId": "R-RNO-5696394",
+        "stIdVersion": "R-RNO-5696394.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "DNA Damage Recognition in GG-NER"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          5696394
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10088829,
+        "displayName": "DNA Damage Recognition in GG-NER",
+        "stId": "R-MMU-5696394",
+        "stIdVersion": "R-MMU-5696394.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "DNA Damage Recognition in GG-NER"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          5696394
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 6790576,
+        "displayName": "Fousteri, Maria, 2015-08-03",
+        "dateTime": "2015-08-03 04:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "revised": [
+      5696396
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 6782737,
+        "displayName": "In global genome nucleotide excision repair (GG-NER), the DN...",
+        "text": "In global genome nucleotide excision repair (GG-NER), the DNA damage is recognized by two protein complexes. The first complex consists of XPC, RAD23A or RAD23B, and CETN2. This complex probes the DNA helix and recognizes damage that disrupts normal Watson-Crick base pairing, which results in binding of the XPC:RAD23:CETN2 complex to the undamaged DNA strand. The second complex is a ubiquitin ligase UV-DDB that consists of DDB2, DDB1, CUL4A or CUL4B and RBX1. The UV-DDB complex is necessary for the recognition of UV-induced DNA damage and may contribute to the retention of the XPC:RAD23:CETN2 complex at the DNA damage site. The UV-DDB complex binds the damaged DNA strand (Fitch et al. 2003, Wang et al. 2004, Moser et al. 2005, Camenisch et al. 2009, Oh et al. 2011).",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "deleted": [
+      {
+        "dbId": 6793421,
+        "displayName": "Deletion of instance: 73940",
+        "replacementInstances": [
+          5696394
+        ],
+        "deletedInstanceDbId": [
+          73940
+        ],
+        "className": "Deleted",
+        "schemaClass": "Deleted"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "hasEvent": [
+      {
+        "dbId": 5691004,
+        "displayName": "XPC binds RAD23 and CETN2",
+        "stId": "R-HSA-5691004",
+        "stIdVersion": "R-HSA-5691004.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "XPC binds RAD23 and CETN2"
+        ],
+        "releaseDate": "2004-03-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5696394
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5688127,
+            "displayName": "Centrosome protein centrin 2/caltractin 1 is part of the xeroderma pigmentosum group C complex that initiates global genome nucleotide excision repair",
+            "title": "Centrosome protein centrin 2/caltractin 1 is part of the xeroderma pigmentosum group C complex that initiates global genome nucleotide excision repair",
+            "journal": "J. Biol. Chem.",
+            "pages": "18665-72",
+            "pubMedIdentifier": 11279143,
+            "volume": 276,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11279143",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5688129,
+            "displayName": "Centrin 2 stimulates nucleotide excision repair by interacting with xeroderma pigmentosum group C protein",
+            "title": "Centrin 2 stimulates nucleotide excision repair by interacting with xeroderma pigmentosum group C protein",
+            "journal": "Mol. Cell. Biol.",
+            "pages": "5664-74",
+            "pubMedIdentifier": 15964821,
+            "volume": 25,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15964821",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5688128,
+            "displayName": "Purification and cloning of a nucleotide excision repair complex involving the xeroderma pigmentosum group C protein and a human homologue of yeast RAD23",
+            "title": "Purification and cloning of a nucleotide excision repair complex involving the xeroderma pigmentosum group C protein and a human homologue of yeast RAD23",
+            "journal": "EMBO J.",
+            "pages": "1831-43",
+            "pubMedIdentifier": 8168482,
+            "volume": 13,
+            "year": 1994,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8168482",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5688134,
+            "displayName": "A novel regulation mechanism of DNA repair by damage-induced and RAD23-dependent stabilization of xeroderma pigmentosum group C protein",
+            "title": "A novel regulation mechanism of DNA repair by damage-induced and RAD23-dependent stabilization of xeroderma pigmentosum group C protein",
+            "journal": "Genes Dev.",
+            "pages": "1630-45",
+            "pubMedIdentifier": 12815074,
+            "volume": 17,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12815074",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5691006,
+        "displayName": "XPC:RAD23:CETN2 and UV-DDB bind distorted dsDNA site",
+        "stId": "R-HSA-5691006",
+        "stIdVersion": "R-HSA-5691006.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "XPC:RAD23:CETN2 and UV-DDB bind distorted dsDNA site"
+        ],
+        "releaseDate": "2004-03-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5696394
+        ],
+        "literatureReference": [
+          5689289,
+          5688105,
+          5688943,
+          5688947,
+          5688950,
+          {
+            "dbId": 5689121,
+            "displayName": "UV-induced ubiquitylation of XPC protein mediated by UV-DDB-ubiquitin ligase complex",
+            "title": "UV-induced ubiquitylation of XPC protein mediated by UV-DDB-ubiquitin ligase complex",
+            "journal": "Cell",
+            "pages": "387-400",
+            "pubMedIdentifier": 15882621,
+            "volume": 121,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15882621",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5697029,
+            "displayName": "The ubiquitin ligase activity in the DDB2 and CSA complexes is differentially regulated by the COP9 signalosome in response to DNA damage",
+            "title": "The ubiquitin ligase activity in the DDB2 and CSA complexes is differentially regulated by the COP9 signalosome in response to DNA damage",
+            "journal": "Cell",
+            "pages": "357-67",
+            "pubMedIdentifier": 12732143,
+            "volume": 113,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12732143",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5688120,
+            "displayName": "Recognition of DNA damage by the Rad4 nucleotide excision repair protein",
+            "title": "Recognition of DNA damage by the Rad4 nucleotide excision repair protein",
+            "journal": "Nature",
+            "pages": "570-5",
+            "pubMedIdentifier": 17882165,
+            "volume": 449,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17882165",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5688954,
+            "displayName": "DDB1-DDB2 (xeroderma pigmentosum group E) protein complex recognizes a cyclobutane pyrimidine dimer, mismatches, apurinic/apyrimidinic sites, and compound lesions in DNA",
+            "title": "DDB1-DDB2 (xeroderma pigmentosum group E) protein complex recognizes a cyclobutane pyrimidine dimer, mismatches, apurinic/apyrimidinic sites, and compound lesions in DNA",
+            "journal": "J. Biol. Chem.",
+            "pages": "39982-9",
+            "pubMedIdentifier": 16223728,
+            "volume": 280,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16223728",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5688957,
+            "displayName": "Characterization of DNA recognition by the human UV-damaged DNA-binding protein",
+            "title": "Characterization of DNA recognition by the human UV-damaged DNA-binding protein",
+            "journal": "J. Biol. Chem.",
+            "pages": "20027-33",
+            "pubMedIdentifier": 10391953,
+            "volume": 274,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10391953",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5696638,
+            "displayName": "INO80 chromatin remodeling complex promotes the removal of UV lesions by the nucleotide excision repair pathway",
+            "title": "INO80 chromatin remodeling complex promotes the removal of UV lesions by the nucleotide excision repair pathway",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "17274-9",
+            "pubMedIdentifier": 20855601,
+            "volume": 107,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20855601",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5688946,
+            "displayName": "Structural basis of UV DNA-damage recognition by the DDB1-DDB2 complex",
+            "title": "Structural basis of UV DNA-damage recognition by the DDB1-DDB2 complex",
+            "journal": "Cell",
+            "pages": "1213-23",
+            "pubMedIdentifier": 19109893,
+            "volume": 135,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19109893",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5696631,
+            "displayName": "The Ino80 chromatin-remodeling complex restores chromatin structure during UV DNA damage repair",
+            "title": "The Ino80 chromatin-remodeling complex restores chromatin structure during UV DNA damage repair",
+            "journal": "J. Cell Biol.",
+            "pages": "1061-8",
+            "pubMedIdentifier": 21135142,
+            "volume": 191,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21135142",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "regulatedBy": [
+          {
+            "dbId": 5696636,
+            "displayName": "Positive regulation by 'INO80 complex [nucleoplasm]'",
+            "stId": "R-HSA-5696636",
+            "stIdVersion": "R-HSA-5696636.1",
+            "regulatedEntity": [
+              5691006
+            ],
+            "schemaClass": "PositiveRegulation",
+            "className": "PositiveRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 6782943,
+        "displayName": "UV-DDB ubiquitinates XPC",
+        "stId": "R-HSA-6782943",
+        "stIdVersion": "R-HSA-6782943.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "UV-DDB ubiquitinates XPC"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5696394
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5697049,
+            "displayName": "The DDB1-CUL4ADDB2 ubiquitin ligase is deficient in xeroderma pigmentosum group E and targets histone H2A at UV-damaged DNA sites",
+            "title": "The DDB1-CUL4ADDB2 ubiquitin ligase is deficient in xeroderma pigmentosum group E and targets histone H2A at UV-damaged DNA sites",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "2588-93",
+            "pubMedIdentifier": 16473935,
+            "volume": 103,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16473935",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5697035,
+            "displayName": "The molecular basis of CRL4DDB2/CSA ubiquitin ligase architecture, targeting, and activation",
+            "title": "The molecular basis of CRL4DDB2/CSA ubiquitin ligase architecture, targeting, and activation",
+            "journal": "Cell",
+            "pages": "1024-39",
+            "pubMedIdentifier": 22118460,
+            "volume": 147,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22118460",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          5689121,
+          {
+            "dbId": 5697043,
+            "displayName": "Histone H3 and H4 ubiquitylation by the CUL4-DDB-ROC1 ubiquitin ligase facilitates cellular response to DNA damage",
+            "title": "Histone H3 and H4 ubiquitylation by the CUL4-DDB-ROC1 ubiquitin ligase facilitates cellular response to DNA damage",
+            "journal": "Mol. Cell",
+            "pages": "383-94",
+            "pubMedIdentifier": 16678110,
+            "volume": 22,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16678110",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5696664,
+        "displayName": "PARP1 or PARP2 binds DDB2 at GG-NER site",
+        "stId": "R-HSA-5696664",
+        "stIdVersion": "R-HSA-5696664.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "PARP1 or PARP2 binds DDB2 at GG-NER site"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5696394
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5696650,
+            "displayName": "Role of poly(ADP-ribose) polymerase-1 in the removal of UV-induced DNA lesions by nucleotide excision repair",
+            "title": "Role of poly(ADP-ribose) polymerase-1 in the removal of UV-induced DNA lesions by nucleotide excision repair",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "1658-63",
+            "pubMedIdentifier": 23319653,
+            "volume": 110,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23319653",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5696656,
+            "displayName": "PARP1 promotes nucleotide excision repair through DDB2 stabilization and recruitment of ALC1",
+            "title": "PARP1 promotes nucleotide excision repair through DDB2 stabilization and recruitment of ALC1",
+            "journal": "J. Cell Biol.",
+            "pages": "235-49",
+            "pubMedIdentifier": 23045548,
+            "volume": 199,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23045548",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5696655,
+        "displayName": "PARP1 or PARP2 PARylates DDB2 and autoPARylates",
+        "stId": "R-HSA-5696655",
+        "stIdVersion": "R-HSA-5696655.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "PARP1 or PARP2 PARylates DDB2 and autoPARylates"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5696394
+        ],
+        "literatureReference": [
+          5696650,
+          5696656
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

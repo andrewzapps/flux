@@ -1,0 +1,444 @@
+{
+  "pathway_id": "R-HSA-168277",
+  "details": {
+    "dbId": 168277,
+    "displayName": "Influenza Virus Induced Apoptosis",
+    "stId": "R-HSA-168277",
+    "stIdVersion": "R-HSA-168277.8",
+    "created": {
+      "dbId": 168269,
+      "displayName": "Gillespie, ME, 2005-11-14 17:18:07",
+      "dateTime": "2005-11-14 22:18:07",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 9910874,
+      "displayName": "Shamovsky, Veronica, 2024-05-22",
+      "dateTime": "2024-05-22 12:05:06",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": true,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "Influenza Virus Induced Apoptosis"
+    ],
+    "releaseDate": "2005-04-11",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 5146782,
+        "displayName": "Gillespie, ME, 2013-11-18",
+        "dateTime": "2013-11-18 22:03:52",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "crossReference": [
+      {
+        "dbId": 12000646,
+        "displayName": "Mondo:0005812",
+        "databaseName": "Mondo",
+        "identifier": "0005812",
+        "url": "https://monarchinitiative.org/MONDO:0005812",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "disease": [
+      {
+        "dbId": 1660558,
+        "displayName": "influenza",
+        "databaseName": "DOID",
+        "definition": "A viral infectious disease that results_in infection, located_in respiratory tract, has_material_basis_in Influenzavirus A, has_material_basis_in Influenzavirus B, or has_material_basis_in Influenzavirus C, which are transmitted_by droplet spread of oronasal secretions during coughing, sneezing, or talking from an infected person. It is a highly contagious disease that affects birds and mammals and has_symptom chills, has_symptom fever, has_symptom sore throat, has_symptom runny nose, has_symptom muscle pains, has_symptom severe headache, has_symptom cough, and has_symptom weakness.",
+        "identifier": "8469",
+        "name": [
+          "influenza"
+        ],
+        "synonym": [
+          "Influenza with other manifestations (disorder)",
+          "Influenza with other manifestations NOS (disorder)",
+          "flu",
+          "Influenza with other manifestations",
+          "Influenza with non-respiratory manifestation (disorder)",
+          "influenza with non-respiratory manifestation"
+        ],
+        "url": "https://www.ebi.ac.uk/ols/ontologies/doid/terms?obo_id=DOID:8469",
+        "className": "Disease",
+        "schemaClass": "Disease"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 5146790,
+        "displayName": "Gillespie, ME, 2013-11-18",
+        "dateTime": "2013-11-18 22:13:46",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 168255,
+        "displayName": "Influenza Infection",
+        "stId": "R-HSA-168255",
+        "stIdVersion": "R-HSA-168255.6",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 5,
+        "name": [
+          "Influenza Infection"
+        ],
+        "releaseDate": "2006-01-23",
+        "releaseStatus": "UPDATED",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000646
+        ],
+        "literatureReference": [
+          {
+            "dbId": 195768,
+            "displayName": "Orthomyxoviridae: The Viruses and Their Replication",
+            "title": "Orthomyxoviridae: The Viruses and Their Replication",
+            "journal": "Fields Virology, 5th edition D.M. Knipe and P.M. Howley, Editors. 2006, Lippencott Williams and Wilkins: Philadelphia\nISBN-10: 0-7817-6060-7",
+            "pages": "1647-1689",
+            "pubMedIdentifier": 0,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/0",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/REACT_6145.3",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2020-03-16",
+        "hasEvent": [
+          168277
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 23187,
+      "displayName": "inflammatory cell apoptotic process",
+      "accession": "0006925",
+      "databaseName": "GO",
+      "definition": "Any apoptotic process in an inflammatory cell, any cell participating in the inflammatory response to a foreign substance e.g. neutrophil, macrophage.",
+      "name": "inflammatory cell apoptotic process",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0006925",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      195768
+    ],
+    "relatedSpecies": [
+      {
+        "dbId": 9031716,
+        "displayName": "Influenza A virus",
+        "name": [
+          "Influenza A virus"
+        ],
+        "taxId": "11320",
+        "crossReference": [
+          {
+            "dbId": 168241,
+            "displayName": "NCBI_taxonomy:11320",
+            "databaseName": "NCBI Taxonomy",
+            "identifier": "11320",
+            "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=11320",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "abbreviation": "FLU",
+        "className": "Species",
+        "schemaClass": "Species"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 170177,
+        "displayName": "Gale M, Jr, 2004-05-12 19:00:00",
+        "dateTime": "2004-05-12 23:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 169208,
+        "displayName": "Influenza A virus induces apoptosis in a variety of ways inc...",
+        "text": "Influenza A virus induces apoptosis in a variety of ways including activation of host TGF-beta by expression of viral NA, M1 and M2 proteins, and by the binding of viral PB1-F2 to host mitochondrial adenine nucleotide translocator 3 (ANT3).",
+        "literatureReference": [
+          {
+            "dbId": 169213,
+            "displayName": "Exploitation of the Herpes simplex virus translocating protein VP22 to carry influenza virus proteins into cells for studies of apoptosis: direct confirmation that neuraminidase induces apoptosis and indications that other proteins may have a role",
+            "title": "Exploitation of the Herpes simplex virus translocating protein VP22 to carry influenza virus proteins into cells for studies of apoptosis: direct confirmation that neuraminidase induces apoptosis and indications that other proteins may have a role",
+            "journal": "Arch Virol",
+            "pages": "961-79",
+            "pubMedIdentifier": 12021867,
+            "volume": 147,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12021867",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 169215,
+            "displayName": "Role of neuraminidase in influenza virus-induced apoptosis",
+            "title": "Role of neuraminidase in influenza virus-induced apoptosis",
+            "journal": "J Gen Virol",
+            "pages": "137-46",
+            "pubMedIdentifier": 9934696,
+            "volume": 80,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9934696",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 169225,
+            "displayName": "Influenza virus ns1 protein induces apoptosis in cultured cells",
+            "title": "Influenza virus ns1 protein induces apoptosis in cultured cells",
+            "journal": "J Virol",
+            "pages": "7875-81",
+            "pubMedIdentifier": 11483732,
+            "volume": 75,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11483732",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 169176,
+            "displayName": "NF-kappaB-dependent induction of tumor necrosis factor-related apoptosis-inducing ligand (TRAIL) and Fas/FasL is crucial for efficient influenza virus propagation",
+            "title": "NF-kappaB-dependent induction of tumor necrosis factor-related apoptosis-inducing ligand (TRAIL) and Fas/FasL is crucial for efficient influenza virus propagation",
+            "journal": "J Biol Chem",
+            "pages": "30931-7",
+            "pubMedIdentifier": 15143063,
+            "volume": 279,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15143063",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 169178,
+            "displayName": "Induction of programmed cell death (apoptosis) by influenza virus infection in tissue culture cells",
+            "title": "Induction of programmed cell death (apoptosis) by influenza virus infection in tissue culture cells",
+            "journal": "J Gen Virol",
+            "pages": "2347-55",
+            "pubMedIdentifier": 7504071,
+            "volume": 74,
+            "year": 1993,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7504071",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 169186,
+            "displayName": "NS1 protein of influenza A virus down-regulates apoptosis",
+            "title": "NS1 protein of influenza A virus down-regulates apoptosis",
+            "journal": "J Virol",
+            "pages": "1617-25",
+            "pubMedIdentifier": 11799156,
+            "volume": 76,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11799156",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9791274,
+        "displayName": "Update Tracker - [Pathway:168277] Influenza Virus Induced Apoptosis - v31:[add_removeLiteratureReference]",
+        "action": [
+          "add_removeLiteratureReference"
+        ],
+        "updatedInstance": [
+          168277
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9784543,
+        "displayName": "Update Tracker - [Pathway:168277] Influenza Virus Induced Apoptosis - v54:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          168277
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9786856,
+        "displayName": "Update Tracker - [Pathway:168277] Influenza Virus Induced Apoptosis - v47:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          168277
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9791906,
+        "displayName": "Update Tracker - [Pathway:168277] Influenza Virus Induced Apoptosis - v25:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          168277
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2015-09-30",
+    "hasEvent": [
+      {
+        "dbId": 168865,
+        "displayName": "NA activation of TGF-beta",
+        "stId": "R-HSA-168865",
+        "stIdVersion": "R-HSA-168865.7",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "NA activation of TGF-beta"
+        ],
+        "releaseDate": "2006-01-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000646
+        ],
+        "eventOf": [
+          168277
+        ],
+        "literatureReference": [
+          169215,
+          {
+            "dbId": 6791030,
+            "displayName": "Influenza viral neuraminidase primes bacterial coinfection through TGF-β-mediated expression of host cell receptors",
+            "title": "Influenza viral neuraminidase primes bacterial coinfection through TGF-β-mediated expression of host cell receptors",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "238-43",
+            "pubMedIdentifier": 25535343,
+            "volume": 112,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25535343",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 168878,
+        "displayName": "PB1-F2 binds to the mitochondrial adenine nucleotide translocator 3 ANT3, inducing apoptosis",
+        "stId": "R-HSA-168878",
+        "stIdVersion": "R-HSA-168878.7",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "PB1-F2 binds to the mitochondrial adenine nucleotide translocator 3 ANT3, inducing apoptosis"
+        ],
+        "releaseDate": "2006-01-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000646
+        ],
+        "eventOf": [
+          168277
+        ],
+        "literatureReference": [
+          {
+            "dbId": 169192,
+            "displayName": "PB1-F2, an influenza A virus-encoded proapoptotic mitochondrial protein, creates variably sized pores in planar lipid membranes",
+            "title": "PB1-F2, an influenza A virus-encoded proapoptotic mitochondrial protein, creates variably sized pores in planar lipid membranes",
+            "journal": "J Virol",
+            "pages": "6304-12",
+            "pubMedIdentifier": 15163724,
+            "volume": 78,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15163724",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

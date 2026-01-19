@@ -1,0 +1,1046 @@
+{
+  "pathway_id": "R-HSA-9645460",
+  "details": {
+    "dbId": 9645460,
+    "displayName": "Alpha-protein kinase 1 signaling pathway",
+    "stId": "R-HSA-9645460",
+    "stIdVersion": "R-HSA-9645460.3",
+    "created": {
+      "dbId": 9645472,
+      "displayName": "Shamovsky, Veronica, 2019-05-12",
+      "dateTime": "2019-05-12 22:24:02",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 12838712,
+      "displayName": "Weiser, Joel, 2025-10-24",
+      "dateTime": "2025-10-24 18:04:13",
+      "note": "BioModels reference database creation",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "Alpha-protein kinase 1 signaling pathway",
+      "ALPK1 signaling pathway"
+    ],
+    "releaseDate": "2019-09-10",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 9645656,
+        "displayName": "Shamovsky, Veronica, 2019-05-17",
+        "dateTime": "2019-05-17 01:25:08",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "crossReference": [
+      {
+        "dbId": 12838752,
+        "displayName": "BioModels Database:BIOMD0000000477",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000477",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000477",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 70101,
+        "displayName": "cytosol",
+        "accession": "0005829",
+        "databaseName": "GO",
+        "definition": "The part of the cytoplasm that does not contain organelles but which does contain other particulate matter, such as protein complexes.",
+        "name": "cytosol",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005829",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 9657757,
+        "displayName": "Shamovsky, Veronica, 2019-08-09",
+        "dateTime": "2019-08-09 02:58:44",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 168249,
+        "displayName": "Innate Immune System",
+        "stId": "R-HSA-168249",
+        "stIdVersion": "R-HSA-168249.11",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 10,
+        "name": [
+          "Innate Immune System"
+        ],
+        "releaseDate": "2005-06-13",
+        "releaseStatus": "UPDATED",
+        "speciesName": "Homo sapiens",
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/REACT_6802.2",
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2023-09-13",
+        "hasEvent": [
+          9645460
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 262515,
+      "displayName": "cytoplasmic pattern recognition receptor signaling pathway",
+      "accession": "0002753",
+      "databaseName": "GO",
+      "definition": "The series of molecular signals initiated by the binding of a ligand from another organism to a cytoplasmic pattern recognition receptor (PRR). PRRs bind pathogen-associated molecular pattern (PAMPs), structures conserved among microbial species.",
+      "name": "cytoplasmic pattern recognition receptor signaling pathway",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0002753",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 9645517,
+        "displayName": "ADP-heptose: A new innate immune modulator",
+        "title": "ADP-heptose: A new innate immune modulator",
+        "journal": "Carbohydr. Res.",
+        "pages": "123-128",
+        "pubMedIdentifier": 30684847,
+        "volume": 473,
+        "year": 2019,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/30684847",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9645451,
+        "displayName": "Alpha-kinase 1 is a cytosolic innate immune receptor for bacterial ADP-heptose",
+        "title": "Alpha-kinase 1 is a cytosolic innate immune receptor for bacterial ADP-heptose",
+        "journal": "Nature",
+        "pages": "122-126",
+        "pubMedIdentifier": 30111836,
+        "volume": 561,
+        "year": 2018,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/30111836",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10803928,
+        "displayName": "Alpha-protein kinase 1 signaling pathway",
+        "stId": "R-GGA-9645460",
+        "stIdVersion": "R-GGA-9645460.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Alpha-protein kinase 1 signaling pathway",
+          "ALPK1 signaling pathway"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          9645460
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10707639,
+        "displayName": "Alpha-protein kinase 1 signaling pathway",
+        "stId": "R-XTR-9645460",
+        "stIdVersion": "R-XTR-9645460.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Alpha-protein kinase 1 signaling pathway",
+          "ALPK1 signaling pathway"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          9645460
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10536182,
+        "displayName": "Alpha-protein kinase 1 signaling pathway",
+        "stId": "R-SSC-9645460",
+        "stIdVersion": "R-SSC-9645460.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Alpha-protein kinase 1 signaling pathway",
+          "ALPK1 signaling pathway"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          9645460
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10424119,
+        "displayName": "Alpha-protein kinase 1 signaling pathway",
+        "stId": "R-BTA-9645460",
+        "stIdVersion": "R-BTA-9645460.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Alpha-protein kinase 1 signaling pathway",
+          "ALPK1 signaling pathway"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          9645460
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10310622,
+        "displayName": "Alpha-protein kinase 1 signaling pathway",
+        "stId": "R-CFA-9645460",
+        "stIdVersion": "R-CFA-9645460.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Alpha-protein kinase 1 signaling pathway",
+          "ALPK1 signaling pathway"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          9645460
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10204711,
+        "displayName": "Alpha-protein kinase 1 signaling pathway",
+        "stId": "R-RNO-9645460",
+        "stIdVersion": "R-RNO-9645460.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Alpha-protein kinase 1 signaling pathway",
+          "ALPK1 signaling pathway"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          9645460
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10089313,
+        "displayName": "Alpha-protein kinase 1 signaling pathway",
+        "stId": "R-MMU-9645460",
+        "stIdVersion": "R-MMU-9645460.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Alpha-protein kinase 1 signaling pathway",
+          "ALPK1 signaling pathway"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          9645460
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 9647756,
+        "displayName": "Gillespie, Marc E, 2019-06-03",
+        "dateTime": "2019-06-03 16:30:42",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 9652842,
+        "displayName": "Shao, Feng, 2019-07-08",
+        "dateTime": "2019-07-08 20:00:08",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 9645484,
+        "displayName": "Immune recognition of pathogen-associated molecular patterns...",
+        "text": "Immune recognition of pathogen-associated molecular patterns (PAMPs) by pattern recognition receptors (PRR) often activates proinflammatory nuclear factor kappa B (NF-κB) signalling. Lipopolysaccharide (LPS) is a well-known PAMP produced by gram-negative bacteria. LPS is recognized by toll like receptor 4 (TLR4) and is a strong activator of NF-κB inflammatory responses (Akashi S et al. 2003). LPS is also recognized in the cytosol by mouse caspase-11 and related human caspase-4 and caspase-5, which stimulate pyroptosis, a proinflammatory form of cell death (Kayagaki N et al. 2011; Shi J et al. 2015). Key metabolic intermediates in LPS biosynthesis, d-glycero-β-d-manno-heptose 1,7-bisphosphate (HBP) and ADP L-glycero-β-d-manno-heptose (ADP-heptose) were reported to activate the NF-κB pathway and trigger the innate immune responses (Milivojevic M et al. 2017; Zimmermann S et al. 2017; Zhou P et al. 2018; García-Weber D; 2018). ADP-heptose but not HBP can enter host cells autonomously (Zhou P et al. 2018). During infection, ADP-heptose or HBP translocate into the host cytosol where their presence is sensed by alpha-protein kinase 1 (ALPK1) (Zimmermann S et al. 2017; Zhou P et al. 2018). ADP-heptose directly binds and activates ALPK1 (Garcia-Weber D et al. 2018; Zhou P et al. 2018); instead, HBP is converted by host-derived adenylyltransferases, such as nicotinamide nucleotide adenylyltransferases, to ADP-heptose 7-P, a substrate which can then activate ALPK1 (Zhou P et al. 2018). The ADP-heptose binding to ALPK1 is thought to trigger conformational changes and stimulate the kinase domain of ALPK1 (Zhou P et al. 2018). ALPK1 kinase activity in turn leads to the phosphorylation-dependent oligomerization of the tumor necrosis factor (TNF-α) receptor–associated factor (TRAF)–interacting protein with the forkhead-associated domain (TIFA) (Zimmermann S et al. 2017; Zhou P et al. 2018). This process activates TRAF6 oligomerization and ubiquitination, and the recruitment of transforming growth factor β-activated kinase 1 (TAK1)-binding protein 2 (TAB2), a component of the TAK1 (MAP3K7) complex (Ea CK et al. 2004; Gaudet RG et al. 2017). This TIFA oligomer signaling platform was given the term: TIFAsome. TIFAsome-activated TAK1 induces NF-κB nuclear translocation and proinflammatory gene expression. The ALPK1-TIFA signaling pathway has been identified in human embryonic kidney cells, intestinal epithelial cells, gastric cells and cervical cancer cells (Gaudet RG et al. 2015, 2017; Stein SC et al. 2017; Gall A et al. 2017; Zimmermann S et al. 2017; Milivojevic M et al. 2017; Zhou P et al. 2018). In vivo studies demonstrate that ADP-heptose and Burkholderia cenocepacia trigger massive inflammatory responses with increased production of several NF-κB-dependent cytokines and chemokines in wild type (WT), but not in Alpk1-/- mice (Zhou P et al. 2018).<p>This Reactome module describes ALPK1 as a cytosolic innate immune receptor for bacterial ADP-heptose.",
+        "literatureReference": [
+          9645451,
+          {
+            "dbId": 9645436,
+            "displayName": "Innate Recognition of Intracellular Bacterial Growth Is Driven by the TIFA-Dependent Cytosolic Surveillance Pathway",
+            "title": "Innate Recognition of Intracellular Bacterial Growth Is Driven by the TIFA-Dependent Cytosolic Surveillance Pathway",
+            "journal": "Cell Rep",
+            "pages": "1418-1430",
+            "pubMedIdentifier": 28514661,
+            "volume": 19,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28514661",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9645437,
+            "displayName": "INNATE IMMUNITY. Cytosolic detection of the bacterial metabolite HBP activates TIFA-dependent innate immunity",
+            "title": "INNATE IMMUNITY. Cytosolic detection of the bacterial metabolite HBP activates TIFA-dependent innate immunity",
+            "journal": "Science",
+            "pages": "1251-5",
+            "pubMedIdentifier": 26068852,
+            "volume": 348,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/26068852",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9645486,
+            "displayName": "ALPK1 controls TIFA/TRAF6-dependent innate immunity against heptose-1,7-bisphosphate of gram-negative bacteria",
+            "title": "ALPK1 controls TIFA/TRAF6-dependent innate immunity against heptose-1,7-bisphosphate of gram-negative bacteria",
+            "journal": "PLoS Pathog.",
+            "pages": "e1006224",
+            "pubMedIdentifier": 28222186,
+            "volume": 13,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28222186",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2423816,
+            "displayName": "Lipopolysaccharide interaction with cell surface Toll-like receptor 4-MD-2: higher affinity than that with MD-2 or CD14",
+            "title": "Lipopolysaccharide interaction with cell surface Toll-like receptor 4-MD-2: higher affinity than that with MD-2 or CD14",
+            "journal": "J. Exp. Med.",
+            "pages": "1035-42",
+            "pubMedIdentifier": 14517279,
+            "volume": 198,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14517279",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9645483,
+            "displayName": "ALPK1- and TIFA-Dependent Innate Immune Response Triggered by the Helicobacter pylori Type IV Secretion System",
+            "title": "ALPK1- and TIFA-Dependent Innate Immune Response Triggered by the Helicobacter pylori Type IV Secretion System",
+            "journal": "Cell Rep",
+            "pages": "2384-2395",
+            "pubMedIdentifier": 28877472,
+            "volume": 20,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28877472",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9645381,
+            "displayName": "TIFA Signaling in Gastric Epithelial Cells Initiates the <i>cag</i> Type 4 Secretion System-Dependent Innate Immune Response to <i>Helicobacter pylori</i> Infection",
+            "title": "TIFA Signaling in Gastric Epithelial Cells Initiates the <i>cag</i> Type 4 Secretion System-Dependent Innate Immune Response to <i>Helicobacter pylori</i> Infection",
+            "journal": "MBio",
+            "pubMedIdentifier": 28811347,
+            "volume": 8,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28811347",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9652838,
+            "displayName": "Inflammatory caspases are innate immune receptors for intracellular LPS",
+            "title": "Inflammatory caspases are innate immune receptors for intracellular LPS",
+            "journal": "Nature",
+            "pages": "187-92",
+            "pubMedIdentifier": 25119034,
+            "volume": 514,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25119034",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9645463,
+            "displayName": "TIFA activates IkappaB kinase (IKK) by promoting oligomerization and ubiquitination of TRAF6",
+            "title": "TIFA activates IkappaB kinase (IKK) by promoting oligomerization and ubiquitination of TRAF6",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "15318-23",
+            "pubMedIdentifier": 15492226,
+            "volume": 101,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15492226",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9652835,
+            "displayName": "Non-canonical inflammasome activation targets caspase-11",
+            "title": "Non-canonical inflammasome activation targets caspase-11",
+            "journal": "Nature",
+            "pages": "117-21",
+            "pubMedIdentifier": 22002608,
+            "volume": 479,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22002608",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9645443,
+            "displayName": "Helicobacter pylori modulates host cell responses by CagT4SS-dependent translocation of an intermediate metabolite of LPS inner core heptose biosynthesis",
+            "title": "Helicobacter pylori modulates host cell responses by CagT4SS-dependent translocation of an intermediate metabolite of LPS inner core heptose biosynthesis",
+            "journal": "PLoS Pathog.",
+            "pages": "e1006514",
+            "pubMedIdentifier": 28715499,
+            "volume": 13,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28715499",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9645491,
+            "displayName": "ADP-heptose is a newly identified pathogen-associated molecular pattern of <i>Shigella flexneri</i>",
+            "title": "ADP-heptose is a newly identified pathogen-associated molecular pattern of <i>Shigella flexneri</i>",
+            "journal": "EMBO Rep.",
+            "pubMedIdentifier": 30455202,
+            "volume": 19,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/30455202",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "doi": "10.3180/R-HSA-9645460.1",
+    "hasDiagram": true,
+    "hasEHLD": false,
+    "hasEvent": [
+      {
+        "dbId": 9645428,
+        "displayName": "ALPK1 binds ADP-heptose",
+        "stId": "R-HSA-9645428",
+        "stIdVersion": "R-HSA-9645428.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "ALPK1 binds ADP-heptose"
+        ],
+        "releaseDate": "2019-09-10",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9645460
+        ],
+        "literatureReference": [
+          9645451,
+          9645491
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9645524,
+        "displayName": "ALPK1:ADP-heptose binds TIFA",
+        "stId": "R-HSA-9645524",
+        "stIdVersion": "R-HSA-9645524.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "ALPK1:ADP-heptose binds TIFA"
+        ],
+        "releaseDate": "2019-09-10",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9645460
+        ],
+        "literatureReference": [
+          9645451
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9645535,
+        "displayName": "ALPK1 phosphorylates TIFA",
+        "stId": "R-HSA-9645535",
+        "stIdVersion": "R-HSA-9645535.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "ALPK1 phosphorylates TIFA"
+        ],
+        "releaseDate": "2019-09-10",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9645460
+        ],
+        "literatureReference": [
+          9645451
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9645481,
+        "displayName": "TIFA oligomerization",
+        "stId": "R-HSA-9645481",
+        "stIdVersion": "R-HSA-9645481.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "TIFA oligomerization"
+        ],
+        "releaseDate": "2019-09-10",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9645460
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9645476,
+            "displayName": "Uncovering the Mechanism of Forkhead-Associated Domain-Mediated TIFA Oligomerization That Plays a Central Role in Immune Responses",
+            "title": "Uncovering the Mechanism of Forkhead-Associated Domain-Mediated TIFA Oligomerization That Plays a Central Role in Immune Responses",
+            "journal": "Biochemistry",
+            "pages": "6219-29",
+            "pubMedIdentifier": 26389808,
+            "volume": 54,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/26389808",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9645520,
+        "displayName": "ALPK1:ADP-heptose:TIFA oligomer recruits TRAF6",
+        "stId": "R-HSA-9645520",
+        "stIdVersion": "R-HSA-9645520.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "ALPK1:ADP-heptose:TIFA oligomer recruits TRAF6"
+        ],
+        "releaseDate": "2019-09-10",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9645460
+        ],
+        "literatureReference": [
+          9645451,
+          9645463
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9645501,
+        "displayName": "TRAF6 oligomerizes within the ALPK1:ADP-heptose:TIFA oligomer complex",
+        "stId": "R-HSA-9645501",
+        "stIdVersion": "R-HSA-9645501.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "TRAF6 oligomerizes within the ALPK1:ADP-heptose:TIFA oligomer complex"
+        ],
+        "releaseDate": "2019-09-10",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9645460
+        ],
+        "literatureReference": [
+          9645476
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9645414,
+        "displayName": "Auto ubiquitination of TRAF6 bound to ALPK1:ADP-heptose:TIFA oligomer",
+        "stId": "R-HSA-9645414",
+        "stIdVersion": "R-HSA-9645414.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Auto ubiquitination of TRAF6 bound to ALPK1:ADP-heptose:TIFA oligomer"
+        ],
+        "releaseDate": "2019-09-10",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9645460
+        ],
+        "literatureReference": [
+          {
+            "dbId": 202511,
+            "displayName": "Site-specific Lys-63-linked tumor necrosis factor receptor-associated factor 6 auto-ubiquitination is a critical determinant of I kappa B kinase activation",
+            "title": "Site-specific Lys-63-linked tumor necrosis factor receptor-associated factor 6 auto-ubiquitination is a critical determinant of I kappa B kinase activation",
+            "journal": "J Biol Chem",
+            "pages": "4102-12",
+            "pubMedIdentifier": 17135271,
+            "volume": 282,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17135271",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "uncertain",
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 9645394,
+        "displayName": "Activated TRAF6 synthesizes unanchored polyubiquitin chains upon ALPK1:ADP-heptose stimulation ",
+        "stId": "R-HSA-9645394",
+        "stIdVersion": "R-HSA-9645394.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Activated TRAF6 synthesizes unanchored polyubiquitin chains upon ALPK1:ADP-heptose stimulation "
+        ],
+        "releaseDate": "2019-09-10",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9645460
+        ],
+        "literatureReference": [
+          {
+            "dbId": 434128,
+            "displayName": "Direct activation of protein kinases by unanchored polyubiquitin chains",
+            "title": "Direct activation of protein kinases by unanchored polyubiquitin chains",
+            "journal": "Nature",
+            "pubMedIdentifier": 19675569,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19675569",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Polymerisation"
+      },
+      {
+        "dbId": 9645406,
+        "displayName": "ALPK1:ADP-heptose:p-T9-TIFA oligomer:K63pUb-TRAF6 oligomer recruits MAP3K7 (TAK1)",
+        "stId": "R-HSA-9645406",
+        "stIdVersion": "R-HSA-9645406.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "ALPK1:ADP-heptose:p-T9-TIFA oligomer:K63pUb-TRAF6 oligomer recruits MAP3K7 (TAK1)"
+        ],
+        "releaseDate": "2019-09-10",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9645460
+        ],
+        "literatureReference": [
+          {
+            "dbId": 202523,
+            "displayName": "Ubiquitin-mediated activation of TAK1 and IKK",
+            "title": "Ubiquitin-mediated activation of TAK1 and IKK",
+            "journal": "Oncogene",
+            "pages": "3214-26",
+            "pubMedIdentifier": 17496917,
+            "volume": 26,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17496917",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          434128,
+          {
+            "dbId": 208226,
+            "displayName": "TAB2 and TAB3 activate the NF-kappaB pathway through binding to polyubiquitin chains",
+            "title": "TAB2 and TAB3 activate the NF-kappaB pathway through binding to polyubiquitin chains",
+            "journal": "Mol Cell",
+            "pages": "535-48",
+            "pubMedIdentifier": 15327770,
+            "volume": 15,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15327770",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9645442,
+        "displayName": "Auto phosphorylation of TAK1 within the ALPK1:ADP-heptose:p-T9-TIFA:pUb-TRAF6: free K63 pUb:TAB1:TAB2/TAB3 :MAP3K7 complex",
+        "stId": "R-HSA-9645442",
+        "stIdVersion": "R-HSA-9645442.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Auto phosphorylation of TAK1 within the ALPK1:ADP-heptose:p-T9-TIFA:pUb-TRAF6: free K63 pUb:TAB1:TAB2/TAB3 :MAP3K7 complex"
+        ],
+        "releaseDate": "2019-09-10",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9645460
+        ],
+        "literatureReference": [
+          {
+            "dbId": 2586636,
+            "displayName": "Phosphorylation-dependent activation of TAK1 mitogen-activated protein kinase kinase kinase by TAB1",
+            "title": "Phosphorylation-dependent activation of TAK1 mitogen-activated protein kinase kinase kinase by TAB1",
+            "journal": "FEBS Lett.",
+            "pages": "141-5",
+            "pubMedIdentifier": 10838074,
+            "volume": 474,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10838074",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2586622,
+            "displayName": "An evolutionarily conserved motif in the TAB1 C-terminal region is necessary for interaction with and activation of TAK1 MAPKKK",
+            "title": "An evolutionarily conserved motif in the TAB1 C-terminal region is necessary for interaction with and activation of TAK1 MAPKKK",
+            "journal": "J. Biol. Chem.",
+            "pages": "24396-400",
+            "pubMedIdentifier": 11323434,
+            "volume": 276,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11323434",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 169931,
+            "displayName": "TAB1: an activator of the TAK1 MAPKKK in TGF-beta signal transduction",
+            "title": "TAB1: an activator of the TAK1 MAPKKK in TGF-beta signal transduction",
+            "journal": "Science",
+            "pages": "1179-82",
+            "pubMedIdentifier": 8638164,
+            "volume": 272,
+            "year": 1996,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8638164",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 438014,
+            "displayName": "Essential function for the kinase TAK1 in innate and adaptive immune responses",
+            "title": "Essential function for the kinase TAK1 in innate and adaptive immune responses",
+            "journal": "Nat Immunol",
+            "pages": "1087-95",
+            "pubMedIdentifier": 16186825,
+            "volume": 6,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16186825",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2586644,
+            "displayName": "Structural basis for the interaction of TAK1 kinase with its activating protein TAB1",
+            "title": "Structural basis for the interaction of TAK1 kinase with its activating protein TAB1",
+            "journal": "J. Mol. Biol.",
+            "pages": "1013-20",
+            "pubMedIdentifier": 16289117,
+            "volume": 354,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16289117",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 433972,
+            "displayName": "TAK1, but not TAB1 or TAB2, plays an essential role in multiple signaling pathways in vivo",
+            "title": "TAK1, but not TAB1 or TAB2, plays an essential role in multiple signaling pathways in vivo",
+            "journal": "Genes Dev",
+            "pages": "2668-81",
+            "pubMedIdentifier": 16260493,
+            "volume": 19,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16260493",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 450183,
+            "displayName": "TAK1 mitogen-activated protein kinase kinase kinase is activated by autophosphorylation within its activation loop",
+            "title": "TAK1 mitogen-activated protein kinase kinase kinase is activated by autophosphorylation within its activation loop",
+            "journal": "J Biol Chem",
+            "pages": "7359-64",
+            "pubMedIdentifier": 10702308,
+            "volume": 275,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10702308",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

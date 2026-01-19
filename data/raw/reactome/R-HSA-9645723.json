@@ -1,0 +1,533 @@
+{
+  "pathway_id": "R-HSA-9645723",
+  "details": {
+    "dbId": 9645723,
+    "displayName": "Diseases of programmed cell death",
+    "stId": "R-HSA-9645723",
+    "stIdVersion": "R-HSA-9645723.8",
+    "created": {
+      "dbId": 9645721,
+      "displayName": "Orlic-Milacic, Marija, 2019-05-17",
+      "dateTime": "2019-05-17 17:24:22",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 9847082,
+      "displayName": "Weiser, Joel, 2023-10-12",
+      "dateTime": "2023-10-12 00:40:25",
+      "note": "Pathway updated date",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": true,
+    "isInferred": false,
+    "maxDepth": 5,
+    "name": [
+      "Diseases of programmed cell death"
+    ],
+    "releaseDate": "2019-09-10",
+    "speciesName": "Homo sapiens",
+    "crossReference": [
+      {
+        "dbId": 12000843,
+        "displayName": "Mondo:0005559",
+        "databaseName": "Mondo",
+        "identifier": "0005559",
+        "url": "https://monarchinitiative.org/MONDO:0005559",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "disease": [
+      {
+        "dbId": 5649738,
+        "displayName": "neurodegenerative disease",
+        "databaseName": "DOID",
+        "definition": "A central nervous system disease that results_in the progressive deterioration of function or structure of neurons.",
+        "identifier": "1289",
+        "name": [
+          "neurodegenerative disease"
+        ],
+        "synonym": [
+          "degenerative disease",
+          "Neurodegenerative disease"
+        ],
+        "url": "https://www.ebi.ac.uk/ols/ontologies/doid/terms?obo_id=DOID:1289",
+        "className": "Disease",
+        "schemaClass": "Disease"
+      },
+      {
+        "dbId": 1500689,
+        "displayName": "cancer",
+        "databaseName": "DOID",
+        "definition": "A disease of cellular proliferation that is malignant and primary, characterized by uncontrolled cellular proliferation, local cell invasion and metastasis.",
+        "identifier": "162",
+        "name": [
+          "cancer"
+        ],
+        "synonym": [
+          "malignant tumor",
+          "malignant neoplasm",
+          "primary cancer"
+        ],
+        "url": "https://www.ebi.ac.uk/ols/ontologies/doid/terms?obo_id=DOID:162",
+        "className": "Disease",
+        "schemaClass": "Disease"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 1643685,
+        "displayName": "Disease",
+        "stId": "R-HSA-1643685",
+        "stIdVersion": "R-HSA-1643685.19",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 11,
+        "name": [
+          "Disease"
+        ],
+        "releaseDate": "2011-12-06",
+        "releaseStatus": "UPDATED",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12000659,
+            "displayName": "Mondo:0000001",
+            "databaseName": "Mondo",
+            "identifier": "0000001",
+            "url": "https://monarchinitiative.org/MONDO:0000001",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2023-06-07",
+        "hasEvent": [
+          9645723
+        ],
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      }
+    ],
+    "figure": [
+      {
+        "dbId": 9750826,
+        "displayName": "/figures/ehld/R-HSA-9645723.svg",
+        "url": "/figures/ehld/R-HSA-9645723.svg",
+        "className": "Figure",
+        "schemaClass": "Figure"
+      }
+    ],
+    "literatureReference": [
+      {
+        "dbId": 9645801,
+        "displayName": "Apoptosis and cancer: mutations within caspase genes",
+        "title": "Apoptosis and cancer: mutations within caspase genes",
+        "journal": "J. Med. Genet.",
+        "pages": "497-510",
+        "pubMedIdentifier": 19505876,
+        "volume": 46,
+        "year": 2009,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/19505876",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9645787,
+        "displayName": "Apoptosis in cancer: from pathogenesis to treatment",
+        "title": "Apoptosis in cancer: from pathogenesis to treatment",
+        "journal": "J. Exp. Clin. Cancer Res.",
+        "pages": "87",
+        "pubMedIdentifier": 21943236,
+        "volume": 30,
+        "year": 2011,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/21943236",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9645798,
+        "displayName": "Programmed cell removal: a new obstacle in the road to developing cancer",
+        "title": "Programmed cell removal: a new obstacle in the road to developing cancer",
+        "journal": "Nat. Rev. Cancer",
+        "pages": "58-67",
+        "pubMedIdentifier": 22158022,
+        "volume": 12,
+        "year": 2011,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/22158022",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9645793,
+        "displayName": "Evading apoptosis in cancer",
+        "title": "Evading apoptosis in cancer",
+        "journal": "Trends Cell Biol.",
+        "pages": "620-33",
+        "pubMedIdentifier": 23958396,
+        "volume": 23,
+        "year": 2013,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/23958396",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9645794,
+        "displayName": "A fate worse than death: apoptosis as an oncogenic process",
+        "title": "A fate worse than death: apoptosis as an oncogenic process",
+        "journal": "Nat. Rev. Cancer",
+        "pages": "539-48",
+        "pubMedIdentifier": 27364482,
+        "volume": 16,
+        "year": 2016,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/27364482",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 9645783,
+        "displayName": "Programmed cell death is frequently impaired in cancer and i...",
+        "text": "Programmed cell death is frequently impaired in cancer and is thought to significantly contribute to resistance to chemotherapy. Mutations and perturbations in expression of different proteins involved in programmed cell death, such as TP53 (p53), BH3-only family proteins, caspases and their regulators enable malignant cells to evade apoptosis (Ghavami et al. 2009, Chao et al. 2011, Wong 2011, Fernald and Kurokawa 2013, Ichim and Tait 2016). ",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9776071,
+        "displayName": "Update Tracker - [Pathway:9645723] Diseases of programmed cell death - v78:[add_removeHasEvent]",
+        "action": [
+          "add_removeHasEvent"
+        ],
+        "updatedInstance": [
+          9645723
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9776108,
+        "displayName": "Update Tracker - [Pathway:9645723] Diseases of programmed cell death - v77:[addHasEvent, updateContainedPathway, updateIndirectRLE]",
+        "action": [
+          "addHasEvent",
+          "updateContainedPathway",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          9645723
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9776320,
+        "displayName": "Update Tracker - [Pathway:9645723] Diseases of programmed cell death - v76:[addHasEvent]",
+        "action": [
+          "addHasEvent"
+        ],
+        "updatedInstance": [
+          9645723
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9847015,
+        "displayName": "Update Tracker - [Pathway:9645723] Diseases of programmed cell death - v82:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          9645723
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9776836,
+        "displayName": "Update Tracker - [Pathway:9645723] Diseases of programmed cell death - v74:[addHasEvent]",
+        "action": [
+          "addHasEvent"
+        ],
+        "updatedInstance": [
+          9645723
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9777372,
+        "displayName": "Update Tracker - [Pathway:9645723] Diseases of programmed cell death - v72:[addHasEvent]",
+        "action": [
+          "addHasEvent"
+        ],
+        "updatedInstance": [
+          9645723
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": true,
+    "hasEHLD": true,
+    "lastUpdatedDate": "2022-09-14",
+    "hasEvent": [
+      {
+        "dbId": 9693928,
+        "displayName": "Defective RIPK1-mediated regulated necrosis",
+        "stId": "R-HSA-9693928",
+        "stIdVersion": "R-HSA-9693928.5",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "Defective RIPK1-mediated regulated necrosis"
+        ],
+        "releaseDate": "2020-09-15",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12838760,
+            "displayName": "BioModels Database:BIOMD0000000407",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000407",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000407",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12000840,
+            "displayName": "Mondo:0003847",
+            "databaseName": "Mondo",
+            "identifier": "0003847",
+            "url": "https://monarchinitiative.org/MONDO:0003847",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          9645723
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9693924,
+            "displayName": "Necroptosis in development and diseases",
+            "title": "Necroptosis in development and diseases",
+            "journal": "Genes Dev.",
+            "pages": "327-340",
+            "pubMedIdentifier": 29593066,
+            "volume": 32,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29593066",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/R-HSA-9693928.1",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2022-09-14",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 9710421,
+        "displayName": "Defective pyroptosis",
+        "stId": "R-HSA-9710421",
+        "stIdVersion": "R-HSA-9710421.5",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Defective pyroptosis"
+        ],
+        "releaseDate": "2021-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12000842,
+            "displayName": "Mondo:0004989",
+            "databaseName": "Mondo",
+            "identifier": "0004989",
+            "url": "https://monarchinitiative.org/MONDO:0004989",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          9645723
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9710028,
+            "displayName": "Gasdermin E suppresses tumour growth by activating anti-tumour immunity",
+            "title": "Gasdermin E suppresses tumour growth by activating anti-tumour immunity",
+            "journal": "Nature",
+            "pages": "415-420",
+            "pubMedIdentifier": 32188940,
+            "volume": 579,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/32188940",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9710162,
+            "displayName": "Methylation analysis of Gasdermin E shows great promise as a biomarker for colorectal cancer",
+            "title": "Methylation analysis of Gasdermin E shows great promise as a biomarker for colorectal cancer",
+            "journal": "Cancer Med",
+            "pages": "2133-2145",
+            "pubMedIdentifier": 30993897,
+            "volume": 8,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/30993897",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9710262,
+            "displayName": "Emerging insights on the role of gasdermins in infection and inflammatory diseases",
+            "title": "Emerging insights on the role of gasdermins in infection and inflammatory diseases",
+            "journal": "Clin Transl Immunology",
+            "pages": "e1186",
+            "pubMedIdentifier": 33033617,
+            "volume": 9,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33033617",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/R-HSA-9710421.2",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-06-14",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 9734009,
+        "displayName": "Defective Intrinsic Pathway for Apoptosis",
+        "stId": "R-HSA-9734009",
+        "stIdVersion": "R-HSA-9734009.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "Defective Intrinsic Pathway for Apoptosis"
+        ],
+        "releaseDate": "2021-09-15",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000843
+        ],
+        "eventOf": [
+          9645723
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9751131,
+            "displayName": "Interrogating the relevance of mitochondrial apoptosis for vertebrate development and postnatal tissue homeostasis",
+            "title": "Interrogating the relevance of mitochondrial apoptosis for vertebrate development and postnatal tissue homeostasis",
+            "journal": "Genes Dev",
+            "pages": "2133-2151",
+            "pubMedIdentifier": 27798841,
+            "volume": 30,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27798841",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9751134,
+            "displayName": "Understanding apoptosis by systems biology approaches",
+            "title": "Understanding apoptosis by systems biology approaches",
+            "journal": "Mol Biosyst",
+            "pages": "1105-11",
+            "pubMedIdentifier": 19756299,
+            "volume": 5,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19756299",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9751127,
+            "displayName": "Apoptosis-regulating proteins as targets for drug discovery",
+            "title": "Apoptosis-regulating proteins as targets for drug discovery",
+            "journal": "Trends Mol Med",
+            "pages": "314-9",
+            "pubMedIdentifier": 11425640,
+            "volume": 7,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11425640",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

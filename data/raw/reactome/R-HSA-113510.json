@@ -1,0 +1,900 @@
+{
+  "pathway_id": "R-HSA-113510",
+  "details": {
+    "dbId": 113510,
+    "displayName": "E2F mediated regulation of DNA replication",
+    "stId": "R-HSA-113510",
+    "stIdVersion": "R-HSA-113510.5",
+    "created": {
+      "dbId": 113697,
+      "displayName": "Bosco, G, 2004-06-16 19:24:21",
+      "dateTime": "2004-06-16 23:24:21",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 11082479,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 09:17:55",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 3,
+    "name": [
+      "E2F mediated regulation of DNA replication"
+    ],
+    "releaseDate": "2004-07-06",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 113686,
+        "displayName": "Gopinathrao, G, 2004-06-16 19:20:00",
+        "dateTime": "2004-06-16 23:20:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 69206,
+        "displayName": "G1/S Transition",
+        "stId": "R-HSA-69206",
+        "stIdVersion": "R-HSA-69206.4",
+        "definition": "Progression from G1 phase to S phase of the standard mitotic cell cycle.",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "G1/S Transition"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/REACT_1783.2",
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-12-08",
+        "hasEvent": [
+          113510
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "literatureReference": [
+      {
+        "dbId": 113694,
+        "displayName": "G(1) to S transition: more than a cell cycle engine switch.",
+        "title": "G(1) to S transition: more than a cell cycle engine switch.",
+        "journal": "Curr Opin Plant Biol",
+        "pages": "480-6",
+        "pubMedIdentifier": 12393009,
+        "volume": 5,
+        "year": 2002,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/12393009",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 113695,
+        "displayName": "Emerging roles for E2F: beyond the G1/S transition and DNA replication.",
+        "title": "Emerging roles for E2F: beyond the G1/S transition and DNA replication.",
+        "journal": "Cancer Cell",
+        "pages": "311-6",
+        "pubMedIdentifier": 12726857,
+        "volume": 3,
+        "year": 2003,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/12726857",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 113687,
+        "displayName": "A revised picture of the E2F transcriptional network and RB function.",
+        "title": "A revised picture of the E2F transcriptional network and RB function.",
+        "journal": "Curr Opin Cell Biol",
+        "pages": "684-91",
+        "pubMedIdentifier": 12473340,
+        "volume": 14,
+        "year": 2002,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/12473340",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10201937,
+        "displayName": "E2F mediated regulation of DNA replication",
+        "stId": "R-RNO-113510",
+        "stIdVersion": "R-RNO-113510.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "E2F mediated regulation of DNA replication"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          113510
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11102117,
+        "displayName": "E2F mediated regulation of DNA replication",
+        "stId": "R-PFA-113510",
+        "stIdVersion": "R-PFA-113510.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "E2F mediated regulation of DNA replication"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Plasmodium falciparum",
+        "inferredFrom": [
+          113510
+        ],
+        "species": [
+          {
+            "dbId": 170928,
+            "displayName": "Plasmodium falciparum",
+            "name": [
+              "Plasmodium falciparum",
+              "malaria parasite P. falciparum"
+            ],
+            "taxId": "5833",
+            "abbreviation": "PFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11080817,
+        "displayName": "E2F mediated regulation of DNA replication",
+        "stId": "R-SCE-113510",
+        "stIdVersion": "R-SCE-113510.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "E2F mediated regulation of DNA replication"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          113510
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11052664,
+        "displayName": "E2F mediated regulation of DNA replication",
+        "stId": "R-SPO-113510",
+        "stIdVersion": "R-SPO-113510.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "E2F mediated regulation of DNA replication"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          113510
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11023564,
+        "displayName": "E2F mediated regulation of DNA replication",
+        "stId": "R-DDI-113510",
+        "stIdVersion": "R-DDI-113510.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "E2F mediated regulation of DNA replication"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          113510
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10968400,
+        "displayName": "E2F mediated regulation of DNA replication",
+        "stId": "R-CEL-113510",
+        "stIdVersion": "R-CEL-113510.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "E2F mediated regulation of DNA replication"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          113510
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10886013,
+        "displayName": "E2F mediated regulation of DNA replication",
+        "stId": "R-DME-113510",
+        "stIdVersion": "R-DME-113510.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "E2F mediated regulation of DNA replication"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          113510
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10801250,
+        "displayName": "E2F mediated regulation of DNA replication",
+        "stId": "R-GGA-113510",
+        "stIdVersion": "R-GGA-113510.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "E2F mediated regulation of DNA replication"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          113510
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10624793,
+        "displayName": "E2F mediated regulation of DNA replication",
+        "stId": "R-DRE-113510",
+        "stIdVersion": "R-DRE-113510.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "E2F mediated regulation of DNA replication"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          113510
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10533472,
+        "displayName": "E2F mediated regulation of DNA replication",
+        "stId": "R-SSC-113510",
+        "stIdVersion": "R-SSC-113510.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "E2F mediated regulation of DNA replication"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          113510
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10421383,
+        "displayName": "E2F mediated regulation of DNA replication",
+        "stId": "R-BTA-113510",
+        "stIdVersion": "R-BTA-113510.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "E2F mediated regulation of DNA replication"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          113510
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10307916,
+        "displayName": "E2F mediated regulation of DNA replication",
+        "stId": "R-CFA-113510",
+        "stIdVersion": "R-CFA-113510.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "E2F mediated regulation of DNA replication"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          113510
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10086527,
+        "displayName": "E2F mediated regulation of DNA replication",
+        "stId": "R-MMU-113510",
+        "stIdVersion": "R-MMU-113510.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "E2F mediated regulation of DNA replication"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          113510
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 113693,
+        "displayName": "Progression through G1 and G1 to S-phase transition that ini...",
+        "text": "Progression through G1 and G1 to S-phase transition that initiates DNA synthesis involve many complexes that are regulated by RB1:E2F pathway. RB1:E2F pathway plays a key role in gene expression regulation in proliferating and differentiated cells.  As a repressor, E2F remains bound to RB1; it can activate the expression of S-phase genes involved in DNA replication after the phosphorylation of RB1.<BR>E2F proteins regulate expression of genes involved in various processes thereby forming interlinks between cell cycle, DNA synthesis, DNA damage recognition etc.<BR>In this module, activation of replication related genes by E2F1 and two ways by which E2F1 regulates DNA replication initiation are annotated.",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9781233,
+        "displayName": "Update Tracker - [Pathway:113510] E2F mediated regulation of DNA replication - v61:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          113510
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9790569,
+        "displayName": "Update Tracker - [Pathway:113510] E2F mediated regulation of DNA replication - v33:[add_removeHasEvent]",
+        "action": [
+          "add_removeHasEvent"
+        ],
+        "updatedInstance": [
+          113510
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9779260,
+        "displayName": "Update Tracker - [Pathway:113510] E2F mediated regulation of DNA replication - v66:[modifyText]",
+        "action": [
+          "modifyText"
+        ],
+        "updatedInstance": [
+          113510
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9788834,
+        "displayName": "Update Tracker - [Pathway:113510] E2F mediated regulation of DNA replication - v40:[modifyText, updateIndirectRLE]",
+        "action": [
+          "modifyText",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          113510
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9782027,
+        "displayName": "Update Tracker - [Pathway:113510] E2F mediated regulation of DNA replication - v60:[removeHasEvent, updateContainedPathway]",
+        "action": [
+          "removeHasEvent",
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          113510
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9776992,
+        "displayName": "Update Tracker - [Pathway:113510] E2F mediated regulation of DNA replication - v73:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          113510
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9780371,
+        "displayName": "Update Tracker - [Pathway:113510] E2F mediated regulation of DNA replication - v63:[updateContainedPathway, updateIndirectRLE]",
+        "action": [
+          "updateContainedPathway",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          113510
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9789453,
+        "displayName": "Update Tracker - [Pathway:113510] E2F mediated regulation of DNA replication - v38:[addLiteratureReference, updateIndirectRLE]",
+        "action": [
+          "addLiteratureReference",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          113510
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2020-06-17",
+    "hasEvent": [
+      {
+        "dbId": 113501,
+        "displayName": "Inhibition of replication initiation of damaged DNA by RB1/E2F1",
+        "stId": "R-HSA-113501",
+        "stIdVersion": "R-HSA-113501.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Inhibition of replication initiation of damaged DNA by RB1/E2F1"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12838868,
+            "displayName": "BioModels Database:BIOMD0000000943",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000943",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000943",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          113510
+        ],
+        "literatureReference": [
+          {
+            "dbId": 113670,
+            "displayName": "Active localization of the retinoblastoma protein in chromatin and its response to S phase DNA damage.",
+            "title": "Active localization of the retinoblastoma protein in chromatin and its response to S phase DNA damage.",
+            "journal": "Mol Cell",
+            "pages": "735-46",
+            "pubMedIdentifier": 14527418,
+            "volume": 12,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14527418",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1362454,
+            "displayName": "Protein phosphatase 2A subunit PR70 interacts with pRb and mediates its dephosphorylation",
+            "title": "Protein phosphatase 2A subunit PR70 interacts with pRb and mediates its dephosphorylation",
+            "journal": "Mol Cell Biol",
+            "pages": "873-82",
+            "pubMedIdentifier": 17991896,
+            "volume": 28,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17991896",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2020-06-17",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 113507,
+        "displayName": "E2F-enabled inhibition of pre-replication complex formation",
+        "stId": "R-HSA-113507",
+        "stIdVersion": "R-HSA-113507.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "E2F-enabled inhibition of pre-replication complex formation"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12838724,
+            "displayName": "BioModels Database:BIOMD0000000657",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000657",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000657",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838788,
+            "displayName": "BioModels Database:BIOMD0000000939",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000939",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000939",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838874,
+            "displayName": "BioModels Database:BIOMD0000000723",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000723",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000723",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          113510
+        ],
+        "literatureReference": [
+          {
+            "dbId": 141361,
+            "displayName": "Nuclear organization of DNA replication in primary mammalian cells",
+            "title": "Nuclear organization of DNA replication in primary mammalian cells",
+            "journal": "Genes Dev",
+            "pages": "2855-68",
+            "pubMedIdentifier": 11090133,
+            "volume": 14,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11090133",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2017-04-20",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

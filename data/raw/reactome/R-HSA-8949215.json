@@ -1,0 +1,1306 @@
+{
+  "pathway_id": "R-HSA-8949215",
+  "details": {
+    "dbId": 8949215,
+    "displayName": "Mitochondrial calcium ion transport",
+    "stId": "R-HSA-8949215",
+    "stIdVersion": "R-HSA-8949215.3",
+    "created": {
+      "dbId": 8949163,
+      "displayName": "May, Bruce, 2016-11-21",
+      "dateTime": "2016-11-21 15:17:01",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 11054342,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 08:41:05",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 3,
+    "name": [
+      "Mitochondrial calcium ion transport"
+    ],
+    "releaseDate": "2017-03-27",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 8949206,
+        "displayName": "May, Bruce, 2016-11-21",
+        "dateTime": "2016-11-21 13:05:53",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "edited": [
+      8949206
+    ],
+    "eventOf": [
+      {
+        "dbId": 382551,
+        "displayName": "Transport of small molecules",
+        "stId": "R-HSA-382551",
+        "stIdVersion": "R-HSA-382551.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 6,
+        "name": [
+          "Transport of small molecules"
+        ],
+        "releaseDate": "2008-12-17",
+        "releaseStatus": "UPDATED",
+        "speciesName": "Homo sapiens",
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/REACT_15518.1",
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2022-06-09",
+        "hasEvent": [
+          8949215
+        ],
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 22537,
+      "displayName": "mitochondrial calcium ion transmembrane transport",
+      "accession": "0006851",
+      "databaseName": "GO",
+      "definition": "The process in which a calcium ion (Ca2+) is transported across a mitochondrial membrane, into or out of the mitochondrion.",
+      "name": "mitochondrial calcium ion transmembrane transport",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0006851",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 8949157,
+        "displayName": "The mitochondrial calcium uniporter complex: molecular components, structure and physiopathological implications",
+        "title": "The mitochondrial calcium uniporter complex: molecular components, structure and physiopathological implications",
+        "journal": "J. Physiol. (Lond.)",
+        "pages": "829-39",
+        "pubMedIdentifier": 24366263,
+        "volume": 592,
+        "year": 2014,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/24366263",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 8951476,
+        "displayName": "After half a century mitochondrial calcium in- and efflux machineries reveal themselves",
+        "title": "After half a century mitochondrial calcium in- and efflux machineries reveal themselves",
+        "journal": "EMBO J.",
+        "pages": "4119-25",
+        "pubMedIdentifier": 21934651,
+        "volume": 30,
+        "year": 2011,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/21934651",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 8949219,
+        "displayName": "Calcium uptake mechanisms of mitochondria",
+        "title": "Calcium uptake mechanisms of mitochondria",
+        "journal": "Biochim. Biophys. Acta",
+        "pages": "907-12",
+        "pubMedIdentifier": 20079335,
+        "volume": 1797,
+        "year": 2010,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/20079335",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 8949213,
+        "displayName": "Mitochondria as sensors and regulators of calcium signalling",
+        "title": "Mitochondria as sensors and regulators of calcium signalling",
+        "journal": "Nat. Rev. Mol. Cell Biol.",
+        "pages": "566-78",
+        "pubMedIdentifier": 22850819,
+        "volume": 13,
+        "year": 2012,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/22850819",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 8949211,
+        "displayName": "The mitochondrial Ca(2+) uniporter complex",
+        "title": "The mitochondrial Ca(2+) uniporter complex",
+        "journal": "J. Mol. Cell. Cardiol.",
+        "pages": "3-8",
+        "pubMedIdentifier": 25463276,
+        "volume": 78,
+        "year": 2015,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/25463276",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 8949210,
+        "displayName": "Structure and function of the mitochondrial calcium uniporter complex",
+        "title": "Structure and function of the mitochondrial calcium uniporter complex",
+        "journal": "Biochim. Biophys. Acta",
+        "pages": "2006-11",
+        "pubMedIdentifier": 25896525,
+        "volume": 1853,
+        "year": 2015,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/25896525",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 8951464,
+        "displayName": "Enjoy the Trip: Calcium in Mitochondria Back and Forth",
+        "title": "Enjoy the Trip: Calcium in Mitochondria Back and Forth",
+        "journal": "Annu. Rev. Biochem.",
+        "pages": "161-92",
+        "pubMedIdentifier": 27145841,
+        "volume": 85,
+        "year": 2016,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/27145841",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 11081891,
+        "displayName": "Mitochondrial calcium ion transport",
+        "stId": "R-SCE-8949215",
+        "stIdVersion": "R-SCE-8949215.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Mitochondrial calcium ion transport"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          8949215
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11053724,
+        "displayName": "Mitochondrial calcium ion transport",
+        "stId": "R-SPO-8949215",
+        "stIdVersion": "R-SPO-8949215.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Mitochondrial calcium ion transport"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          8949215
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11024942,
+        "displayName": "Mitochondrial calcium ion transport",
+        "stId": "R-DDI-8949215",
+        "stIdVersion": "R-DDI-8949215.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Mitochondrial calcium ion transport"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          8949215
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10970286,
+        "displayName": "Mitochondrial calcium ion transport",
+        "stId": "R-CEL-8949215",
+        "stIdVersion": "R-CEL-8949215.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mitochondrial calcium ion transport"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          8949215
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10888051,
+        "displayName": "Mitochondrial calcium ion transport",
+        "stId": "R-DME-8949215",
+        "stIdVersion": "R-DME-8949215.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mitochondrial calcium ion transport"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          8949215
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10803734,
+        "displayName": "Mitochondrial calcium ion transport",
+        "stId": "R-GGA-8949215",
+        "stIdVersion": "R-GGA-8949215.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mitochondrial calcium ion transport"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          8949215
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10707457,
+        "displayName": "Mitochondrial calcium ion transport",
+        "stId": "R-XTR-8949215",
+        "stIdVersion": "R-XTR-8949215.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Mitochondrial calcium ion transport"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          8949215
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10627131,
+        "displayName": "Mitochondrial calcium ion transport",
+        "stId": "R-DRE-8949215",
+        "stIdVersion": "R-DRE-8949215.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mitochondrial calcium ion transport"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          8949215
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10535968,
+        "displayName": "Mitochondrial calcium ion transport",
+        "stId": "R-SSC-8949215",
+        "stIdVersion": "R-SSC-8949215.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mitochondrial calcium ion transport"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          8949215
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10423921,
+        "displayName": "Mitochondrial calcium ion transport",
+        "stId": "R-BTA-8949215",
+        "stIdVersion": "R-BTA-8949215.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mitochondrial calcium ion transport"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          8949215
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10310400,
+        "displayName": "Mitochondrial calcium ion transport",
+        "stId": "R-CFA-8949215",
+        "stIdVersion": "R-CFA-8949215.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mitochondrial calcium ion transport"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          8949215
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10204495,
+        "displayName": "Mitochondrial calcium ion transport",
+        "stId": "R-RNO-8949215",
+        "stIdVersion": "R-RNO-8949215.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mitochondrial calcium ion transport"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          8949215
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10089097,
+        "displayName": "Mitochondrial calcium ion transport",
+        "stId": "R-MMU-8949215",
+        "stIdVersion": "R-MMU-8949215.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mitochondrial calcium ion transport"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          8949215
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 8956337,
+        "displayName": "Drago, Ilaria, 2017-01-21",
+        "dateTime": "2017-01-21 13:09:05",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 8953482,
+        "displayName": "Divalent calcium ions (Ca2+) are transported from the cytoso...",
+        "text": "Divalent calcium ions (Ca2+) are transported from the cytosol into the mitochondrial matrix and back out of the matrix into the cytosol (reviewed in Santo-Domingo et al. 2010, De Stefani et al. 2016). In the matrix, Ca2+ binds and allosterically regulates pyruvate dehydrogenase, isocitrate dehydrogenase, 2-oxoglutarate dehydrogenase, and possibly other enzymes (Rizzuto et al. 2012). Matrix calcium is also observed to regulate release of caspase cofactors and calcium flux through channels on neighboring membranes, The pathway into the mitochondrion involves VDAC1, VDAC2, and VDAC3 in the outer membrane and the mitochondrial calcium uniporter (MCU) complex in the inner membrane. VDACs in the open conformation are anion channels. However in the closed conformation they transport Ca2+ from the cytosol to the intermembrane space. When calcium concentrations in the cytosol and intermembrane space are high, the MCU complex opens and transports Ca2+ from the intermembrane space to the mitochondrial matrix using the driving force of the membrane potential (reviewed in Drago et al. 2011, Marchi et al. 2014, De Stefani et al. 2015).<br>Efflux of Ca2+ from the matrix to the intermembrane space is catalyzed by the Na+/Ca2+ antiporter SLC8B1 (NCLX) located in the inner membrane. LETM1 is also observed to export calcium from the matrix to the intermembrane space by acting as an H+/Ca2+ antiporter, although somewhat contradictory results have been found in knockdowns of LETM1. Calcium in the intermembrane space may be transported to the cytosol by the Na+/Ca2+ antiporter SLC8A3 (NCX3), however the mitochondrial localization of SLC8A3 is controversial and SLC8A3 has a limited distribution among tissues.",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "doi": "10.3180/R-HSA-8949215.1",
+    "hasDiagram": true,
+    "hasEHLD": false,
+    "hasEvent": [
+      {
+        "dbId": 8949145,
+        "displayName": "VDAC1,2,3 translocate calcium from the cytosol to the mitochondrial intermembrane space",
+        "stId": "R-HSA-8949145",
+        "stIdVersion": "R-HSA-8949145.2",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "VDAC1,2,3 translocate calcium from the cytosol to the mitochondrial intermembrane space"
+        ],
+        "releaseDate": "2017-03-27",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12686435,
+            "displayName": "RHEA:29671",
+            "databaseName": "RHEA",
+            "identifier": "29671",
+            "url": "https://www.rhea-db.org/rhea/29671",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          8949215
+        ],
+        "literatureReference": [
+          {
+            "dbId": 8949733,
+            "displayName": "VDAC1 selectively transfers apoptotic Ca2+ signals to mitochondria",
+            "title": "VDAC1 selectively transfers apoptotic Ca2+ signals to mitochondria",
+            "journal": "Cell Death Differ.",
+            "pages": "267-73",
+            "pubMedIdentifier": 21720385,
+            "volume": 19,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21720385",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8953522,
+            "displayName": "Chaperone-mediated coupling of endoplasmic reticulum and mitochondrial Ca2+ channels",
+            "title": "Chaperone-mediated coupling of endoplasmic reticulum and mitochondrial Ca2+ channels",
+            "journal": "J. Cell Biol.",
+            "pages": "901-11",
+            "pubMedIdentifier": 17178908,
+            "volume": 175,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17178908",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8949760,
+            "displayName": "Recombinant human voltage dependent anion selective channel isoform 3 (hVDAC3) forms pores with a very small conductance",
+            "title": "Recombinant human voltage dependent anion selective channel isoform 3 (hVDAC3) forms pores with a very small conductance",
+            "journal": "Cell. Physiol. Biochem.",
+            "pages": "842-53",
+            "pubMedIdentifier": 25171321,
+            "volume": 34,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25171321",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8949786,
+            "displayName": "Recombinant expression of the voltage-dependent anion channel enhances the transfer of Ca2+ microdomains to mitochondria",
+            "title": "Recombinant expression of the voltage-dependent anion channel enhances the transfer of Ca2+ microdomains to mitochondria",
+            "journal": "J. Cell Biol.",
+            "pages": "613-24",
+            "pubMedIdentifier": 12438411,
+            "volume": 159,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12438411",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 8949664,
+        "displayName": "Processing of SMDT1",
+        "stId": "R-HSA-8949664",
+        "stIdVersion": "R-HSA-8949664.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Processing of SMDT1"
+        ],
+        "releaseDate": "2017-03-27",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          8949215
+        ],
+        "literatureReference": [
+          {
+            "dbId": 8949654,
+            "displayName": "The m-AAA Protease Associated with Neurodegeneration Limits MCU Activity in Mitochondria",
+            "title": "The m-AAA Protease Associated with Neurodegeneration Limits MCU Activity in Mitochondria",
+            "journal": "Mol. Cell",
+            "pages": "148-162",
+            "pubMedIdentifier": 27642048,
+            "volume": 64,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27642048",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 8949178,
+        "displayName": "MCU translocates calcium from the mitochondrial intermembrane space to the mitochondrial matrix",
+        "stId": "R-HSA-8949178",
+        "stIdVersion": "R-HSA-8949178.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "MCU translocates calcium from the mitochondrial intermembrane space to the mitochondrial matrix"
+        ],
+        "releaseDate": "2017-03-27",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12686435
+        ],
+        "eventOf": [
+          8949215
+        ],
+        "literatureReference": [
+          {
+            "dbId": 8956341,
+            "displayName": "EMRE is an essential component of the mitochondrial calcium uniporter complex",
+            "title": "EMRE is an essential component of the mitochondrial calcium uniporter complex",
+            "journal": "Science",
+            "pages": "1379-82",
+            "pubMedIdentifier": 24231807,
+            "volume": 342,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24231807",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8949781,
+            "displayName": "MCU encodes the pore conducting mitochondrial calcium currents",
+            "title": "MCU encodes the pore conducting mitochondrial calcium currents",
+            "journal": "Elife",
+            "pages": "e00704",
+            "pubMedIdentifier": 23755363,
+            "volume": 2,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23755363",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8956338,
+            "displayName": "MICU1 encodes a mitochondrial EF hand protein required for Ca(2+) uptake",
+            "title": "MICU1 encodes a mitochondrial EF hand protein required for Ca(2+) uptake",
+            "journal": "Nature",
+            "pages": "291-6",
+            "pubMedIdentifier": 20693986,
+            "volume": 467,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20693986",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8953330,
+            "displayName": "The mitochondrial calcium uniporter is a multimer that can include a dominant-negative pore-forming subunit",
+            "title": "The mitochondrial calcium uniporter is a multimer that can include a dominant-negative pore-forming subunit",
+            "journal": "EMBO J.",
+            "pages": "2362-76",
+            "pubMedIdentifier": 23900286,
+            "volume": 32,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23900286",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8949758,
+            "displayName": "Mitochondrial calcium uniporter regulator 1 (MCUR1) regulates the calcium threshold for the mitochondrial permeability transition",
+            "title": "Mitochondrial calcium uniporter regulator 1 (MCUR1) regulates the calcium threshold for the mitochondrial permeability transition",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "E1872-80",
+            "pubMedIdentifier": 26976564,
+            "volume": 113,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/26976564",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8949723,
+            "displayName": "CCDC90A (MCUR1) is a cytochrome c oxidase assembly factor and not a regulator of the mitochondrial calcium uniporter",
+            "title": "CCDC90A (MCUR1) is a cytochrome c oxidase assembly factor and not a regulator of the mitochondrial calcium uniporter",
+            "journal": "Cell Metab.",
+            "pages": "109-16",
+            "pubMedIdentifier": 25565209,
+            "volume": 21,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25565209",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8949222,
+            "displayName": "A forty-kilodalton protein of the inner membrane is the mitochondrial calcium uniporter",
+            "title": "A forty-kilodalton protein of the inner membrane is the mitochondrial calcium uniporter",
+            "journal": "Nature",
+            "pages": "336-40",
+            "pubMedIdentifier": 21685888,
+            "volume": 476,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21685888",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8949763,
+            "displayName": "MICU1 and MICU2 play nonredundant roles in the regulation of the mitochondrial calcium uniporter",
+            "title": "MICU1 and MICU2 play nonredundant roles in the regulation of the mitochondrial calcium uniporter",
+            "journal": "EMBO Rep.",
+            "pages": "299-307",
+            "pubMedIdentifier": 24503055,
+            "volume": 15,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24503055",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8949731,
+            "displayName": "Dual functions of a small regulatory subunit in the mitochondrial calcium uniporter complex",
+            "title": "Dual functions of a small regulatory subunit in the mitochondrial calcium uniporter complex",
+            "journal": "Elife",
+            "pubMedIdentifier": 27099988,
+            "volume": 5,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27099988",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8949730,
+            "displayName": "Mitochondrial calcium uniporter protein MCU is involved in oxidative stress-induced cell death",
+            "title": "Mitochondrial calcium uniporter protein MCU is involved in oxidative stress-induced cell death",
+            "journal": "Protein Cell",
+            "pages": "434-42",
+            "pubMedIdentifier": 25753332,
+            "volume": 6,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25753332",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8949218,
+            "displayName": "Integrative genomics identifies MCU as an essential component of the mitochondrial calcium uniporter",
+            "title": "Integrative genomics identifies MCU as an essential component of the mitochondrial calcium uniporter",
+            "journal": "Nature",
+            "pages": "341-5",
+            "pubMedIdentifier": 21685886,
+            "volume": 476,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21685886",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8949167,
+            "displayName": "MICU2, a paralog of MICU1, resides within the mitochondrial uniporter complex to regulate calcium handling",
+            "title": "MICU2, a paralog of MICU1, resides within the mitochondrial uniporter complex to regulate calcium handling",
+            "journal": "PLoS ONE",
+            "pages": "e55785",
+            "pubMedIdentifier": 23409044,
+            "volume": 8,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23409044",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8953327,
+            "displayName": "MICU1 and MICU2 finely tune the mitochondrial Ca2+ uniporter by exerting opposite effects on MCU activity",
+            "title": "MICU1 and MICU2 finely tune the mitochondrial Ca2+ uniporter by exerting opposite effects on MCU activity",
+            "journal": "Mol. Cell",
+            "pages": "726-37",
+            "pubMedIdentifier": 24560927,
+            "volume": 53,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24560927",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8949739,
+            "displayName": "Mitochondrial Ca(2+) uniporter (MCU)-dependent and MCU-independent Ca(2+) channels coexist in the inner mitochondrial membrane",
+            "title": "Mitochondrial Ca(2+) uniporter (MCU)-dependent and MCU-independent Ca(2+) channels coexist in the inner mitochondrial membrane",
+            "journal": "Pflugers Arch.",
+            "pages": "1411-20",
+            "pubMedIdentifier": 24162235,
+            "volume": 466,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24162235",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8953320,
+            "displayName": "The role of calcium in the regulation of mitochondrial metabolism",
+            "title": "The role of calcium in the regulation of mitochondrial metabolism",
+            "journal": "Biochem. Soc. Trans.",
+            "pages": "266-8",
+            "pubMedIdentifier": 7399049,
+            "volume": 8,
+            "year": 1980,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7399049",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 8949688,
+        "displayName": "SLC8B1 (NCLX) exchanges sodium (mitochondrial intermembrane space) for calcium (mitochondrial matrix)",
+        "stId": "R-HSA-8949688",
+        "stIdVersion": "R-HSA-8949688.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SLC8B1 (NCLX) exchanges sodium (mitochondrial intermembrane space) for calcium (mitochondrial matrix)"
+        ],
+        "releaseDate": "2017-03-27",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12687109,
+            "displayName": "RHEA:69955",
+            "databaseName": "RHEA",
+            "identifier": "69955",
+            "url": "https://www.rhea-db.org/rhea/69955",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          8949215
+        ],
+        "literatureReference": [
+          {
+            "dbId": 8951458,
+            "displayName": "NCLX protein, but not LETM1, mediates mitochondrial Ca2+ extrusion, thereby limiting Ca2+-induced NAD(P)H production and modulating matrix redox state",
+            "title": "NCLX protein, but not LETM1, mediates mitochondrial Ca2+ extrusion, thereby limiting Ca2+-induced NAD(P)H production and modulating matrix redox state",
+            "journal": "J. Biol. Chem.",
+            "pages": "20377-85",
+            "pubMedIdentifier": 24898248,
+            "volume": 289,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24898248",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8951460,
+            "displayName": "NCLX is an essential component of mitochondrial Na+/Ca2+ exchange",
+            "title": "NCLX is an essential component of mitochondrial Na+/Ca2+ exchange",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "436-41",
+            "pubMedIdentifier": 20018762,
+            "volume": 107,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20018762",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 8949687,
+        "displayName": "LETM1 exchanges protons (mitochondrial intermembrane space) for calcium (mitochondrial matrix)",
+        "stId": "R-HSA-8949687",
+        "stIdVersion": "R-HSA-8949687.3",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "LETM1 exchanges protons (mitochondrial intermembrane space) for calcium (mitochondrial matrix)"
+        ],
+        "releaseDate": "2017-03-27",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12687110,
+            "displayName": "RHEA:72199",
+            "databaseName": "RHEA",
+            "identifier": "72199",
+            "url": "https://www.rhea-db.org/rhea/72199",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          8949215
+        ],
+        "literatureReference": [
+          8951458,
+          {
+            "dbId": 8949714,
+            "displayName": "Letm1, the mitochondrial Ca2+/H+ antiporter, is essential for normal glucose metabolism and alters brain function in Wolf-Hirschhorn syndrome",
+            "title": "Letm1, the mitochondrial Ca2+/H+ antiporter, is essential for normal glucose metabolism and alters brain function in Wolf-Hirschhorn syndrome",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "E2249-54",
+            "pubMedIdentifier": 23716663,
+            "volume": 110,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23716663",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8949713,
+            "displayName": "Characterization of the mitochondrial protein LETM1, which maintains the mitochondrial tubular shapes and interacts with the AAA-ATPase BCS1L",
+            "title": "Characterization of the mitochondrial protein LETM1, which maintains the mitochondrial tubular shapes and interacts with the AAA-ATPase BCS1L",
+            "journal": "J. Cell. Sci.",
+            "pages": "2588-600",
+            "pubMedIdentifier": 18628306,
+            "volume": 121,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18628306",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8951454,
+            "displayName": "Genome-wide RNAi screen identifies Letm1 as a mitochondrial Ca2+/H+ antiporter",
+            "title": "Genome-wide RNAi screen identifies Letm1 as a mitochondrial Ca2+/H+ antiporter",
+            "journal": "Science",
+            "pages": "144-7",
+            "pubMedIdentifier": 19797662,
+            "volume": 326,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19797662",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8951469,
+            "displayName": "Functional reconstitution of the mitochondrial Ca2+/H+ antiporter Letm1",
+            "title": "Functional reconstitution of the mitochondrial Ca2+/H+ antiporter Letm1",
+            "journal": "J. Gen. Physiol.",
+            "pages": "67-73",
+            "pubMedIdentifier": 24344246,
+            "volume": 143,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24344246",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8951452,
+            "displayName": "LETM1-dependent mitochondrial Ca2+ flux modulates cellular bioenergetics and proliferation",
+            "title": "LETM1-dependent mitochondrial Ca2+ flux modulates cellular bioenergetics and proliferation",
+            "journal": "FASEB J.",
+            "pages": "4936-49",
+            "pubMedIdentifier": 25077561,
+            "volume": 28,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25077561",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8949692,
+            "displayName": "Leucine zipper-EF-hand containing transmembrane protein 1 (LETM1) forms a Ca(2+)/H(+) antiporter",
+            "title": "Leucine zipper-EF-hand containing transmembrane protein 1 (LETM1) forms a Ca(2+)/H(+) antiporter",
+            "journal": "Sci Rep",
+            "pages": "34174",
+            "pubMedIdentifier": 27669901,
+            "volume": 6,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27669901",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8956346,
+            "displayName": "Electroneutral K+/H+ exchange in mitochondrial membrane vesicles involves Yol027/Letm1 proteins",
+            "title": "Electroneutral K+/H+ exchange in mitochondrial membrane vesicles involves Yol027/Letm1 proteins",
+            "journal": "Biochim. Biophys. Acta",
+            "pages": "41-8",
+            "pubMedIdentifier": 15904662,
+            "volume": 1711,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15904662",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 8949703,
+        "displayName": "SLC8A3 (NCX3) exchanges sodium (cytosol) for calcium (mitochondrial intermembrane space)",
+        "stId": "R-HSA-8949703",
+        "stIdVersion": "R-HSA-8949703.2",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "SLC8A3 (NCX3) exchanges sodium (cytosol) for calcium (mitochondrial intermembrane space)"
+        ],
+        "releaseDate": "2017-03-27",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12687099,
+            "displayName": "RHEA:29255",
+            "databaseName": "RHEA",
+            "identifier": "29255",
+            "url": "https://www.rhea-db.org/rhea/29255",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          8949215
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

@@ -1,0 +1,311 @@
+{
+  "pathway_id": "R-HSA-9759774",
+  "details": {
+    "dbId": 9759774,
+    "displayName": "Diseases of mitochondrial beta oxidation",
+    "stId": "R-HSA-9759774",
+    "stIdVersion": "R-HSA-9759774.2",
+    "created": {
+      "dbId": 9759776,
+      "displayName": "D'Eustachio, Peter, 2021-12-13",
+      "dateTime": "2021-12-13 17:18:33",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 9830342,
+      "displayName": "Matthews, Lisa, 2023-03-08",
+      "dateTime": "2023-03-08 14:40:28",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": true,
+    "isInferred": false,
+    "maxDepth": 4,
+    "name": [
+      "Diseases of mitochondrial beta oxidation"
+    ],
+    "releaseDate": "2022-03-23",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 9759780,
+        "displayName": "D'Eustachio, Peter, 2021-12-13",
+        "dateTime": "2021-12-13 17:32:47",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "crossReference": [
+      {
+        "dbId": 12000691,
+        "displayName": "Mondo:0002525",
+        "databaseName": "Mondo",
+        "identifier": "0002525",
+        "url": "https://monarchinitiative.org/MONDO:0002525",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "disease": [
+      {
+        "dbId": 5679071,
+        "displayName": "lipid metabolism disorder",
+        "databaseName": "DOID",
+        "definition": "An inherited metabolic disorder that involves the creation and degradation of lipids.",
+        "identifier": "3146",
+        "name": [
+          "lipid metabolism disorder"
+        ],
+        "synonym": [
+          "dyslipidemia",
+          "fatty acid metabolism disorder"
+        ],
+        "url": "https://www.ebi.ac.uk/ols/ontologies/doid/terms?obo_id=DOID:3146",
+        "className": "Disease",
+        "schemaClass": "Disease"
+      }
+    ],
+    "edited": [
+      9759780
+    ],
+    "eventOf": [
+      {
+        "dbId": 5668914,
+        "displayName": "Diseases of metabolism",
+        "stId": "R-HSA-5668914",
+        "stIdVersion": "R-HSA-5668914.11",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 5,
+        "name": [
+          "Diseases of metabolism"
+        ],
+        "releaseDate": "2015-03-19",
+        "releaseStatus": "UPDATED",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12000660,
+            "displayName": "Mondo:0005066",
+            "databaseName": "Mondo",
+            "identifier": "0005066",
+            "url": "https://monarchinitiative.org/MONDO:0005066",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2022-04-07",
+        "hasEvent": [
+          9759774
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "literatureReference": [
+      {
+        "dbId": 3159269,
+        "displayName": "Spectrum of mutations in mut methylmalonic acidemia and identification of a common Hispanic mutation and haplotype",
+        "title": "Spectrum of mutations in mut methylmalonic acidemia and identification of a common Hispanic mutation and haplotype",
+        "journal": "Hum. Mutat.",
+        "pages": "31-43",
+        "pubMedIdentifier": 16281286,
+        "volume": 27,
+        "year": 2006,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/16281286",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 9749834,
+        "displayName": "Jassal, Bijay, 2021-08-06",
+        "dateTime": "2021-08-06 09:33:42",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 9759775,
+        "displayName": "Of the array of known defects of mitochondrial lipid metabol...",
+        "text": "Of the array of known defects of mitochondrial lipid metabolism, one is annotated in Reactome, methylmalonic acidurioa due to deficiencies of the MMUT (Methylmalonyl-CoA mutase, mitochondrial) enzyme (Worgan et al. 2006)",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "hasDiagram": true,
+    "hasEHLD": false,
+    "hasEvent": [
+      {
+        "dbId": 9759785,
+        "displayName": "Diseases of propionyl-CoA catabolism",
+        "stId": "R-HSA-9759785",
+        "stIdVersion": "R-HSA-9759785.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "Diseases of propionyl-CoA catabolism"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000691
+        ],
+        "eventOf": [
+          9759774
+        ],
+        "literatureReference": [
+          3159269
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "normalPathway": {
+      "dbId": 77289,
+      "displayName": "Mitochondrial Fatty Acid Beta-Oxidation",
+      "stId": "R-HSA-77289",
+      "stIdVersion": "R-HSA-77289.7",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 4,
+      "name": [
+        "Mitochondrial Fatty Acid Beta-Oxidation"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "literatureReference": [
+        {
+          "dbId": 77296,
+          "displayName": "Genetic disorders of mitochondrial fatty acid oxidation.",
+          "title": "Genetic disorders of mitochondrial fatty acid oxidation.",
+          "journal": "Curr Opin Pediatr",
+          "pages": "476-81",
+          "pubMedIdentifier": 7951672,
+          "volume": 6,
+          "year": 1994,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/7951672",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 77290,
+          "displayName": "Recent developments in the investigation of inherited metabolic disorders using cultured human cells.",
+          "title": "Recent developments in the investigation of inherited metabolic disorders using cultured human cells.",
+          "journal": "Mol Genet Metab",
+          "pages": "243-57",
+          "pubMedIdentifier": 10527676,
+          "volume": 68,
+          "year": 2000,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/10527676",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 77402,
+          "displayName": "The Metabolic and Molecular Bases of Inherited Disease, 8th ed Scriver, CR Mitochondrial fatty acid oxidation disorders 0079130356",
+          "title": "The Metabolic and Molecular Bases of Inherited Disease, 8th ed",
+          "chapterTitle": "Mitochondrial fatty acid oxidation disorders",
+          "pages": "2297-2326",
+          "year": 2001,
+          "isbn": "0079130356",
+          "className": "Book",
+          "schemaClass": "Book"
+        },
+        {
+          "dbId": 77292,
+          "displayName": "Fatty acid oxidation disorders.",
+          "title": "Fatty acid oxidation disorders.",
+          "journal": "Annu Rev Physiol",
+          "pages": "477-502",
+          "pubMedIdentifier": 11826276,
+          "volume": 64,
+          "year": 2002,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/11826276",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 77294,
+          "displayName": "Molecular basis of mitochondrial fatty acid oxidation defects.",
+          "title": "Molecular basis of mitochondrial fatty acid oxidation defects.",
+          "journal": "J Lipid Res",
+          "pages": "1099-110",
+          "pubMedIdentifier": 1431593,
+          "volume": 33,
+          "year": 1992,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/1431593",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        }
+      ],
+      "species": [
+        48887
+      ],
+      "doi": "10.3180/REACT_1473.1",
+      "hasDiagram": true,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2017-04-20",
+      "diseasePathways": [
+        9759774
+      ],
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

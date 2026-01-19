@@ -1,0 +1,1821 @@
+{
+  "pathway_id": "R-HSA-5693567",
+  "details": {
+    "dbId": 5693567,
+    "displayName": "HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)",
+    "stId": "R-HSA-5693567",
+    "stIdVersion": "R-HSA-5693567.4",
+    "created": {
+      "dbId": 5693618,
+      "displayName": "Orlic-Milacic, Marija, 2015-05-16",
+      "dateTime": "2015-05-16 10:55:28",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 11082479,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 09:17:55",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 5,
+    "name": [
+      "HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)"
+    ],
+    "releaseDate": "2003-11-03",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 5692524,
+        "displayName": "Orlic-Milacic, Marija, 2015-05-12",
+        "dateTime": "2015-05-12 22:54:01",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 73965,
+        "displayName": "Thompson, L, 2003-07-14 15:03:24",
+        "dateTime": "2003-07-14 19:03:24",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      5692524
+    ],
+    "eventOf": [
+      {
+        "dbId": 5693538,
+        "displayName": "Homology Directed Repair",
+        "stId": "R-HSA-5693538",
+        "stIdVersion": "R-HSA-5693538.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 6,
+        "name": [
+          "Homology Directed Repair"
+        ],
+        "releaseDate": "2003-11-03",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 5686229,
+            "displayName": "The DNA damage response: making it safe to play with knives",
+            "title": "The DNA damage response: making it safe to play with knives",
+            "journal": "Mol. Cell",
+            "pages": "179-204",
+            "pubMedIdentifier": 20965415,
+            "volume": 40,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20965415",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 75196,
+            "displayName": "Homologous recombinational repair of DNA ensures mammalian chromosome stability",
+            "title": "Homologous recombinational repair of DNA ensures mammalian chromosome stability",
+            "journal": "Mutat Res",
+            "pages": "131-53",
+            "pubMedIdentifier": 11376695,
+            "volume": 477,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11376695",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 111373,
+            "displayName": "9780306479878 Origin, Recognition, Signaling and Repair of DNA Double-Strand Breaks in Mammalian Cells Eukaryotic DNA Damage Surveillance and Repair Caldecott, Keith W",
+            "title": "Eukaryotic DNA Damage Surveillance and Repair",
+            "chapterTitle": "Origin, Recognition, Signaling and Repair of DNA Double-Strand Breaks in Mammalian Cells",
+            "pages": "1-40",
+            "year": 2004,
+            "isbn": "9780306479878",
+            "className": "Book",
+            "schemaClass": "Book"
+          },
+          {
+            "dbId": 83546,
+            "displayName": "Recombinational DNA repair and human disease.",
+            "title": "Recombinational DNA repair and human disease.",
+            "journal": "Mutat Res",
+            "pages": "49-78",
+            "pubMedIdentifier": 12427531,
+            "volume": 509,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12427531",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 83633,
+            "displayName": "DNA double-strand breaks: signaling, repair and the cancer connection.",
+            "title": "DNA double-strand breaks: signaling, repair and the cancer connection.",
+            "journal": "Nat Genet",
+            "pages": "247-54",
+            "pubMedIdentifier": 11242102,
+            "volume": 27,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11242102",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2022-04-07",
+        "hasEvent": [
+          5693567
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "precedingEvent": [
+      {
+        "dbId": 5693606,
+        "displayName": "DNA Double Strand Break Response",
+        "stId": "R-HSA-5693606",
+        "stIdVersion": "R-HSA-5693606.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "DNA Double Strand Break Response"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "followingEvent": [
+          5693567
+        ],
+        "literatureReference": [
+          5686229
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2023-03-29",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "literatureReference": [
+      5686229
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10201719,
+        "displayName": "HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)",
+        "stId": "R-RNO-5693567",
+        "stIdVersion": "R-RNO-5693567.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          5693567
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11102791,
+        "displayName": "HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)",
+        "stId": "R-PFA-5693567",
+        "stIdVersion": "R-PFA-5693567.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Plasmodium falciparum",
+        "inferredFrom": [
+          5693567
+        ],
+        "species": [
+          {
+            "dbId": 170928,
+            "displayName": "Plasmodium falciparum",
+            "name": [
+              "Plasmodium falciparum",
+              "malaria parasite P. falciparum"
+            ],
+            "taxId": "5833",
+            "abbreviation": "PFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11080695,
+        "displayName": "HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)",
+        "stId": "R-SCE-5693567",
+        "stIdVersion": "R-SCE-5693567.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          5693567
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11052526,
+        "displayName": "HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)",
+        "stId": "R-SPO-5693567",
+        "stIdVersion": "R-SPO-5693567.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          5693567
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10970040,
+        "displayName": "HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)",
+        "stId": "R-CEL-5693567",
+        "stIdVersion": "R-CEL-5693567.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          5693567
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10887819,
+        "displayName": "HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)",
+        "stId": "R-DME-5693567",
+        "stIdVersion": "R-DME-5693567.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          5693567
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11023378,
+        "displayName": "HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)",
+        "stId": "R-DDI-5693567",
+        "stIdVersion": "R-DDI-5693567.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          5693567
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10801072,
+        "displayName": "HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)",
+        "stId": "R-GGA-5693567",
+        "stIdVersion": "R-GGA-5693567.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          5693567
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10704993,
+        "displayName": "HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)",
+        "stId": "R-XTR-5693567",
+        "stIdVersion": "R-XTR-5693567.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          5693567
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10624595,
+        "displayName": "HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)",
+        "stId": "R-DRE-5693567",
+        "stIdVersion": "R-DRE-5693567.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          5693567
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10533260,
+        "displayName": "HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)",
+        "stId": "R-SSC-5693567",
+        "stIdVersion": "R-SSC-5693567.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          5693567
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10421165,
+        "displayName": "HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)",
+        "stId": "R-BTA-5693567",
+        "stIdVersion": "R-BTA-5693567.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          5693567
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10307734,
+        "displayName": "HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)",
+        "stId": "R-CFA-5693567",
+        "stIdVersion": "R-CFA-5693567.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          5693567
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10086307,
+        "displayName": "HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)",
+        "stId": "R-MMU-5693567",
+        "stIdVersion": "R-MMU-5693567.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          5693567
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 5693179,
+        "displayName": "Borowiec, James A, 2015-06-12",
+        "dateTime": "2015-06-12 04:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "revised": [
+      5692524
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 5693605,
+        "displayName": "Homology directed repair (HDR) of replication-independent DN...",
+        "text": "Homology directed repair (HDR) of replication-independent DNA double-strand breaks (DSBs) via homologous recombination repair (HRR) or single strand annealing (SSA) requires the activation of ATM followed by ATM-mediated phosphorylation of DNA repair proteins. ATM coordinates the recruitment of DNA repair and signaling proteins to DSBs and formation of the so-called ionizing radiation induced foci (IRIF). While IRIFs include chromatin regions kilobases away from the actual DSB, this Reactome pathway represents simplified foci and shows events that happen at the very ends of the broken DNA.<p>For both HRR and SSA to occur, the ends of the DNA DSB must be processed (resected) to generate lengthy 3' ssDNA tails, and the resulting ssDNA coated with RPA complexes, triggering ATR activation and signaling.<p>After the resection step, BRCA2 and RAD51 trigger HRR, a very accurate process in which the 3'-ssDNA overhang invades a sister chromatid, base pairs with the complementary strand of the sister chromatid DNA duplex, creating a D-loop, and uses the complementary sister chromatid strand as a template for DNA repair synthesis that bridges the DSB.<p>The SSA is triggered when 3'-ssDNA overhangs created in the resection step contain highly homologous direct repeats. In a process involving RAD52, the direct repeats in each 3'-ssDNA overhang become annealed, the unannealed 3'-flaps excised, and structures then processed by DNA repair synthesis. SSA results in the loss of one of the annealed repeats and the DNA sequence between the two repeats. Therefore, SSA is error-prone and is probably used as a backup for HRR, with RAD52 loss-of-function mutations being synthetically lethal with mutations in HRR genes, such as BRCA2 (reviewed by Ciccia and Elledge 2010).",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "deleted": [
+      {
+        "dbId": 6793542,
+        "displayName": "Deletion of instance: 73951",
+        "replacementInstances": [
+          5693567
+        ],
+        "deletedInstanceDbId": [
+          73951
+        ],
+        "className": "Deleted",
+        "schemaClass": "Deleted"
+      }
+    ],
+    "updateTrackers": [
+      {
+        "dbId": 9853205,
+        "displayName": "Update Tracker - [Pathway:5693567] HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA) - v87:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          5693567
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9775084,
+        "displayName": "Update Tracker - [Pathway:5693567] HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA) - v80:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          5693567
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9783783,
+        "displayName": "Update Tracker - [Pathway:5693567] HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA) - v55:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          5693567
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9776596,
+        "displayName": "Update Tracker - [Pathway:5693567] HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA) - v75:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          5693567
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9775511,
+        "displayName": "Update Tracker - [Pathway:5693567] HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA) - v78:[modifyText, updateContainedPathway, updateIndirectRLE]",
+        "action": [
+          "modifyText",
+          "updateContainedPathway",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          5693567
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": true,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2022-04-07",
+    "hasEvent": [
+      {
+        "dbId": 5693607,
+        "displayName": "Processing of DNA double-strand break ends",
+        "stId": "R-HSA-5693607",
+        "stIdVersion": "R-HSA-5693607.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Processing of DNA double-strand break ends"
+        ],
+        "releaseDate": "2003-11-03",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12838788,
+            "displayName": "BioModels Database:BIOMD0000000939",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000939",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000939",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          5693567
+        ],
+        "literatureReference": [
+          5686229,
+          111373,
+          {
+            "dbId": 5685998,
+            "displayName": "BLM-DNA2-RPA-MRN and EXO1-BLM-RPA-MRN constitute two DNA end resection machineries for human DNA break repair",
+            "title": "BLM-DNA2-RPA-MRN and EXO1-BLM-RPA-MRN constitute two DNA end resection machineries for human DNA break repair",
+            "journal": "Genes Dev.",
+            "pages": "350-62",
+            "pubMedIdentifier": 21325134,
+            "volume": 25,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21325134",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5684117,
+            "displayName": "CtIP-BRCA1 modulates the choice of DNA double-strand-break repair pathway throughout the cell cycle",
+            "title": "CtIP-BRCA1 modulates the choice of DNA double-strand-break repair pathway throughout the cell cycle",
+            "journal": "Nature",
+            "pages": "460-3",
+            "pubMedIdentifier": 19357644,
+            "volume": 459,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19357644",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5685975,
+            "displayName": "DNA2 cooperates with the WRN and BLM RecQ helicases to mediate long-range DNA end resection in human cells",
+            "title": "DNA2 cooperates with the WRN and BLM RecQ helicases to mediate long-range DNA end resection in human cells",
+            "journal": "J. Biol. Chem.",
+            "pages": "27314-26",
+            "pubMedIdentifier": 25122754,
+            "volume": 289,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25122754",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5687734,
+            "displayName": "Interaction between the helicases genetically linked to Fanconi anemia group J and Bloom's syndrome",
+            "title": "Interaction between the helicases genetically linked to Fanconi anemia group J and Bloom's syndrome",
+            "journal": "EMBO J.",
+            "pages": "692-705",
+            "pubMedIdentifier": 21240188,
+            "volume": 30,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21240188",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5685015,
+            "displayName": "A DNA damage response screen identifies RHINO, a 9-1-1 and TopBP1 interacting protein required for ATR signaling",
+            "title": "A DNA damage response screen identifies RHINO, a 9-1-1 and TopBP1 interacting protein required for ATR signaling",
+            "journal": "Science",
+            "pages": "1313-7",
+            "pubMedIdentifier": 21659603,
+            "volume": 332,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21659603",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5684148,
+            "displayName": "The interaction of CtIP and Nbs1 connects CDK and ATM to regulate HR-mediated double-strand break repair",
+            "title": "The interaction of CtIP and Nbs1 connects CDK and ATM to regulate HR-mediated double-strand break repair",
+            "journal": "PLoS Genet.",
+            "pages": "e1003277",
+            "pubMedIdentifier": 23468639,
+            "volume": 9,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23468639",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5684082,
+            "displayName": "Mre11 regulates CtIP-dependent double-strand break repair by interaction with CDK2",
+            "title": "Mre11 regulates CtIP-dependent double-strand break repair by interaction with CDK2",
+            "journal": "Nat. Struct. Mol. Biol.",
+            "pages": "246-52",
+            "pubMedIdentifier": 22231403,
+            "volume": 19,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22231403",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5684129,
+            "displayName": "Damage-induced BRCA1 phosphorylation by Chk2 contributes to the timing of end resection",
+            "title": "Damage-induced BRCA1 phosphorylation by Chk2 contributes to the timing of end resection",
+            "journal": "Cell Cycle",
+            "pages": "437-48",
+            "pubMedIdentifier": 25659039,
+            "volume": 14,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25659039",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5684126,
+            "displayName": "Cell cycle-dependent complex formation of BRCA1.CtIP.MRN is important for DNA double-strand break repair",
+            "title": "Cell cycle-dependent complex formation of BRCA1.CtIP.MRN is important for DNA double-strand break repair",
+            "journal": "J. Biol. Chem.",
+            "pages": "7713-20",
+            "pubMedIdentifier": 18171670,
+            "volume": 283,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18171670",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5684093,
+            "displayName": "CtIP tetramer assembly is required for DNA-end resection and repair",
+            "title": "CtIP tetramer assembly is required for DNA-end resection and repair",
+            "journal": "Nat. Struct. Mol. Biol.",
+            "pages": "150-7",
+            "pubMedIdentifier": 25558984,
+            "volume": 22,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25558984",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/R-HSA-5693607.3",
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2022-04-07",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 5685942,
+        "displayName": "HDR through Homologous Recombination (HRR)",
+        "stId": "R-HSA-5685942",
+        "stIdVersion": "R-HSA-5685942.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "HDR through Homologous Recombination (HRR)"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12838788
+        ],
+        "eventOf": [
+          5693567
+        ],
+        "literatureReference": [
+          5686229
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2022-04-07",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 5685938,
+        "displayName": "HDR through Single Strand Annealing (SSA)",
+        "stId": "R-HSA-5685938",
+        "stIdVersion": "R-HSA-5685938.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "HDR through Single Strand Annealing (SSA)"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693567
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5686569,
+            "displayName": "Hierarchy of nonhomologous end-joining, single-strand annealing and gene conversion at site-directed DNA double-strand breaks",
+            "title": "Hierarchy of nonhomologous end-joining, single-strand annealing and gene conversion at site-directed DNA double-strand breaks",
+            "journal": "Nucleic Acids Res.",
+            "pages": "4088-98",
+            "pubMedIdentifier": 18539610,
+            "volume": 36,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18539610",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 83613,
+            "displayName": "Visualisation of human rad52 protein and its complexes with hRad51 and DNA.",
+            "title": "Visualisation of human rad52 protein and its complexes with hRad51 and DNA.",
+            "journal": "J Mol Biol",
+            "pages": "1027-38",
+            "pubMedIdentifier": 9837724,
+            "volume": 284,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9837724",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5686669,
+            "displayName": "The ERCC1/XPF endonuclease is required for efficient single-strand annealing and gene conversion in mammalian cells",
+            "title": "The ERCC1/XPF endonuclease is required for efficient single-strand annealing and gene conversion in mammalian cells",
+            "journal": "Nucleic Acids Res.",
+            "pages": "1-9",
+            "pubMedIdentifier": 17962301,
+            "volume": 36,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17962301",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 83611,
+            "displayName": "Precise binding of single-stranded DNA termini by human RAD52 protein.",
+            "title": "Precise binding of single-stranded DNA termini by human RAD52 protein.",
+            "journal": "EMBO J",
+            "pages": "4175-81",
+            "pubMedIdentifier": 10921897,
+            "volume": 19,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10921897",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5686540,
+            "displayName": "Analysis of the human replication protein A:Rad52 complex: evidence for crosstalk between RPA32, RPA70, Rad52 and DNA",
+            "title": "Analysis of the human replication protein A:Rad52 complex: evidence for crosstalk between RPA32, RPA70, Rad52 and DNA",
+            "journal": "J. Mol. Biol.",
+            "pages": "133-48",
+            "pubMedIdentifier": 12139939,
+            "volume": 321,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12139939",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 176216,
+            "displayName": "Sensing DNA damage through ATRIP recognition of RPA-ssDNA complexes",
+            "title": "Sensing DNA damage through ATRIP recognition of RPA-ssDNA complexes",
+            "journal": "Science",
+            "pages": "1542-8",
+            "pubMedIdentifier": 12791985,
+            "volume": 300,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12791985",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          5685998,
+          {
+            "dbId": 391632,
+            "displayName": "Sequential and synergistic modification of human RPA stimulates chromosomal DNA repair",
+            "title": "Sequential and synergistic modification of human RPA stimulates chromosomal DNA repair",
+            "journal": "J Biol Chem",
+            "pages": "35910-23",
+            "pubMedIdentifier": 17928296,
+            "volume": 282,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17928296",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 913336,
+            "displayName": "Human CtIP promotes DNA end resection",
+            "title": "Human CtIP promotes DNA end resection",
+            "journal": "Nature",
+            "pages": "509-14",
+            "pubMedIdentifier": 17965729,
+            "volume": 450,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17965729",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5686535,
+            "displayName": "Tyrosine phosphorylation enhances RAD52-mediated annealing by modulating its DNA binding",
+            "title": "Tyrosine phosphorylation enhances RAD52-mediated annealing by modulating its DNA binding",
+            "journal": "EMBO J.",
+            "pages": "3368-82",
+            "pubMedIdentifier": 21804533,
+            "volume": 30,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21804533",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5686553,
+            "displayName": "Genetic steps of mammalian homologous repair with distinct mutagenic consequences",
+            "title": "Genetic steps of mammalian homologous repair with distinct mutagenic consequences",
+            "journal": "Mol. Cell. Biol.",
+            "pages": "9305-16",
+            "pubMedIdentifier": 15485900,
+            "volume": 24,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15485900",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 217133,
+            "displayName": "Radiation-induced assembly of Rad51 and Rad52 recombination complex requires ATM and c-Abl",
+            "title": "Radiation-induced assembly of Rad51 and Rad52 recombination complex requires ATM and c-Abl",
+            "journal": "J Biol Chem",
+            "pages": "12748-52",
+            "pubMedIdentifier": 10212258,
+            "volume": 274,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10212258",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5686653,
+            "displayName": "Physical and functional interaction between the XPF/ERCC1 endonuclease and hRad52",
+            "title": "Physical and functional interaction between the XPF/ERCC1 endonuclease and hRad52",
+            "journal": "J. Biol. Chem.",
+            "pages": "13634-9",
+            "pubMedIdentifier": 14734547,
+            "volume": 279,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14734547",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 109575,
+            "displayName": "Structure of the single-strand annealing domain of human RAD52 protein.",
+            "title": "Structure of the single-strand annealing domain of human RAD52 protein.",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "13492-7",
+            "pubMedIdentifier": 12370410,
+            "volume": 99,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12370410",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5686000,
+            "displayName": "DNA end resection by CtIP and exonuclease 1 prevents genomic instability",
+            "title": "DNA end resection by CtIP and exonuclease 1 prevents genomic instability",
+            "journal": "EMBO Rep.",
+            "pages": "962-8",
+            "pubMedIdentifier": 21052091,
+            "volume": 11,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21052091",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5685173,
+            "displayName": "Distinct roles for DNA-PK, ATM and ATR in RPA phosphorylation and checkpoint activation in response to replication stress",
+            "title": "Distinct roles for DNA-PK, ATM and ATR in RPA phosphorylation and checkpoint activation in response to replication stress",
+            "journal": "Nucleic Acids Res.",
+            "pages": "10780-94",
+            "pubMedIdentifier": 22977173,
+            "volume": 40,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22977173",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          5684117,
+          5685975,
+          5687734
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-09-15",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "diseasePathways": [
+      {
+        "dbId": 9704331,
+        "displayName": "Defective HDR through Homologous Recombination Repair (HRR) due to PALB2 loss of BRCA1 binding function",
+        "stId": "R-HSA-9704331",
+        "stIdVersion": "R-HSA-9704331.4",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Defective HDR through Homologous Recombination Repair (HRR) due to PALB2 loss of BRCA1 binding function"
+        ],
+        "releaseDate": "2021-06-09",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12000628,
+            "displayName": "Mondo:0004992",
+            "databaseName": "Mondo",
+            "identifier": "0004992",
+            "url": "https://monarchinitiative.org/MONDO:0004992",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "literatureReference": [
+          {
+            "dbId": 517915,
+            "displayName": "PALB2 is an integral component of the BRCA complex required for homologous recombination repair",
+            "title": "PALB2 is an integral component of the BRCA complex required for homologous recombination repair",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "7155-60",
+            "pubMedIdentifier": 19369211,
+            "volume": 106,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19369211",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9724030,
+            "displayName": "Compromised BRCA1-PALB2 interaction is associated with breast cancer risk",
+            "title": "Compromised BRCA1-PALB2 interaction is associated with breast cancer risk",
+            "journal": "Oncogene",
+            "pages": "4161-4170",
+            "pubMedIdentifier": 28319063,
+            "volume": 36,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28319063",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9749724,
+            "displayName": "PALB2 self-interaction controls homologous recombination",
+            "title": "PALB2 self-interaction controls homologous recombination",
+            "journal": "Nucleic Acids Res",
+            "pages": "10312-23",
+            "pubMedIdentifier": 22941656,
+            "volume": 40,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22941656",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9724060,
+            "displayName": "Functional Characterization of <i>PALB2</i> Variants of Uncertain Significance: Toward Cancer Risk and Therapy Response Prediction",
+            "title": "Functional Characterization of <i>PALB2</i> Variants of Uncertain Significance: Toward Cancer Risk and Therapy Response Prediction",
+            "journal": "Front Mol Biosci",
+            "pages": "169",
+            "pubMedIdentifier": 33195396,
+            "volume": 7,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33195396",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9749735,
+            "displayName": "Coupling of Homologous Recombination and the Checkpoint by ATR",
+            "title": "Coupling of Homologous Recombination and the Checkpoint by ATR",
+            "journal": "Mol Cell",
+            "pages": "336-346",
+            "pubMedIdentifier": 28089683,
+            "volume": 65,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28089683",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-09-15",
+        "normalPathway": 5693567,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 9704646,
+        "displayName": "Defective HDR through Homologous Recombination Repair (HRR) due to PALB2 loss of BRCA2/RAD51/RAD51C binding function",
+        "stId": "R-HSA-9704646",
+        "stIdVersion": "R-HSA-9704646.4",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Defective HDR through Homologous Recombination Repair (HRR) due to PALB2 loss of BRCA2/RAD51/RAD51C binding function"
+        ],
+        "releaseDate": "2021-06-09",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9749727,
+            "displayName": "Cancer-causing mutations in the tumor suppressor PALB2 reveal a novel cancer mechanism using a hidden nuclear export signal in the WD40 repeat motif",
+            "title": "Cancer-causing mutations in the tumor suppressor PALB2 reveal a novel cancer mechanism using a hidden nuclear export signal in the WD40 repeat motif",
+            "journal": "Nucleic Acids Res",
+            "pages": "2644-2657",
+            "pubMedIdentifier": 28158555,
+            "volume": 45,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28158555",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9704369,
+            "displayName": "A recurrent mutation in PALB2 in Finnish cancer families",
+            "title": "A recurrent mutation in PALB2 in Finnish cancer families",
+            "journal": "Nature",
+            "pages": "316-9",
+            "pubMedIdentifier": 17287723,
+            "volume": 446,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17287723",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5685831,
+            "displayName": "Breast cancer-associated missense mutants of the PALB2 WD40 domain, which directly binds RAD51C, RAD51 and BRCA2, disrupt DNA repair",
+            "title": "Breast cancer-associated missense mutants of the PALB2 WD40 domain, which directly binds RAD51C, RAD51 and BRCA2, disrupt DNA repair",
+            "journal": "Oncogene",
+            "pages": "4803-12",
+            "pubMedIdentifier": 24141787,
+            "volume": 33,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24141787",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-09-15",
+        "normalPathway": 5693567,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 9701192,
+        "displayName": "Defective homologous recombination repair (HRR) due to BRCA1 loss of function",
+        "stId": "R-HSA-9701192",
+        "stIdVersion": "R-HSA-9701192.4",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Defective homologous recombination repair (HRR) due to BRCA1 loss of function"
+        ],
+        "releaseDate": "2021-09-15",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "literatureReference": [
+          517915,
+          {
+            "dbId": 9750875,
+            "displayName": "A Multiplex Homology-Directed DNA Repair Assay Reveals the Impact of More Than 1,000 BRCA1 Missense Substitution Variants on Protein Function",
+            "title": "A Multiplex Homology-Directed DNA Repair Assay Reveals the Impact of More Than 1,000 BRCA1 Missense Substitution Variants on Protein Function",
+            "journal": "Am J Hum Genet",
+            "pages": "498-508",
+            "pubMedIdentifier": 30219179,
+            "volume": 103,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/30219179",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5685672,
+            "displayName": "Enhancement of RAD51 recombinase activity by the tumor suppressor PALB2",
+            "title": "Enhancement of RAD51 recombinase activity by the tumor suppressor PALB2",
+            "journal": "Nat. Struct. Mol. Biol.",
+            "pages": "1255-9",
+            "pubMedIdentifier": 20871616,
+            "volume": 17,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20871616",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9751001,
+            "displayName": "A high-throughput functional complementation assay for classification of BRCA1 missense variants",
+            "title": "A high-throughput functional complementation assay for classification of BRCA1 missense variants",
+            "journal": "Cancer Discov",
+            "pages": "1142-55",
+            "pubMedIdentifier": 23867111,
+            "volume": 3,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23867111",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5685691,
+            "displayName": "PALB2 links BRCA1 and BRCA2 in the DNA-damage response",
+            "title": "PALB2 links BRCA1 and BRCA2 in the DNA-damage response",
+            "journal": "Curr. Biol.",
+            "pages": "524-9",
+            "pubMedIdentifier": 19268590,
+            "volume": 19,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19268590",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5685679,
+            "displayName": "Promotion of homologous recombination and genomic stability by RAD51AP1 via RAD51 recombinase enhancement",
+            "title": "Promotion of homologous recombination and genomic stability by RAD51AP1 via RAD51 recombinase enhancement",
+            "journal": "Mol. Cell",
+            "pages": "482-90",
+            "pubMedIdentifier": 17996711,
+            "volume": 28,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17996711",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 83608,
+            "displayName": "Rad51 recombinase and recombination mediators.",
+            "title": "Rad51 recombinase and recombination mediators.",
+            "journal": "J Biol Chem",
+            "pages": "42729-32",
+            "pubMedIdentifier": 12912992,
+            "volume": 278,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12912992",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5685664,
+            "displayName": "Cooperation of breast cancer proteins PALB2 and piccolo BRCA2 in stimulating homologous recombination",
+            "title": "Cooperation of breast cancer proteins PALB2 and piccolo BRCA2 in stimulating homologous recombination",
+            "journal": "Nat. Struct. Mol. Biol.",
+            "pages": "1247-54",
+            "pubMedIdentifier": 20871615,
+            "volume": 17,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20871615",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9750864,
+            "displayName": "BRCA1 RING function is essential for tumor suppression but dispensable for therapy resistance",
+            "title": "BRCA1 RING function is essential for tumor suppression but dispensable for therapy resistance",
+            "journal": "Cancer Cell",
+            "pages": "797-809",
+            "pubMedIdentifier": 22172724,
+            "volume": 20,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22172724",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9750855,
+            "displayName": "BRCA1 accelerates CtIP-mediated DNA-end resection",
+            "title": "BRCA1 accelerates CtIP-mediated DNA-end resection",
+            "journal": "Cell Rep",
+            "pages": "451-9",
+            "pubMedIdentifier": 25310973,
+            "volume": 9,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25310973",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5685687,
+            "displayName": "RAD51AP1 is a structure-specific DNA binding protein that stimulates joint molecule formation during RAD51-mediated homologous recombination",
+            "title": "RAD51AP1 is a structure-specific DNA binding protein that stimulates joint molecule formation during RAD51-mediated homologous recombination",
+            "journal": "Mol. Cell",
+            "pages": "468-81",
+            "pubMedIdentifier": 17996710,
+            "volume": 28,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17996710",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/R-HSA-9701192.1",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "normalPathway": 5693567,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 9709275,
+        "displayName": "Impaired BRCA2 translocation to the nucleus",
+        "stId": "R-HSA-9709275",
+        "stIdVersion": "R-HSA-9709275.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Impaired BRCA2 translocation to the nucleus"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9709272,
+            "displayName": "Truncated BRCA2 is cytoplasmic: implications for cancer-linked mutations",
+            "title": "Truncated BRCA2 is cytoplasmic: implications for cancer-linked mutations",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "13920-5",
+            "pubMedIdentifier": 10570174,
+            "volume": 96,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10570174",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9709293,
+            "displayName": "A novel loss-of-function heterozygous BRCA2 c.8946_8947delAG mutation found in a Chinese woman with family history of breast cancer",
+            "title": "A novel loss-of-function heterozygous BRCA2 c.8946_8947delAG mutation found in a Chinese woman with family history of breast cancer",
+            "journal": "J Cancer Res Clin Oncol",
+            "pages": "631-637",
+            "pubMedIdentifier": 28058502,
+            "volume": 143,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28058502",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "normalPathway": 5693567,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 9763198,
+        "displayName": "Impaired BRCA2 binding to SEM1 (DSS1)",
+        "stId": "R-HSA-9763198",
+        "stIdVersion": "R-HSA-9763198.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Impaired BRCA2 binding to SEM1 (DSS1)"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9762599,
+            "displayName": "Guardians of the Genome: BRCA2 and Its Partners",
+            "title": "Guardians of the Genome: BRCA2 and Its Partners",
+            "journal": "Genes (Basel)",
+            "pubMedIdentifier": 34440403,
+            "volume": 12,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/34440403",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "normalPathway": 5693567,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 9709603,
+        "displayName": "Impaired BRCA2 binding to PALB2",
+        "stId": "R-HSA-9709603",
+        "stIdVersion": "R-HSA-9709603.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Impaired BRCA2 binding to PALB2"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628,
+          {
+            "dbId": 12838750,
+            "displayName": "BioModels Database:BIOMD0000000940",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000940",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000940",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "literatureReference": [
+          {
+            "dbId": 517910,
+            "displayName": "Control of BRCA2 cellular and clinical functions by a nuclear partner, PALB2",
+            "title": "Control of BRCA2 cellular and clinical functions by a nuclear partner, PALB2",
+            "journal": "Mol Cell",
+            "pages": "719-29",
+            "pubMedIdentifier": 16793542,
+            "volume": 22,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16793542",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "normalPathway": 5693567,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 9709570,
+        "displayName": "Impaired BRCA2 binding to RAD51",
+        "stId": "R-HSA-9709570",
+        "stIdVersion": "R-HSA-9709570.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Impaired BRCA2 binding to RAD51"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628,
+          12838788
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9762619,
+            "displayName": "Internal repeats in the BRCA2 protein sequence",
+            "title": "Internal repeats in the BRCA2 protein sequence",
+            "journal": "Nat Genet",
+            "pages": "22-3",
+            "pubMedIdentifier": 8673099,
+            "volume": 13,
+            "year": 1996,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8673099",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9762616,
+            "displayName": "Embryonic lethality and radiation hypersensitivity mediated by Rad51 in mice lacking Brca2",
+            "title": "Embryonic lethality and radiation hypersensitivity mediated by Rad51 in mice lacking Brca2",
+            "journal": "Nature",
+            "pages": "804-10",
+            "pubMedIdentifier": 9126738,
+            "volume": 386,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9126738",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9762612,
+            "displayName": "RAD51 interacts with the evolutionarily conserved BRC motifs in the human breast cancer susceptibility gene brca2",
+            "title": "RAD51 interacts with the evolutionarily conserved BRC motifs in the human breast cancer susceptibility gene brca2",
+            "journal": "J Biol Chem",
+            "pages": "31941-4",
+            "pubMedIdentifier": 9405383,
+            "volume": 272,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9405383",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "normalPathway": 5693567,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

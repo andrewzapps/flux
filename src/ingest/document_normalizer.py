@@ -100,8 +100,9 @@ def normalize_pathways_from_files(
         )
     
     json_files = sorted(raw_dir.glob("*.json"))
+    total_files = len(json_files)
     
-    for json_file in json_files:
+    for idx, json_file in enumerate(json_files, 1):
         try:
             with open(json_file, 'r', encoding='utf-8') as f:
                 raw_data = json.load(f)
@@ -114,6 +115,8 @@ def normalize_pathways_from_files(
                     out.write(json.dumps(document) + '\n')
                 
                 if use_semantic_chunking and chunker:
+                    pathway_id = document.get("external_id", "unknown")
+                    print(f"  [{idx}/{total_files}] Chunking {pathway_id}...", end='\r', flush=True)
                     chunks = create_chunks_from_document(document, chunker)
                     if chunks:
                         all_chunks.extend(chunks)
@@ -124,6 +127,9 @@ def normalize_pathways_from_files(
                                     out.write(json.dumps(chunk) + '\n')
         except (json.JSONDecodeError, IOError):
             continue
+    
+    if use_semantic_chunking and chunker:
+        print()
     
     return documents, all_chunks
 

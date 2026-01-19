@@ -37,7 +37,7 @@ class ReactomeAPIClient:
     def get_pathway_details(self, pathway_id: str) -> Optional[Dict]:
         self._rate_limit()
         
-        url = f"{self.base_url}/query/enhanced/id/{pathway_id}"
+        url = f"{self.base_url}/data/query/enhanced/{pathway_id}"
         
         try:
             response = self.session.get(url, timeout=30)
@@ -50,14 +50,13 @@ class ReactomeAPIClient:
     def get_contained_events(self, pathway_id: str) -> Optional[Dict]:
         self._rate_limit()
         
-        url = f"{self.base_url}/query/enhanced/{pathway_id}/containedEvents"
+        url = f"{self.base_url}/data/query/enhanced/{pathway_id}/containedEvents"
         
         try:
             response = self.session.get(url, timeout=30)
             response.raise_for_status()
             return response.json()
-        except requests.exceptions.RequestException as e:
-            print(f"Error fetching contained events for {pathway_id}: {e}")
+        except requests.exceptions.RequestException:
             return None
     
     def fetch_pathway_data(self, pathway_id: str) -> Optional[Dict]:

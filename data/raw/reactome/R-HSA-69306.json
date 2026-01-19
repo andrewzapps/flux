@@ -1,0 +1,1541 @@
+{
+  "pathway_id": "R-HSA-69306",
+  "details": {
+    "dbId": 69306,
+    "displayName": "DNA Replication",
+    "stId": "R-HSA-69306",
+    "stIdVersion": "R-HSA-69306.9",
+    "created": {
+      "dbId": 69305,
+      "displayName": "Bambara, RA, Catlett, M, Davey, MJ, Forsburg, S, O'Donnell, M, Tom, S, Tye, BK, 2003-01-06 00:00:00",
+      "dateTime": "2003-01-06 05:00:00",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 11082479,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 09:17:55",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 7,
+    "name": [
+      "DNA Replication"
+    ],
+    "releaseDate": "2003-01-06",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      69305
+    ],
+    "compartment": [
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      },
+      {
+        "dbId": 70101,
+        "displayName": "cytosol",
+        "accession": "0005829",
+        "databaseName": "GO",
+        "definition": "The part of the cytoplasm that does not contain organelles but which does contain other particulate matter, such as protein complexes.",
+        "name": "cytosol",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005829",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 165077,
+        "displayName": "D'Eustachio, P, Joshi-Tope, G, Nickerson, E, 0000-00-00 00:00:00",
+        "dateTime": "2025-11-12 02:04:42",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "figure": [
+      {
+        "dbId": 9628898,
+        "displayName": "/figures/ehld/R-HSA-69306.svg",
+        "url": "/figures/ehld/R-HSA-69306.svg",
+        "className": "Figure",
+        "schemaClass": "Figure"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 7961,
+      "displayName": "DNA-templated DNA replication",
+      "accession": "0006261",
+      "databaseName": "GO",
+      "definition": "A DNA replication process that uses parental DNA as a template for the DNA-dependent DNA polymerases that synthesize the new strands.",
+      "name": "DNA-templated DNA replication",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0006261",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 69312,
+        "displayName": "The control of mammalian DNA replication: a brief history of space and timing",
+        "title": "The control of mammalian DNA replication: a brief history of space and timing.",
+        "journal": "Cell",
+        "pages": "643-6",
+        "pubMedIdentifier": 11257218,
+        "volume": 104,
+        "year": 2001,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/11257218",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 69315,
+        "displayName": "DNA replication initiates at multiple sites on plasmid DNA in Xenopus egg extracts",
+        "title": "DNA replication initiates at multiple sites on plasmid DNA in Xenopus egg extracts.",
+        "journal": "Nucleic Acids Res",
+        "pages": "1457-62",
+        "pubMedIdentifier": 1579437,
+        "volume": 20,
+        "year": 1992,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/1579437",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 69319,
+        "displayName": "Chromosomal replication initiates and terminates at random sequences but at regular intervals in the ribosomal DNA of Xenopus early embryos",
+        "title": "Chromosomal replication initiates and terminates at random sequences but at regular intervals in the ribosomal DNA of Xenopus early embryos.",
+        "journal": "EMBO J",
+        "pages": "4511-20",
+        "pubMedIdentifier": 8223461,
+        "volume": 12,
+        "year": 1993,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/8223461",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 68941,
+        "displayName": "DNA replication in eukaryotic cells",
+        "title": "DNA replication in eukaryotic cells.",
+        "journal": "Annu Rev Biochem",
+        "pages": "333-74",
+        "pubMedIdentifier": 12045100,
+        "volume": 71,
+        "year": 2002,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/12045100",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 69308,
+        "displayName": "Regulation of chromosome replication.",
+        "title": "Regulation of chromosome replication.",
+        "journal": "Annu Rev Biochem",
+        "pages": "829-80",
+        "pubMedIdentifier": 10966477,
+        "volume": 69,
+        "year": 2000,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/10966477",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 69310,
+        "displayName": "A yeast chromosomal origin of DNA replication defined by multiple functional elements",
+        "title": "A yeast chromosomal origin of DNA replication defined by multiple functional elements.",
+        "journal": "Science",
+        "pages": "817-23",
+        "pubMedIdentifier": 1536007,
+        "volume": 255,
+        "year": 1992,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/1536007",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10085907,
+        "displayName": "DNA Replication",
+        "stId": "R-MMU-69306",
+        "stIdVersion": "R-MMU-69306.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 7,
+        "name": [
+          "DNA Replication"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          69306
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      },
+      {
+        "dbId": 10201319,
+        "displayName": "DNA Replication",
+        "stId": "R-RNO-69306",
+        "stIdVersion": "R-RNO-69306.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 7,
+        "name": [
+          "DNA Replication"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          69306
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      },
+      {
+        "dbId": 10307336,
+        "displayName": "DNA Replication",
+        "stId": "R-CFA-69306",
+        "stIdVersion": "R-CFA-69306.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 7,
+        "name": [
+          "DNA Replication"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          69306
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      },
+      {
+        "dbId": 10420769,
+        "displayName": "DNA Replication",
+        "stId": "R-BTA-69306",
+        "stIdVersion": "R-BTA-69306.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 7,
+        "name": [
+          "DNA Replication"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          69306
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      },
+      {
+        "dbId": 10532862,
+        "displayName": "DNA Replication",
+        "stId": "R-SSC-69306",
+        "stIdVersion": "R-SSC-69306.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 7,
+        "name": [
+          "DNA Replication"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          69306
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      },
+      {
+        "dbId": 10624219,
+        "displayName": "DNA Replication",
+        "stId": "R-DRE-69306",
+        "stIdVersion": "R-DRE-69306.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 7,
+        "name": [
+          "DNA Replication"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          69306
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      },
+      {
+        "dbId": 10704651,
+        "displayName": "DNA Replication",
+        "stId": "R-XTR-69306",
+        "stIdVersion": "R-XTR-69306.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "DNA Replication"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          69306
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      },
+      {
+        "dbId": 10800700,
+        "displayName": "DNA Replication",
+        "stId": "R-GGA-69306",
+        "stIdVersion": "R-GGA-69306.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 7,
+        "name": [
+          "DNA Replication"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          69306
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      },
+      {
+        "dbId": 10885465,
+        "displayName": "DNA Replication",
+        "stId": "R-DME-69306",
+        "stIdVersion": "R-DME-69306.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 7,
+        "name": [
+          "DNA Replication"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          69306
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      },
+      {
+        "dbId": 10967872,
+        "displayName": "DNA Replication",
+        "stId": "R-CEL-69306",
+        "stIdVersion": "R-CEL-69306.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 7,
+        "name": [
+          "DNA Replication"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          69306
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      },
+      {
+        "dbId": 11023078,
+        "displayName": "DNA Replication",
+        "stId": "R-DDI-69306",
+        "stIdVersion": "R-DDI-69306.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 7,
+        "name": [
+          "DNA Replication"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          69306
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      },
+      {
+        "dbId": 11052236,
+        "displayName": "DNA Replication",
+        "stId": "R-SPO-69306",
+        "stIdVersion": "R-SPO-69306.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 7,
+        "name": [
+          "DNA Replication"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          69306
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      },
+      {
+        "dbId": 11080413,
+        "displayName": "DNA Replication",
+        "stId": "R-SCE-69306",
+        "stIdVersion": "R-SCE-69306.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 7,
+        "name": [
+          "DNA Replication"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          69306
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      },
+      {
+        "dbId": 11101811,
+        "displayName": "DNA Replication",
+        "stId": "R-PFA-69306",
+        "stIdVersion": "R-PFA-69306.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 7,
+        "name": [
+          "DNA Replication"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Plasmodium falciparum",
+        "inferredFrom": [
+          69306
+        ],
+        "species": [
+          {
+            "dbId": 170928,
+            "displayName": "Plasmodium falciparum",
+            "name": [
+              "Plasmodium falciparum",
+              "malaria parasite P. falciparum"
+            ],
+            "taxId": "5833",
+            "abbreviation": "PFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 165076,
+        "displayName": "Mendez, J, Aladjem, M, 0000-00-00 00:00:00",
+        "dateTime": "2025-11-12 02:04:42",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 9927584,
+        "displayName": "Matthews, Lisa, 2024-11-08",
+        "dateTime": "2024-11-08 05:56:48",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "revised": [
+      {
+        "dbId": 176977,
+        "displayName": "Borowiec, JA, Tye, BK, Mendez, J, Aladjem, M, 2005-09-07",
+        "dateTime": "2005-09-07 04:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      {
+        "dbId": 48887,
+        "displayName": "Homo sapiens",
+        "name": [
+          "Homo sapiens",
+          "H. sapiens",
+          "Hs",
+          "human",
+          "man"
+        ],
+        "taxId": "9606",
+        "crossReference": [
+          {
+            "dbId": 72938,
+            "displayName": "NCBI_taxonomy:9606",
+            "databaseName": "NCBI Taxonomy",
+            "identifier": "9606",
+            "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "abbreviation": "HSA",
+        "className": "Species",
+        "schemaClass": "Species"
+      }
+    ],
+    "summation": [
+      {
+        "dbId": 69307,
+        "displayName": "Studies in the past decade have suggested that the basic mec...",
+        "text": "Studies in the past decade have suggested that the basic mechanism of DNA replication initiation is conserved in all kingdoms of life. Initiation in unicellular eukaryotes, in particular Saccharomyces cerevisiae (budding yeast), is well understood, and has served as a model for studies of DNA replication initiation in multicellular eukaryotes, including humans. In general terms, the first step of initiation is the binding of the replication initiator to the origin of replication. The replicative helicase is then assembled onto the origin, usually by a helicase assembly factor. Either shortly before or shortly after helicase assembly, some local unwinding of the origin of replication occurs in a region rich in adenine and thymine bases (often termed a DNA unwinding element, DUE). The unwound region provides the substrate for primer synthesis and initiation of DNA replication. The best-defined eukaryotic origins are those of S. cerevisiae, which have well-conserved sequence elements for initiator binding, DNA unwinding and binding of accessory proteins. In multicellular eukaryotes, unlike S. cerevisiae, these loci appear not to be defined by the presence of a DNA sequence motif. Indeed, choice of replication origins in a multicellular eukaryote may vary with developmental stage and tissue type. In cell-free models of metazoan DNA replication, such as the one provided by Xenopus egg extracts, there are only limited DNA sequence specificity requirements for replication initiation (Kelly & Brown 2000; Bell & Dutta 2002; Marahrens & Stillman 1992; Cimbora & Groudine 2001; Mahbubani et al 1992, Hyrien & Mechali 1993).",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "previousReviewStatus": {
+      "dbId": 9821384,
+      "displayName": "two stars",
+      "definition": "structure updated after externally and internally reviewed",
+      "name": [
+        "two stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "deleted": [
+      {
+        "dbId": 9036295,
+        "displayName": "Deletion of instance: 69304",
+        "replacementInstances": [
+          69306
+        ],
+        "deletedInstanceDbId": [
+          69304
+        ],
+        "className": "Deleted",
+        "schemaClass": "Deleted"
+      },
+      {
+        "dbId": 9036741,
+        "displayName": "Deletion of instance: 69304",
+        "replacementInstances": [
+          69306
+        ],
+        "deletedInstanceDbId": [
+          69304
+        ],
+        "className": "Deleted",
+        "schemaClass": "Deleted"
+      }
+    ],
+    "updateTrackers": [
+      {
+        "dbId": 9788832,
+        "displayName": "Update Tracker - [Pathway:69306] DNA Replication - v40:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          69306
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9789339,
+        "displayName": "Update Tracker - [Pathway:69306] DNA Replication - v38:[addLiteratureReference, modifyText, updateContainedPathway]",
+        "action": [
+          "addLiteratureReference",
+          "modifyText",
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          69306
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9790616,
+        "displayName": "Update Tracker - [Pathway:69306] DNA Replication - v33:[add_removeHasEvent]",
+        "action": [
+          "add_removeHasEvent"
+        ],
+        "updatedInstance": [
+          69306
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9792017,
+        "displayName": "Update Tracker - [Pathway:69306] DNA Replication - v24:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          69306
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9779295,
+        "displayName": "Update Tracker - [Pathway:69306] DNA Replication - v66:[add_removeHasEvent]",
+        "action": [
+          "add_removeHasEvent"
+        ],
+        "updatedInstance": [
+          69306
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9788235,
+        "displayName": "Update Tracker - [Pathway:69306] DNA Replication - v43:[add_removeHasEvent]",
+        "action": [
+          "add_removeHasEvent"
+        ],
+        "updatedInstance": [
+          69306
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9779752,
+        "displayName": "Update Tracker - [Pathway:69306] DNA Replication - v64:[removeHasEvent]",
+        "action": [
+          "removeHasEvent"
+        ],
+        "updatedInstance": [
+          69306
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9780347,
+        "displayName": "Update Tracker - [Pathway:69306] DNA Replication - v63:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          69306
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9775371,
+        "displayName": "Update Tracker - [Pathway:69306] DNA Replication - v79:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          69306
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9928409,
+        "displayName": "Update Tracker - [Pathway:69306] DNA Replication - v91:[removeHasEvent]",
+        "action": [
+          "removeHasEvent"
+        ],
+        "updatedInstance": [
+          69306
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": true,
+    "hasEHLD": true,
+    "lastUpdatedDate": "2021-12-08",
+    "hasEvent": [
+      {
+        "dbId": 69002,
+        "displayName": "DNA Replication Pre-Initiation",
+        "stId": "R-HSA-69002",
+        "stIdVersion": "R-HSA-69002.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "DNA Replication Pre-Initiation"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69306
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/REACT_734.2",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-12-08",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 69239,
+        "displayName": "Synthesis of DNA",
+        "stId": "R-HSA-69239",
+        "stIdVersion": "R-HSA-69239.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 6,
+        "name": [
+          "Synthesis of DNA"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69306
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-12-08",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 9913635,
+        "displayName": "Strand-asynchronous mitochondrial DNA replication",
+        "stId": "R-HSA-9913635",
+        "stIdVersion": "R-HSA-9913635.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Strand-asynchronous mitochondrial DNA replication",
+          "Strand-displacement mitochondrial DNA replication"
+        ],
+        "releaseDate": "2024-12-04",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69306
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9914472,
+            "displayName": "Human mitochondrial RNA polymerase primes lagging-strand DNA synthesis in vitro",
+            "title": "Human mitochondrial RNA polymerase primes lagging-strand DNA synthesis in vitro",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "11122-7",
+            "pubMedIdentifier": 18685103,
+            "volume": 105,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18685103",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9915753,
+            "displayName": "A two-nuclease pathway involving RNase H1 is required for primer removal at human mitochondrial OriL",
+            "title": "A two-nuclease pathway involving RNase H1 is required for primer removal at human mitochondrial OriL",
+            "journal": "Nucleic Acids Res",
+            "pages": "9471-9483",
+            "pubMedIdentifier": 30102370,
+            "volume": 46,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/30102370",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9914985,
+            "displayName": "Using Atomic Force Microscopy to Study the Real Time Dynamics of DNA Unwinding by Mitochondrial Twinkle Helicase",
+            "title": "Using Atomic Force Microscopy to Study the Real Time Dynamics of DNA Unwinding by Mitochondrial Twinkle Helicase",
+            "journal": "Bio Protoc",
+            "pages": "e4139",
+            "pubMedIdentifier": 34604445,
+            "volume": 11,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/34604445",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9914987,
+            "displayName": "Mechanism of strand displacement DNA synthesis by the coordinated activities of human mitochondrial DNA polymerase and SSB",
+            "title": "Mechanism of strand displacement DNA synthesis by the coordinated activities of human mitochondrial DNA polymerase and SSB",
+            "journal": "Nucleic Acids Res",
+            "pages": "1750-1765",
+            "pubMedIdentifier": 36744436,
+            "volume": 51,
+            "year": 2023,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/36744436",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9914923,
+            "displayName": "Conserved sequence box II directs transcription termination and primer formation in mitochondria",
+            "title": "Conserved sequence box II directs transcription termination and primer formation in mitochondria",
+            "journal": "J Biol Chem",
+            "pages": "24647-52",
+            "pubMedIdentifier": 16790426,
+            "volume": 281,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16790426",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9914988,
+            "displayName": "In vitro reconstitution reveals a key role of human mitochondrial EXOG in RNA primer processing",
+            "title": "In vitro reconstitution reveals a key role of human mitochondrial EXOG in RNA primer processing",
+            "journal": "Nucleic Acids Res",
+            "pages": "7991-8007",
+            "pubMedIdentifier": 35819194,
+            "volume": 50,
+            "year": 2022,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/35819194",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9914860,
+            "displayName": "A unique exonuclease ExoG cleaves between RNA and DNA in mitochondrial DNA replication",
+            "title": "A unique exonuclease ExoG cleaves between RNA and DNA in mitochondrial DNA replication",
+            "journal": "Nucleic Acids Res",
+            "pages": "5405-5419",
+            "pubMedIdentifier": 30949702,
+            "volume": 47,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/30949702",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9914477,
+            "displayName": "Mitochondrial RNA polymerase is needed for activation of the origin of light-strand DNA replication",
+            "title": "Mitochondrial RNA polymerase is needed for activation of the origin of light-strand DNA replication",
+            "journal": "Mol Cell",
+            "pages": "67-78",
+            "pubMedIdentifier": 20129056,
+            "volume": 37,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20129056",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9914415,
+            "displayName": "The mitochondrial DNA helicase TWINKLE can assemble on a closed circular template and support initiation of DNA synthesis",
+            "title": "The mitochondrial DNA helicase TWINKLE can assemble on a closed circular template and support initiation of DNA synthesis",
+            "journal": "Nucleic Acids Res",
+            "pages": "9238-49",
+            "pubMedIdentifier": 21840902,
+            "volume": 39,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21840902",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9913616,
+            "displayName": "RNase H1 directs origin-specific initiation of DNA replication in human mitochondria",
+            "title": "RNase H1 directs origin-specific initiation of DNA replication in human mitochondria",
+            "journal": "PLoS Genet",
+            "pages": "e1007781",
+            "pubMedIdentifier": 30605451,
+            "volume": 15,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/30605451",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9913629,
+            "displayName": "Reconstitution of a minimal mtDNA replisome in vitro",
+            "title": "Reconstitution of a minimal mtDNA replisome in vitro",
+            "journal": "EMBO J",
+            "pages": "2423-9",
+            "pubMedIdentifier": 15167897,
+            "volume": 23,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15167897",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9914972,
+            "displayName": "Single-molecule level structural dynamics of DNA unwinding by human mitochondrial Twinkle helicase",
+            "title": "Single-molecule level structural dynamics of DNA unwinding by human mitochondrial Twinkle helicase",
+            "journal": "J Biol Chem",
+            "pages": "5564-5576",
+            "pubMedIdentifier": 32213598,
+            "volume": 295,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/32213598",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9914395,
+            "displayName": "Mammalian RNase H1 directs RNA primer formation for mtDNA replication initiation and is also necessary for mtDNA replication completion",
+            "title": "Mammalian RNase H1 directs RNA primer formation for mtDNA replication initiation and is also necessary for mtDNA replication completion",
+            "journal": "Nucleic Acids Res",
+            "pages": "8749-8766",
+            "pubMedIdentifier": 35947649,
+            "volume": 50,
+            "year": 2022,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/35947649",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9914392,
+            "displayName": "Regulation of DNA replication at the end of the mitochondrial D-loop involves the helicase TWINKLE and a conserved sequence element",
+            "title": "Regulation of DNA replication at the end of the mitochondrial D-loop involves the helicase TWINKLE and a conserved sequence element",
+            "journal": "Nucleic Acids Res",
+            "pages": "9262-75",
+            "pubMedIdentifier": 26253742,
+            "volume": 43,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/26253742",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9914439,
+            "displayName": "Involvement of DNA ligase III and ribonuclease H1 in mitochondrial DNA replication in cultured human cells",
+            "title": "Involvement of DNA ligase III and ribonuclease H1 in mitochondrial DNA replication in cultured human cells",
+            "journal": "Biochim Biophys Acta",
+            "pages": "2000-7",
+            "pubMedIdentifier": 21878356,
+            "volume": 1813,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21878356",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9915589,
+            "displayName": "Mitochondrial biology. Replication-transcription switch in human mitochondria",
+            "title": "Mitochondrial biology. Replication-transcription switch in human mitochondria",
+            "journal": "Science",
+            "pages": "548-51",
+            "pubMedIdentifier": 25635099,
+            "volume": 347,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25635099",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9916932,
+            "displayName": "Replication and Transcription of Human Mitochondrial DNA",
+            "title": "Replication and Transcription of Human Mitochondrial DNA",
+            "journal": "Annu Rev Biochem",
+            "pages": "47-77",
+            "pubMedIdentifier": 38594940,
+            "volume": 93,
+            "year": 2024,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/38594940",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9914948,
+            "displayName": "Single-molecule DREEM imaging reveals DNA wrapping around human mitochondrial single-stranded DNA binding protein",
+            "title": "Single-molecule DREEM imaging reveals DNA wrapping around human mitochondrial single-stranded DNA binding protein",
+            "journal": "Nucleic Acids Res",
+            "pages": "11287-11302",
+            "pubMedIdentifier": 30256971,
+            "volume": 46,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/30256971",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9914368,
+            "displayName": "In Vitro Analysis of mtDNA Replication",
+            "title": "In Vitro Analysis of mtDNA Replication",
+            "journal": "Methods Mol Biol",
+            "pages": "1-20",
+            "pubMedIdentifier": 33230761,
+            "volume": 2192,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33230761",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9915584,
+            "displayName": "G-quadruplex structures in RNA stimulate mitochondrial transcription termination and primer formation",
+            "title": "G-quadruplex structures in RNA stimulate mitochondrial transcription termination and primer formation",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "16072-7",
+            "pubMedIdentifier": 20798345,
+            "volume": 107,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20798345",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9914382,
+            "displayName": "The interface of transcription and DNA replication in the mitochondria",
+            "title": "The interface of transcription and DNA replication in the mitochondria",
+            "journal": "Biochim Biophys Acta",
+            "pages": "970-8",
+            "pubMedIdentifier": 22207204,
+            "volume": 1819,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22207204",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9914890,
+            "displayName": "In vivo determination of replication origins of human mitochondrial DNA by ligation-mediated polymerase chain reaction",
+            "title": "In vivo determination of replication origins of human mitochondrial DNA by ligation-mediated polymerase chain reaction",
+            "journal": "J Biol Chem",
+            "pages": "15275-9",
+            "pubMedIdentifier": 9182553,
+            "volume": 272,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9182553",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9914505,
+            "displayName": "Transcript availability dictates the balance between strand-asynchronous and strand-coupled mitochondrial DNA replication",
+            "title": "Transcript availability dictates the balance between strand-asynchronous and strand-coupled mitochondrial DNA replication",
+            "journal": "Nucleic Acids Res",
+            "pages": "10771-10781",
+            "pubMedIdentifier": 30239839,
+            "volume": 46,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/30239839",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9915593,
+            "displayName": "RNA-DNA hybrid formation at the human mitochondrial heavy-strand origin ceases at replication start sites: an implication for RNA-DNA hybrids serving as primers",
+            "title": "RNA-DNA hybrid formation at the human mitochondrial heavy-strand origin ceases at replication start sites: an implication for RNA-DNA hybrids serving as primers",
+            "journal": "EMBO J",
+            "pages": "3135-43",
+            "pubMedIdentifier": 8670814,
+            "volume": 15,
+            "year": 1996,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8670814",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9915446,
+            "displayName": "Mitochondrial DNA replication in mammalian cells: overview of the pathway",
+            "title": "Mitochondrial DNA replication in mammalian cells: overview of the pathway",
+            "journal": "Essays Biochem",
+            "pages": "287-296",
+            "pubMedIdentifier": 29880722,
+            "volume": 62,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29880722",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9915445,
+            "displayName": "Primer removal during mammalian mitochondrial DNA replication",
+            "title": "Primer removal during mammalian mitochondrial DNA replication",
+            "journal": "DNA Repair (Amst)",
+            "pages": "28-38",
+            "pubMedIdentifier": 26303841,
+            "volume": 34,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/26303841",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9914868,
+            "displayName": "Topoisomerase 3α Is Required for Decatenation and Segregation of Human mtDNA",
+            "title": "Topoisomerase 3α Is Required for Decatenation and Segregation of Human mtDNA",
+            "journal": "Mol Cell",
+            "pages": "9-23.e6",
+            "pubMedIdentifier": 29290614,
+            "volume": 69,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29290614",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9914419,
+            "displayName": "In vivo occupancy of mitochondrial single-stranded DNA binding protein supports the strand displacement mode of DNA replication",
+            "title": "In vivo occupancy of mitochondrial single-stranded DNA binding protein supports the strand displacement mode of DNA replication",
+            "journal": "PLoS Genet",
+            "pages": "e1004832",
+            "pubMedIdentifier": 25474639,
+            "volume": 10,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25474639",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9914416,
+            "displayName": "Mitochondrial DNA replication proceeds via a 'bootlace' mechanism involving the incorporation of processed transcripts",
+            "title": "Mitochondrial DNA replication proceeds via a 'bootlace' mechanism involving the incorporation of processed transcripts",
+            "journal": "Nucleic Acids Res",
+            "pages": "5837-50",
+            "pubMedIdentifier": 23595151,
+            "volume": 41,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23595151",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9914480,
+            "displayName": "Biased incorporation of ribonucleotides on the mitochondrial L-strand accounts for apparent strand-asymmetric DNA replication",
+            "title": "Biased incorporation of ribonucleotides on the mitochondrial L-strand accounts for apparent strand-asymmetric DNA replication",
+            "journal": "Cell",
+            "pages": "495-505",
+            "pubMedIdentifier": 12437923,
+            "volume": 111,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12437923",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9914878,
+            "displayName": "TWINKLE and Other Human Mitochondrial DNA Helicases: Structure, Function and Disease",
+            "title": "TWINKLE and Other Human Mitochondrial DNA Helicases: Structure, Function and Disease",
+            "journal": "Genes (Basel)",
+            "pubMedIdentifier": 32283748,
+            "volume": 11,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/32283748",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9914366,
+            "displayName": "Mechanism of transcription initiation and primer generation at the mitochondrial replication origin OriL",
+            "title": "Mechanism of transcription initiation and primer generation at the mitochondrial replication origin OriL",
+            "journal": "EMBO J",
+            "pages": "e107988",
+            "pubMedIdentifier": 34423452,
+            "volume": 40,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/34423452",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9915454,
+            "displayName": "MGME1 processes flaps into ligatable nicks in concert with DNA polymerase γ during mtDNA replication",
+            "title": "MGME1 processes flaps into ligatable nicks in concert with DNA polymerase γ during mtDNA replication",
+            "journal": "Nucleic Acids Res",
+            "pages": "5861-71",
+            "pubMedIdentifier": 27220468,
+            "volume": 44,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27220468",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9914426,
+            "displayName": "An overview of mammalian mitochondrial DNA replication mechanisms",
+            "title": "An overview of mammalian mitochondrial DNA replication mechanisms",
+            "journal": "J Biochem",
+            "pages": "183-193",
+            "pubMedIdentifier": 29931097,
+            "volume": 164,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29931097",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9914471,
+            "displayName": "In vivo mutagenesis reveals that OriL is essential for mitochondrial DNA replication",
+            "title": "In vivo mutagenesis reveals that OriL is essential for mitochondrial DNA replication",
+            "journal": "EMBO Rep",
+            "pages": "1130-7",
+            "pubMedIdentifier": 23090476,
+            "volume": 13,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23090476",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9914405,
+            "displayName": "Replication of mitochondrial DNA occurs by strand displacement with alternative light-strand origins, not via a strand-coupled mechanism",
+            "title": "Replication of mitochondrial DNA occurs by strand displacement with alternative light-strand origins, not via a strand-coupled mechanism",
+            "journal": "Genes Dev",
+            "pages": "2466-76",
+            "pubMedIdentifier": 16230534,
+            "volume": 19,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16230534",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9914403,
+            "displayName": "A hybrid G-quadruplex structure formed between RNA and DNA explains the extraordinary stability of the mitochondrial R-loop",
+            "title": "A hybrid G-quadruplex structure formed between RNA and DNA explains the extraordinary stability of the mitochondrial R-loop",
+            "journal": "Nucleic Acids Res",
+            "pages": "10334-44",
+            "pubMedIdentifier": 22965135,
+            "volume": 40,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22965135",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9915747,
+            "displayName": "Human mitochondrial DNA polymerase holoenzyme: reconstitution and characterization",
+            "title": "Human mitochondrial DNA polymerase holoenzyme: reconstitution and characterization",
+            "journal": "Biochemistry",
+            "pages": "1702-8",
+            "pubMedIdentifier": 10677218,
+            "volume": 39,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10677218",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9914466,
+            "displayName": "Mitochondrial DNA: Consensuses and Controversies",
+            "title": "Mitochondrial DNA: Consensuses and Controversies",
+            "journal": "DNA (Basel)",
+            "pages": "131-148",
+            "pubMedIdentifier": 36381197,
+            "volume": 2,
+            "year": 2022,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/36381197",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9914479,
+            "displayName": "A rapid method to visualize human mitochondrial DNA replication through rotary shadowing and transmission electron microscopy",
+            "title": "A rapid method to visualize human mitochondrial DNA replication through rotary shadowing and transmission electron microscopy",
+            "journal": "Nucleic Acids Res",
+            "pages": "e121",
+            "pubMedIdentifier": 34500456,
+            "volume": 49,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/34500456",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9913647,
+            "displayName": "Priming of human mitochondrial DNA replication occurs at the light-strand promoter",
+            "title": "Priming of human mitochondrial DNA replication occurs at the light-strand promoter",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "351-5",
+            "pubMedIdentifier": 2982153,
+            "volume": 82,
+            "year": 1985,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/2982153",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/R-HSA-9913635.1",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "TopLevelPathway",
+    "className": "TopLevelPathway"
+  },
+  "contained_events": null
+}

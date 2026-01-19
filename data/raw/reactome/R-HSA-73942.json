@@ -1,0 +1,862 @@
+{
+  "pathway_id": "R-HSA-73942",
+  "details": {
+    "dbId": 73942,
+    "displayName": "DNA Damage Reversal",
+    "stId": "R-HSA-73942",
+    "stIdVersion": "R-HSA-73942.4",
+    "created": {
+      "dbId": 110572,
+      "displayName": "Pegg, A, 2004-02-04 15:50:05",
+      "dateTime": "2004-02-04 20:50:05",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 10708456,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 02:57:26",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 4,
+    "name": [
+      "DNA Damage Reversal"
+    ],
+    "releaseDate": "2004-03-06",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      110572
+    ],
+    "compartment": [
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 5658055,
+        "displayName": "Orlic-Milacic, Marija, 2014-12-16",
+        "dateTime": "2014-12-16 23:08:45",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 110574,
+        "displayName": "Joshi-Tope, G, 2004-02-04 16:13:17",
+        "dateTime": "2004-02-04 21:13:17",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 73894,
+        "displayName": "DNA Repair",
+        "stId": "R-HSA-73894",
+        "stIdVersion": "R-HSA-73894.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 8,
+        "name": [
+          "DNA Repair"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 6783908,
+            "displayName": "DNA repair dysregulation from cancer driver to therapeutic target",
+            "title": "DNA repair dysregulation from cancer driver to therapeutic target",
+            "journal": "Nat. Rev. Cancer",
+            "pages": "801-17",
+            "pubMedIdentifier": 23175119,
+            "volume": 12,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23175119",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 110557,
+            "displayName": "Quality control by DNA repair",
+            "title": "Quality control by DNA repair",
+            "journal": "Science",
+            "pages": "1897-905",
+            "pubMedIdentifier": 10583946,
+            "volume": 286,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10583946",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2021-09-15",
+        "hasEvent": [
+          73942
+        ],
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 9346,
+      "displayName": "DNA repair",
+      "accession": "0006281",
+      "databaseName": "GO",
+      "definition": "The process of restoring DNA after damage. Genomes are subject to damage by chemical and physical agents in the environment (e.g. UV and ionizing radiations, chemical mutagens, fungal and bacterial toxins, etc.) and by free radicals or alkylating agents endogenously generated in metabolism. DNA is also damaged because of errors during its replication. A variety of different DNA repair pathways have been reported that include direct reversal, base excision repair, nucleotide excision repair, photoreactivation, bypass, double-strand break repair pathway, and mismatch repair pathway.",
+      "name": "DNA repair",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0006281",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 5658008,
+        "displayName": "DNA binding, nucleotide flipping, and the helix-turn-helix motif in base repair by O6-alkylguanine-DNA alkyltransferase and its implications for cancer chemotherapy",
+        "title": "DNA binding, nucleotide flipping, and the helix-turn-helix motif in base repair by O6-alkylguanine-DNA alkyltransferase and its implications for cancer chemotherapy",
+        "journal": "DNA Repair (Amst.)",
+        "pages": "1100-15",
+        "pubMedIdentifier": 17485252,
+        "volume": 6,
+        "year": 2007,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/17485252",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5657611,
+        "displayName": "Active and alkylated human AGT structures: a novel zinc site, inhibitor and extrahelical base binding",
+        "title": "Active and alkylated human AGT structures: a novel zinc site, inhibitor and extrahelical base binding",
+        "journal": "EMBO J.",
+        "pages": "1719-30",
+        "pubMedIdentifier": 10747039,
+        "volume": 19,
+        "year": 2000,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/10747039",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5658010,
+        "displayName": "Active-site alkylation destabilizes human O6-alkylguanine DNA alkyltransferase",
+        "title": "Active-site alkylation destabilizes human O6-alkylguanine DNA alkyltransferase",
+        "journal": "Protein Sci.",
+        "pages": "301-5",
+        "pubMedIdentifier": 14691244,
+        "volume": 13,
+        "year": 2004,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/14691244",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5657661,
+        "displayName": "The structure of the human AGT protein bound to DNA and its implications for damage detection",
+        "title": "The structure of the human AGT protein bound to DNA and its implications for damage detection",
+        "journal": "J. Mol. Biol.",
+        "pages": "657-66",
+        "pubMedIdentifier": 15964013,
+        "volume": 350,
+        "year": 2005,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/15964013",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5656417,
+        "displayName": "DNA unwinding by ASCC3 helicase is coupled to ALKBH3-dependent DNA alkylation repair and cancer cell proliferation",
+        "title": "DNA unwinding by ASCC3 helicase is coupled to ALKBH3-dependent DNA alkylation repair and cancer cell proliferation",
+        "journal": "Mol. Cell",
+        "pages": "373-84",
+        "pubMedIdentifier": 22055184,
+        "volume": 44,
+        "year": 2011,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/22055184",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 113684,
+        "displayName": "Reversal of DNA alkylation damage by two human dioxygenases.",
+        "title": "Reversal of DNA alkylation damage by two human dioxygenases.",
+        "journal": "Proc Natl Acad Sci U S A",
+        "pages": "16660-5",
+        "pubMedIdentifier": 12486230,
+        "volume": 99,
+        "year": 2002,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/12486230",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 69939,
+        "displayName": "Regulation of repair of alkylation damage in mammalian genomes.",
+        "title": "Regulation of repair of alkylation damage in mammalian genomes.",
+        "journal": "Prog Nucleic Acid Res Mol Biol",
+        "pages": "109-42",
+        "pubMedIdentifier": 8434121,
+        "volume": 44,
+        "year": 1993,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/8434121",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10803646,
+        "displayName": "DNA Damage Reversal",
+        "stId": "R-GGA-73942",
+        "stIdVersion": "R-GGA-73942.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "DNA Damage Reversal"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          73942
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10707367,
+        "displayName": "DNA Damage Reversal",
+        "stId": "R-XTR-73942",
+        "stIdVersion": "R-XTR-73942.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "DNA Damage Reversal"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          73942
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10627057,
+        "displayName": "DNA Damage Reversal",
+        "stId": "R-DRE-73942",
+        "stIdVersion": "R-DRE-73942.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "DNA Damage Reversal"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          73942
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10535880,
+        "displayName": "DNA Damage Reversal",
+        "stId": "R-SSC-73942",
+        "stIdVersion": "R-SSC-73942.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "DNA Damage Reversal"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          73942
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10423837,
+        "displayName": "DNA Damage Reversal",
+        "stId": "R-BTA-73942",
+        "stIdVersion": "R-BTA-73942.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "DNA Damage Reversal"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          73942
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10310304,
+        "displayName": "DNA Damage Reversal",
+        "stId": "R-CFA-73942",
+        "stIdVersion": "R-CFA-73942.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "DNA Damage Reversal"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          73942
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10204415,
+        "displayName": "DNA Damage Reversal",
+        "stId": "R-RNO-73942",
+        "stIdVersion": "R-RNO-73942.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "DNA Damage Reversal"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          73942
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10089009,
+        "displayName": "DNA Damage Reversal",
+        "stId": "R-MMU-73942",
+        "stIdVersion": "R-MMU-73942.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "DNA Damage Reversal"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          73942
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      110574,
+      {
+        "dbId": 5672906,
+        "displayName": "Gillespie, Marc E, 2015-02-06",
+        "dateTime": "2015-02-06 20:03:32",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "revised": [
+      5658055
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 73959,
+        "displayName": "DNA damage can be directly reversed by dealkylation (Mitra a...",
+        "text": "DNA damage can be directly reversed by dealkylation (Mitra and Kaina 1993). Three enzymes play a major role in reparative DNA dealkylation: MGMT, ALKBH2 and ALKBH3. MGMT dealkylates O-6-methylguanine in a suicidal reaction that inactivates the enzyme (Daniels et al. 2000, Rasimas et al. 2004, Duguid et al. 2005, Tubbs et al. 2007), while ALKBH2 and ALKBH3 dealkylate 1-methyladenine, 3-methyladenine, 3-methylcytosine and 1-ethyladenine (Duncan et al. 2002, Dango et al. 2011).",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9792016,
+        "displayName": "Update Tracker - [Pathway:73942] DNA Damage Reversal - v24:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          73942
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9775720,
+        "displayName": "Update Tracker - [Pathway:73942] DNA Damage Reversal - v78:[addHasEvent]",
+        "action": [
+          "addHasEvent"
+        ],
+        "updatedInstance": [
+          73942
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9791517,
+        "displayName": "Update Tracker - [Pathway:73942] DNA Damage Reversal - v29:[modifyText]",
+        "action": [
+          "modifyText"
+        ],
+        "updatedInstance": [
+          73942
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9788618,
+        "displayName": "Update Tracker - [Pathway:73942] DNA Damage Reversal - v41:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          73942
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9789997,
+        "displayName": "Update Tracker - [Pathway:73942] DNA Damage Reversal - v36:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          73942
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9791846,
+        "displayName": "Update Tracker - [Pathway:73942] DNA Damage Reversal - v25:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          73942
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9788840,
+        "displayName": "Update Tracker - [Pathway:73942] DNA Damage Reversal - v40:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          73942
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9790363,
+        "displayName": "Update Tracker - [Pathway:73942] DNA Damage Reversal - v33:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          73942
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9785322,
+        "displayName": "Update Tracker - [Pathway:73942] DNA Damage Reversal - v52:[addLiteratureReference, add_removeHasEvent, modifyText, updateContainedPathway]",
+        "action": [
+          "addLiteratureReference",
+          "add_removeHasEvent",
+          "modifyText",
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          73942
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9783046,
+        "displayName": "Update Tracker - [Pathway:73942] DNA Damage Reversal - v57:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          73942
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9789099,
+        "displayName": "Update Tracker - [Pathway:73942] DNA Damage Reversal - v38:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          73942
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9790246,
+        "displayName": "Update Tracker - [Pathway:73942] DNA Damage Reversal - v34:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          73942
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "doi": "10.3180/REACT_127.1",
+    "hasDiagram": true,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2021-09-15",
+    "hasEvent": [
+      {
+        "dbId": 5657655,
+        "displayName": "MGMT-mediated DNA damage reversal",
+        "stId": "R-HSA-5657655",
+        "stIdVersion": "R-HSA-5657655.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "MGMT-mediated DNA damage reversal"
+        ],
+        "releaseDate": "2004-03-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          73942
+        ],
+        "literatureReference": [
+          69939
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 73943,
+        "displayName": "Reversal of alkylation damage by DNA dioxygenases",
+        "stId": "R-HSA-73943",
+        "stIdVersion": "R-HSA-73943.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "Reversal of alkylation damage by DNA dioxygenases"
+        ],
+        "releaseDate": "2004-03-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          73942
+        ],
+        "literatureReference": [
+          113684,
+          {
+            "dbId": 113692,
+            "displayName": "Oxidative demethylation by Escherichia coli AlkB directly reverts DNA base damage.",
+            "title": "Oxidative demethylation by Escherichia coli AlkB directly reverts DNA base damage.",
+            "journal": "Nature",
+            "pages": "174-8",
+            "pubMedIdentifier": 12226667,
+            "volume": 419,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12226667",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 114458,
+            "displayName": "Repairing DNA-methylation damage.",
+            "title": "Repairing DNA-methylation damage.",
+            "journal": "Nat Rev Mol Cell Biol",
+            "pages": "148-57",
+            "pubMedIdentifier": 15040447,
+            "volume": 5,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15040447",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2016-06-27",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 9729902,
+        "displayName": "Reversible DNA damage induced by alkylating chemotherapeutic drugs",
+        "stId": "R-HSA-9729902",
+        "stIdVersion": "R-HSA-9729902.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Reversible DNA damage induced by alkylating chemotherapeutic drugs"
+        ],
+        "releaseDate": "2021-09-15",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          73942
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9616000,
+            "displayName": "Balancing repair and tolerance of DNA damage caused by alkylating agents",
+            "title": "Balancing repair and tolerance of DNA damage caused by alkylating agents",
+            "journal": "Nat. Rev. Cancer",
+            "pages": "104-20",
+            "pubMedIdentifier": 22237395,
+            "volume": 12,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22237395",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/R-HSA-9729902.1",
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

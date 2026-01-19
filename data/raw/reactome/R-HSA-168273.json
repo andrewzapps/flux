@@ -1,0 +1,845 @@
+{
+  "pathway_id": "R-HSA-168273",
+  "details": {
+    "dbId": 168273,
+    "displayName": "Influenza Viral RNA Transcription and Replication",
+    "stId": "R-HSA-168273",
+    "stIdVersion": "R-HSA-168273.5",
+    "created": {
+      "dbId": 168269,
+      "displayName": "Gillespie, ME, 2005-11-14 17:18:07",
+      "dateTime": "2005-11-14 22:18:07",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 9847082,
+      "displayName": "Weiser, Joel, 2023-10-12",
+      "dateTime": "2023-10-12 00:40:25",
+      "note": "Pathway updated date",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": true,
+    "isInferred": false,
+    "maxDepth": 3,
+    "name": [
+      "Influenza Viral RNA Transcription and Replication"
+    ],
+    "releaseDate": "2006-01-23",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 193029,
+        "displayName": "Bortz, E, Garcia-Sastre, A, 2007-02-12 19:39:05",
+        "dateTime": "2007-02-13 00:39:05",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "crossReference": [
+      {
+        "dbId": 12000646,
+        "displayName": "Mondo:0005812",
+        "databaseName": "Mondo",
+        "identifier": "0005812",
+        "url": "https://monarchinitiative.org/MONDO:0005812",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "disease": [
+      {
+        "dbId": 1660558,
+        "displayName": "influenza",
+        "databaseName": "DOID",
+        "definition": "A viral infectious disease that results_in infection, located_in respiratory tract, has_material_basis_in Influenzavirus A, has_material_basis_in Influenzavirus B, or has_material_basis_in Influenzavirus C, which are transmitted_by droplet spread of oronasal secretions during coughing, sneezing, or talking from an infected person. It is a highly contagious disease that affects birds and mammals and has_symptom chills, has_symptom fever, has_symptom sore throat, has_symptom runny nose, has_symptom muscle pains, has_symptom severe headache, has_symptom cough, and has_symptom weakness.",
+        "identifier": "8469",
+        "name": [
+          "influenza"
+        ],
+        "synonym": [
+          "Influenza with other manifestations (disorder)",
+          "Influenza with other manifestations NOS (disorder)",
+          "flu",
+          "Influenza with other manifestations",
+          "Influenza with non-respiratory manifestation (disorder)",
+          "influenza with non-respiratory manifestation"
+        ],
+        "url": "https://www.ebi.ac.uk/ols/ontologies/doid/terms?obo_id=DOID:8469",
+        "className": "Disease",
+        "schemaClass": "Disease"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 168255,
+        "displayName": "Influenza Infection",
+        "stId": "R-HSA-168255",
+        "stIdVersion": "R-HSA-168255.6",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 5,
+        "name": [
+          "Influenza Infection"
+        ],
+        "releaseDate": "2006-01-23",
+        "releaseStatus": "UPDATED",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000646
+        ],
+        "literatureReference": [
+          {
+            "dbId": 195768,
+            "displayName": "Orthomyxoviridae: The Viruses and Their Replication",
+            "title": "Orthomyxoviridae: The Viruses and Their Replication",
+            "journal": "Fields Virology, 5th edition D.M. Knipe and P.M. Howley, Editors. 2006, Lippencott Williams and Wilkins: Philadelphia\nISBN-10: 0-7817-6060-7",
+            "pages": "1647-1689",
+            "pubMedIdentifier": 0,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/0",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/REACT_6145.3",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2020-03-16",
+        "hasEvent": [
+          168273
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "figure": [
+      {
+        "dbId": 169665,
+        "displayName": "/figures/influenza_transcription_rep.jpg",
+        "url": "/figures/influenza_transcription_rep.jpg",
+        "className": "Figure",
+        "schemaClass": "Figure"
+      }
+    ],
+    "followingEvent": [
+      {
+        "dbId": 168274,
+        "displayName": "Export of Viral Ribonucleoproteins from Nucleus",
+        "stId": "R-HSA-168274",
+        "stIdVersion": "R-HSA-168274.5",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "Export of Viral Ribonucleoproteins from Nucleus"
+        ],
+        "releaseDate": "2005-04-11",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000646
+        ],
+        "precedingEvent": [
+          168273
+        ],
+        "literatureReference": [
+          {
+            "dbId": 192782,
+            "displayName": "Nuclear traffic of influenza virus proteins and ribonucleoprotein complexes",
+            "title": "Nuclear traffic of influenza virus proteins and ribonucleoprotein complexes",
+            "journal": "Virus Res",
+            "pages": "12-21",
+            "pubMedIdentifier": 17081640,
+            "volume": 124,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17081640",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 192810,
+            "displayName": "Influenza A virus NS2 protein mediates vRNP nuclear export through NES-independent interaction with hCRM1",
+            "title": "Influenza A virus NS2 protein mediates vRNP nuclear export through NES-independent interaction with hCRM1",
+            "journal": "EMBO J",
+            "pages": "6751-8",
+            "pubMedIdentifier": 11118210,
+            "volume": 19,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11118210",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 192806,
+            "displayName": "Influenza A virus and the cell nucleus",
+            "title": "Influenza A virus and the cell nucleus",
+            "journal": "Vaccine",
+            "pages": "6651-5",
+            "pubMedIdentifier": 16806605,
+            "volume": 24,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16806605",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2018-09-30",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 6686,
+      "displayName": "viral transcription",
+      "accession": "0019083",
+      "databaseName": "GO",
+      "definition": "The process by which a viral genome, or part of a viral genome, is transcribed within the host cell.",
+      "name": "viral transcription",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0019083",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 192766,
+        "displayName": "Determination of influenza virus proteins required for genome replication",
+        "title": "Determination of influenza virus proteins required for genome replication",
+        "journal": "J Virol",
+        "pages": "5669-73",
+        "pubMedIdentifier": 2214032,
+        "volume": 64,
+        "year": 1990,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/2214032",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 192761,
+        "displayName": "Priming of influenza viral RNA transcription by capped heterologous RNAs",
+        "title": "Priming of influenza viral RNA transcription by capped heterologous RNAs",
+        "journal": "Curr Top Microbiol Immunol",
+        "pages": "125-49",
+        "pubMedIdentifier": 6269803,
+        "volume": 93,
+        "year": 1981,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/6269803",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 192708,
+        "displayName": "Molecular model of a eucaryotic transcription complex: functions and movements of influenza P proteins during capped RNA-primed transcription",
+        "title": "Molecular model of a eucaryotic transcription complex: functions and movements of influenza P proteins during capped RNA-primed transcription",
+        "journal": "Cell",
+        "pages": "609-18",
+        "pubMedIdentifier": 6616622,
+        "volume": 34,
+        "year": 1983,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/6616622",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 192738,
+        "displayName": "RNA polymerase of influenza virus. III. Isolation of RNA polymerase-RNA complexes from influenza virus PR8.",
+        "title": "RNA polymerase of influenza virus. III. Isolation of RNA polymerase-RNA complexes from influenza virus PR8.",
+        "journal": "J Biochem (Tokyo)",
+        "pages": "989-96",
+        "pubMedIdentifier": 6863242,
+        "volume": 93,
+        "year": 1983,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/6863242",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "relatedSpecies": [
+      {
+        "dbId": 9031716,
+        "displayName": "Influenza A virus",
+        "name": [
+          "Influenza A virus"
+        ],
+        "taxId": "11320",
+        "crossReference": [
+          {
+            "dbId": 168241,
+            "displayName": "NCBI_taxonomy:11320",
+            "databaseName": "NCBI Taxonomy",
+            "identifier": "11320",
+            "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=11320",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "abbreviation": "FLU",
+        "className": "Species",
+        "schemaClass": "Species"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 193030,
+        "displayName": "Squires, B, 2007-02-12 19:39:22",
+        "dateTime": "2007-02-13 00:39:22",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 169047,
+        "displayName": "In the host cell nucleus, the viral negative-strand RNA (vRN...",
+        "text": "In the host cell nucleus, the viral negative-strand RNA (vRNA) serves as a template for the synthesis both of capped, polyadenylated viral messenger RNA and of full-length positive-strand RNA or complementary RNA (cRNA). The cRNA is associated with the same viral proteins as the vRNA. It serves as a template for the synthesis of new vRNA molecules, which in turn serve as a template for mRNA particularly early in infection, and cRNA. Viral RNA polymerase subunits (PB1, PB2, and PA) and nucleoprotein (NP) enter the host cell nucleus and catalyze all three of these reactions. During initial infection, these proteins enter the nucleus as part of the viral RNP complex.  After the first round of viral mRNA synthesis (primary transcription) and translation, newly synthesized viral polymerase proteins and NP localize to the nucleus to catalyze further mRNA transcription and vRNA/cRNA replication.  Late in the infection process, the synthesis of vRNA and nuclear export of newly synthesized vRNP (vRNA complexed with NP and viral polymerase) is increased relative to transcription (Krug, 1981; Braam, 1983; Kawakami, 1983; Huang, 1990; Cros, 2003; Fodor, 2004; Deng, 2005; Amorim, 2006; reviewed in Neumann, 2004; Engelhardt, 2006;  Buolo, 2006).",
+        "literatureReference": [
+          192782,
+          192806,
+          {
+            "dbId": 192684,
+            "displayName": "Orthomyxovirus replication, transcription, and polyadenylation",
+            "title": "Orthomyxovirus replication, transcription, and polyadenylation",
+            "journal": "Curr Top Microbiol Immunol",
+            "pages": "121-43",
+            "pubMedIdentifier": 15298169,
+            "volume": 283,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15298169",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 192699,
+            "displayName": "The PA subunit is required for efficient nuclear accumulation of the PB1 subunit of the influenza A virus RNA polymerase complex",
+            "title": "The PA subunit is required for efficient nuclear accumulation of the PB1 subunit of the influenza A virus RNA polymerase complex",
+            "journal": "J Virol",
+            "pages": "9144-53",
+            "pubMedIdentifier": 15308710,
+            "volume": 78,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15308710",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 192742,
+            "displayName": "Functional association between viral and cellular transcription during influenza virus infection",
+            "title": "Functional association between viral and cellular transcription during influenza virus infection",
+            "journal": "Rev Med Virol",
+            "pages": "329-45",
+            "pubMedIdentifier": 16933365,
+            "volume": 16,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16933365",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 192928,
+            "displayName": "Trafficking of viral genomic RNA into and out of the nucleus: influenza, Thogoto and Borna disease viruses",
+            "title": "Trafficking of viral genomic RNA into and out of the nucleus: influenza, Thogoto and Borna disease viruses",
+            "journal": "Virus Res",
+            "pages": "3-12",
+            "pubMedIdentifier": 12921991,
+            "volume": 95,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12921991",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 192896,
+            "displayName": "In vitro assembly of PB2 with a PB1-PA dimer supports a new model of assembly of influenza A virus polymerase subunits into a functional trimeric complex",
+            "title": "In vitro assembly of PB2 with a PB1-PA dimer supports a new model of assembly of influenza A virus polymerase subunits into a functional trimeric complex",
+            "journal": "J Virol",
+            "pages": "8669-74",
+            "pubMedIdentifier": 15956611,
+            "volume": 79,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15956611",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9789660,
+        "displayName": "Update Tracker - [Pathway:168273] Influenza Viral RNA Transcription and Replication - v37:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          168273
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9788697,
+        "displayName": "Update Tracker - [Pathway:168273] Influenza Viral RNA Transcription and Replication - v41:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          168273
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9782279,
+        "displayName": "Update Tracker - [Pathway:168273] Influenza Viral RNA Transcription and Replication - v59:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          168273
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9776985,
+        "displayName": "Update Tracker - [Pathway:168273] Influenza Viral RNA Transcription and Replication - v73:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          168273
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9790927,
+        "displayName": "Update Tracker - [Pathway:168273] Influenza Viral RNA Transcription and Replication - v32:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          168273
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9792523,
+        "displayName": "Update Tracker - [Pathway:168273] Influenza Viral RNA Transcription and Replication - v20:[add_removeHasEvent, add_removeLiteratureReference, modifyText, updateContainedPathway, updateIndirectRLE]",
+        "action": [
+          "add_removeHasEvent",
+          "add_removeLiteratureReference",
+          "modifyText",
+          "updateContainedPathway",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          168273
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9786243,
+        "displayName": "Update Tracker - [Pathway:168273] Influenza Viral RNA Transcription and Replication - v50:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          168273
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9775580,
+        "displayName": "Update Tracker - [Pathway:168273] Influenza Viral RNA Transcription and Replication - v78:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          168273
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9792145,
+        "displayName": "Update Tracker - [Pathway:168273] Influenza Viral RNA Transcription and Replication - v23:[modifyText, updateIndirectRLE]",
+        "action": [
+          "modifyText",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          168273
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9791262,
+        "displayName": "Update Tracker - [Pathway:168273] Influenza Viral RNA Transcription and Replication - v31:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          168273
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9792411,
+        "displayName": "Update Tracker - [Pathway:168273] Influenza Viral RNA Transcription and Replication - v21:[updateContainedPathway, updateIndirectRLE]",
+        "action": [
+          "updateContainedPathway",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          168273
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9778345,
+        "displayName": "Update Tracker - [Pathway:168273] Influenza Viral RNA Transcription and Replication - v68:[updateContainedPathway, updateIndirectRLE]",
+        "action": [
+          "updateContainedPathway",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          168273
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9775403,
+        "displayName": "Update Tracker - [Pathway:168273] Influenza Viral RNA Transcription and Replication - v79:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          168273
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2021-12-08",
+    "hasEvent": [
+      {
+        "dbId": 192905,
+        "displayName": "vRNP Assembly",
+        "stId": "R-HSA-192905",
+        "stIdVersion": "R-HSA-192905.5",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "vRNP Assembly"
+        ],
+        "releaseDate": "2007-02-28",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000646
+        ],
+        "eventOf": [
+          168273
+        ],
+        "literatureReference": [
+          192708,
+          192782,
+          192928,
+          {
+            "dbId": 169542,
+            "displayName": "Nuclear location of all three influenza polymerase proteins and a nuclear signal in polymerase PB2",
+            "title": "Nuclear location of all three influenza polymerase proteins and a nuclear signal in polymerase PB2",
+            "journal": "EMBO J",
+            "pages": "2371-6",
+            "pubMedIdentifier": 3023071,
+            "volume": 5,
+            "year": 1986,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/3023071",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2007-05-15",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 168325,
+        "displayName": "Viral Messenger RNA Synthesis",
+        "stId": "R-HSA-168325",
+        "stIdVersion": "R-HSA-168325.6",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Viral Messenger RNA Synthesis"
+        ],
+        "releaseDate": "2005-04-11",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000646
+        ],
+        "eventOf": [
+          168273
+        ],
+        "literatureReference": [
+          192806,
+          192684,
+          192742
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-12-08",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 192869,
+        "displayName": "cRNA Synthesis",
+        "stId": "R-HSA-192869",
+        "stIdVersion": "R-HSA-192869.5",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "cRNA Synthesis"
+        ],
+        "releaseDate": "2007-02-28",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000646
+        ],
+        "eventOf": [
+          168273
+        ],
+        "literatureReference": [
+          {
+            "dbId": 169033,
+            "displayName": "Model suggesting that replication of influenza virus is regulated by stabilization of replicative intermediates",
+            "title": "Model suggesting that replication of influenza virus is regulated by stabilization of replicative intermediates",
+            "journal": "J Virol",
+            "pages": "9568-72",
+            "pubMedIdentifier": 15308750,
+            "volume": 78,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15308750",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 169008,
+            "displayName": "Mutational analysis of the influenza virus cRNA promoter and identification of nucleotides critical for replication",
+            "title": "Mutational analysis of the influenza virus cRNA promoter and identification of nucleotides critical for replication",
+            "journal": "J Virol",
+            "pages": "6263-70",
+            "pubMedIdentifier": 15163719,
+            "volume": 78,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15163719",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 192894,
+            "displayName": "Different de novo initiation strategies are used by influenza virus RNA polymerase on its cRNA and viral RNA promoters during viral RNA replication",
+            "title": "Different de novo initiation strategies are used by influenza virus RNA polymerase on its cRNA and viral RNA promoters during viral RNA replication",
+            "journal": "J Virol",
+            "pages": "2337-48",
+            "pubMedIdentifier": 16474140,
+            "volume": 80,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16474140",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-12-08",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 192814,
+        "displayName": "vRNA Synthesis",
+        "stId": "R-HSA-192814",
+        "stIdVersion": "R-HSA-192814.5",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "vRNA Synthesis"
+        ],
+        "releaseDate": "2007-02-28",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000646
+        ],
+        "eventOf": [
+          168273
+        ],
+        "literatureReference": [
+          169033,
+          {
+            "dbId": 192859,
+            "displayName": "In vitro transcription and polymerase binding studies of the termini of influenza A virus cRNA: evidence for a cRNA panhandle",
+            "title": "In vitro transcription and polymerase binding studies of the termini of influenza A virus cRNA: evidence for a cRNA panhandle",
+            "journal": "J Gen Virol",
+            "pages": "2205-13",
+            "pubMedIdentifier": 7561757,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7561757",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          169008
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-12-08",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 192823,
+        "displayName": "Viral mRNA Translation",
+        "stId": "R-HSA-192823",
+        "stIdVersion": "R-HSA-192823.6",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Viral mRNA Translation"
+        ],
+        "releaseDate": "2007-02-28",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000646,
+          {
+            "dbId": 12838756,
+            "displayName": "BioModels Database:BIOMD0000000293",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000293",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000293",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          168273
+        ],
+        "literatureReference": [
+          {
+            "dbId": 192664,
+            "displayName": "Hijacking of the host-cell response and translational control during influenza virus infection",
+            "title": "Hijacking of the host-cell response and translational control during influenza virus infection",
+            "journal": "Virus Res",
+            "pages": "111-20",
+            "pubMedIdentifier": 16630668,
+            "volume": 119,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16630668",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2012-06-30",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

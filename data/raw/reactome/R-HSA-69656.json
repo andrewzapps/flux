@@ -1,0 +1,1468 @@
+{
+  "pathway_id": "R-HSA-69656",
+  "details": {
+    "dbId": 69656,
+    "displayName": "Cyclin A:Cdk2-associated events at S phase entry",
+    "stId": "R-HSA-69656",
+    "stIdVersion": "R-HSA-69656.6",
+    "modified": {
+      "dbId": 11025695,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 08:04:16",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 3,
+    "name": [
+      "Cyclin A:Cdk2-associated events at S phase entry"
+    ],
+    "releaseDate": "2006-11-16",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 187509,
+        "displayName": "Pagano, M, 2006-09-19 08:23:10",
+        "dateTime": "2006-09-19 12:23:10",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "crossReference": [
+      {
+        "dbId": 12838874,
+        "displayName": "BioModels Database:BIOMD0000000723",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000723",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000723",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838842,
+        "displayName": "BioModels Database:BIOMD0000000660",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000660",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000660",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838876,
+        "displayName": "BioModels Database:BIOMD0000000954",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000954",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000954",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838788,
+        "displayName": "BioModels Database:BIOMD0000000939",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000939",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000939",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838836,
+        "displayName": "BioModels Database:BIOMD0000000700",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000700",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000700",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 188181,
+        "displayName": "Matthews, L, 2006-09-29 14:05:42",
+        "dateTime": "2006-09-29 18:05:42",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 69242,
+        "displayName": "S Phase",
+        "stId": "R-HSA-69242",
+        "stIdVersion": "R-HSA-69242.5",
+        "definition": "The part of the cell cycle during which DNA synthesis takes place.",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 7,
+        "name": [
+          "S Phase"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/REACT_899.2",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-12-08",
+        "hasEvent": [
+          69656
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 24606,
+      "displayName": "positive regulation of DNA replication",
+      "accession": "0045740",
+      "databaseName": "GO",
+      "definition": "Any process that activates or increases the frequency, rate or extent of DNA replication.",
+      "name": "positive regulation of DNA replication",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0045740",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 187941,
+        "displayName": "Both p16 and p21 families of cyclin-dependent kinase (CDK) inhibitors block the phosphorylation of cyclin-dependent kinases by the CDK-activating kinase",
+        "title": "Both p16 and p21 families of cyclin-dependent kinase (CDK) inhibitors block the phosphorylation of cyclin-dependent kinases by the CDK-activating kinase",
+        "journal": "J Biol Chem",
+        "pages": "18195-7",
+        "pubMedIdentifier": 7629134,
+        "volume": 270,
+        "year": 1995,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/7629134",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 187925,
+        "displayName": "Cell cycle regulation of CDK2 activity by phosphorylation of Thr160 and Tyr15",
+        "title": "Cell cycle regulation of CDK2 activity by phosphorylation of Thr160 and Tyr15",
+        "journal": "EMBO J",
+        "pages": "3995-4005",
+        "pubMedIdentifier": 1396589,
+        "volume": 11,
+        "year": 1992,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/1396589",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 182635,
+        "displayName": "Ectopic expression of Cdc25A accelerates the G(1)/S transition and leads to premature activation of cyclin E- and cyclin A-dependent kinases",
+        "title": "Ectopic expression of Cdc25A accelerates the G(1)/S transition and leads to premature activation of cyclin E- and cyclin A-dependent kinases",
+        "journal": "Mol Cell Biol",
+        "pages": "6183-94",
+        "pubMedIdentifier": 10454565,
+        "volume": 19,
+        "year": 1999,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/10454565",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 187848,
+        "displayName": "Control of the SCF(Skp2-Cks1) ubiquitin ligase by the APC/C(Cdh1) ubiquitin ligase",
+        "title": "Control of the SCF(Skp2-Cks1) ubiquitin ligase by the APC/C(Cdh1) ubiquitin ligase",
+        "journal": "Nature",
+        "pages": "190-3",
+        "pubMedIdentifier": 15014502,
+        "volume": 428,
+        "year": 2004,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/15014502",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 187544,
+        "displayName": "The cell-cycle regulatory protein Cks1 is required for SCF(Skp2)-mediated ubiquitinylation of p27",
+        "title": "The cell-cycle regulatory protein Cks1 is required for SCF(Skp2)-mediated ubiquitinylation of p27",
+        "journal": "Nat Cell Biol",
+        "pages": "321-4",
+        "pubMedIdentifier": 11231585,
+        "volume": 3,
+        "year": 2001,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/11231585",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 187513,
+        "displayName": "Cyclin A- and cyclin E-Cdk complexes shuttle between the nucleus and the cytoplasm",
+        "title": "Cyclin A- and cyclin E-Cdk complexes shuttle between the nucleus and the cytoplasm",
+        "journal": "Mol Biol Cell",
+        "pages": "1030-45",
+        "pubMedIdentifier": 11907280,
+        "volume": 13,
+        "year": 2002,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/11907280",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10086939,
+        "displayName": "Cyclin A:Cdk2-associated events at S phase entry",
+        "stId": "R-MMU-69656",
+        "stIdVersion": "R-MMU-69656.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cyclin A:Cdk2-associated events at S phase entry"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          69656
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10308316,
+        "displayName": "Cyclin A:Cdk2-associated events at S phase entry",
+        "stId": "R-CFA-69656",
+        "stIdVersion": "R-CFA-69656.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cyclin A:Cdk2-associated events at S phase entry"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          69656
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10421787,
+        "displayName": "Cyclin A:Cdk2-associated events at S phase entry",
+        "stId": "R-BTA-69656",
+        "stIdVersion": "R-BTA-69656.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cyclin A:Cdk2-associated events at S phase entry"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          69656
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10533878,
+        "displayName": "Cyclin A:Cdk2-associated events at S phase entry",
+        "stId": "R-SSC-69656",
+        "stIdVersion": "R-SSC-69656.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cyclin A:Cdk2-associated events at S phase entry"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          69656
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10625149,
+        "displayName": "Cyclin A:Cdk2-associated events at S phase entry",
+        "stId": "R-DRE-69656",
+        "stIdVersion": "R-DRE-69656.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cyclin A:Cdk2-associated events at S phase entry"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          69656
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10705517,
+        "displayName": "Cyclin A:Cdk2-associated events at S phase entry",
+        "stId": "R-XTR-69656",
+        "stIdVersion": "R-XTR-69656.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cyclin A:Cdk2-associated events at S phase entry"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          69656
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10801624,
+        "displayName": "Cyclin A:Cdk2-associated events at S phase entry",
+        "stId": "R-GGA-69656",
+        "stIdVersion": "R-GGA-69656.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cyclin A:Cdk2-associated events at S phase entry"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          69656
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10886297,
+        "displayName": "Cyclin A:Cdk2-associated events at S phase entry",
+        "stId": "R-DME-69656",
+        "stIdVersion": "R-DME-69656.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cyclin A:Cdk2-associated events at S phase entry"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          69656
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10968640,
+        "displayName": "Cyclin A:Cdk2-associated events at S phase entry",
+        "stId": "R-CEL-69656",
+        "stIdVersion": "R-CEL-69656.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cyclin A:Cdk2-associated events at S phase entry"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          69656
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11023720,
+        "displayName": "Cyclin A:Cdk2-associated events at S phase entry",
+        "stId": "R-DDI-69656",
+        "stIdVersion": "R-DDI-69656.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cyclin A:Cdk2-associated events at S phase entry"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          69656
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11052808,
+        "displayName": "Cyclin A:Cdk2-associated events at S phase entry",
+        "stId": "R-SPO-69656",
+        "stIdVersion": "R-SPO-69656.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Cyclin A:Cdk2-associated events at S phase entry"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          69656
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10202351,
+        "displayName": "Cyclin A:Cdk2-associated events at S phase entry",
+        "stId": "R-RNO-69656",
+        "stIdVersion": "R-RNO-69656.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cyclin A:Cdk2-associated events at S phase entry"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          69656
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 188313,
+        "displayName": "Coqueret, O, 2006-10-06 08:59:06",
+        "dateTime": "2006-10-06 12:59:06",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 188222,
+        "displayName": "Cyclin A:Cdk2 plays a key role in S phase entry by phosphory...",
+        "text": "Cyclin A:Cdk2 plays a key role in S phase entry by phosphorylation of proteins including Cdh1, Rb, p21 and p27. During G1 phase of the cell cycle, cyclin A is synthesized and associates with Cdk2. After forming in the cytoplasm, the Cyclin A:Cdk2 complexes are translocated to the nucleus (Jackman et al.,2002).  Prior to S phase entry, the activity of Cyclin A:Cdk2 complexes is negatively regulated through Tyr 15 phosphorylation of  Cdk2 (Gu et al., 1995) and also by the association of the cyclin kinase inhibitors (CKIs), p27 and p21. Phosphorylation of cyclin-dependent kinases (CDKs) by the CDK-activating kinase (CAK) is required for the activation of the CDK2 kinase activity (Aprelikova et al., 1995). The entry into S phase is promoted by the removal of inhibitory Tyr 15 phosphates from the Cdk2 subunit of Cyclin A:Cdk2 complex by the Cdc25 phosphatases (Blomberg and Hoffmann, 1999) and by SCF(Skp2)-mediated degradation of p27/p21 (see Ganoth et al., 2001). \r\nWhile Cdk2 is thought to play a primary role in regulating entry into S phase, recent evidence indicates that Cdk1 is equally capable of promoting entry into S phase and the initiation of DNA replication (see  Bashir and Pagano, 2005). Thus, Cdk1 complexes may also play a significant role at this point in the cell cycle.",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9786972,
+        "displayName": "Update Tracker - [Pathway:69656] Cyclin A:Cdk2-associated events at S phase entry - v46:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          69656
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9786248,
+        "displayName": "Update Tracker - [Pathway:69656] Cyclin A:Cdk2-associated events at S phase entry - v50:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          69656
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9790797,
+        "displayName": "Update Tracker - [Pathway:69656] Cyclin A:Cdk2-associated events at S phase entry - v33:[addHasEvent, updateContainedRLE]",
+        "action": [
+          "addHasEvent",
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          69656
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9779047,
+        "displayName": "Update Tracker - [Pathway:69656] Cyclin A:Cdk2-associated events at S phase entry - v66:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          69656
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9783575,
+        "displayName": "Update Tracker - [Pathway:69656] Cyclin A:Cdk2-associated events at S phase entry - v56:[updateContainedPathway, updateContainedRLE]",
+        "action": [
+          "updateContainedPathway",
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          69656
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9779610,
+        "displayName": "Update Tracker - [Pathway:69656] Cyclin A:Cdk2-associated events at S phase entry - v65:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          69656
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9780068,
+        "displayName": "Update Tracker - [Pathway:69656] Cyclin A:Cdk2-associated events at S phase entry - v64:[addHasEvent, updateContainedRLE, updateIndirectRLE]",
+        "action": [
+          "addHasEvent",
+          "updateContainedRLE",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          69656
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9781871,
+        "displayName": "Update Tracker - [Pathway:69656] Cyclin A:Cdk2-associated events at S phase entry - v60:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          69656
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9788826,
+        "displayName": "Update Tracker - [Pathway:69656] Cyclin A:Cdk2-associated events at S phase entry - v40:[updateContainedPathway, updateContainedRLE]",
+        "action": [
+          "updateContainedPathway",
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          69656
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9789090,
+        "displayName": "Update Tracker - [Pathway:69656] Cyclin A:Cdk2-associated events at S phase entry - v38:[addLiteratureReference]",
+        "action": [
+          "addLiteratureReference"
+        ],
+        "updatedInstance": [
+          69656
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9777785,
+        "displayName": "Update Tracker - [Pathway:69656] Cyclin A:Cdk2-associated events at S phase entry - v69:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          69656
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9782729,
+        "displayName": "Update Tracker - [Pathway:69656] Cyclin A:Cdk2-associated events at S phase entry - v58:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          69656
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2019-06-12",
+    "hasEvent": [
+      {
+        "dbId": 174054,
+        "displayName": "Formation of Cyclin A:Cdk2 complexes",
+        "stId": "R-HSA-174054",
+        "stIdVersion": "R-HSA-174054.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Formation of Cyclin A:Cdk2 complexes"
+        ],
+        "releaseDate": "2005-06-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69656
+        ],
+        "literatureReference": [
+          {
+            "dbId": 187968,
+            "displayName": "Cyclin A is required at two points in the human cell cycle",
+            "title": "Cyclin A is required at two points in the human cell cycle",
+            "journal": "EMBO J",
+            "pages": "961-71",
+            "pubMedIdentifier": 1312467,
+            "volume": 11,
+            "year": 1992,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/1312467",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 174273,
+        "displayName": "Translocation of Cyclin A:Cdk2 complexes to the nucleus",
+        "stId": "R-HSA-174273",
+        "stIdVersion": "R-HSA-174273.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Translocation of Cyclin A:Cdk2 complexes to the nucleus"
+        ],
+        "releaseDate": "2006-11-16",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69656
+        ],
+        "literatureReference": [
+          187513
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 187828,
+        "displayName": "Translocation of p21 to the nucleus",
+        "stId": "R-HSA-187828",
+        "stIdVersion": "R-HSA-187828.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Translocation of p21 to the nucleus"
+        ],
+        "releaseDate": "2006-11-16",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69656
+        ],
+        "literatureReference": [
+          {
+            "dbId": 187510,
+            "displayName": "Cytoplasmic displacement of cyclin E-cdk2 inhibitors p21Cip1 and p27Kip1 in anchorage-independent cells",
+            "title": "Cytoplasmic displacement of cyclin E-cdk2 inhibitors p21Cip1 and p27Kip1 in anchorage-independent cells",
+            "journal": "Oncogene",
+            "pages": "2575-83",
+            "pubMedIdentifier": 9632134,
+            "volume": 16,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9632134",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 187506,
+        "displayName": "Translocation of p27 to the nucleoplasm",
+        "stId": "R-HSA-187506",
+        "stIdVersion": "R-HSA-187506.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Translocation of p27 to the nucleoplasm"
+        ],
+        "releaseDate": "2005-09-26",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69656
+        ],
+        "literatureReference": [
+          187510
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 187577,
+        "displayName": "SCF(Skp2)-mediated degradation of p27/p21",
+        "stId": "R-HSA-187577",
+        "stIdVersion": "R-HSA-187577.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "SCF(Skp2)-mediated degradation of p27/p21"
+        ],
+        "releaseDate": "2006-11-14",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12838874,
+          12838842,
+          12838876,
+          12838788,
+          12838836
+        ],
+        "eventOf": [
+          69656
+        ],
+        "literatureReference": [
+          {
+            "dbId": 187945,
+            "displayName": "Role of the SCFSkp2 ubiquitin ligase in the degradation of p21Cip1 in S phase",
+            "title": "Role of the SCFSkp2 ubiquitin ligase in the degradation of p21Cip1 in S phase",
+            "journal": "J Biol Chem",
+            "pages": "25752-7",
+            "pubMedIdentifier": 12730199,
+            "volume": 278,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12730199",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 187850,
+            "displayName": "Role of the ubiquitin-proteasome pathway in regulating abundance of the cyclin-dependent kinase inhibitor p27",
+            "title": "Role of the ubiquitin-proteasome pathway in regulating abundance of the cyclin-dependent kinase inhibitor p27",
+            "journal": "Science",
+            "pages": "682-5",
+            "pubMedIdentifier": 7624798,
+            "volume": 269,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7624798",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 187825,
+            "displayName": "Proteasome-mediated degradation of p21 via N-terminal ubiquitinylation",
+            "title": "Proteasome-mediated degradation of p21 via N-terminal ubiquitinylation",
+            "journal": "Cell",
+            "pages": "71-82",
+            "pubMedIdentifier": 14532004,
+            "volume": 115,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14532004",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2018-03-26",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 174164,
+        "displayName": "Phosphorylation of Cyclin A:Cdk2 at Tyr 15",
+        "stId": "R-HSA-174164",
+        "stIdVersion": "R-HSA-174164.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Phosphorylation of Cyclin A:Cdk2 at Tyr 15"
+        ],
+        "releaseDate": "2006-11-16",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69656
+        ],
+        "literatureReference": [
+          187925,
+          {
+            "dbId": 213358,
+            "displayName": "Cables enhances cdk2 tyrosine 15 phosphorylation by Wee1, inhibits cell growth, and is lost in many human colon and squamous cancers",
+            "title": "Cables enhances cdk2 tyrosine 15 phosphorylation by Wee1, inhibits cell growth, and is lost in many human colon and squamous cancers",
+            "journal": "Cancer Res",
+            "pages": "7325-32",
+            "pubMedIdentifier": 11585773,
+            "volume": 61,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11585773",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "regulatedBy": [
+          {
+            "dbId": 9605537,
+            "displayName": "Positive regulation by 'CABLES1 [nucleoplasm]'",
+            "regulatedEntity": [
+              174164
+            ],
+            "schemaClass": "PositiveRegulation",
+            "className": "PositiveRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 188345,
+        "displayName": "The CDC25A gene transcription is stimulated by MYC and E2F1 and inhibited by the DREAM complex",
+        "stId": "R-HSA-188345",
+        "stIdVersion": "R-HSA-188345.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "The CDC25A gene transcription is stimulated by MYC and E2F1 and inhibited by the DREAM complex"
+        ],
+        "releaseDate": "2006-04-24",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69656
+        ],
+        "literatureReference": [
+          {
+            "dbId": 188344,
+            "displayName": "Cdc25 cell-cycle phosphatase as a target of c-myc",
+            "title": "Cdc25 cell-cycle phosphatase as a target of c-myc",
+            "journal": "Nature",
+            "pages": "511-7",
+            "pubMedIdentifier": 8700224,
+            "volume": 382,
+            "year": 1996,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8700224",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 141354,
+            "displayName": "Cellular targets for activation by the E2F1 transcription factor include DNA synthesis- and G1/S-regulatory genes",
+            "title": "Cellular targets for activation by the E2F1 transcription factor include DNA synthesis- and G1/S-regulatory genes",
+            "journal": "Mol Cell Biol",
+            "pages": "4215-24",
+            "pubMedIdentifier": 7623816,
+            "volume": 15,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7623816",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1362256,
+            "displayName": "Evolutionarily conserved multisubunit RBL2/p130 and E2F4 protein complex represses human cell cycle-dependent genes in quiescence",
+            "title": "Evolutionarily conserved multisubunit RBL2/p130 and E2F4 protein complex represses human cell cycle-dependent genes in quiescence",
+            "journal": "Mol Cell",
+            "pages": "539-51",
+            "pubMedIdentifier": 17531812,
+            "volume": 26,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17531812",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 141377,
+            "displayName": "CDC25A phosphatase is a target of E2F and is required for efficient E2F-induced S phase",
+            "title": "CDC25A phosphatase is a target of E2F and is required for efficient E2F-induced S phase",
+            "journal": "Mol Cell Biol",
+            "pages": "6379-95",
+            "pubMedIdentifier": 10454584,
+            "volume": 19,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10454584",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 8964503,
+            "displayName": "Negative gene expression regulation by 'DREAM complex:CDC25A gene [nucleoplasm]'",
+            "stId": "R-HSA-8964503",
+            "stIdVersion": "R-HSA-8964503.1",
+            "regulatedEntity": [
+              188345
+            ],
+            "schemaClass": "NegativeGeneExpressionRegulation",
+            "className": "NegativeGeneExpressionRegulation"
+          },
+          {
+            "dbId": 188376,
+            "displayName": "Positive gene expression regulation by 'MYC:MAX:CDC25A gene [nucleoplasm]'",
+            "stId": "R-HSA-188376",
+            "stIdVersion": "R-HSA-188376.2",
+            "regulatedEntity": [
+              188345
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          },
+          {
+            "dbId": 8961967,
+            "displayName": "Positive gene expression regulation by 'E2F1:TFDP1,TFDP2:CDC25A gene [nucleoplasm]'",
+            "stId": "R-HSA-8961967",
+            "stIdVersion": "R-HSA-8961967.1",
+            "regulatedEntity": [
+              188345
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 174110,
+        "displayName": "Cdc25A mediated dephosphorylation of Cyclin A:phospho-Cdk2",
+        "stId": "R-HSA-174110",
+        "stIdVersion": "R-HSA-174110.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Cdc25A mediated dephosphorylation of Cyclin A:phospho-Cdk2"
+        ],
+        "releaseDate": "2005-06-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69656
+        ],
+        "literatureReference": [
+          182635
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 187949,
+        "displayName": "CAK-mediated phosphorylation of Cyclin A:Cdk2",
+        "stId": "R-HSA-187949",
+        "stIdVersion": "R-HSA-187949.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "CAK-mediated phosphorylation of Cyclin A:Cdk2"
+        ],
+        "releaseDate": "2005-09-26",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69656
+        ],
+        "literatureReference": [
+          187941
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 187916,
+        "displayName": "Cyclin A:Cdk2 mediated phosphorylation of p27/p21",
+        "stId": "R-HSA-187916",
+        "stIdVersion": "R-HSA-187916.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Cyclin A:Cdk2 mediated phosphorylation of p27/p21"
+        ],
+        "releaseDate": "2006-11-14",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69656
+        ],
+        "literatureReference": [
+          187544,
+          {
+            "dbId": 187515,
+            "displayName": "Ubiquitination of p27 is regulated by Cdk-dependent phosphorylation and trimeric complex formation",
+            "title": "Ubiquitination of p27 is regulated by Cdk-dependent phosphorylation and trimeric complex formation",
+            "journal": "Genes Dev",
+            "pages": "1181-9",
+            "pubMedIdentifier": 10323868,
+            "volume": 13,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10323868",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 187934,
+        "displayName": "Inactivation of Cyclin A:Cdk2 complexes by p27/p21",
+        "stId": "R-HSA-187934",
+        "stIdVersion": "R-HSA-187934.9",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Inactivation of Cyclin A:Cdk2 complexes by p27/p21"
+        ],
+        "releaseDate": "2006-11-16",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69656
+        ],
+        "literatureReference": [
+          187515,
+          {
+            "dbId": 69417,
+            "displayName": "The p21 Cdk-interacting protein Cip1 is a potent inhibitor of G1 cyclin-dependent kinases.",
+            "title": "The p21 Cdk-interacting protein Cip1 is a potent inhibitor of G1 cyclin-dependent kinases.",
+            "journal": "Cell",
+            "pages": "805-16",
+            "pubMedIdentifier": 8242751,
+            "volume": 75,
+            "year": 1993,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8242751",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 187948,
+        "displayName": "Phosphorylation of proteins involved in the G1/S transition by Cyclin A:Cdk2",
+        "stId": "R-HSA-187948",
+        "stIdVersion": "R-HSA-187948.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Phosphorylation of proteins involved in the G1/S transition by Cyclin A:Cdk2"
+        ],
+        "releaseDate": "2006-11-16",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69656
+        ],
+        "literatureReference": [
+          187515,
+          187945,
+          {
+            "dbId": 187958,
+            "displayName": "Dual regulation of the anaphase promoting complex in human cells by cyclin A-Cdk2 and cyclin A-Cdk1 complexes",
+            "title": "Dual regulation of the anaphase promoting complex in human cells by cyclin A-Cdk2 and cyclin A-Cdk1 complexes",
+            "journal": "Cell Cycle",
+            "pages": "661-6",
+            "pubMedIdentifier": 16582612,
+            "volume": 5,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16582612",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 187523,
+            "displayName": "p27(Kip1) ubiquitination and degradation is regulated by the SCF(Skp2) complex through phosphorylated Thr187 in p27",
+            "title": "p27(Kip1) ubiquitination and degradation is regulated by the SCF(Skp2) complex through phosphorylated Thr187 in p27",
+            "journal": "Curr Biol",
+            "pages": "661-4",
+            "pubMedIdentifier": 10375532,
+            "volume": 9,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10375532",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 198613,
+        "displayName": "AKT phosphorylates p21Cip1 and p27Kip1",
+        "stId": "R-HSA-198613",
+        "stIdVersion": "R-HSA-198613.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "AKT phosphorylates p21Cip1 and p27Kip1"
+        ],
+        "releaseDate": "2008-03-12",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69656
+        ],
+        "literatureReference": [
+          {
+            "dbId": 8949867,
+            "displayName": "Cytoplasmic localization of p21Cip1/WAF1 by Akt-induced phosphorylation in HER-2/neu-overexpressing cells",
+            "title": "Cytoplasmic localization of p21Cip1/WAF1 by Akt-induced phosphorylation in HER-2/neu-overexpressing cells",
+            "journal": "Nat. Cell Biol.",
+            "pages": "245-52",
+            "pubMedIdentifier": 11231573,
+            "volume": 3,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11231573",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 199330,
+            "displayName": "Cytoplasmic relocalization and inhibition of the cyclin-dependent kinase inhibitor p27(Kip1) by PKB/Akt-mediated phosphorylation in breast cancer",
+            "title": "Cytoplasmic relocalization and inhibition of the cyclin-dependent kinase inhibitor p27(Kip1) by PKB/Akt-mediated phosphorylation in breast cancer",
+            "journal": "Nat Med",
+            "pages": "1136-44",
+            "pubMedIdentifier": 12244303,
+            "volume": 8,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12244303",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

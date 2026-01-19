@@ -1,0 +1,973 @@
+{
+  "pathway_id": "R-HSA-264870",
+  "details": {
+    "dbId": 264870,
+    "displayName": "Caspase-mediated cleavage of cytoskeletal proteins",
+    "stId": "R-HSA-264870",
+    "stIdVersion": "R-HSA-264870.3",
+    "created": {
+      "dbId": 264869,
+      "displayName": "Matthews, L, 2008-04-13 23:12:35",
+      "dateTime": "2008-04-14 03:12:35",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 12838712,
+      "displayName": "Weiser, Joel, 2025-10-24",
+      "dateTime": "2025-10-24 18:04:13",
+      "note": "BioModels reference database creation",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "Caspase-mediated cleavage of cytoskeletal proteins"
+    ],
+    "releaseDate": "2008-06-30",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 201620,
+        "displayName": "Schulze-Osthoff, K, 2007-09-03 07:52:18",
+        "dateTime": "2007-09-03 11:52:18",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "crossReference": [
+      {
+        "dbId": 12838758,
+        "displayName": "BioModels Database:BIOMD0000000220",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000220",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000220",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838860,
+        "displayName": "BioModels Database:BIOMD0000000243",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000243",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000243",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838760,
+        "displayName": "BioModels Database:BIOMD0000000407",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000407",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000407",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 353176,
+        "displayName": "Matthews, L, 2008-06-12 00:23:53",
+        "dateTime": "2008-06-12 04:23:53",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 264864,
+        "displayName": "Matthews, L, 2008-04-13 23:06:00",
+        "dateTime": "2008-04-14 03:06:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 111465,
+        "displayName": "Apoptotic cleavage of cellular proteins",
+        "stId": "R-HSA-111465",
+        "stIdVersion": "R-HSA-111465.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "Apoptotic cleavage of cellular proteins"
+        ],
+        "releaseDate": "2007-12-11",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12838758,
+          12838860,
+          12838760
+        ],
+        "literatureReference": [
+          {
+            "dbId": 204058,
+            "displayName": "SVM-based prediction of caspase substrate cleavage sites",
+            "title": "SVM-based prediction of caspase substrate cleavage sites",
+            "journal": "BMC Bioinformatics",
+            "pages": "S14",
+            "pubMedIdentifier": 17254298,
+            "volume": 7,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17254298",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 201563,
+            "displayName": "Many cuts to ruin: a comprehensive update of caspase substrates",
+            "title": "Many cuts to ruin: a comprehensive update of caspase substrates",
+            "journal": "Cell Death Differ",
+            "pages": "76-100",
+            "pubMedIdentifier": 12655297,
+            "volume": 10,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12655297",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 204068,
+            "displayName": "CASVM: web server for SVM-based prediction of caspase substrates cleavage sites",
+            "title": "CASVM: web server for SVM-based prediction of caspase substrates cleavage sites",
+            "journal": "Bioinformatics",
+            "pages": "3241-3",
+            "pubMedIdentifier": 17599937,
+            "volume": 23,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17599937",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2018-03-26",
+        "hasEvent": [
+          264870
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "literatureReference": [
+      204058,
+      201563,
+      204068
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10886585,
+        "displayName": "Caspase-mediated cleavage of cytoskeletal proteins",
+        "stId": "R-DME-264870",
+        "stIdVersion": "R-DME-264870.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Caspase-mediated cleavage of cytoskeletal proteins"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          264870
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10802004,
+        "displayName": "Caspase-mediated cleavage of cytoskeletal proteins",
+        "stId": "R-GGA-264870",
+        "stIdVersion": "R-GGA-264870.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Caspase-mediated cleavage of cytoskeletal proteins"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          264870
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10705817,
+        "displayName": "Caspase-mediated cleavage of cytoskeletal proteins",
+        "stId": "R-XTR-264870",
+        "stIdVersion": "R-XTR-264870.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Caspase-mediated cleavage of cytoskeletal proteins"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          264870
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10625495,
+        "displayName": "Caspase-mediated cleavage of cytoskeletal proteins",
+        "stId": "R-DRE-264870",
+        "stIdVersion": "R-DRE-264870.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Caspase-mediated cleavage of cytoskeletal proteins"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          264870
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10534206,
+        "displayName": "Caspase-mediated cleavage of cytoskeletal proteins",
+        "stId": "R-SSC-264870",
+        "stIdVersion": "R-SSC-264870.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Caspase-mediated cleavage of cytoskeletal proteins"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          264870
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10422137,
+        "displayName": "Caspase-mediated cleavage of cytoskeletal proteins",
+        "stId": "R-BTA-264870",
+        "stIdVersion": "R-BTA-264870.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Caspase-mediated cleavage of cytoskeletal proteins"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          264870
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10308666,
+        "displayName": "Caspase-mediated cleavage of cytoskeletal proteins",
+        "stId": "R-CFA-264870",
+        "stIdVersion": "R-CFA-264870.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Caspase-mediated cleavage of cytoskeletal proteins"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          264870
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10202721,
+        "displayName": "Caspase-mediated cleavage of cytoskeletal proteins",
+        "stId": "R-RNO-264870",
+        "stIdVersion": "R-RNO-264870.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Caspase-mediated cleavage of cytoskeletal proteins"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          264870
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10087309,
+        "displayName": "Caspase-mediated cleavage of cytoskeletal proteins",
+        "stId": "R-MMU-264870",
+        "stIdVersion": "R-MMU-264870.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Caspase-mediated cleavage of cytoskeletal proteins"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          264870
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 350641,
+        "displayName": "Ranganathan, S, 2008-06-11 19:13:33",
+        "dateTime": "2008-06-11 23:13:33",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 350629,
+        "displayName": "Caspase-mediated  cleavage of a number of proteins in the co...",
+        "text": "Caspase-mediated  cleavage of a number of proteins in the cortical actin network (  ) microfilament system and others involved  in maintenance of the cytoskeletal architecture (vimentin, or Gas2 and plectin) may directly contribute to apoptotic changes in cell shape.",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9782463,
+        "displayName": "Update Tracker - [Pathway:264870] Caspase-mediated cleavage of cytoskeletal proteins - v59:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          264870
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2016-12-21",
+    "hasEvent": [
+      {
+        "dbId": 201608,
+        "displayName": "Caspase-mediated cleavage of alpha adducin",
+        "stId": "R-HSA-201608",
+        "stIdVersion": "R-HSA-201608.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Caspase-mediated cleavage of alpha adducin"
+        ],
+        "releaseDate": "2006-01-23",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          264870
+        ],
+        "literatureReference": [
+          {
+            "dbId": 202851,
+            "displayName": "Cleavage of the actin-capping protein alpha -adducin at Asp-Asp-Ser-Asp633-Ala by caspase-3 is preceded by its phosphorylation on serine 726 in cisplatin-induced apoptosis of renal epithelial cells",
+            "title": "Cleavage of the actin-capping protein alpha -adducin at Asp-Asp-Ser-Asp633-Ala by caspase-3 is preceded by its phosphorylation on serine 726 in cisplatin-induced apoptosis of renal epithelial cells",
+            "journal": "J Biol Chem",
+            "pages": "25805-13",
+            "pubMedIdentifier": 10823823,
+            "volume": 275,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10823823",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 202967,
+        "displayName": "Caspase mediated cleavage of alpha-II-Fodrin",
+        "stId": "R-HSA-202967",
+        "stIdVersion": "R-HSA-202967.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Caspase mediated cleavage of alpha-II-Fodrin"
+        ],
+        "releaseDate": "2006-04-24",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          264870
+        ],
+        "literatureReference": [
+          {
+            "dbId": 202897,
+            "displayName": "Caspase-3 is required for alpha-fodrin cleavage but dispensable for cleavage of other death substrates in apoptosis",
+            "title": "Caspase-3 is required for alpha-fodrin cleavage but dispensable for cleavage of other death substrates in apoptosis",
+            "journal": "J Biol Chem",
+            "pages": "15540-5",
+            "pubMedIdentifier": 9624143,
+            "volume": 273,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9624143",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 201639,
+        "displayName": "Caspase-mediated cleavage of GAS2",
+        "stId": "R-HSA-201639",
+        "stIdVersion": "R-HSA-201639.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Caspase-mediated cleavage of GAS2"
+        ],
+        "releaseDate": "2005-09-26",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          264870
+        ],
+        "literatureReference": [
+          {
+            "dbId": 202842,
+            "displayName": "Microfilament reorganization during apoptosis: the role of Gas2, a possible substrate for ICE-like proteases",
+            "title": "Microfilament reorganization during apoptosis: the role of Gas2, a possible substrate for ICE-like proteases",
+            "journal": "EMBO J",
+            "pages": "5179-90",
+            "pubMedIdentifier": 7489707,
+            "volume": 14,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7489707",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 202885,
+            "displayName": "Caspase-3 and caspase-7 but not caspase-6 cleave Gas2 in vitro: implications for microfilament reorganization during apoptosis",
+            "title": "Caspase-3 and caspase-7 but not caspase-6 cleave Gas2 in vitro: implications for microfilament reorganization during apoptosis",
+            "journal": "J Cell Sci",
+            "pages": "4475-82",
+            "pubMedIdentifier": 10564664,
+            "volume": 112,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10564664",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 202966,
+        "displayName": "Caspase mediated cleavage of HIP-55",
+        "stId": "R-HSA-202966",
+        "stIdVersion": "R-HSA-202966.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Caspase mediated cleavage of HIP-55"
+        ],
+        "releaseDate": "2006-04-24",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          264870
+        ],
+        "literatureReference": [
+          {
+            "dbId": 202948,
+            "displayName": "Caspase-mediated cleavage of actin-binding and SH3-domain-containing proteins cortactin, HS1, and HIP-55 during apoptosis",
+            "title": "Caspase-mediated cleavage of actin-binding and SH3-domain-containing proteins cortactin, HS1, and HIP-55 during apoptosis",
+            "journal": "Biochem Biophys Res Commun",
+            "pages": "981-9",
+            "pubMedIdentifier": 11689006,
+            "volume": 288,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11689006",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 201628,
+        "displayName": "Caspase-mediated cleavage of vimentin at DSVD (85)",
+        "stId": "R-HSA-201628",
+        "stIdVersion": "R-HSA-201628.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Caspase-mediated cleavage of vimentin at DSVD (85)"
+        ],
+        "releaseDate": "2008-06-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          264870
+        ],
+        "literatureReference": [
+          {
+            "dbId": 350282,
+            "displayName": "Caspase cleavage of vimentin disrupts intermediate filaments and promotes apoptosis",
+            "title": "Caspase cleavage of vimentin disrupts intermediate filaments and promotes apoptosis",
+            "journal": "Cell Death Differ",
+            "pages": "443-50",
+            "pubMedIdentifier": 11423904,
+            "volume": 8,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11423904",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 350319,
+        "displayName": "Caspase mediated cleavage of vimentin at IDVD (259)",
+        "stId": "R-HSA-350319",
+        "stIdVersion": "R-HSA-350319.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Caspase mediated cleavage of vimentin at IDVD (259)"
+        ],
+        "releaseDate": "2008-06-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          264870
+        ],
+        "literatureReference": [
+          350282
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 350318,
+        "displayName": "Caspase-mediated cleavage of vimentin at TNLD (429)",
+        "stId": "R-HSA-350318",
+        "stIdVersion": "R-HSA-350318.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Caspase-mediated cleavage of vimentin at TNLD (429)"
+        ],
+        "releaseDate": "2008-06-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          264870
+        ],
+        "literatureReference": [
+          {
+            "dbId": 350293,
+            "displayName": "Changes in nuclear morphology during apoptosis correlate with vimentin cleavage by different caspases located either upstream or downstream of Bcl-2 action",
+            "title": "Changes in nuclear morphology during apoptosis correlate with vimentin cleavage by different caspases located either upstream or downstream of Bcl-2 action",
+            "journal": "Genes Cells",
+            "pages": "401-14",
+            "pubMedIdentifier": 10469173,
+            "volume": 4,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10469173",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 201622,
+        "displayName": "Caspase-mediated cleavage of gelsolin",
+        "stId": "R-HSA-201622",
+        "stIdVersion": "R-HSA-201622.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Caspase-mediated cleavage of gelsolin"
+        ],
+        "releaseDate": "2008-06-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          264870
+        ],
+        "literatureReference": [
+          {
+            "dbId": 350307,
+            "displayName": "Caspase-3-induced gelsolin fragmentation contributes to actin cytoskeletal collapse, nucleolysis, and apoptosis of vascular smooth muscle cells exposed to proinflammatory cytokines",
+            "title": "Caspase-3-induced gelsolin fragmentation contributes to actin cytoskeletal collapse, nucleolysis, and apoptosis of vascular smooth muscle cells exposed to proinflammatory cytokines",
+            "journal": "Eur J Cell Biol",
+            "pages": "294-302",
+            "pubMedIdentifier": 9930654,
+            "volume": 77,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9930654",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 350311,
+            "displayName": "Caspase-3-generated fragment of gelsolin: effector of morphological change in apoptosis",
+            "title": "Caspase-3-generated fragment of gelsolin: effector of morphological change in apoptosis",
+            "journal": "Science",
+            "pages": "294-8",
+            "pubMedIdentifier": 9323209,
+            "volume": 278,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9323209",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 201637,
+        "displayName": "Caspase-mediated cleavage of plectin-1",
+        "stId": "R-HSA-201637",
+        "stIdVersion": "R-HSA-201637.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Caspase-mediated cleavage of plectin-1"
+        ],
+        "releaseDate": "2008-06-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          264870
+        ],
+        "literatureReference": [
+          {
+            "dbId": 350632,
+            "displayName": "Identification of the cytolinker plectin as a major early in vivo substrate for caspase 8 during CD95- and tumor necrosis factor receptor-mediated apoptosis",
+            "title": "Identification of the cytolinker plectin as a major early in vivo substrate for caspase 8 during CD95- and tumor necrosis factor receptor-mediated apoptosis",
+            "journal": "Mol Cell Biol",
+            "pages": "5665-79",
+            "pubMedIdentifier": 10891503,
+            "volume": 20,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10891503",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 201629,
+        "displayName": "Caspase-mediated cleavage of Tau",
+        "stId": "R-HSA-201629",
+        "stIdVersion": "R-HSA-201629.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Caspase-mediated cleavage of Tau"
+        ],
+        "releaseDate": "2008-06-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          264870
+        ],
+        "literatureReference": [
+          {
+            "dbId": 350630,
+            "displayName": "The neuronal microtubule-associated protein tau is a substrate for caspase-3 and an effector of apoptosis",
+            "title": "The neuronal microtubule-associated protein tau is a substrate for caspase-3 and an effector of apoptosis",
+            "journal": "J Neurochem",
+            "pages": "624-33",
+            "pubMedIdentifier": 10899937,
+            "volume": 75,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10899937",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

@@ -1,0 +1,1593 @@
+{
+  "pathway_id": "R-HSA-77289",
+  "details": {
+    "dbId": 77289,
+    "displayName": "Mitochondrial Fatty Acid Beta-Oxidation",
+    "stId": "R-HSA-77289",
+    "stIdVersion": "R-HSA-77289.7",
+    "created": {
+      "dbId": 77247,
+      "displayName": "Gillespie, ME, 2003-09-19 00:00:00",
+      "dateTime": "2003-09-19 04:00:00",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 11082479,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 09:17:55",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 4,
+    "name": [
+      "Mitochondrial Fatty Acid Beta-Oxidation"
+    ],
+    "releaseDate": "2004-07-06",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      77247
+    ],
+    "compartment": [
+      {
+        "dbId": 5460,
+        "displayName": "mitochondrial matrix",
+        "accession": "0005759",
+        "databaseName": "GO",
+        "definition": "The gel-like material, with considerable fine structure, that lies in the matrix space, or lumen, of a mitochondrion. It contains the enzymes of the tricarboxylic acid cycle and, in some organisms, the enzymes concerned with fatty acid oxidation.",
+        "name": "mitochondrial matrix",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005759",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 165085,
+        "displayName": "Gillespie, ME, 0000-00-00 00:00:00",
+        "dateTime": "2025-11-12 02:04:42",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 8978868,
+        "displayName": "Fatty acid metabolism",
+        "stId": "R-HSA-8978868",
+        "stIdVersion": "R-HSA-8978868.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 5,
+        "name": [
+          "Fatty acid metabolism"
+        ],
+        "releaseDate": "2010-06-15",
+        "releaseStatus": "UPDATED",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 8980675,
+            "displayName": "http://www.sciencedirect.com/science/book/9780444532190",
+            "title": "Biochemistry of Lipids, Lipoproteins and Membranes (Fifth Edition)",
+            "uniformResourceLocator": "http://www.sciencedirect.com/science/book/9780444532190",
+            "className": "URL",
+            "schemaClass": "URL"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2023-03-29",
+        "hasEvent": [
+          77289
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 20426,
+      "displayName": "fatty acid beta-oxidation",
+      "accession": "0006635",
+      "databaseName": "GO",
+      "definition": "A fatty acid oxidation process that results in the complete oxidation of a long-chain fatty acid. Fatty acid beta-oxidation begins with the addition of coenzyme A to a fatty acid, and occurs by successive cycles of reactions during each of which the fatty acid is shortened by a two-carbon fragment removed as acetyl coenzyme A; the cycle continues until only two or three carbons remain (as acetyl-CoA or propionyl-CoA respectively).",
+      "name": "fatty acid beta-oxidation",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0006635",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 77296,
+        "displayName": "Genetic disorders of mitochondrial fatty acid oxidation.",
+        "title": "Genetic disorders of mitochondrial fatty acid oxidation.",
+        "journal": "Curr Opin Pediatr",
+        "pages": "476-81",
+        "pubMedIdentifier": 7951672,
+        "volume": 6,
+        "year": 1994,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/7951672",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 77290,
+        "displayName": "Recent developments in the investigation of inherited metabolic disorders using cultured human cells.",
+        "title": "Recent developments in the investigation of inherited metabolic disorders using cultured human cells.",
+        "journal": "Mol Genet Metab",
+        "pages": "243-57",
+        "pubMedIdentifier": 10527676,
+        "volume": 68,
+        "year": 2000,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/10527676",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 77402,
+        "displayName": "The Metabolic and Molecular Bases of Inherited Disease, 8th ed Scriver, CR Mitochondrial fatty acid oxidation disorders 0079130356",
+        "title": "The Metabolic and Molecular Bases of Inherited Disease, 8th ed",
+        "chapterTitle": "Mitochondrial fatty acid oxidation disorders",
+        "pages": "2297-2326",
+        "year": 2001,
+        "isbn": "0079130356",
+        "className": "Book",
+        "schemaClass": "Book"
+      },
+      {
+        "dbId": 77292,
+        "displayName": "Fatty acid oxidation disorders.",
+        "title": "Fatty acid oxidation disorders.",
+        "journal": "Annu Rev Physiol",
+        "pages": "477-502",
+        "pubMedIdentifier": 11826276,
+        "volume": 64,
+        "year": 2002,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/11826276",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 77294,
+        "displayName": "Molecular basis of mitochondrial fatty acid oxidation defects.",
+        "title": "Molecular basis of mitochondrial fatty acid oxidation defects.",
+        "journal": "J Lipid Res",
+        "pages": "1099-110",
+        "pubMedIdentifier": 1431593,
+        "volume": 33,
+        "year": 1992,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/1431593",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10420941,
+        "displayName": "Mitochondrial Fatty Acid Beta-Oxidation",
+        "stId": "R-BTA-77289",
+        "stIdVersion": "R-BTA-77289.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Mitochondrial Fatty Acid Beta-Oxidation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          77289
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11081849,
+        "displayName": "Mitochondrial Fatty Acid Beta-Oxidation",
+        "stId": "R-SCE-77289",
+        "stIdVersion": "R-SCE-77289.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Mitochondrial Fatty Acid Beta-Oxidation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          77289
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10624359,
+        "displayName": "Mitochondrial Fatty Acid Beta-Oxidation",
+        "stId": "R-DRE-77289",
+        "stIdVersion": "R-DRE-77289.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Mitochondrial Fatty Acid Beta-Oxidation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          77289
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10704803,
+        "displayName": "Mitochondrial Fatty Acid Beta-Oxidation",
+        "stId": "R-XTR-77289",
+        "stIdVersion": "R-XTR-77289.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Mitochondrial Fatty Acid Beta-Oxidation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          77289
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10800864,
+        "displayName": "Mitochondrial Fatty Acid Beta-Oxidation",
+        "stId": "R-GGA-77289",
+        "stIdVersion": "R-GGA-77289.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Mitochondrial Fatty Acid Beta-Oxidation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          77289
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10885833,
+        "displayName": "Mitochondrial Fatty Acid Beta-Oxidation",
+        "stId": "R-DME-77289",
+        "stIdVersion": "R-DME-77289.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Mitochondrial Fatty Acid Beta-Oxidation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          77289
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10968028,
+        "displayName": "Mitochondrial Fatty Acid Beta-Oxidation",
+        "stId": "R-CEL-77289",
+        "stIdVersion": "R-CEL-77289.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Mitochondrial Fatty Acid Beta-Oxidation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          77289
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11023208,
+        "displayName": "Mitochondrial Fatty Acid Beta-Oxidation",
+        "stId": "R-DDI-77289",
+        "stIdVersion": "R-DDI-77289.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Mitochondrial Fatty Acid Beta-Oxidation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          77289
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11053564,
+        "displayName": "Mitochondrial Fatty Acid Beta-Oxidation",
+        "stId": "R-SPO-77289",
+        "stIdVersion": "R-SPO-77289.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Mitochondrial Fatty Acid Beta-Oxidation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          77289
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11102805,
+        "displayName": "Mitochondrial Fatty Acid Beta-Oxidation",
+        "stId": "R-PFA-77289",
+        "stIdVersion": "R-PFA-77289.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Mitochondrial Fatty Acid Beta-Oxidation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Plasmodium falciparum",
+        "inferredFrom": [
+          77289
+        ],
+        "species": [
+          {
+            "dbId": 170928,
+            "displayName": "Plasmodium falciparum",
+            "name": [
+              "Plasmodium falciparum",
+              "malaria parasite P. falciparum"
+            ],
+            "taxId": "5833",
+            "abbreviation": "PFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10533036,
+        "displayName": "Mitochondrial Fatty Acid Beta-Oxidation",
+        "stId": "R-SSC-77289",
+        "stIdVersion": "R-SSC-77289.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Mitochondrial Fatty Acid Beta-Oxidation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          77289
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10307510,
+        "displayName": "Mitochondrial Fatty Acid Beta-Oxidation",
+        "stId": "R-CFA-77289",
+        "stIdVersion": "R-CFA-77289.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Mitochondrial Fatty Acid Beta-Oxidation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          77289
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10086081,
+        "displayName": "Mitochondrial Fatty Acid Beta-Oxidation",
+        "stId": "R-MMU-77289",
+        "stIdVersion": "R-MMU-77289.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Mitochondrial Fatty Acid Beta-Oxidation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          77289
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10201493,
+        "displayName": "Mitochondrial Fatty Acid Beta-Oxidation",
+        "stId": "R-RNO-77289",
+        "stIdVersion": "R-RNO-77289.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Mitochondrial Fatty Acid Beta-Oxidation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          77289
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 77298,
+        "displayName": "Beta-oxidation begins once fatty acids have been imported in...",
+        "text": "Beta-oxidation begins once fatty acids have been imported into the mitochondrial matrix by carnitine acyltransferases. The beta-oxidation spiral of fatty acids metabolism involves the repetitive removal of two carbon units from the fatty acyl chain. There are four steps to this process: oxidation, hydration, a second oxidation, and finally thiolysis. The last step releases the two-carbon acetyl-CoA and a ready primed acyl-CoA that takes another turn down the spiral. In total each turn of the beta-oxidation spiral produces one NADH, one FADH2, and one acetyl-CoA.<p>Further oxidation of acetyl-CoA via the tricarboxylic acid cycle generates additional FADH2 and NADH. All reduced cofactors are used by the mitochondrial electron transport chain to form ATP. The complete oxidation of a fatty acid molecule produces numerous ATP molecules. Palmitate, used as the model here, produces 129 ATPs.<p>Beta-oxidation pathways differ for saturated and unsaturated fatty acids. The beta-oxidation of saturated fatty acids requires four different enzymatic steps. Beta-oxidation produces and consumes intermediates with a trans configuration; unsaturated fatty acids that have bonds in the cis configuration require three separate enzymatic steps to prepare these molecules for the beta-oxidation pathway.",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9786950,
+        "displayName": "Update Tracker - [Pathway:77289] Mitochondrial Fatty Acid Beta-Oxidation - v47:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          77289
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9790509,
+        "displayName": "Update Tracker - [Pathway:77289] Mitochondrial Fatty Acid Beta-Oxidation - v33:[addHasEvent]",
+        "action": [
+          "addHasEvent"
+        ],
+        "updatedInstance": [
+          77289
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9789920,
+        "displayName": "Update Tracker - [Pathway:77289] Mitochondrial Fatty Acid Beta-Oxidation - v36:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          77289
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9781885,
+        "displayName": "Update Tracker - [Pathway:77289] Mitochondrial Fatty Acid Beta-Oxidation - v60:[addHasEvent, updateContainedPathway]",
+        "action": [
+          "addHasEvent",
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          77289
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9784225,
+        "displayName": "Update Tracker - [Pathway:77289] Mitochondrial Fatty Acid Beta-Oxidation - v54:[addHasEvent]",
+        "action": [
+          "addHasEvent"
+        ],
+        "updatedInstance": [
+          77289
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9782978,
+        "displayName": "Update Tracker - [Pathway:77289] Mitochondrial Fatty Acid Beta-Oxidation - v58:[addHasEvent, updateContainedPathway]",
+        "action": [
+          "addHasEvent",
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          77289
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9786484,
+        "displayName": "Update Tracker - [Pathway:77289] Mitochondrial Fatty Acid Beta-Oxidation - v49:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          77289
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9787482,
+        "displayName": "Update Tracker - [Pathway:77289] Mitochondrial Fatty Acid Beta-Oxidation - v45:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          77289
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9786065,
+        "displayName": "Update Tracker - [Pathway:77289] Mitochondrial Fatty Acid Beta-Oxidation - v50:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          77289
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9787192,
+        "displayName": "Update Tracker - [Pathway:77289] Mitochondrial Fatty Acid Beta-Oxidation - v46:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          77289
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9787716,
+        "displayName": "Update Tracker - [Pathway:77289] Mitochondrial Fatty Acid Beta-Oxidation - v44:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          77289
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "doi": "10.3180/REACT_1473.1",
+    "hasDiagram": true,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2017-04-20",
+    "hasEvent": [
+      {
+        "dbId": 77286,
+        "displayName": "mitochondrial fatty acid beta-oxidation of saturated fatty acids",
+        "stId": "R-HSA-77286",
+        "stIdVersion": "R-HSA-77286.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "mitochondrial fatty acid beta-oxidation of saturated fatty acids"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          77289
+        ],
+        "literatureReference": [
+          77402
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2017-04-20",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 77288,
+        "displayName": "mitochondrial fatty acid beta-oxidation of unsaturated fatty acids",
+        "stId": "R-HSA-77288",
+        "stIdVersion": "R-HSA-77288.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "mitochondrial fatty acid beta-oxidation of unsaturated fatty acids"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          77289
+        ],
+        "literatureReference": [
+          77402
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2014-07-15",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 5695980,
+        "displayName": "ACAD10 dehydrogenates S-2MPDA-CoA",
+        "stId": "R-HSA-5695980",
+        "stIdVersion": "R-HSA-5695980.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "ACAD10 dehydrogenates S-2MPDA-CoA"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          77289
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5695992,
+            "displayName": "Identification and characterization of new long chain acyl-CoA dehydrogenases",
+            "title": "Identification and characterization of new long chain acyl-CoA dehydrogenases",
+            "journal": "Mol. Genet. Metab.",
+            "pages": "418-29",
+            "pubMedIdentifier": 21237683,
+            "volume": 102,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21237683",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5695989,
+        "displayName": "ACAD11 dehydrogenates BH-CoA",
+        "stId": "R-HSA-5695989",
+        "stIdVersion": "R-HSA-5695989.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "ACAD11 dehydrogenates BH-CoA"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          77289
+        ],
+        "literatureReference": [
+          5695992
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 71032,
+        "displayName": "Propionyl-CoA catabolism",
+        "stId": "R-HSA-71032",
+        "stIdVersion": "R-HSA-71032.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Propionyl-CoA catabolism"
+        ],
+        "releaseDate": "2005-06-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          77289
+        ],
+        "literatureReference": [
+          {
+            "dbId": 71000,
+            "displayName": "The Metabolic and Molecular Bases of Inherited Disease, 8th ed Scriver, CR Disorders of propionate and methylmalonate metabolism 0079130356",
+            "title": "The Metabolic and Molecular Bases of Inherited Disease, 8th ed",
+            "chapterTitle": "Disorders of propionate and methylmalonate metabolism",
+            "pages": "2165-2193",
+            "year": 2001,
+            "isbn": "0079130356",
+            "className": "Book",
+            "schemaClass": "Book"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2014-10-08",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 8874745,
+        "displayName": "ACAA2 tetramer transfers acyl group from Ac-CoA to acyl-CoA forming 3OA-CoA and CoA-SH",
+        "stId": "R-HSA-8874745",
+        "stIdVersion": "R-HSA-8874745.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "ACAA2 tetramer transfers acyl group from Ac-CoA to acyl-CoA forming 3OA-CoA and CoA-SH"
+        ],
+        "releaseDate": "2016-09-19",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          77289
+        ],
+        "literatureReference": [
+          {
+            "dbId": 8874751,
+            "displayName": "Cloning and sequence analysis of a full length cDNA encoding human mitochondrial 3-oxoacyl-CoA thiolase",
+            "title": "Cloning and sequence analysis of a full length cDNA encoding human mitochondrial 3-oxoacyl-CoA thiolase",
+            "journal": "Biochim. Biophys. Acta",
+            "pages": "304-6",
+            "pubMedIdentifier": 8241273,
+            "volume": 1216,
+            "year": 1993,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8241273",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8874741,
+            "displayName": "The oxoacyl-coenzyme A thiolases of animal tissues",
+            "title": "The oxoacyl-coenzyme A thiolases of animal tissues",
+            "journal": "Biochem. J.",
+            "pages": "717-30",
+            "pubMedIdentifier": 4721607,
+            "volume": 132,
+            "year": 1973,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/4721607",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 8933547,
+        "displayName": "MCAT transfers Mal from Mal-CoA to NDUFAB1",
+        "stId": "R-HSA-8933547",
+        "stIdVersion": "R-HSA-8933547.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "MCAT transfers Mal from Mal-CoA to NDUFAB1"
+        ],
+        "releaseDate": "2016-09-19",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          77289
+        ],
+        "literatureReference": [
+          {
+            "dbId": 8933546,
+            "displayName": "Cloning, expression, characterization, and interaction of two components of a human mitochondrial fatty acid synthase. Malonyltransferase and acyl carrier protein",
+            "title": "Cloning, expression, characterization, and interaction of two components of a human mitochondrial fatty acid synthase. Malonyltransferase and acyl carrier protein",
+            "journal": "J. Biol. Chem.",
+            "pages": "40067-74",
+            "pubMedIdentifier": 12882974,
+            "volume": 278,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12882974",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5696004,
+        "displayName": "ACSF2 ligates CoA-SH to MCFA",
+        "stId": "R-HSA-5696004",
+        "stIdVersion": "R-HSA-5696004.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "ACSF2 ligates CoA-SH to MCFA"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          77289
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5696002,
+            "displayName": "Evidence for 26 distinct acyl-coenzyme A synthetase genes in the human genome",
+            "title": "Evidence for 26 distinct acyl-coenzyme A synthetase genes in the human genome",
+            "journal": "J. Lipid Res.",
+            "pages": "2736-50",
+            "pubMedIdentifier": 17762044,
+            "volume": 48,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17762044",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5690066,
+        "displayName": "ACOT2,9,THEM4,5 hydrolyse MCFA-CoA, LCFA-CoA",
+        "stId": "R-HSA-5690066",
+        "stIdVersion": "R-HSA-5690066.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "ACOT2,9,THEM4,5 hydrolyse MCFA-CoA, LCFA-CoA"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          77289
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5690397,
+            "displayName": "Functional and structural properties of mammalian acyl-coenzyme A thioesterases",
+            "title": "Functional and structural properties of mammalian acyl-coenzyme A thioesterases",
+            "journal": "Prog. Lipid Res.",
+            "pages": "366-77",
+            "pubMedIdentifier": 20470824,
+            "volume": 49,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20470824",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5690417,
+            "displayName": "Analysis of the mouse and human acyl-CoA thioesterase (ACOT) gene clusters shows that convergent, functional evolution results in a reduced number of human peroxisomal ACOTs",
+            "title": "Analysis of the mouse and human acyl-CoA thioesterase (ACOT) gene clusters shows that convergent, functional evolution results in a reduced number of human peroxisomal ACOTs",
+            "journal": "FASEB J.",
+            "pages": "1855-64",
+            "pubMedIdentifier": 16940157,
+            "volume": 20,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16940157",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5690436,
+            "displayName": "Acyl coenzyme A thioesterase Them5/Acot15 is involved in cardiolipin remodeling and fatty liver development",
+            "title": "Acyl coenzyme A thioesterase Them5/Acot15 is involved in cardiolipin remodeling and fatty liver development",
+            "journal": "Mol. Cell. Biol.",
+            "pages": "2685-97",
+            "pubMedIdentifier": 22586271,
+            "volume": 32,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22586271",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5690404,
+            "displayName": "The emerging role of acyl-CoA thioesterases and acyltransferases in regulating peroxisomal lipid metabolism",
+            "title": "The emerging role of acyl-CoA thioesterases and acyltransferases in regulating peroxisomal lipid metabolism",
+            "journal": "Biochim. Biophys. Acta",
+            "pages": "1397-410",
+            "pubMedIdentifier": 22465940,
+            "volume": 1822,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22465940",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5690372,
+            "displayName": "New players on the metabolic stage: How do you like Them Acots?",
+            "title": "New players on the metabolic stage: How do you like Them Acots?",
+            "journal": "Adipocyte",
+            "pages": "3-6",
+            "pubMedIdentifier": 23700546,
+            "volume": 2,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23700546",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5690551,
+            "displayName": "Correlation of structure and function in the human hotdog-fold enzyme hTHEM4",
+            "title": "Correlation of structure and function in the human hotdog-fold enzyme hTHEM4",
+            "journal": "Biochemistry",
+            "pages": "6490-2",
+            "pubMedIdentifier": 22871024,
+            "volume": 51,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22871024",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5690043,
+        "displayName": "Cytosolic ACOTs hydrolyse MCFA-CoA, LCFA-CoA",
+        "stId": "R-HSA-5690043",
+        "stIdVersion": "R-HSA-5690043.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Cytosolic ACOTs hydrolyse MCFA-CoA, LCFA-CoA"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          77289
+        ],
+        "literatureReference": [
+          5690397,
+          5690417,
+          5690404,
+          5690372,
+          {
+            "dbId": 5690376,
+            "displayName": "A functional variant in the transcriptional regulatory region of gene LOC344967 cosegregates with disease phenotype in familial nasopharyngeal carcinoma",
+            "title": "A functional variant in the transcriptional regulatory region of gene LOC344967 cosegregates with disease phenotype in familial nasopharyngeal carcinoma",
+            "journal": "Cancer Res.",
+            "pages": "693-700",
+            "pubMedIdentifier": 16423998,
+            "volume": 66,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16423998",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8873818,
+            "displayName": "Phosphatidylcholine transfer protein interacts with thioesterase superfamily member 2 to attenuate insulin signaling",
+            "title": "Phosphatidylcholine transfer protein interacts with thioesterase superfamily member 2 to attenuate insulin signaling",
+            "journal": "Sci Signal",
+            "pages": "ra64",
+            "pubMedIdentifier": 23901139,
+            "volume": 6,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23901139",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5690059,
+            "displayName": "Crystal structure of human thioesterase superfamily member 2",
+            "title": "Crystal structure of human thioesterase superfamily member 2",
+            "journal": "Biochem. Biophys. Res. Commun.",
+            "pages": "172-7",
+            "pubMedIdentifier": 16934754,
+            "volume": 349,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16934754",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5690413,
+            "displayName": "BFIT, a unique acyl-CoA thioesterase induced in thermogenic brown adipose tissue: cloning, organization of the human gene and assessment of a potential link to obesity",
+            "title": "BFIT, a unique acyl-CoA thioesterase induced in thermogenic brown adipose tissue: cloning, organization of the human gene and assessment of a potential link to obesity",
+            "journal": "Biochem. J.",
+            "pages": "135-42",
+            "pubMedIdentifier": 11696000,
+            "volume": 360,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11696000",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5690063,
+            "displayName": "The mechanisms of human hotdog-fold thioesterase 2 (hTHEM2) substrate recognition and catalysis illuminated by a structure and function based analysis",
+            "title": "The mechanisms of human hotdog-fold thioesterase 2 (hTHEM2) substrate recognition and catalysis illuminated by a structure and function based analysis",
+            "journal": "Biochemistry",
+            "pages": "1293-304",
+            "pubMedIdentifier": 19170545,
+            "volume": 48,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19170545",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8873815,
+            "displayName": "Thioesterase superfamily member 2 (Them2) and phosphatidylcholine transfer protein (PC-TP) interact to promote fatty acid oxidation and control glucose utilization",
+            "title": "Thioesterase superfamily member 2 (Them2) and phosphatidylcholine transfer protein (PC-TP) interact to promote fatty acid oxidation and control glucose utilization",
+            "journal": "Mol. Cell. Biol.",
+            "pages": "2396-408",
+            "pubMedIdentifier": 24732803,
+            "volume": 34,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24732803",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5690393,
+            "displayName": "Structural basis for regulation of the human acetyl-CoA thioesterase 12 and interactions with the steroidogenic acute regulatory protein-related lipid transfer (START) domain",
+            "title": "Structural basis for regulation of the human acetyl-CoA thioesterase 12 and interactions with the steroidogenic acute regulatory protein-related lipid transfer (START) domain",
+            "journal": "J. Biol. Chem.",
+            "pages": "24263-74",
+            "pubMedIdentifier": 25002576,
+            "volume": 289,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25002576",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5690426,
+            "displayName": "Identification of fatty acid oxidation disorder patients with lowered acyl-CoA thioesterase activity in human skin fibroblasts",
+            "title": "Identification of fatty acid oxidation disorder patients with lowered acyl-CoA thioesterase activity in human skin fibroblasts",
+            "journal": "Eur. J. Clin. Invest.",
+            "pages": "38-46",
+            "pubMedIdentifier": 15638818,
+            "volume": 35,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15638818",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8873829,
+            "displayName": "PC-TP/StARD2: Of membranes and metabolism",
+            "title": "PC-TP/StARD2: Of membranes and metabolism",
+            "journal": "Trends Endocrinol. Metab.",
+            "pages": "449-56",
+            "pubMedIdentifier": 20338778,
+            "volume": 21,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20338778",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "regulatedBy": [
+          {
+            "dbId": 8873902,
+            "displayName": "Positive regulation by 'PCTP [cytosol]'",
+            "stId": "R-HSA-8873902",
+            "stIdVersion": "R-HSA-8873902.1",
+            "regulatedEntity": [
+              5690043
+            ],
+            "schemaClass": "PositiveRegulation",
+            "className": "PositiveRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 8848250,
+        "displayName": "ACBD6 binds LCFA-CoA",
+        "stId": "R-HSA-8848250",
+        "stIdVersion": "R-HSA-8848250.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "ACBD6 binds LCFA-CoA"
+        ],
+        "releaseDate": "2016-06-15",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          77289
+        ],
+        "literatureReference": [
+          {
+            "dbId": 8848276,
+            "displayName": "Ligand binding to the ACBD6 protein regulates the acyl-CoA transferase reactions in membranes",
+            "title": "Ligand binding to the ACBD6 protein regulates the acyl-CoA transferase reactions in membranes",
+            "journal": "J. Lipid Res.",
+            "pages": "1961-71",
+            "pubMedIdentifier": 26290611,
+            "volume": 56,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/26290611",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8848277,
+            "displayName": "Characterization of an acyl-coenzyme A binding protein predominantly expressed in human primitive progenitor cells",
+            "title": "Characterization of an acyl-coenzyme A binding protein predominantly expressed in human primitive progenitor cells",
+            "journal": "J. Lipid Res.",
+            "pages": "1103-12",
+            "pubMedIdentifier": 18268358,
+            "volume": 49,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18268358",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 8848246,
+        "displayName": "DBI, ACBD7 bind MCFA-CoA and LCFA-CoA",
+        "stId": "R-HSA-8848246",
+        "stIdVersion": "R-HSA-8848246.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "DBI, ACBD7 bind MCFA-CoA and LCFA-CoA"
+        ],
+        "releaseDate": "2016-06-15",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          77289
+        ],
+        "literatureReference": [
+          {
+            "dbId": 8848284,
+            "displayName": "Acyl-CoA-binding protein (ACBP) localizes to the endoplasmic reticulum and Golgi in a ligand-dependent manner in mammalian cells",
+            "title": "Acyl-CoA-binding protein (ACBP) localizes to the endoplasmic reticulum and Golgi in a ligand-dependent manner in mammalian cells",
+            "journal": "Biochem. J.",
+            "pages": "463-72",
+            "pubMedIdentifier": 17953517,
+            "volume": 410,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17953517",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8848292,
+            "displayName": "Acyl-CoA binding protein and epidermal barrier function",
+            "title": "Acyl-CoA binding protein and epidermal barrier function",
+            "journal": "Biochim. Biophys. Acta",
+            "pages": "369-76",
+            "pubMedIdentifier": 24080521,
+            "volume": 1841,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24080521",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "diseasePathways": [
+      {
+        "dbId": 9759774,
+        "displayName": "Diseases of mitochondrial beta oxidation",
+        "stId": "R-HSA-9759774",
+        "stIdVersion": "R-HSA-9759774.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "Diseases of mitochondrial beta oxidation"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12000691,
+            "displayName": "Mondo:0002525",
+            "databaseName": "Mondo",
+            "identifier": "0002525",
+            "url": "https://monarchinitiative.org/MONDO:0002525",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "literatureReference": [
+          {
+            "dbId": 3159269,
+            "displayName": "Spectrum of mutations in mut methylmalonic acidemia and identification of a common Hispanic mutation and haplotype",
+            "title": "Spectrum of mutations in mut methylmalonic acidemia and identification of a common Hispanic mutation and haplotype",
+            "journal": "Hum. Mutat.",
+            "pages": "31-43",
+            "pubMedIdentifier": 16281286,
+            "volume": 27,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16281286",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "normalPathway": 77289,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

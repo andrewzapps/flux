@@ -1,0 +1,2176 @@
+{
+  "pathway_id": "R-HSA-212165",
+  "details": {
+    "dbId": 212165,
+    "displayName": "Epigenetic regulation of gene expression",
+    "stId": "R-HSA-212165",
+    "stIdVersion": "R-HSA-212165.7",
+    "created": {
+      "dbId": 212086,
+      "displayName": "May, B, Gopinathrao, G, 2008-02-08 19:50:06",
+      "dateTime": "2008-02-09 00:50:06",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 11082479,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 09:17:55",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 6,
+    "name": [
+      "Epigenetic regulation of gene expression"
+    ],
+    "releaseDate": "2014-03-12",
+    "releaseStatus": "UPDATED",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 212319,
+        "displayName": "May, B, Gopinathrao, G, 2008-02-08 20:37:25",
+        "dateTime": "2008-02-09 01:37:25",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      212319,
+      {
+        "dbId": 428651,
+        "displayName": "May, B, 2009-07-06",
+        "dateTime": "2009-07-06 19:59:03",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 74160,
+        "displayName": "Gene expression (Transcription)",
+        "stId": "R-HSA-74160",
+        "stIdVersion": "R-HSA-74160.9",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 8,
+        "name": [
+          "Gene expression (Transcription)"
+        ],
+        "releaseDate": "2004-07-06",
+        "releaseStatus": "UPDATED",
+        "speciesName": "Homo sapiens",
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2023-03-29",
+        "hasEvent": [
+          212165
+        ],
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      }
+    ],
+    "figure": [
+      {
+        "dbId": 9628921,
+        "displayName": "/figures/ehld/R-HSA-212165.svg",
+        "url": "/figures/ehld/R-HSA-212165.svg",
+        "className": "Figure",
+        "schemaClass": "Figure"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 2829,
+      "displayName": "epigenetic regulation of gene expression",
+      "accession": "0040029",
+      "databaseName": "GO",
+      "definition": "A process that modulates the frequency, rate or extent of gene expression through chromatin remodeling either by modifying higher order chromatin fiber structure, nucleosomal histones, or cytosine methylation of DNA. Once established, this regulation may be maintained over many cell divisions. It can also be heritable in the absence of the instigating signal.",
+      "name": "epigenetic regulation of gene expression",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0040029",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 4839757,
+        "displayName": "Epigenetic regulation of gene expression: how the genome integrates intrinsic and environmental signals",
+        "title": "Epigenetic regulation of gene expression: how the genome integrates intrinsic and environmental signals",
+        "journal": "Nat. Genet.",
+        "pages": "245-54",
+        "pubMedIdentifier": 12610534,
+        "volume": 33,
+        "year": 2003,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/12610534",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9909745,
+        "displayName": "Taming transposable elements in vertebrates: from epigenetic silencing to domestication",
+        "title": "Taming transposable elements in vertebrates: from epigenetic silencing to domestication",
+        "journal": "Trends Genet",
+        "pages": "529-553",
+        "pubMedIdentifier": 35307201,
+        "volume": 38,
+        "year": 2022,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/35307201",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9770939,
+        "displayName": "Moonlighting with WDR5: A Cellular Multitasker",
+        "title": "Moonlighting with WDR5: A Cellular Multitasker",
+        "journal": "J Clin Med",
+        "pubMedIdentifier": 29385767,
+        "volume": 7,
+        "year": 2018,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/29385767",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10087427,
+        "displayName": "Epigenetic regulation of gene expression",
+        "stId": "R-MMU-212165",
+        "stIdVersion": "R-MMU-212165.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "Epigenetic regulation of gene expression"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          212165
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10202837,
+        "displayName": "Epigenetic regulation of gene expression",
+        "stId": "R-RNO-212165",
+        "stIdVersion": "R-RNO-212165.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "Epigenetic regulation of gene expression"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          212165
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10308778,
+        "displayName": "Epigenetic regulation of gene expression",
+        "stId": "R-CFA-212165",
+        "stIdVersion": "R-CFA-212165.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "Epigenetic regulation of gene expression"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          212165
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10422253,
+        "displayName": "Epigenetic regulation of gene expression",
+        "stId": "R-BTA-212165",
+        "stIdVersion": "R-BTA-212165.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "Epigenetic regulation of gene expression"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          212165
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10534312,
+        "displayName": "Epigenetic regulation of gene expression",
+        "stId": "R-SSC-212165",
+        "stIdVersion": "R-SSC-212165.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "Epigenetic regulation of gene expression"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          212165
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10625585,
+        "displayName": "Epigenetic regulation of gene expression",
+        "stId": "R-DRE-212165",
+        "stIdVersion": "R-DRE-212165.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "Epigenetic regulation of gene expression"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          212165
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10705915,
+        "displayName": "Epigenetic regulation of gene expression",
+        "stId": "R-XTR-212165",
+        "stIdVersion": "R-XTR-212165.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Epigenetic regulation of gene expression"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          212165
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10802106,
+        "displayName": "Epigenetic regulation of gene expression",
+        "stId": "R-GGA-212165",
+        "stIdVersion": "R-GGA-212165.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "Epigenetic regulation of gene expression"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          212165
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10886687,
+        "displayName": "Epigenetic regulation of gene expression",
+        "stId": "R-DME-212165",
+        "stIdVersion": "R-DME-212165.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "Epigenetic regulation of gene expression"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          212165
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10970478,
+        "displayName": "Epigenetic regulation of gene expression",
+        "stId": "R-CEL-212165",
+        "stIdVersion": "R-CEL-212165.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "Epigenetic regulation of gene expression"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          212165
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11025090,
+        "displayName": "Epigenetic regulation of gene expression",
+        "stId": "R-DDI-212165",
+        "stIdVersion": "R-DDI-212165.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Epigenetic regulation of gene expression"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          212165
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11053478,
+        "displayName": "Epigenetic regulation of gene expression",
+        "stId": "R-SPO-212165",
+        "stIdVersion": "R-SPO-212165.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Epigenetic regulation of gene expression"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          212165
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11081997,
+        "displayName": "Epigenetic regulation of gene expression",
+        "stId": "R-SCE-212165",
+        "stIdVersion": "R-SCE-212165.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Epigenetic regulation of gene expression"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          212165
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11102997,
+        "displayName": "Epigenetic regulation of gene expression",
+        "stId": "R-PFA-212165",
+        "stIdVersion": "R-PFA-212165.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Epigenetic regulation of gene expression"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Plasmodium falciparum",
+        "inferredFrom": [
+          212165
+        ],
+        "species": [
+          {
+            "dbId": 170928,
+            "displayName": "Plasmodium falciparum",
+            "name": [
+              "Plasmodium falciparum",
+              "malaria parasite P. falciparum"
+            ],
+            "taxId": "5833",
+            "abbreviation": "PFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 5334721,
+        "displayName": "Matthews, Lisa, 2014-02-25",
+        "dateTime": "2014-02-26 02:10:58",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 9910863,
+        "displayName": "Matthews, Lisa, 2024-05-22",
+        "dateTime": "2024-05-22 03:59:53",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 9919279,
+        "displayName": "Matthews, Lisa, 2024-08-20",
+        "dateTime": "2024-08-20 04:44:28",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 418635,
+        "displayName": "Epigenetic processes regulate gene expression by modulating ...",
+        "text": "Epigenetic processes regulate gene expression by modulating the frequency, rate, or extent of gene expression in a mitotically or meiotically heritable way that does not entail a change in the DNA sequence. Originally the definition applied only to heritability across generations but later also encompassed the heritable changes that occur during cellular differentiation within one organism.<br> Molecular analysis shows epigenetic changes comprise covalent modifications, such as methylation and acetylation, to DNA and histones. RNA interference has been implicated in the initiation of some epigenetic changes, for example transcriptional silencing of transposons. Proteins which bind to the modified DNA and histones are then responsible for repressing transcription and for maintaining the epigenetic modifications during cell division.<br>During differentiation, patterns of gene expression are established by polycomb complexes PRC1 and PRC2. PRC2 methylates histones and DNA to produce the initial marks of repression: trimethylated lysine-27 on histone H3 (H3K27me3) and 5-methylcytosine in DNA. PRC2, through its component EZH2 or, in some complexes, EZH1 trimethylates lysine-27 of histone H3. The H3K27me3 produced by PRC2 is bound by the Polycomb subunit of PRC1. PRC1 ubiquitinates histone H2A and maintains repression.<br>PRC2 and other epigenetic systems modulate gene expression through DNA methyation, the transfer of a methyl group from S-adenosylmethionine to the 5 position of cytosine in DNA by a family of DNA methyltransferases (DNMTs): DNMT1, DNMT3A, and DNMT3B.<br>In the reverse process TET1,2,3 and TDG demethylate DNA through the oxidation of the methyl group of 5-methylcytosine by TET enzymes and the excision of the oxidized product (5-formylcytosine or 5-carboxylcytosine) by TDG.<br>Ribosomal RNA (rRNA) genes are activated and deactivated according to the metabolic requirements of the cell. Positive epigenetic regulation of rRNA expression occurs through chromatin modifications produced by activators such as ERCC6 (CSB), the B-WICH complex, and histone acetylases such as KAT2B (PCAF). Negative epigenetic regulation of rRNA expression occurs through chromatin modifications produced by repressors such as the eNoSC complex, SIRT1, and the NoRC complex.<br><br>WDR5 is a component of six histone methyltransferases and three histone acetyltransferases involved in epigenetic regulation of gene expression (reviewed in Guarnaccia and Tansey 2018).<br><br>Endogenous retroelements are transposable elements that transpose to new genomic locations via an RNA intermediate and reverse transcription. Retroelements are silenced epigenetically in the human genome by mechanisms that include PIWI-interacting small RNAs (piRNAs) that transcriptionally silence retroelements through an RNA interference mechanism, KRAB-ZFP zinc finger-type repressors that bind specific DNA sequences in retroelements, and the HUSH complex that recognizes retroelements through nascent RNA or through existing histone H3 lysine-9 trimethylation (Almeida et al. 2022).",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "previousReviewStatus": {
+      "dbId": 9821384,
+      "displayName": "two stars",
+      "definition": "structure updated after externally and internally reviewed",
+      "name": [
+        "two stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9780054,
+        "displayName": "Update Tracker - [Pathway:212165] Epigenetic regulation of gene expression - v64:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          212165
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9780613,
+        "displayName": "Update Tracker - [Pathway:212165] Epigenetic regulation of gene expression - v62:[modifyText, updateContainedPathway]",
+        "action": [
+          "modifyText",
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          212165
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9910972,
+        "displayName": "Update Tracker - [Pathway:212165] Epigenetic regulation of gene expression - v89:[addHasEvent, addLiteratureReference, modifyText, updateIndirectRLE]",
+        "action": [
+          "addHasEvent",
+          "addLiteratureReference",
+          "modifyText",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          212165
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9846817,
+        "displayName": "Update Tracker - [Pathway:212165] Epigenetic regulation of gene expression - v84:[addHasEvent, addLiteratureReference, modifyText]",
+        "action": [
+          "addHasEvent",
+          "addLiteratureReference",
+          "modifyText"
+        ],
+        "updatedInstance": [
+          212165
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9777331,
+        "displayName": "Update Tracker - [Pathway:212165] Epigenetic regulation of gene expression - v72:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          212165
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9786238,
+        "displayName": "Update Tracker - [Pathway:212165] Epigenetic regulation of gene expression - v50:[addHasEvent]",
+        "action": [
+          "addHasEvent"
+        ],
+        "updatedInstance": [
+          212165
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9919389,
+        "displayName": "Update Tracker - [Pathway:212165] Epigenetic regulation of gene expression - v90:[add_removeHasEvent, modifyText]",
+        "action": [
+          "add_removeHasEvent",
+          "modifyText"
+        ],
+        "updatedInstance": [
+          212165
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9783506,
+        "displayName": "Update Tracker - [Pathway:212165] Epigenetic regulation of gene expression - v56:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          212165
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9783853,
+        "displayName": "Update Tracker - [Pathway:212165] Epigenetic regulation of gene expression - v55:[addHasEvent]",
+        "action": [
+          "addHasEvent"
+        ],
+        "updatedInstance": [
+          212165
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9781060,
+        "displayName": "Update Tracker - [Pathway:212165] Epigenetic regulation of gene expression - v61:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          212165
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": true,
+    "hasEHLD": true,
+    "lastUpdatedDate": "2023-03-29",
+    "hasEvent": [
+      {
+        "dbId": 212300,
+        "displayName": "PRC2 methylates histones and DNA",
+        "stId": "R-HSA-212300",
+        "stIdVersion": "R-HSA-212300.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "PRC2 methylates histones and DNA",
+          "Methylation of Histones and DNA by Polycomb Repressive Complex 2 (PRC2)"
+        ],
+        "releaseDate": "2014-03-12",
+        "releaseStatus": "UPDATED",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          212165
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5218962,
+            "displayName": "Transcriptional regulation by Polycomb group proteins",
+            "title": "Transcriptional regulation by Polycomb group proteins",
+            "journal": "Nat. Struct. Mol. Biol.",
+            "pages": "1147-55",
+            "pubMedIdentifier": 24096405,
+            "volume": 20,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24096405",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5211251,
+            "displayName": "Occupying chromatin: Polycomb mechanisms for getting to genomic targets, stopping transcriptional traffic, and staying put",
+            "title": "Occupying chromatin: Polycomb mechanisms for getting to genomic targets, stopping transcriptional traffic, and staying put",
+            "journal": "Mol. Cell",
+            "pages": "808-24",
+            "pubMedIdentifier": 23473600,
+            "volume": 49,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23473600",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5219044,
+            "displayName": "Composition, recruitment and regulation of the PRC2 complex",
+            "title": "Composition, recruitment and regulation of the PRC2 complex",
+            "journal": "Nucleus",
+            "pages": "277-82",
+            "pubMedIdentifier": 21941108,
+            "volume": 2,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21941108",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 565775,
+            "displayName": "Mechanisms of polycomb gene silencing: knowns and unknowns",
+            "title": "Mechanisms of polycomb gene silencing: knowns and unknowns",
+            "journal": "Nat Rev Mol Cell Biol",
+            "pages": "697-708",
+            "pubMedIdentifier": 19738629,
+            "volume": 10,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19738629",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5082344,
+            "displayName": "The Polycomb complex PRC2 and its mark in life",
+            "title": "The Polycomb complex PRC2 and its mark in life",
+            "journal": "Nature",
+            "pages": "343-9",
+            "pubMedIdentifier": 21248841,
+            "volume": 469,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21248841",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5218991,
+            "displayName": "Genomewide analysis of PRC1 and PRC2 occupancy identifies two classes of bivalent domains",
+            "title": "Genomewide analysis of PRC1 and PRC2 occupancy identifies two classes of bivalent domains",
+            "journal": "PLoS Genet.",
+            "pages": "e1000242",
+            "pubMedIdentifier": 18974828,
+            "volume": 4,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18974828",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/REACT_200808.1",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2020-03-16",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 5221030,
+        "displayName": "TET1,2,3 and TDG demethylate DNA",
+        "stId": "R-HSA-5221030",
+        "stIdVersion": "R-HSA-5221030.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "TET1,2,3 and TDG demethylate DNA",
+          "Active DNA Demethylation by TET1,2,3",
+          "Oxidative demethylation of DNA"
+        ],
+        "releaseDate": "2014-03-12",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          212165
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5223024,
+            "displayName": "Dynamic regulation of 5-hydroxymethylcytosine in mouse ES cells and during differentiation",
+            "title": "Dynamic regulation of 5-hydroxymethylcytosine in mouse ES cells and during differentiation",
+            "journal": "Nature",
+            "pages": "398-402",
+            "pubMedIdentifier": 21460836,
+            "volume": 473,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21460836",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5221072,
+            "displayName": "TET enzymes, TDG and the dynamics of DNA demethylation",
+            "title": "TET enzymes, TDG and the dynamics of DNA demethylation",
+            "journal": "Nature",
+            "pages": "472-9",
+            "pubMedIdentifier": 24153300,
+            "volume": 502,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24153300",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5221075,
+            "displayName": "A mechanistic overview of TET-mediated 5-methylcytosine oxidation",
+            "title": "A mechanistic overview of TET-mediated 5-methylcytosine oxidation",
+            "journal": "Biochem. Biophys. Res. Commun.",
+            "pages": "115-20",
+            "pubMedIdentifier": 23727577,
+            "volume": 436,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23727577",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5221079,
+            "displayName": "Mechanisms and functions of Tet protein-mediated 5-methylcytosine oxidation",
+            "title": "Mechanisms and functions of Tet protein-mediated 5-methylcytosine oxidation",
+            "journal": "Genes Dev.",
+            "pages": "2436-52",
+            "pubMedIdentifier": 22156206,
+            "volume": 25,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22156206",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5221113,
+            "displayName": "Ten eleven translocation enzymes and 5-hydroxymethylation in mammalian development and cancer",
+            "title": "Ten eleven translocation enzymes and 5-hydroxymethylation in mammalian development and cancer",
+            "journal": "Adv. Exp. Med. Biol.",
+            "pages": "57-79",
+            "pubMedIdentifier": 22956496,
+            "volume": 754,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22956496",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5221081,
+            "displayName": "5-Methylcytosine DNA demethylation: more than losing a methyl group",
+            "title": "5-Methylcytosine DNA demethylation: more than losing a methyl group",
+            "journal": "Annu. Rev. Genet.",
+            "pages": "419-41",
+            "pubMedIdentifier": 22974304,
+            "volume": 46,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22974304",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8984572,
+            "displayName": "Role of TET enzymes in DNA methylation, development, and cancer",
+            "title": "Role of TET enzymes in DNA methylation, development, and cancer",
+            "journal": "Genes Dev.",
+            "pages": "733-50",
+            "pubMedIdentifier": 27036965,
+            "volume": 30,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27036965",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5223034,
+            "displayName": "TET1 controls CNS 5-methylcytosine hydroxylation, active DNA demethylation, gene transcription, and memory formation",
+            "title": "TET1 controls CNS 5-methylcytosine hydroxylation, active DNA demethylation, gene transcription, and memory formation",
+            "journal": "Neuron",
+            "pages": "1086-93",
+            "pubMedIdentifier": 24050399,
+            "volume": 79,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24050399",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5221024,
+            "displayName": "Tet-mediated formation of 5-carboxylcytosine and its excision by TDG in mammalian DNA",
+            "title": "Tet-mediated formation of 5-carboxylcytosine and its excision by TDG in mammalian DNA",
+            "journal": "Science",
+            "pages": "1303-7",
+            "pubMedIdentifier": 21817016,
+            "volume": 333,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21817016",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5223040,
+            "displayName": "Tet1 regulates adult hippocampal neurogenesis and cognition",
+            "title": "Tet1 regulates adult hippocampal neurogenesis and cognition",
+            "journal": "Cell Stem Cell",
+            "pages": "237-45",
+            "pubMedIdentifier": 23770080,
+            "volume": 13,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23770080",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5221027,
+            "displayName": "Tet1 and Tet2 regulate 5-hydroxymethylcytosine production and cell lineage specification in mouse embryonic stem cells",
+            "title": "Tet1 and Tet2 regulate 5-hydroxymethylcytosine production and cell lineage specification in mouse embryonic stem cells",
+            "journal": "Cell Stem Cell",
+            "pages": "200-13",
+            "pubMedIdentifier": 21295276,
+            "volume": 8,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21295276",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5220998,
+            "displayName": "Hydroxylation of 5-methylcytosine by TET1 promotes active DNA demethylation in the adult brain",
+            "title": "Hydroxylation of 5-methylcytosine by TET1 promotes active DNA demethylation in the adult brain",
+            "journal": "Cell",
+            "pages": "423-34",
+            "pubMedIdentifier": 21496894,
+            "volume": 145,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21496894",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5223015,
+            "displayName": "Dual functions of Tet1 in transcriptional regulation in mouse embryonic stem cells",
+            "title": "Dual functions of Tet1 in transcriptional regulation in mouse embryonic stem cells",
+            "journal": "Nature",
+            "pages": "389-93",
+            "pubMedIdentifier": 21451524,
+            "volume": 473,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21451524",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5221000,
+            "displayName": "Tet proteins can convert 5-methylcytosine to 5-formylcytosine and 5-carboxylcytosine",
+            "title": "Tet proteins can convert 5-methylcytosine to 5-formylcytosine and 5-carboxylcytosine",
+            "journal": "Science",
+            "pages": "1300-3",
+            "pubMedIdentifier": 21778364,
+            "volume": 333,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21778364",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5221096,
+            "displayName": "Reprogramming of the paternal genome upon fertilization involves genome-wide oxidation of 5-methylcytosine",
+            "title": "Reprogramming of the paternal genome upon fertilization involves genome-wide oxidation of 5-methylcytosine",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "3642-7",
+            "pubMedIdentifier": 21321204,
+            "volume": 108,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21321204",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5223050,
+            "displayName": "TET enzymatic oxidation of 5-methylcytosine, 5-hydroxymethylcytosine and 5-formylcytosine",
+            "title": "TET enzymatic oxidation of 5-methylcytosine, 5-hydroxymethylcytosine and 5-formylcytosine",
+            "journal": "Mutat. Res.",
+            "pubMedIdentifier": 24045206,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24045206",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5220939,
+            "displayName": "Conversion of 5-methylcytosine to 5-hydroxymethylcytosine in mammalian DNA by MLL partner TET1",
+            "title": "Conversion of 5-methylcytosine to 5-hydroxymethylcytosine in mammalian DNA by MLL partner TET1",
+            "journal": "Science",
+            "pages": "930-5",
+            "pubMedIdentifier": 19372391,
+            "volume": 324,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19372391",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5220909,
+            "displayName": "Role of Tet proteins in 5mC to 5hmC conversion, ES-cell self-renewal and inner cell mass specification",
+            "title": "Role of Tet proteins in 5mC to 5hmC conversion, ES-cell self-renewal and inner cell mass specification",
+            "journal": "Nature",
+            "pages": "1129-33",
+            "pubMedIdentifier": 20639862,
+            "volume": 466,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20639862",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/REACT_200682.1",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2017-06-22",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 5250913,
+        "displayName": "Positive epigenetic regulation of rRNA expression",
+        "stId": "R-HSA-5250913",
+        "stIdVersion": "R-HSA-5250913.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "Positive epigenetic regulation of rRNA expression"
+        ],
+        "releaseDate": "2015-12-15",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          212165
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5219091,
+            "displayName": "Basic mechanisms in RNA polymerase I transcription of the ribosomal RNA genes",
+            "title": "Basic mechanisms in RNA polymerase I transcription of the ribosomal RNA genes",
+            "journal": "Subcell. Biochem.",
+            "pages": "211-36",
+            "pubMedIdentifier": 23150253,
+            "volume": 61,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23150253",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 6808623,
+            "displayName": "Chromatin remodelling and transcription: be-WICHed by nuclear myosin 1",
+            "title": "Chromatin remodelling and transcription: be-WICHed by nuclear myosin 1",
+            "journal": "Curr. Opin. Cell Biol.",
+            "pages": "267-74",
+            "pubMedIdentifier": 16574391,
+            "volume": 18,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16574391",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5365878,
+            "displayName": "Dysregulation of RNA polymerase I transcription during disease",
+            "title": "Dysregulation of RNA polymerase I transcription during disease",
+            "journal": "Biochim. Biophys. Acta",
+            "pages": "342-60",
+            "pubMedIdentifier": 23153826,
+            "volume": 1829,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23153826",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 427392,
+            "displayName": "The epigenetics of rRNA genes: from molecular to chromosome biology",
+            "title": "The epigenetics of rRNA genes: from molecular to chromosome biology",
+            "journal": "Annu Rev Cell Dev Biol",
+            "pages": "131-57",
+            "pubMedIdentifier": 18616426,
+            "volume": 24,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18616426",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5096457,
+            "displayName": "Epigenetic control of RNA polymerase I transcription in mammalian cells",
+            "title": "Epigenetic control of RNA polymerase I transcription in mammalian cells",
+            "journal": "Biochim. Biophys. Acta",
+            "pages": "393-404",
+            "pubMedIdentifier": 23063748,
+            "volume": 1829,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23063748",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2021-09-15",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 5250941,
+        "displayName": "Negative epigenetic regulation of rRNA expression",
+        "stId": "R-HSA-5250941",
+        "stIdVersion": "R-HSA-5250941.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "Negative epigenetic regulation of rRNA expression"
+        ],
+        "releaseDate": "2014-03-12",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          212165
+        ],
+        "literatureReference": [
+          5219091,
+          427392,
+          5096457
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2018-12-13",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 5334118,
+        "displayName": "DNA methylation",
+        "stId": "R-HSA-5334118",
+        "stIdVersion": "R-HSA-5334118.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "DNA methylation"
+        ],
+        "releaseDate": "2014-09-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          212165
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5340366,
+            "displayName": "DNA methylation and its basic function",
+            "title": "DNA methylation and its basic function",
+            "journal": "Neuropsychopharmacology",
+            "pages": "23-38",
+            "pubMedIdentifier": 22781841,
+            "volume": 38,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22781841",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5340334,
+            "displayName": "Amount and distribution of 5-methylcytosine in human DNA from different types of tissues of cells",
+            "title": "Amount and distribution of 5-methylcytosine in human DNA from different types of tissues of cells",
+            "journal": "Nucleic Acids Res.",
+            "pages": "2709-21",
+            "pubMedIdentifier": 7079182,
+            "volume": 10,
+            "year": 1982,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7079182",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5340333,
+            "displayName": "DNA methylation and demethylation: A pathway to gametogenesis and development",
+            "title": "DNA methylation and demethylation: A pathway to gametogenesis and development",
+            "journal": "Mol. Reprod. Dev.",
+            "pages": "113-25",
+            "pubMedIdentifier": 24214338,
+            "volume": 81,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24214338",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5340356,
+            "displayName": "DNA methylation program during development",
+            "title": "DNA methylation program during development",
+            "journal": "Front Biol (Beijing)",
+            "pages": "485-494",
+            "pubMedIdentifier": 23687512,
+            "volume": 7,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23687512",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5340354,
+            "displayName": "The de novo DNA methyltransferase DNMT3A in development and cancer",
+            "title": "The de novo DNA methyltransferase DNMT3A in development and cancer",
+            "journal": "Epigenetics",
+            "pubMedIdentifier": 24589714,
+            "volume": 9,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24589714",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 3730697,
+            "displayName": "Genomic DNA methylation: the mark and its mediators",
+            "title": "Genomic DNA methylation: the mark and its mediators",
+            "journal": "Trends Biochem. Sci.",
+            "pages": "89-97",
+            "pubMedIdentifier": 16403636,
+            "volume": 31,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16403636",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5340347,
+            "displayName": "Understanding the relationship between DNA and histone lysine methylation",
+            "title": "Understanding the relationship between DNA and histone lysine methylation",
+            "journal": "Biochim. Biophys. Acta",
+            "pubMedIdentifier": 24560929,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24560929",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5340344,
+            "displayName": "Intragenic DNA methylation in transcriptional regulation, normal differentiation and cancer",
+            "title": "Intragenic DNA methylation in transcriptional regulation, normal differentiation and cancer",
+            "journal": "Biochim. Biophys. Acta",
+            "pages": "1161-74",
+            "pubMedIdentifier": 23938249,
+            "volume": 1829,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23938249",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5340374,
+            "displayName": "Structure and function of mammalian DNA methyltransferases",
+            "title": "Structure and function of mammalian DNA methyltransferases",
+            "journal": "Chembiochem",
+            "pages": "206-22",
+            "pubMedIdentifier": 21243710,
+            "volume": 12,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21243710",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5340340,
+            "displayName": "Functions of DNA methylation and hydroxymethylation in mammalian development",
+            "title": "Functions of DNA methylation and hydroxymethylation in mammalian development",
+            "journal": "Curr. Top. Dev. Biol.",
+            "pages": "47-83",
+            "pubMedIdentifier": 23587238,
+            "volume": 104,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23587238",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5340338,
+            "displayName": "Mammalian cytosine methylation at a glance",
+            "title": "Mammalian cytosine methylation at a glance",
+            "journal": "J. Cell. Sci.",
+            "pages": "2787-91",
+            "pubMedIdentifier": 19657014,
+            "volume": 122,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19657014",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5340336,
+            "displayName": "DNA methylation dynamics during the mammalian life cycle",
+            "title": "DNA methylation dynamics during the mammalian life cycle",
+            "journal": "Philos. Trans. R. Soc. Lond., B, Biol. Sci.",
+            "pages": "20110328",
+            "pubMedIdentifier": 23166392,
+            "volume": 368,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23166392",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5340337,
+            "displayName": "DNA methylation and differentiation: silencing, upregulation and modulation of gene expression",
+            "title": "DNA methylation and differentiation: silencing, upregulation and modulation of gene expression",
+            "journal": "Epigenomics",
+            "pages": "553-68",
+            "pubMedIdentifier": 24059801,
+            "volume": 5,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24059801",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/REACT_267652.1",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 9917777,
+        "displayName": "Epigenetic regulation by WDR5-containing histone modifying complexes",
+        "stId": "R-HSA-9917777",
+        "stIdVersion": "R-HSA-9917777.1",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 5,
+        "name": [
+          "Epigenetic regulation by WDR5-containing histone modifying complexes"
+        ],
+        "releaseDate": "2024-09-11",
+        "releaseStatus": "UPDATED",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          212165
+        ],
+        "literatureReference": [
+          9770939,
+          {
+            "dbId": 5690634,
+            "displayName": "Global analysis of H3K4 methylation defines MLL family member targets and points to a role for MLL1-mediated H3K4 methylation in the regulation of transcriptional initiation by RNA polymerase II",
+            "title": "Global analysis of H3K4 methylation defines MLL family member targets and points to a role for MLL1-mediated H3K4 methylation in the regulation of transcriptional initiation by RNA polymerase II",
+            "journal": "Mol. Cell. Biol.",
+            "pages": "6074-85",
+            "pubMedIdentifier": 19703992,
+            "volume": 29,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19703992",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 4687068,
+            "displayName": "PTIP associates with MLL3- and MLL4-containing histone H3 lysine 4 methyltransferase complex",
+            "title": "PTIP associates with MLL3- and MLL4-containing histone H3 lysine 4 methyltransferase complex",
+            "journal": "J. Biol. Chem.",
+            "pages": "20395-406",
+            "pubMedIdentifier": 17500065,
+            "volume": 282,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17500065",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9818191,
+            "displayName": "The MLL3/MLL4 branches of the COMPASS family function as major histone H3K4 monomethylases at enhancers",
+            "title": "The MLL3/MLL4 branches of the COMPASS family function as major histone H3K4 monomethylases at enhancers",
+            "journal": "Mol Cell Biol",
+            "pages": "4745-54",
+            "pubMedIdentifier": 24081332,
+            "volume": 33,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24081332",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9823148,
+            "displayName": "Hijacked in cancer: the KMT2 (MLL) family of methyltransferases",
+            "title": "Hijacked in cancer: the KMT2 (MLL) family of methyltransferases",
+            "journal": "Nat Rev Cancer",
+            "pages": "334-46",
+            "pubMedIdentifier": 25998713,
+            "volume": 15,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25998713",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9772768,
+            "displayName": "Assembling a COMPASS",
+            "title": "Assembling a COMPASS",
+            "journal": "Epigenetics",
+            "pages": "349-54",
+            "pubMedIdentifier": 23470558,
+            "volume": 8,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23470558",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9675712,
+            "displayName": "On the mechanism of multiple lysine methylation by the human mixed lineage leukemia protein-1 (MLL1) core complex",
+            "title": "On the mechanism of multiple lysine methylation by the human mixed lineage leukemia protein-1 (MLL1) core complex",
+            "journal": "J. Biol. Chem.",
+            "pages": "24242-56",
+            "pubMedIdentifier": 19556245,
+            "volume": 284,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19556245",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9828135,
+            "displayName": "H3K4 mono- and di-methyltransferase MLL4 is required for enhancer activation during cell differentiation",
+            "title": "H3K4 mono- and di-methyltransferase MLL4 is required for enhancer activation during cell differentiation",
+            "journal": "Elife",
+            "pages": "e01503",
+            "pubMedIdentifier": 24368734,
+            "volume": 2,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24368734",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9821223,
+            "displayName": "Epigenetic balance of gene expression by Polycomb and COMPASS families",
+            "title": "Epigenetic balance of gene expression by Polycomb and COMPASS families",
+            "journal": "Science",
+            "pages": "aad9780",
+            "pubMedIdentifier": 27257261,
+            "volume": 352,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27257261",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9772900,
+            "displayName": "WDR5 interacts with mixed lineage leukemia (MLL) protein via the histone H3-binding pocket",
+            "title": "WDR5 interacts with mixed lineage leukemia (MLL) protein via the histone H3-binding pocket",
+            "journal": "J Biol Chem",
+            "pages": "35258-64",
+            "pubMedIdentifier": 18840606,
+            "volume": 283,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18840606",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9772762,
+            "displayName": "Quantitative dissection and stoichiometry determination of the human SET1/MLL histone methyltransferase complexes",
+            "title": "Quantitative dissection and stoichiometry determination of the human SET1/MLL histone methyltransferase complexes",
+            "journal": "Mol Cell Biol",
+            "pages": "2067-77",
+            "pubMedIdentifier": 23508102,
+            "volume": 33,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23508102",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9772827,
+            "displayName": "Structural analysis of the core COMPASS family of histone H3K4 methylases from yeast to human",
+            "title": "Structural analysis of the core COMPASS family of histone H3K4 methylases from yeast to human",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "20526-31",
+            "pubMedIdentifier": 22158900,
+            "volume": 108,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22158900",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9771324,
+            "displayName": "Structure, Activity and Function of the MLL2 (KMT2B) Protein Lysine Methyltransferase",
+            "title": "Structure, Activity and Function of the MLL2 (KMT2B) Protein Lysine Methyltransferase",
+            "journal": "Life (Basel)",
+            "pubMedIdentifier": 34440566,
+            "volume": 11,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/34440566",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9830580,
+            "displayName": "COMPASS Ascending: Emerging clues regarding the roles of MLL3/KMT2C and MLL2/KMT2D proteins in cancer",
+            "title": "COMPASS Ascending: Emerging clues regarding the roles of MLL3/KMT2C and MLL2/KMT2D proteins in cancer",
+            "journal": "Cancer Lett",
+            "pages": "56-65",
+            "pubMedIdentifier": 31128216,
+            "volume": 458,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/31128216",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 9842860,
+        "displayName": "Regulation of endogenous retroelements",
+        "stId": "R-HSA-9842860",
+        "stIdVersion": "R-HSA-9842860.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "Regulation of endogenous retroelements"
+        ],
+        "releaseDate": "2024-06-15",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          212165
+        ],
+        "literatureReference": [
+          9909745,
+          {
+            "dbId": 9845654,
+            "displayName": "The important biological roles of Syncytin-1 of human endogenous retrovirus W (HERV-W) and Syncytin-2 of HERV-FRD in the human placenta development",
+            "title": "The important biological roles of Syncytin-1 of human endogenous retrovirus W (HERV-W) and Syncytin-2 of HERV-FRD in the human placenta development",
+            "journal": "Mol Biol Rep",
+            "pages": "7901-7907",
+            "pubMedIdentifier": 37421503,
+            "volume": 50,
+            "year": 2023,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/37421503",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9851284,
+            "displayName": "RNA-mediated heterochromatin formation at repetitive elements in mammals",
+            "title": "RNA-mediated heterochromatin formation at repetitive elements in mammals",
+            "journal": "EMBO J",
+            "pages": "e111717",
+            "pubMedIdentifier": 36847618,
+            "volume": 42,
+            "year": 2023,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/36847618",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9909713,
+            "displayName": "Primate-specific transposable elements shape transcriptional networks during human development",
+            "title": "Primate-specific transposable elements shape transcriptional networks during human development",
+            "journal": "Nat Commun",
+            "pages": "7178",
+            "pubMedIdentifier": 36418324,
+            "volume": 13,
+            "year": 2022,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/36418324",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9843999,
+            "displayName": "The sound of silence: mechanisms and implications of HUSH complex function",
+            "title": "The sound of silence: mechanisms and implications of HUSH complex function",
+            "journal": "Trends Genet",
+            "pages": "251-267",
+            "pubMedIdentifier": 36754727,
+            "volume": 39,
+            "year": 2023,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/36754727",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9909725,
+            "displayName": "LINE-1 retrotransposons drive human neuronal transcriptome complexity and functional diversification",
+            "title": "LINE-1 retrotransposons drive human neuronal transcriptome complexity and functional diversification",
+            "journal": "Sci Adv",
+            "pages": "eadh9543",
+            "pubMedIdentifier": 37910626,
+            "volume": 9,
+            "year": 2023,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/37910626",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9845702,
+            "displayName": "Discovery of unfixed endogenous retrovirus insertions in diverse human populations",
+            "title": "Discovery of unfixed endogenous retrovirus insertions in diverse human populations",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "E2326-34",
+            "pubMedIdentifier": 27001843,
+            "volume": 113,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27001843",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9909767,
+            "displayName": "KRAB-Zinc Finger Proteins: A Repressor Family Displaying Multiple Biological Functions",
+            "title": "KRAB-Zinc Finger Proteins: A Repressor Family Displaying Multiple Biological Functions",
+            "journal": "Curr Genomics",
+            "pages": "268-78",
+            "pubMedIdentifier": 24294107,
+            "volume": 14,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24294107",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9851332,
+            "displayName": "Transposable elements as a potent source of diverse <i>cis</i>-regulatory sequences in mammalian genomes",
+            "title": "Transposable elements as a potent source of diverse <i>cis</i>-regulatory sequences in mammalian genomes",
+            "journal": "Philos Trans R Soc Lond B Biol Sci",
+            "pages": "20190347",
+            "pubMedIdentifier": 32075564,
+            "volume": 375,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/32075564",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9845314,
+            "displayName": "Nuclear m<sup>6</sup>A reader YTHDC1 regulates the scaffold function of LINE1 RNA in mouse ESCs and early embryos",
+            "title": "Nuclear m<sup>6</sup>A reader YTHDC1 regulates the scaffold function of LINE1 RNA in mouse ESCs and early embryos",
+            "journal": "Protein Cell",
+            "pages": "455-474",
+            "pubMedIdentifier": 33886094,
+            "volume": 12,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33886094",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9844929,
+            "displayName": "METTL3 regulates heterochromatin in mouse embryonic stem cells",
+            "title": "METTL3 regulates heterochromatin in mouse embryonic stem cells",
+            "journal": "Nature",
+            "pages": "317-321",
+            "pubMedIdentifier": 33505026,
+            "volume": 591,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33505026",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9909775,
+            "displayName": "Systematic evaluation of retroviral LTRs as cis-regulatory elements in mouse embryos",
+            "title": "Systematic evaluation of retroviral LTRs as cis-regulatory elements in mouse embryos",
+            "journal": "Cell Rep",
+            "pages": "113775",
+            "pubMedIdentifier": 38381606,
+            "volume": 43,
+            "year": 2024,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/38381606",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9844047,
+            "displayName": "Silencing and Transcriptional Regulation of Endogenous Retroviruses: An Overview",
+            "title": "Silencing and Transcriptional Regulation of Endogenous Retroviruses: An Overview",
+            "journal": "Viruses",
+            "pubMedIdentifier": 32823517,
+            "volume": 12,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/32823517",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9843594,
+            "displayName": "Transposable Elements: Epigenetic Silencing Mechanisms or Modulating Tools for Vertebrate Adaptations? Two Sides of the Same Coin",
+            "title": "Transposable Elements: Epigenetic Silencing Mechanisms or Modulating Tools for Vertebrate Adaptations? Two Sides of the Same Coin",
+            "journal": "Int J Mol Sci",
+            "pubMedIdentifier": 37511347,
+            "volume": 24,
+            "year": 2023,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/37511347",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 975057,
+            "displayName": "A comprehensive catalog of human KRAB-associated zinc finger genes: insights into the evolutionary history of a large family of transcriptional repressors",
+            "title": "A comprehensive catalog of human KRAB-associated zinc finger genes: insights into the evolutionary history of a large family of transcriptional repressors",
+            "journal": "Genome Res",
+            "pages": "669-77",
+            "pubMedIdentifier": 16606702,
+            "volume": 16,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16606702",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9845303,
+            "displayName": "A LINE1-Nucleolin Partnership Regulates Early Development and ESC Identity",
+            "title": "A LINE1-Nucleolin Partnership Regulates Early Development and ESC Identity",
+            "journal": "Cell",
+            "pages": "391-405.e19",
+            "pubMedIdentifier": 29937225,
+            "volume": 174,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29937225",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9843956,
+            "displayName": "The Role of KRAB-ZFPs in Transposable Element Repression and Mammalian Evolution",
+            "title": "The Role of KRAB-ZFPs in Transposable Element Repression and Mammalian Evolution",
+            "journal": "Trends Genet",
+            "pages": "871-881",
+            "pubMedIdentifier": 28935117,
+            "volume": 33,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28935117",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9909749,
+            "displayName": "Human reproduction is regulated by retrotransposons derived from ancient Hominidae-specific viral infections",
+            "title": "Human reproduction is regulated by retrotransposons derived from ancient Hominidae-specific viral infections",
+            "journal": "Nat Commun",
+            "pages": "463",
+            "pubMedIdentifier": 35075135,
+            "volume": 13,
+            "year": 2022,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/35075135",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9844913,
+            "displayName": "RNA m<sup>6</sup>A modification orchestrates a LINE-1-host interaction that facilitates retrotransposition and contributes to long gene vulnerability",
+            "title": "RNA m<sup>6</sup>A modification orchestrates a LINE-1-host interaction that facilitates retrotransposition and contributes to long gene vulnerability",
+            "journal": "Cell Res",
+            "pages": "861-885",
+            "pubMedIdentifier": 34108665,
+            "volume": 31,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/34108665",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9844924,
+            "displayName": "The RNA m<sup>6</sup>A reader YTHDC1 silences retrotransposons and guards ES cell identity",
+            "title": "The RNA m<sup>6</sup>A reader YTHDC1 silences retrotransposons and guards ES cell identity",
+            "journal": "Nature",
+            "pages": "322-326",
+            "pubMedIdentifier": 33658714,
+            "volume": 591,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33658714",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9844925,
+            "displayName": "m<sup>6</sup>A RNA methylation regulates the fate of endogenous retroviruses",
+            "title": "m<sup>6</sup>A RNA methylation regulates the fate of endogenous retroviruses",
+            "journal": "Nature",
+            "pages": "312-316",
+            "pubMedIdentifier": 33442060,
+            "volume": 591,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33442060",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9845754,
+            "displayName": "LINE-1 retrotransposition activity in human genomes",
+            "title": "LINE-1 retrotransposition activity in human genomes",
+            "journal": "Cell",
+            "pages": "1159-70",
+            "pubMedIdentifier": 20602998,
+            "volume": 141,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20602998",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9820731,
+            "displayName": "Transposable Element Dynamics and Regulation during Zygotic Genome Activation in Mammalian Embryos and Embryonic Stem Cell Model Systems",
+            "title": "Transposable Element Dynamics and Regulation during Zygotic Genome Activation in Mammalian Embryos and Embryonic Stem Cell Model Systems",
+            "journal": "Stem Cells Int",
+            "pages": "1624669",
+            "pubMedIdentifier": 34691189,
+            "volume": 2021,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/34691189",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9845799,
+            "displayName": "Roles of transposable elements in the regulation of mammalian transcription",
+            "title": "Roles of transposable elements in the regulation of mammalian transcription",
+            "journal": "Nat Rev Mol Cell Biol",
+            "pages": "481-497",
+            "pubMedIdentifier": 35228718,
+            "volume": 23,
+            "year": 2022,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/35228718",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9845357,
+            "displayName": "L1 retrotransposons exploit RNA m<sup>6</sup>A modification as an evolutionary driving force",
+            "title": "L1 retrotransposons exploit RNA m<sup>6</sup>A modification as an evolutionary driving force",
+            "journal": "Nat Commun",
+            "pages": "880",
+            "pubMedIdentifier": 33563981,
+            "volume": 12,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33563981",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9909740,
+            "displayName": "Insights into mammalian TE diversity through the curation of 248 genome assemblies",
+            "title": "Insights into mammalian TE diversity through the curation of 248 genome assemblies",
+            "journal": "Science",
+            "pages": "eabn1430",
+            "pubMedIdentifier": 37104570,
+            "volume": 380,
+            "year": 2023,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/37104570",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9845674,
+            "displayName": "Active Alu retrotransposons in the human genome",
+            "title": "Active Alu retrotransposons in the human genome",
+            "journal": "Genome Res",
+            "pages": "1875-83",
+            "pubMedIdentifier": 18836035,
+            "volume": 18,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18836035",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9845291,
+            "displayName": "Embryonic stem cell potency fluctuates with endogenous retrovirus activity",
+            "title": "Embryonic stem cell potency fluctuates with endogenous retrovirus activity",
+            "journal": "Nature",
+            "pages": "57-63",
+            "pubMedIdentifier": 22722858,
+            "volume": 487,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22722858",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9909801,
+            "displayName": "Transcription of MERVL retrotransposons is required for preimplantation embryo development",
+            "title": "Transcription of MERVL retrotransposons is required for preimplantation embryo development",
+            "journal": "Nat Genet",
+            "pages": "484-495",
+            "pubMedIdentifier": 36864102,
+            "volume": 55,
+            "year": 2023,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/36864102",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9845737,
+            "displayName": "Initial sequencing and analysis of the human genome",
+            "title": "Initial sequencing and analysis of the human genome",
+            "journal": "Nature",
+            "pages": "860-921",
+            "pubMedIdentifier": 11237011,
+            "volume": 409,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11237011",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/R-HSA-9842860.1",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

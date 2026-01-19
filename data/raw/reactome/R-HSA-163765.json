@@ -1,0 +1,907 @@
+{
+  "pathway_id": "R-HSA-163765",
+  "details": {
+    "dbId": 163765,
+    "displayName": "ChREBP activates metabolic gene expression",
+    "stId": "R-HSA-163765",
+    "stIdVersion": "R-HSA-163765.6",
+    "created": {
+      "dbId": 163728,
+      "displayName": "Gopinathrao, G, 2005-05-06 17:09:17",
+      "dateTime": "2005-05-06 21:09:17",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 9924190,
+      "displayName": "D'Eustachio, Peter, 2024-10-08",
+      "dateTime": "2024-10-08 14:09:45",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "ChREBP activates metabolic gene expression"
+    ],
+    "releaseDate": "2005-09-26",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 164203,
+        "displayName": "Gopinathrao, G, 2005-05-12 21:32:40",
+        "dateTime": "2005-05-13 01:32:40",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      },
+      {
+        "dbId": 70101,
+        "displayName": "cytosol",
+        "accession": "0005829",
+        "databaseName": "GO",
+        "definition": "The part of the cytoplasm that does not contain organelles but which does contain other particulate matter, such as protein complexes.",
+        "name": "cytosol",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005829",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      },
+      {
+        "dbId": 12045,
+        "displayName": "endoplasmic reticulum membrane",
+        "accession": "0005789",
+        "databaseName": "GO",
+        "definition": "The lipid bilayer surrounding the endoplasmic reticulum.",
+        "name": "endoplasmic reticulum membrane",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005789",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 163685,
+        "displayName": "Integration of energy metabolism",
+        "stId": "R-HSA-163685",
+        "stIdVersion": "R-HSA-163685.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 5,
+        "name": [
+          "Integration of energy metabolism"
+        ],
+        "releaseDate": "2005-09-26",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 164226,
+            "displayName": "Glucagon and regulation of glucose metabolism",
+            "title": "Glucagon and regulation of glucose metabolism",
+            "journal": "Am J Physiol Endocrinol Metab",
+            "pages": "E671-8",
+            "pubMedIdentifier": 12626323,
+            "volume": 284,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12626323",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 164225,
+            "displayName": "A humble hexose monophosphate pathway metabolite regulates short- and long-term control of lipogenesis",
+            "title": "A humble hexose monophosphate pathway metabolite regulates short- and long-term control of lipogenesis",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "5578-80",
+            "pubMedIdentifier": 12721358,
+            "volume": 100,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12721358",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 164248,
+            "displayName": "The AMP-activated protein kinase pathway--new players upstream and downstream",
+            "title": "The AMP-activated protein kinase pathway--new players upstream and downstream",
+            "journal": "J Cell Sci",
+            "pages": "5479-87",
+            "pubMedIdentifier": 15509864,
+            "volume": 117,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15509864",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/R-HSA-163685.6",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2023-03-29",
+        "hasEvent": [
+          163765
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "figure": [
+      {
+        "dbId": 164076,
+        "displayName": "/figures/chrebp1.jpg",
+        "url": "/figures/chrebp1.jpg",
+        "className": "Figure",
+        "schemaClass": "Figure"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 3323,
+      "displayName": "positive regulation of metabolic process",
+      "accession": "0009893",
+      "databaseName": "GO",
+      "definition": "Any process that activates or increases the frequency, rate or extent of the chemical reactions and pathways within a cell or an organism.",
+      "name": "positive regulation of metabolic process",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0009893",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 164205,
+        "displayName": "Deficiency of carbohydrate response element-binding protein (ChREBP) reduces lipogenesis as well as glycolysis",
+        "title": "Deficiency of carbohydrate response element-binding protein (ChREBP) reduces lipogenesis as well as glycolysis",
+        "journal": "Proc Natl Acad Sci U S A",
+        "pages": "7281-6",
+        "pubMedIdentifier": 15118080,
+        "volume": 101,
+        "year": 2004,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/15118080",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 164097,
+        "displayName": "Glucose and cAMP regulate the L-type pyruvate kinase gene by phosphorylation/dephosphorylation of the carbohydrate response element binding protein",
+        "title": "Glucose and cAMP regulate the L-type pyruvate kinase gene by phosphorylation/dephosphorylation of the carbohydrate response element binding protein",
+        "journal": "Proc Natl Acad Sci U S A",
+        "pages": "13710-5",
+        "pubMedIdentifier": 11698644,
+        "volume": 98,
+        "year": 2001,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/11698644",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 164080,
+        "displayName": "Direct role of ChREBP.Mlx in regulating hepatic glucose-responsive genes.",
+        "title": "Direct role of ChREBP.Mlx in regulating hepatic glucose-responsive genes.",
+        "journal": "J Biol Chem",
+        "pages": "12019-27",
+        "pubMedIdentifier": 15664996,
+        "volume": 280,
+        "year": 2005,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/15664996",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 9860914,
+        "displayName": "Hill, David P, 2024-02-12",
+        "dateTime": "2024-02-12 20:12:47",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 164216,
+        "displayName": "ChREBP (Carbohydrate Response Element Binding Protein) is a ...",
+        "text": "ChREBP (Carbohydrate Response Element Binding Protein) is a large multidomain protein containing a nuclear localization signal near its amino terminus, polyproline domains, a basic helix-loop-helix-leucine zipper domain, and a leucine-zipper-like domain (Uyeda et al., 2002). Its dephosphorylation in response to molecular signals associated with the well-fed state allows it to enter the nucleus, interact with MLX protein, and bind to ChRE DNA sequence motifs near Acetyl-CoA carboxylase, Fatty acid synthase, and Pyruvate kinase (L isoform) genes (Ishi et al.2004). This sequence of events is outlined schematically in the picture below (adapted from Kawaguchi et al. (2001) - copyright (2001) National Academy of Sciences, U.S.A.).",
+        "literatureReference": [
+          164097,
+          {
+            "dbId": 164249,
+            "displayName": "Carbohydrate responsive element-binding protein (ChREBP): a key regulator of glucose metabolism and fat storage",
+            "title": "Carbohydrate responsive element-binding protein (ChREBP): a key regulator of glucose metabolism and fat storage",
+            "journal": "Biochem Pharmacol",
+            "pages": "2075-80",
+            "pubMedIdentifier": 12110366,
+            "volume": 63,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12110366",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 164213,
+            "displayName": "Carbohydrate response element binding protein directly promotes lipogenic enzyme gene transcription",
+            "title": "Carbohydrate response element binding protein directly promotes lipogenic enzyme gene transcription",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "15597-602",
+            "pubMedIdentifier": 15496471,
+            "volume": 101,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15496471",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "previousReviewStatus": {
+      "dbId": 9821384,
+      "displayName": "two stars",
+      "definition": "structure updated after externally and internally reviewed",
+      "name": [
+        "two stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "deleted": [
+      {
+        "dbId": 622331,
+        "displayName": "Deletion of instances: 163699, 163667",
+        "replacementInstances": [
+          163765
+        ],
+        "deletedInstanceDbId": [
+          163667,
+          163699
+        ],
+        "className": "Deleted",
+        "schemaClass": "Deleted"
+      }
+    ],
+    "updateTrackers": [
+      {
+        "dbId": 9911016,
+        "displayName": "Update Tracker - [Pathway:163765] ChREBP activates metabolic gene expression - v89:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          163765
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9790521,
+        "displayName": "Update Tracker - [Pathway:163765] ChREBP activates metabolic gene expression - v33:[add_removeHasEvent, updateContainedRLE]",
+        "action": [
+          "add_removeHasEvent",
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          163765
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9781341,
+        "displayName": "Update Tracker - [Pathway:163765] ChREBP activates metabolic gene expression - v61:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          163765
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9777816,
+        "displayName": "Update Tracker - [Pathway:163765] ChREBP activates metabolic gene expression - v69:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          163765
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9864179,
+        "displayName": "Update Tracker - [Pathway:163765] ChREBP activates metabolic gene expression - v88:[addHasEvent, updateContainedRLE]",
+        "action": [
+          "addHasEvent",
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          163765
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9777494,
+        "displayName": "Update Tracker - [Pathway:163765] ChREBP activates metabolic gene expression - v71:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          163765
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "doi": "10.3180/R-HSA-163765.5",
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2019-12-10",
+    "hasEvent": [
+      {
+        "dbId": 163666,
+        "displayName": "Formation of ChREBP:MLX heterodimer",
+        "stId": "R-HSA-163666",
+        "stIdVersion": "R-HSA-163666.4",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "Formation of ChREBP:MLX heterodimer"
+        ],
+        "releaseDate": "2005-09-26",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          163765
+        ],
+        "literatureReference": [
+          164080
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9856539,
+        "displayName": "MLXIPL:MLX binds PKLR gene promoter",
+        "stId": "R-HSA-9856539",
+        "stIdVersion": "R-HSA-9856539.1",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "MLXIPL:MLX binds PKLR gene promoter"
+        ],
+        "releaseDate": "2024-03-27",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          163765
+        ],
+        "literatureReference": [
+          164080,
+          {
+            "dbId": 8984350,
+            "displayName": "A critical role for the loop region of the basic helix-loop-helix/leucine zipper protein Mlx in DNA binding and glucose-regulated transcription",
+            "title": "A critical role for the loop region of the basic helix-loop-helix/leucine zipper protein Mlx in DNA binding and glucose-regulated transcription",
+            "journal": "Nucleic Acids Res.",
+            "pages": "35-44",
+            "pubMedIdentifier": 17148476,
+            "volume": 35,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17148476",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8984798,
+            "displayName": "ChREBP*Mlx is the principal mediator of glucose-induced gene expression in the liver",
+            "title": "ChREBP*Mlx is the principal mediator of glucose-induced gene expression in the liver",
+            "journal": "J. Biol. Chem.",
+            "pages": "28721-30",
+            "pubMedIdentifier": 16885160,
+            "volume": 281,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16885160",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 164120,
+            "displayName": "Mlx is the functional heteromeric partner of the carbohydrate response element-binding protein in glucose regulation of lipogenic enzyme genes",
+            "title": "Mlx is the functional heteromeric partner of the carbohydrate response element-binding protein in glucose regulation of lipogenic enzyme genes",
+            "journal": "J Biol Chem",
+            "pages": "15662-9",
+            "pubMedIdentifier": 14742444,
+            "volume": 279,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14742444",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 163669,
+        "displayName": "Transcriptional activation of PKLR gene by ChREBP:MLX",
+        "stId": "R-HSA-163669",
+        "stIdVersion": "R-HSA-163669.6",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "Transcriptional activation of PKLR gene by ChREBP:MLX"
+        ],
+        "releaseDate": "2005-09-26",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          163765
+        ],
+        "literatureReference": [
+          164080,
+          8984350,
+          8984798,
+          {
+            "dbId": 9865546,
+            "displayName": "Polyunsaturated fatty acids suppress glycolytic and lipogenic genes through the inhibition of ChREBP nuclear protein translocation",
+            "title": "Polyunsaturated fatty acids suppress glycolytic and lipogenic genes through the inhibition of ChREBP nuclear protein translocation",
+            "journal": "J Clin Invest",
+            "pages": "2843-54",
+            "pubMedIdentifier": 16184193,
+            "volume": 115,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16184193",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9865549,
+            "displayName": "Regulation of rat hepatic L-pyruvate kinase promoter composition and activity by glucose, n-3 polyunsaturated fatty acids, and peroxisome proliferator-activated receptor-alpha agonist",
+            "title": "Regulation of rat hepatic L-pyruvate kinase promoter composition and activity by glucose, n-3 polyunsaturated fatty acids, and peroxisome proliferator-activated receptor-alpha agonist",
+            "journal": "J Biol Chem",
+            "pages": "18351-62",
+            "pubMedIdentifier": 16644726,
+            "volume": 281,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16644726",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 164418,
+            "displayName": "Positive gene expression regulation by 'MLXIPL:MLX:PKLR gene [nucleoplasm]'",
+            "stId": "R-HSA-164418",
+            "stIdVersion": "R-HSA-164418.1",
+            "regulatedEntity": [
+              163669
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 9856549,
+        "displayName": "MLXIPL:MLX binds ACLY gene promoter",
+        "stId": "R-HSA-9856549",
+        "stIdVersion": "R-HSA-9856549.1",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "MLXIPL:MLX binds ACLY gene promoter"
+        ],
+        "releaseDate": "2024-03-27",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          163765
+        ],
+        "literatureReference": [
+          164080,
+          8984350,
+          8984798
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 163770,
+        "displayName": "Transcriptional activation of Citrate lyase monomer gene by ChREBP:MLX",
+        "stId": "R-HSA-163770",
+        "stIdVersion": "R-HSA-163770.8",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Transcriptional activation of Citrate lyase monomer gene by ChREBP:MLX"
+        ],
+        "releaseDate": "2005-04-11",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          163765
+        ],
+        "literatureReference": [
+          164080,
+          8984350,
+          8984798
+        ],
+        "species": [
+          48887
+        ],
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 164421,
+            "displayName": "Positive gene expression regulation by 'MLXIPL:MLX:ACLY gene [nucleoplasm]'",
+            "stId": "R-HSA-164421",
+            "stIdVersion": "R-HSA-164421.1",
+            "regulatedEntity": [
+              163770
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 9856546,
+        "displayName": "MLXIPL:MLX binds FASN gene promoter",
+        "stId": "R-HSA-9856546",
+        "stIdVersion": "R-HSA-9856546.1",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "MLXIPL:MLX binds FASN gene promoter"
+        ],
+        "releaseDate": "2024-03-27",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          163765
+        ],
+        "literatureReference": [
+          164080,
+          8984350,
+          8984798
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 163733,
+        "displayName": "Transcriptional activation of FASN monomer gene by ChREBP:MLX",
+        "stId": "R-HSA-163733",
+        "stIdVersion": "R-HSA-163733.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Transcriptional activation of FASN monomer gene by ChREBP:MLX"
+        ],
+        "releaseDate": "2005-09-26",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          163765
+        ],
+        "literatureReference": [
+          164080,
+          8984350,
+          8984798
+        ],
+        "species": [
+          48887
+        ],
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 164420,
+            "displayName": "Positive gene expression regulation by 'MLXIPL:MLX:FASN gene [nucleoplasm]'",
+            "stId": "R-HSA-164420",
+            "stIdVersion": "R-HSA-164420.1",
+            "regulatedEntity": [
+              163733
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 9856550,
+        "displayName": "MLXIPL:MLX binds ACACA gene promoter",
+        "stId": "R-HSA-9856550",
+        "stIdVersion": "R-HSA-9856550.1",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "MLXIPL:MLX binds ACACA gene promoter"
+        ],
+        "releaseDate": "2024-03-27",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          163765
+        ],
+        "literatureReference": [
+          164080,
+          8984350,
+          8984798
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 163743,
+        "displayName": "Transcriptional activation of ACACA by ChREBP:MLX",
+        "stId": "R-HSA-163743",
+        "stIdVersion": "R-HSA-163743.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Transcriptional activation of ACACA by ChREBP:MLX"
+        ],
+        "releaseDate": "2005-09-26",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          163765
+        ],
+        "literatureReference": [
+          164080,
+          8984350,
+          8984798
+        ],
+        "species": [
+          48887
+        ],
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 164419,
+            "displayName": "Positive gene expression regulation by 'MLXIPL:MLX:ACACA gene [nucleoplasm]'",
+            "stId": "R-HSA-164419",
+            "stIdVersion": "R-HSA-164419.1",
+            "regulatedEntity": [
+              163743
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 9856548,
+        "displayName": "MLXIPL:MLX binds ACACB gene promoter",
+        "stId": "R-HSA-9856548",
+        "stIdVersion": "R-HSA-9856548.1",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "MLXIPL:MLX binds ACACB gene promoter"
+        ],
+        "releaseDate": "2024-03-27",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          163765
+        ],
+        "literatureReference": [
+          164080,
+          8984350,
+          8984798
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9856605,
+        "displayName": "Transcriptional activation of ACACB by ChREBP:MLX",
+        "stId": "R-HSA-9856605",
+        "stIdVersion": "R-HSA-9856605.1",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Transcriptional activation of ACACB by ChREBP:MLX"
+        ],
+        "releaseDate": "2024-03-27",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          163765
+        ],
+        "literatureReference": [
+          164080,
+          8984350,
+          8984798
+        ],
+        "species": [
+          48887
+        ],
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 9856538,
+            "displayName": "Positive gene expression regulation by 'MLXIPL:MLX:ACACB gene [nucleoplasm]'",
+            "regulatedEntity": [
+              9856605
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 9856604,
+        "displayName": "MLXIPL:MLX binds AGPAT1 gene promoter",
+        "stId": "R-HSA-9856604",
+        "stIdVersion": "R-HSA-9856604.1",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "MLXIPL:MLX binds AGPAT1 gene promoter"
+        ],
+        "releaseDate": "2024-03-27",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          163765
+        ],
+        "literatureReference": [
+          164080,
+          8984350,
+          8984798
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 163748,
+        "displayName": "Transcriptional activation of AGPAT1 by ChREBP:MLX",
+        "stId": "R-HSA-163748",
+        "stIdVersion": "R-HSA-163748.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Transcriptional activation of AGPAT1 by ChREBP:MLX"
+        ],
+        "releaseDate": "2005-09-26",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          163765
+        ],
+        "literatureReference": [
+          164080,
+          8984350,
+          8984798
+        ],
+        "species": [
+          48887
+        ],
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 164416,
+            "displayName": "Positive gene expression regulation by 'MLXIPL:MLX: AGPAT1 gene [nucleoplasm]'",
+            "stId": "R-HSA-164416",
+            "stIdVersion": "R-HSA-164416.1",
+            "regulatedEntity": [
+              163748
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

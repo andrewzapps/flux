@@ -1,0 +1,365 @@
+{
+  "pathway_id": "R-HSA-9675132",
+  "details": {
+    "dbId": 9675132,
+    "displayName": "Diseases of cellular response to stress",
+    "stId": "R-HSA-9675132",
+    "stIdVersion": "R-HSA-9675132.4",
+    "created": {
+      "dbId": 9675130,
+      "displayName": "Orlic-Milacic, Marija, 2020-01-31",
+      "dateTime": "2020-01-31 18:54:11",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 9847082,
+      "displayName": "Weiser, Joel, 2023-10-12",
+      "dateTime": "2023-10-12 00:40:25",
+      "note": "Pathway updated date",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": true,
+    "isInferred": false,
+    "maxDepth": 5,
+    "name": [
+      "Diseases of cellular response to stress"
+    ],
+    "releaseDate": "2020-03-17",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 9676828,
+        "displayName": "Orlic-Milacic, Marija, 2020-02-21",
+        "dateTime": "2020-02-21 15:29:26",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "crossReference": [
+      {
+        "dbId": 12000659,
+        "displayName": "Mondo:0000001",
+        "databaseName": "Mondo",
+        "identifier": "0000001",
+        "url": "https://monarchinitiative.org/MONDO:0000001",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "disease": [
+      {
+        "dbId": 5662932,
+        "displayName": "disease",
+        "databaseName": "DOID",
+        "definition": "A disease is a disposition (i) to undergo pathological processes that (ii) exists in an organism because of one or more disorders in that organism.",
+        "identifier": "4",
+        "name": [
+          "disease"
+        ],
+        "url": "https://www.ebi.ac.uk/ols/ontologies/doid/terms?obo_id=DOID:4",
+        "className": "Disease",
+        "schemaClass": "Disease"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 9676935,
+        "displayName": "Orlic-Milacic, Marija, 2020-02-24",
+        "dateTime": "2020-02-24 15:02:17",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 1643685,
+        "displayName": "Disease",
+        "stId": "R-HSA-1643685",
+        "stIdVersion": "R-HSA-1643685.19",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 11,
+        "name": [
+          "Disease"
+        ],
+        "releaseDate": "2011-12-06",
+        "releaseStatus": "UPDATED",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000659
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2023-06-07",
+        "hasEvent": [
+          9675132
+        ],
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      }
+    ],
+    "figure": [
+      {
+        "dbId": 9698285,
+        "displayName": "/figures/ehld/R-HSA-9675132.svg",
+        "url": "/figures/ehld/R-HSA-9675132.svg",
+        "className": "Figure",
+        "schemaClass": "Figure"
+      }
+    ],
+    "literatureReference": [
+      {
+        "dbId": 9676719,
+        "displayName": "Cellular senescence in development, regeneration and disease",
+        "title": "Cellular senescence in development, regeneration and disease",
+        "journal": "Development",
+        "pubMedIdentifier": 31575608,
+        "volume": 146,
+        "year": 2019,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/31575608",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 2265563,
+        "displayName": "Molecular and evolutionary basis of the cellular stress response",
+        "title": "Molecular and evolutionary basis of the cellular stress response",
+        "journal": "Annu. Rev. Physiol.",
+        "pages": "225-57",
+        "pubMedIdentifier": 15709958,
+        "volume": 67,
+        "year": 2005,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/15709958",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9676709,
+        "displayName": "Cellular Senescence: The Trojan Horse in Chronic Lung Diseases",
+        "title": "Cellular Senescence: The Trojan Horse in Chronic Lung Diseases",
+        "journal": "Am. J. Respir. Cell Mol. Biol.",
+        "pages": "21-30",
+        "pubMedIdentifier": 30965013,
+        "volume": 61,
+        "year": 2019,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/30965013",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9676710,
+        "displayName": "Unmasking senescence: context-dependent effects of SASP in cancer",
+        "title": "Unmasking senescence: context-dependent effects of SASP in cancer",
+        "journal": "Nat. Rev. Cancer",
+        "pages": "439-453",
+        "pubMedIdentifier": 31235879,
+        "volume": 19,
+        "year": 2019,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/31235879",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9676694,
+        "displayName": "Cellular Senescence: Defining a Path Forward",
+        "title": "Cellular Senescence: Defining a Path Forward",
+        "journal": "Cell",
+        "pages": "813-827",
+        "pubMedIdentifier": 31675495,
+        "volume": 179,
+        "year": 2019,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/31675495",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9633975,
+        "displayName": "Senescence in Health and Disease",
+        "title": "Senescence in Health and Disease",
+        "journal": "Cell",
+        "pages": "1000-1011",
+        "pubMedIdentifier": 28575665,
+        "volume": 169,
+        "year": 2017,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/28575665",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9633970,
+        "displayName": "Cellular senescence in aging and age-related disease: from mechanisms to therapy",
+        "title": "Cellular senescence in aging and age-related disease: from mechanisms to therapy",
+        "journal": "Nat. Med.",
+        "pages": "1424-35",
+        "pubMedIdentifier": 26646499,
+        "volume": 21,
+        "year": 2015,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/26646499",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9676723,
+        "displayName": "Senotherapy: growing old and staying young?",
+        "title": "Senotherapy: growing old and staying young?",
+        "journal": "Pflugers Arch.",
+        "pages": "1051-1059",
+        "pubMedIdentifier": 28389776,
+        "volume": 469,
+        "year": 2017,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/28389776",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 9676934,
+        "displayName": "D'Eustachio, Peter, 2020-02-24",
+        "dateTime": "2020-02-24 14:45:31",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 9676699,
+        "displayName": "Cells are subject to external and internal stressors, such a...",
+        "text": "Cells are subject to external and internal stressors, such as foreign molecules that perturb metabolic or signaling processes, cellular respiration-generated reactive oxygen species that can cause DNA damage, oxygen and nutrient deprivation, and changes in temperature or pH.  The ability of cells and tissues to respond to stress is essential to the maintenance of tissue homeostasis (Kultz 2005) and dysregulation of cellular response to stress is involved in disease.<br><br>So far, we have captured diseases of cellular senescence.<br><br>Impaired cellular senescence contributes to malignant transformation and cancer development by enabling continuous proliferation of damaged cells. On the other hand, presence of an excessive number of senescent cells that are not cleared by the immune system promotes tissue inflammation and creates a microenvironment suitable for growth of neighboring malignant cells. In addition to cancer, senescence is also involved in other age-related diseases such as atherosclerosis, osteoarthritis, chronic obstructive lung disease, and diabetes (Childs et al. 2015, He and Sharpless 2017, Hamsanathan et al. 2019, Faget et al. 2019, Gorgoulis et al. 2019, Rhinn et al. 2019). Senotherapy is a new field of pharmacology that aims to therapeutically target senescence to improve healthy aging and age-related diseases (Schmitt 2017, Gorgoulis et al. 2019).",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9835732,
+        "displayName": "Update Tracker - [Pathway:9675132] Diseases of cellular response to stress - v85:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          9675132
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9846801,
+        "displayName": "Update Tracker - [Pathway:9675132] Diseases of cellular response to stress - v84:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          9675132
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": true,
+    "hasEHLD": true,
+    "lastUpdatedDate": "2023-06-07",
+    "hasEvent": [
+      {
+        "dbId": 9630747,
+        "displayName": "Diseases of Cellular Senescence",
+        "stId": "R-HSA-9630747",
+        "stIdVersion": "R-HSA-9630747.5",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "Diseases of Cellular Senescence"
+        ],
+        "releaseDate": "2019-06-12",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12000628,
+            "displayName": "Mondo:0004992",
+            "databaseName": "Mondo",
+            "identifier": "0004992",
+            "url": "https://monarchinitiative.org/MONDO:0004992",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          9675132
+        ],
+        "literatureReference": [
+          9633975,
+          9633970,
+          {
+            "dbId": 9633902,
+            "displayName": "Forging a signature of in vivo senescence",
+            "title": "Forging a signature of in vivo senescence",
+            "journal": "Nat. Rev. Cancer",
+            "pages": "397-408",
+            "pubMedIdentifier": 26105537,
+            "volume": 15,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/26105537",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/R-HSA-9630747.1",
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2023-06-07",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

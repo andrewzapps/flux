@@ -1,0 +1,553 @@
+{
+  "pathway_id": "R-HSA-9723907",
+  "details": {
+    "dbId": 9723907,
+    "displayName": "Loss of Function of TP53 in Cancer",
+    "stId": "R-HSA-9723907",
+    "stIdVersion": "R-HSA-9723907.3",
+    "created": {
+      "dbId": 9723904,
+      "displayName": "Orlic-Milacic, Marija, 2021-03-18",
+      "dateTime": "2021-03-18 18:27:13",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 9830342,
+      "displayName": "Matthews, Lisa, 2023-03-08",
+      "dateTime": "2023-03-08 14:40:28",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": true,
+    "isInferred": false,
+    "maxDepth": 3,
+    "name": [
+      "Loss of Function of TP53 in Cancer"
+    ],
+    "releaseDate": "2021-06-09",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 9726526,
+        "displayName": "Orlic-Milacic, Marija, 2021-04-07",
+        "dateTime": "2021-04-07 16:48:16",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "crossReference": [
+      {
+        "dbId": 12000628,
+        "displayName": "Mondo:0004992",
+        "databaseName": "Mondo",
+        "identifier": "0004992",
+        "url": "https://monarchinitiative.org/MONDO:0004992",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "disease": [
+      {
+        "dbId": 1500689,
+        "displayName": "cancer",
+        "databaseName": "DOID",
+        "definition": "A disease of cellular proliferation that is malignant and primary, characterized by uncontrolled cellular proliferation, local cell invasion and metastasis.",
+        "identifier": "162",
+        "name": [
+          "cancer"
+        ],
+        "synonym": [
+          "malignant tumor",
+          "malignant neoplasm",
+          "primary cancer"
+        ],
+        "url": "https://www.ebi.ac.uk/ols/ontologies/doid/terms?obo_id=DOID:162",
+        "className": "Disease",
+        "schemaClass": "Disease"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 9729597,
+        "displayName": "Orlic-Milacic, Marija, 2021-05-03",
+        "dateTime": "2021-05-03 13:17:31",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 9734009,
+        "displayName": "Defective Intrinsic Pathway for Apoptosis",
+        "stId": "R-HSA-9734009",
+        "stIdVersion": "R-HSA-9734009.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "Defective Intrinsic Pathway for Apoptosis"
+        ],
+        "releaseDate": "2021-09-15",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12000843,
+            "displayName": "Mondo:0005559",
+            "databaseName": "Mondo",
+            "identifier": "0005559",
+            "url": "https://monarchinitiative.org/MONDO:0005559",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9751131,
+            "displayName": "Interrogating the relevance of mitochondrial apoptosis for vertebrate development and postnatal tissue homeostasis",
+            "title": "Interrogating the relevance of mitochondrial apoptosis for vertebrate development and postnatal tissue homeostasis",
+            "journal": "Genes Dev",
+            "pages": "2133-2151",
+            "pubMedIdentifier": 27798841,
+            "volume": 30,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27798841",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9751134,
+            "displayName": "Understanding apoptosis by systems biology approaches",
+            "title": "Understanding apoptosis by systems biology approaches",
+            "journal": "Mol Biosyst",
+            "pages": "1105-11",
+            "pubMedIdentifier": 19756299,
+            "volume": 5,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19756299",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9751127,
+            "displayName": "Apoptosis-regulating proteins as targets for drug discovery",
+            "title": "Apoptosis-regulating proteins as targets for drug discovery",
+            "journal": "Trends Mol Med",
+            "pages": "314-9",
+            "pubMedIdentifier": 11425640,
+            "volume": 7,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11425640",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "hasEvent": [
+          9723907
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "literatureReference": [
+      {
+        "dbId": 9729595,
+        "displayName": "Tetramer formation of tumor suppressor protein p53: Structure, function, and applications",
+        "title": "Tetramer formation of tumor suppressor protein p53: Structure, function, and applications",
+        "journal": "Biopolymers",
+        "pages": "598-612",
+        "pubMedIdentifier": 26572807,
+        "volume": 106,
+        "year": 2016,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/26572807",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9726091,
+        "displayName": "The p53 network: cellular and systemic DNA damage responses in aging and cancer",
+        "title": "The p53 network: cellular and systemic DNA damage responses in aging and cancer",
+        "journal": "Trends Genet",
+        "pages": "128-36",
+        "pubMedIdentifier": 22265392,
+        "volume": 28,
+        "year": 2012,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/22265392",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 6804858,
+        "displayName": "p53 oligomerization and DNA looping are linked with transcriptional activation",
+        "title": "p53 oligomerization and DNA looping are linked with transcriptional activation",
+        "journal": "EMBO J.",
+        "pages": "6011-20",
+        "pubMedIdentifier": 7813439,
+        "volume": 13,
+        "year": 1994,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/7813439",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9726088,
+        "displayName": "Cancer. p53, guardian of the genome",
+        "title": "Cancer. p53, guardian of the genome",
+        "journal": "Nature",
+        "pages": "15-6",
+        "pubMedIdentifier": 1614522,
+        "volume": 358,
+        "year": 1992,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/1614522",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9726109,
+        "displayName": "The role of tetramerization in p53 function",
+        "title": "The role of tetramerization in p53 function",
+        "journal": "Oncogene",
+        "pages": "2611-7",
+        "pubMedIdentifier": 11420672,
+        "volume": 20,
+        "year": 2001,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/11420672",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9726354,
+        "displayName": "p53 tetramerization: at the center of the dominant-negative effect of mutant p53",
+        "title": "p53 tetramerization: at the center of the dominant-negative effect of mutant p53",
+        "journal": "Genes Dev",
+        "pages": "1128-1146",
+        "pubMedIdentifier": 32873579,
+        "volume": 34,
+        "year": 2020,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/32873579",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9726113,
+        "displayName": "Function, oligomerization, and conformation of tumor-associated p53 proteins with mutated C-terminus",
+        "title": "Function, oligomerization, and conformation of tumor-associated p53 proteins with mutated C-terminus",
+        "journal": "J Cell Biochem",
+        "pages": "572-84",
+        "pubMedIdentifier": 10653977,
+        "volume": 76,
+        "year": 2000,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/10653977",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9726103,
+        "displayName": "p53 mutants without a functional tetramerisation domain are not oncogenic",
+        "title": "p53 mutants without a functional tetramerisation domain are not oncogenic",
+        "journal": "J Mol Biol",
+        "pages": "1269-74",
+        "pubMedIdentifier": 10064694,
+        "volume": 286,
+        "year": 1999,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/10064694",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9726084,
+        "displayName": "Heterogeneity of <i>TP53</i> Mutations and P53 Protein Residual Function in Cancer: Does It Matter?",
+        "title": "Heterogeneity of <i>TP53</i> Mutations and P53 Protein Residual Function in Cancer: Does It Matter?",
+        "journal": "Front Oncol",
+        "pages": "593383",
+        "pubMedIdentifier": 33194757,
+        "volume": 10,
+        "year": 2020,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/33194757",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 9729599,
+        "displayName": "Sakaguchi, Kazuyasu, 2021-04-30",
+        "dateTime": "2021-04-30 00:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 9726371,
+        "displayName": "TP53 is the most frequently mutated tumor suppressor gene, w...",
+        "text": "TP53 is the most frequently mutated tumor suppressor gene, with mutations present in more than 50% of human tumors and germline mutation in TP53 being underlying cause of the cancer-predisposing Li-Fraumeni syndrome (reviewed in Monti et al. 2020). The TP53 gene maps to chromosomal band 17p13 and encodes a transcription factor that contains four functional domains. A transactivation domain (TAD) involves amino acid residues 1-61 and is involved in interaction with components of the transcription machinery. A DNA binding domain (DBD) involves amino acid residues 94-290 and interacts with specific DNA target sequences called p53 response elements. A C-terminal domain (CTD) involves residues 357-393 and regulates DNA binding (reviewed in Monti et al. 2020). A tetramerization domain (TD) involves amino acids 325-355 and is needed for the formation of TP53 homotetramers. TP53 is considered the “guardian of the genome” (Lane 1992) as it is activated by DNA damage to initiate, depending on the amount of damage, cell cycle arrest, senescence or apoptosis (reviewed in Reinhardt and Schumacher 2012). In addition, TP53 regulates the expression of DNA repair genes, and is involved in the regulation of metabolism and autophagy (reviewed in Monti et al. 2020).<br>Most cancer-derived TP53 mutations are missense mutations that affect the central DNA binding domain of TP53 (amino acid residues 94-312). Eight hotspot amino acid substitutions in this region (R175H, G245S, R248Q, R248W, R249S, R273H, R273S and R282W) are found in close to 30% of TP53-mutated cancers. Based on their functional impact, TP53 mutations can be classified as 1) loss-of-function (LOF), 2) partial LOF (which may involve temperature sensitivity); 3) wild type-like (WT-L) or super-transactivating (ST) mutants; 4) mutants with altered specificity (AS), which are active or partially active on some but inactive on other TP53 target genes; 5) dominant-negative (DN) mutants, able to tetramerize with and inhibit the activity of the wild type TP53 protein. Some of the TP53 mutants, especially in the category of ST and AS mutants, are gain-of-function (GOF) mutants, able to interact with novel target genes and/or novel components of the transcriptional machinery (reviewed in Monti et al. 2020, and Gencel-Augusto and Lozano 2020).<br>Due to the complex function of WT-L, ST, AS and DN mutants of TP53, we have so far focused on annotating LOF mutants of TP53 which are unable to oligomerize due to mutations in the TD. Although accounting for a small percent of TP53 mutants, TD mutant are therefore considered to be completely defective in transcriptional activity, with no possibility of AS, DN and GOF effects (Chène and Bechter 1999, reviewed in Chène 2001, and Kamada et al. 2016). However, when overexpressed, some missense TD mutants of TP53 can form homotetramers and heterotetramers with the wild type TP53 which are partially functional and some extent of AS, DN and GOF effects may not be excluded for those mutants (Atz et al. 2000, reviewed in Chène 2001). In addition, the synthetic mutant p153(1-320) which consists of the first 320 amino acids and lacks the TD and CTD, while unable to tetramerize, can form stacked oligomers at the recombinant target gene promoter and induce transcription at a low level. Stacked oligomers are formed through interactions that involve amino acid residues outside the TD, which are facilitated by the presence of a target DNA sequence (Stenger et al. 1994).",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "doi": "10.3180/R-HSA-9723907.1",
+    "hasDiagram": true,
+    "hasEHLD": false,
+    "hasEvent": [
+      {
+        "dbId": 9723905,
+        "displayName": "Loss of function of TP53 in cancer due to loss of tetramerization ability",
+        "stId": "R-HSA-9723905",
+        "stIdVersion": "R-HSA-9723905.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Loss of function of TP53 in cancer due to loss of tetramerization ability"
+        ],
+        "releaseDate": "2021-06-09",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628,
+          {
+            "dbId": 12838832,
+            "displayName": "BioModels Database:BIOMD0000000156",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000156",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000156",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838822,
+            "displayName": "BioModels Database:BIOMD0000000157",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000157",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000157",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838840,
+            "displayName": "BioModels Database:BIOMD0000000159",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000159",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000159",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838880,
+            "displayName": "BioModels Database:BIOMD0000000634",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000634",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000634",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838842,
+            "displayName": "BioModels Database:BIOMD0000000660",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000660",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000660",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838820,
+            "displayName": "BioModels Database:BIOMD0000000287",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000287",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000287",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838834,
+            "displayName": "BioModels Database:BIOMD0000001009",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000001009",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000001009",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838946,
+            "displayName": "BioModels Database:BIOMD0000000189",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000189",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000189",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838838,
+            "displayName": "BioModels Database:BIOMD0000001010",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000001010",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000001010",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838828,
+            "displayName": "BioModels Database:BIOMD0000000155",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000155",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000155",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838844,
+            "displayName": "BioModels Database:BIOMD0000001006",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000001006",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000001006",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838824,
+            "displayName": "BioModels Database:BIOMD0000000154",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000154",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000154",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838826,
+            "displayName": "BioModels Database:BIOMD0000000158",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000158",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000158",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838788,
+            "displayName": "BioModels Database:BIOMD0000000939",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000939",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000939",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838878,
+            "displayName": "BioModels Database:BIOMD0000000188",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000188",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000188",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838836,
+            "displayName": "BioModels Database:BIOMD0000000700",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000700",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000700",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838830,
+            "displayName": "BioModels Database:BIOMD0000001007",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000001007",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000001007",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          9723907
+        ],
+        "literatureReference": [
+          6804858,
+          9726109,
+          9726113,
+          9726103,
+          {
+            "dbId": 9726350,
+            "displayName": "p53 domains: structure, oligomerization, and transformation",
+            "title": "p53 domains: structure, oligomerization, and transformation",
+            "journal": "Mol Cell Biol",
+            "pages": "5182-91",
+            "pubMedIdentifier": 8035799,
+            "volume": 14,
+            "year": 1994,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8035799",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9726064,
+            "displayName": "Folding of tetrameric p53: oligomerization and tumorigenic mutations induce misfolding and loss of function",
+            "title": "Folding of tetrameric p53: oligomerization and tumorigenic mutations induce misfolding and loss of function",
+            "journal": "J Mol Biol",
+            "pages": "705-16",
+            "pubMedIdentifier": 19913028,
+            "volume": 395,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19913028",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

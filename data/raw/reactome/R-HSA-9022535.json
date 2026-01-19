@@ -1,0 +1,1124 @@
+{
+  "pathway_id": "R-HSA-9022535",
+  "details": {
+    "dbId": 9022535,
+    "displayName": "Loss of phosphorylation of MECP2 at T308",
+    "stId": "R-HSA-9022535",
+    "stIdVersion": "R-HSA-9022535.2",
+    "created": {
+      "dbId": 9022536,
+      "displayName": "Orlic-Milacic, Marija, 2017-09-25",
+      "dateTime": "2017-09-25 16:52:11",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 12838712,
+      "displayName": "Weiser, Joel, 2025-10-24",
+      "dateTime": "2025-10-24 18:04:13",
+      "note": "BioModels reference database creation",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": true,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "Loss of phosphorylation of MECP2 at T308"
+    ],
+    "releaseDate": "2018-09-12",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 9024208,
+        "displayName": "Orlic-Milacic, Marija, 2017-10-02",
+        "dateTime": "2017-10-02 23:26:48",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "crossReference": [
+      {
+        "dbId": 12838796,
+        "displayName": "BioModels Database:BIOMD0000000467",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000467",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000467",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838744,
+        "displayName": "BioModels Database:BIOMD0000000088",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000088",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000088",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838810,
+        "displayName": "BioModels Database:BIOMD0000000468",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000468",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000468",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12000845,
+        "displayName": "Mondo:0010726",
+        "databaseName": "Mondo",
+        "identifier": "0010726",
+        "url": "https://monarchinitiative.org/MONDO:0010726",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "disease": [
+      {
+        "dbId": 9005548,
+        "displayName": "Rett syndrome",
+        "databaseName": "DOID",
+        "definition": "A pervasive developmental disease that is characterized by normal early growth and development followed by a slowing of development, loss of purposeful use of the hands, distinctive hand movements, slowed brain and head growth, problems with walking, seizures, and intellectual disability.",
+        "identifier": "1206",
+        "name": [
+          "Rett syndrome"
+        ],
+        "synonym": [
+          "Rett's disorder",
+          "cerebroatrophic hyperammonemia"
+        ],
+        "url": "https://www.ebi.ac.uk/ols/ontologies/doid/terms?obo_id=DOID:1206",
+        "className": "Disease",
+        "schemaClass": "Disease"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 9615799,
+        "displayName": "Orlic-Milacic, Marija, 2018-08-08",
+        "dateTime": "2018-08-08 17:43:29",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 9005891,
+        "displayName": "Loss of function of MECP2 in Rett syndrome",
+        "stId": "R-HSA-9005891",
+        "stIdVersion": "R-HSA-9005891.5",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "Loss of function of MECP2 in Rett syndrome"
+        ],
+        "releaseDate": "2018-09-12",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000845
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9022644,
+            "displayName": "Rett syndrome: genes, synapses, circuits, and therapeutics",
+            "title": "Rett syndrome: genes, synapses, circuits, and therapeutics",
+            "journal": "Front Psychiatry",
+            "pages": "34",
+            "pubMedIdentifier": 22586411,
+            "volume": 3,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22586411",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9022690,
+            "displayName": "Rett syndrome: a complex disorder with simple roots",
+            "title": "Rett syndrome: a complex disorder with simple roots",
+            "journal": "Nat. Rev. Genet.",
+            "pages": "261-75",
+            "pubMedIdentifier": 25732612,
+            "volume": 16,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25732612",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9615850,
+            "displayName": "http://mecp2.chw.edu.au/",
+            "title": "RettBASE",
+            "uniformResourceLocator": "http://mecp2.chw.edu.au/",
+            "className": "URL",
+            "schemaClass": "URL"
+          },
+          {
+            "dbId": 9615846,
+            "displayName": "RettBASE: Rett syndrome database update",
+            "title": "RettBASE: Rett syndrome database update",
+            "journal": "Hum. Mutat.",
+            "pages": "922-931",
+            "pubMedIdentifier": 28544139,
+            "volume": 38,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28544139",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9022797,
+            "displayName": "Activity-dependent neuronal signalling and autism spectrum disorder",
+            "title": "Activity-dependent neuronal signalling and autism spectrum disorder",
+            "journal": "Nature",
+            "pages": "327-37",
+            "pubMedIdentifier": 23325215,
+            "volume": 493,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23325215",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/R-HSA-9005891.1",
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2022-12-07",
+        "hasEvent": [
+          9022535
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "literatureReference": [
+      {
+        "dbId": 8986952,
+        "displayName": "Activity-dependent phosphorylation of MeCP2 threonine 308 regulates interaction with NCoR",
+        "title": "Activity-dependent phosphorylation of MeCP2 threonine 308 regulates interaction with NCoR",
+        "journal": "Nature",
+        "pages": "341-5",
+        "pubMedIdentifier": 23770587,
+        "volume": 499,
+        "year": 2013,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/23770587",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 9608119,
+        "displayName": "Krishnaraj, Rahul, 2018-08-07",
+        "dateTime": "2018-08-07 04:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 9608114,
+        "displayName": "Christodoulou, John, 2018-08-07",
+        "dateTime": "2018-08-07 04:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 9024238,
+        "displayName": "Missense mutations of methyl-CpG-binding protein 2 (MECP2) i...",
+        "text": "Missense mutations of methyl-CpG-binding protein 2 (MECP2) in the vicinity of its threonine T308 phosphorylation site can negatively affect the ability of MECP2 to be phosphorylated at T308 in response to neuronal membrane depolarization (neuronal activity) (Ebert et al. 2013).",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "hasDiagram": true,
+    "hasEHLD": false,
+    "hasEvent": [
+      {
+        "dbId": 9005561,
+        "displayName": "Active PKA, CaMK IV do not phosphorylate MECP2 mutants R306C,(R306H) at T308",
+        "stId": "R-HSA-9005561",
+        "stIdVersion": "R-HSA-9005561.3",
+        "isInDisease": true,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "Active PKA, CaMK IV do not phosphorylate MECP2 mutants R306C,(R306H) at T308"
+        ],
+        "releaseDate": "2018-09-12",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000845
+        ],
+        "eventOf": [
+          9022535
+        ],
+        "literatureReference": [
+          8986952
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "FailedReaction"
+      }
+    ],
+    "normalPathway": {
+      "dbId": 8986944,
+      "displayName": "Transcriptional Regulation by MECP2",
+      "stId": "R-HSA-8986944",
+      "stIdVersion": "R-HSA-8986944.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 3,
+      "name": [
+        "Transcriptional Regulation by MECP2"
+      ],
+      "releaseDate": "2018-09-12",
+      "speciesName": "Homo sapiens",
+      "literatureReference": [
+        8986952,
+        9022797,
+        {
+          "dbId": 9020662,
+          "displayName": "GluD1 is a common altered player in neuronal differentiation from both MECP2-mutated and CDKL5-mutated iPS cells",
+          "title": "GluD1 is a common altered player in neuronal differentiation from both MECP2-mutated and CDKL5-mutated iPS cells",
+          "journal": "Eur. J. Hum. Genet.",
+          "pages": "195-201",
+          "pubMedIdentifier": 24916645,
+          "volume": 23,
+          "year": 2015,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/24916645",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9022452,
+          "displayName": "MeCP2 binds to 5hmC enriched within active genes and accessible chromatin in the nervous system",
+          "title": "MeCP2 binds to 5hmC enriched within active genes and accessible chromatin in the nervous system",
+          "journal": "Cell",
+          "pages": "1417-30",
+          "pubMedIdentifier": 23260135,
+          "volume": 151,
+          "year": 2012,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/23260135",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9005556,
+          "displayName": "Rett syndrome mutations abolish the interaction of MeCP2 with the NCoR/SMRT co-repressor",
+          "title": "Rett syndrome mutations abolish the interaction of MeCP2 with the NCoR/SMRT co-repressor",
+          "journal": "Nat. Neurosci.",
+          "pages": "898-902",
+          "pubMedIdentifier": 23770565,
+          "volume": 16,
+          "year": 2013,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/23770565",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9006581,
+          "displayName": "Deletion of protein tyrosine phosphatase, non-receptor type 4 (PTPN4) in twins with a Rett syndrome-like phenotype",
+          "title": "Deletion of protein tyrosine phosphatase, non-receptor type 4 (PTPN4) in twins with a Rett syndrome-like phenotype",
+          "journal": "Eur. J. Hum. Genet.",
+          "pages": "1171-5",
+          "pubMedIdentifier": 25424712,
+          "volume": 23,
+          "year": 2015,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/25424712",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9017461,
+          "displayName": "MeCP2 controls an epigenetic pathway that promotes myofibroblast transdifferentiation and fibrosis",
+          "title": "MeCP2 controls an epigenetic pathway that promotes myofibroblast transdifferentiation and fibrosis",
+          "journal": "Gastroenterology",
+          "pages": "705-14, 714.e1-4",
+          "pubMedIdentifier": 19843474,
+          "volume": 138,
+          "year": 2010,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/19843474",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9022837,
+          "displayName": "Partial reversal of Rett Syndrome-like symptoms in MeCP2 mutant mice",
+          "title": "Partial reversal of Rett Syndrome-like symptoms in MeCP2 mutant mice",
+          "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+          "pages": "2029-34",
+          "pubMedIdentifier": 19208815,
+          "volume": 106,
+          "year": 2009,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/19208815",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9023089,
+          "displayName": "Transgenic complementation of MeCP2 deficiency: phenotypic rescue of Mecp2-null mice by isoform-specific transgenes",
+          "title": "Transgenic complementation of MeCP2 deficiency: phenotypic rescue of Mecp2-null mice by isoform-specific transgenes",
+          "journal": "Eur. J. Hum. Genet.",
+          "pages": "69-76",
+          "pubMedIdentifier": 21829232,
+          "volume": 20,
+          "year": 2012,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/21829232",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9022718,
+          "displayName": "Up-regulation of glucocorticoid-regulated genes in a mouse model of Rett syndrome",
+          "title": "Up-regulation of glucocorticoid-regulated genes in a mouse model of Rett syndrome",
+          "journal": "Hum. Mol. Genet.",
+          "pages": "2247-56",
+          "pubMedIdentifier": 16002417,
+          "volume": 14,
+          "year": 2005,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/16002417",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9022719,
+          "displayName": "Mecp2-null mice provide new neuronal targets for Rett syndrome",
+          "title": "Mecp2-null mice provide new neuronal targets for Rett syndrome",
+          "journal": "PLoS ONE",
+          "pages": "e3669",
+          "pubMedIdentifier": 18989361,
+          "volume": 3,
+          "year": 2008,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/18989361",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9020924,
+          "displayName": "Over-expression of either MECP2_e1 or MECP2_e2 in neuronally differentiated cells results in different patterns of gene expression",
+          "title": "Over-expression of either MECP2_e1 or MECP2_e2 in neuronally differentiated cells results in different patterns of gene expression",
+          "journal": "PLoS ONE",
+          "pages": "e91742",
+          "pubMedIdentifier": 24699272,
+          "volume": 9,
+          "year": 2014,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/24699272",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9022845,
+          "displayName": "Reduced AKT/mTOR signaling and protein synthesis dysregulation in a Rett syndrome animal model",
+          "title": "Reduced AKT/mTOR signaling and protein synthesis dysregulation in a Rett syndrome animal model",
+          "journal": "Hum. Mol. Genet.",
+          "pages": "1182-96",
+          "pubMedIdentifier": 21212100,
+          "volume": 20,
+          "year": 2011,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/21212100",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9020925,
+          "displayName": "Developmental Dynamics of Rett Syndrome",
+          "title": "Developmental Dynamics of Rett Syndrome",
+          "journal": "Neural Plast.",
+          "pages": "6154080",
+          "pubMedIdentifier": 26942018,
+          "volume": 2016,
+          "year": 2016,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/26942018",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9023483,
+          "displayName": "miR-199a Links MeCP2 with mTOR Signaling and Its Dysregulation Leads to Rett Syndrome Phenotypes",
+          "title": "miR-199a Links MeCP2 with mTOR Signaling and Its Dysregulation Leads to Rett Syndrome Phenotypes",
+          "journal": "Cell Rep",
+          "pages": "1887-901",
+          "pubMedIdentifier": 26344767,
+          "volume": 12,
+          "year": 2015,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/26344767",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9022587,
+          "displayName": "Mice with an isoform-ablating Mecp2 exon 1 mutation recapitulate the neurologic deficits of Rett syndrome",
+          "title": "Mice with an isoform-ablating Mecp2 exon 1 mutation recapitulate the neurologic deficits of Rett syndrome",
+          "journal": "Hum. Mol. Genet.",
+          "pages": "2447-58",
+          "pubMedIdentifier": 24352790,
+          "volume": 23,
+          "year": 2014,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/24352790",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9005560,
+          "displayName": "A previously unidentified MECP2 open reading frame defines a new protein isoform relevant to Rett syndrome",
+          "title": "A previously unidentified MECP2 open reading frame defines a new protein isoform relevant to Rett syndrome",
+          "journal": "Nat. Genet.",
+          "pages": "339-41",
+          "pubMedIdentifier": 15034579,
+          "volume": 36,
+          "year": 2004,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/15034579",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9022310,
+          "displayName": "MeCP2 suppresses nuclear microRNA processing and dendritic growth by regulating the DGCR8/Drosha complex",
+          "title": "MeCP2 suppresses nuclear microRNA processing and dendritic growth by regulating the DGCR8/Drosha complex",
+          "journal": "Dev. Cell",
+          "pages": "547-60",
+          "pubMedIdentifier": 24636259,
+          "volume": 28,
+          "year": 2014,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/24636259",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9022565,
+          "displayName": "Differential distribution of the MeCP2 splice variants in the postnatal mouse brain",
+          "title": "Differential distribution of the MeCP2 splice variants in the postnatal mouse brain",
+          "journal": "J. Comp. Neurol.",
+          "pages": "526-42",
+          "pubMedIdentifier": 17278130,
+          "volume": 501,
+          "year": 2007,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/17278130",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9023074,
+          "displayName": "A role for glia in the progression of Rett's syndrome",
+          "title": "A role for glia in the progression of Rett's syndrome",
+          "journal": "Nature",
+          "pages": "497-500",
+          "pubMedIdentifier": 21716289,
+          "volume": 475,
+          "year": 2011,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/21716289",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9022816,
+          "displayName": "Mild overexpression of MeCP2 causes a progressive neurological disorder in mice",
+          "title": "Mild overexpression of MeCP2 causes a progressive neurological disorder in mice",
+          "journal": "Hum. Mol. Genet.",
+          "pages": "2679-89",
+          "pubMedIdentifier": 15351775,
+          "volume": 13,
+          "year": 2004,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/15351775",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9022830,
+          "displayName": "Duplication of the MECP2 region is a frequent cause of severe mental retardation and progressive neurological symptoms in males",
+          "title": "Duplication of the MECP2 region is a frequent cause of severe mental retardation and progressive neurological symptoms in males",
+          "journal": "Am. J. Hum. Genet.",
+          "pages": "442-53",
+          "pubMedIdentifier": 16080119,
+          "volume": 77,
+          "year": 2005,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/16080119",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9021806,
+          "displayName": "Methyl-CpG-binding protein, MeCP2, is a target molecule for maintenance DNA methyltransferase, Dnmt1",
+          "title": "Methyl-CpG-binding protein, MeCP2, is a target molecule for maintenance DNA methyltransferase, Dnmt1",
+          "journal": "J. Biol. Chem.",
+          "pages": "4806-12",
+          "pubMedIdentifier": 12473678,
+          "volume": 278,
+          "year": 2003,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/12473678",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9022575,
+          "displayName": "Brain region-specific expression of MeCP2 isoforms correlates with DNA methylation within Mecp2 regulatory elements",
+          "title": "Brain region-specific expression of MeCP2 isoforms correlates with DNA methylation within Mecp2 regulatory elements",
+          "journal": "PLoS ONE",
+          "pages": "e90645",
+          "pubMedIdentifier": 24594659,
+          "volume": 9,
+          "year": 2014,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/24594659",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9022572,
+          "displayName": "Isoform-specific anti-MeCP2 antibodies confirm that expression of the e1 isoform strongly predominates in the brain",
+          "title": "Isoform-specific anti-MeCP2 antibodies confirm that expression of the e1 isoform strongly predominates in the brain",
+          "journal": "F1000Res",
+          "pages": "204",
+          "pubMedIdentifier": 24555100,
+          "volume": 2,
+          "year": 2013,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/24555100",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9023081,
+          "displayName": "Rett syndrome microglia damage dendrites and synapses by the elevated release of glutamate",
+          "title": "Rett syndrome microglia damage dendrites and synapses by the elevated release of glutamate",
+          "journal": "J. Neurosci.",
+          "pages": "5346-56",
+          "pubMedIdentifier": 20392956,
+          "volume": 30,
+          "year": 2010,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/20392956",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9017942,
+          "displayName": "Crh and Oprm1 mediate anxiety-related behavior and social approach in a mouse model of MECP2 duplication syndrome",
+          "title": "Crh and Oprm1 mediate anxiety-related behavior and social approach in a mouse model of MECP2 duplication syndrome",
+          "journal": "Nat. Genet.",
+          "pages": "206-11",
+          "pubMedIdentifier": 22231481,
+          "volume": 44,
+          "year": 2012,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/22231481",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9023062,
+          "displayName": "Conditional deletion of Mecp2 in parvalbumin-expressing GABAergic cells results in the absence of critical period plasticity",
+          "title": "Conditional deletion of Mecp2 in parvalbumin-expressing GABAergic cells results in the absence of critical period plasticity",
+          "journal": "Nat Commun",
+          "pages": "5036",
+          "pubMedIdentifier": 25297674,
+          "volume": 5,
+          "year": 2014,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/25297674",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9022814,
+          "displayName": "Expression of MeCP2 in postmitotic neurons rescues Rett syndrome in mice",
+          "title": "Expression of MeCP2 in postmitotic neurons rescues Rett syndrome in mice",
+          "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+          "pages": "6033-8",
+          "pubMedIdentifier": 15069197,
+          "volume": 101,
+          "year": 2004,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/15069197",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9023580,
+          "displayName": "Transcriptional Regulation of Brain-Derived Neurotrophic Factor (BDNF) by Methyl CpG Binding Protein 2 (MeCP2): a Novel Mechanism for Re-Myelination and/or Myelin Repair Involved in the Treatment of Multiple Sclerosis (MS)",
+          "title": "Transcriptional Regulation of Brain-Derived Neurotrophic Factor (BDNF) by Methyl CpG Binding Protein 2 (MeCP2): a Novel Mechanism for Re-Myelination and/or Myelin Repair Involved in the Treatment of Multiple Sclerosis (MS)",
+          "journal": "Mol. Neurobiol.",
+          "pages": "1092-107",
+          "pubMedIdentifier": 25579386,
+          "volume": 53,
+          "year": 2016,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/25579386",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9022813,
+          "displayName": "Reversal of neurological defects in a mouse model of Rett syndrome",
+          "title": "Reversal of neurological defects in a mouse model of Rett syndrome",
+          "journal": "Science",
+          "pages": "1143-7",
+          "pubMedIdentifier": 17289941,
+          "volume": 315,
+          "year": 2007,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/17289941",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9022938,
+          "displayName": "Dysfunction in GABA signalling mediates autism-like stereotypies and Rett syndrome phenotypes",
+          "title": "Dysfunction in GABA signalling mediates autism-like stereotypies and Rett syndrome phenotypes",
+          "journal": "Nature",
+          "pages": "263-9",
+          "pubMedIdentifier": 21068835,
+          "volume": 468,
+          "year": 2010,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/21068835",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9022810,
+          "displayName": "MECP2 Duplication Syndrome",
+          "title": "MECP2 Duplication Syndrome",
+          "journal": "Mol Syndromol",
+          "pages": "128-136",
+          "pubMedIdentifier": 22679399,
+          "volume": 2,
+          "year": 2012,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/22679399",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9022554,
+          "displayName": "MECP2 promoter methylation and X chromosome inactivation in autism",
+          "title": "MECP2 promoter methylation and X chromosome inactivation in autism",
+          "journal": "Autism Res",
+          "pages": "169-78",
+          "pubMedIdentifier": 19132145,
+          "volume": 1,
+          "year": 2008,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/19132145",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9023577,
+          "displayName": "MeCP2 binds to non-CG methylated DNA as neurons mature, influencing transcription and the timing of onset for Rett syndrome",
+          "title": "MeCP2 binds to non-CG methylated DNA as neurons mature, influencing transcription and the timing of onset for Rett syndrome",
+          "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+          "pages": "5509-14",
+          "pubMedIdentifier": 25870282,
+          "volume": 112,
+          "year": 2015,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/25870282",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9017945,
+          "displayName": "Up-regulation of the mu-opioid receptor gene is mediated through chromatin remodeling and transcriptional factors in differentiated neuronal cells",
+          "title": "Up-regulation of the mu-opioid receptor gene is mediated through chromatin remodeling and transcriptional factors in differentiated neuronal cells",
+          "journal": "Mol. Pharmacol.",
+          "pages": "58-68",
+          "pubMedIdentifier": 20385708,
+          "volume": 78,
+          "year": 2010,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/20385708",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9023684,
+          "displayName": "IUGR differentially alters MeCP2 expression and H3K9Me3 of the PPARγ gene in male and female rat lungs during alveolarization",
+          "title": "IUGR differentially alters MeCP2 expression and H3K9Me3 of the PPARγ gene in male and female rat lungs during alveolarization",
+          "journal": "Birth Defects Res. Part A Clin. Mol. Teratol.",
+          "pages": "672-81",
+          "pubMedIdentifier": 21425435,
+          "volume": 91,
+          "year": 2011,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/21425435",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9021892,
+          "displayName": "Creb1-Mecp2-(m)CpG complex transactivates postnatal murine neuronal glucose transporter isoform 3 expression",
+          "title": "Creb1-Mecp2-(m)CpG complex transactivates postnatal murine neuronal glucose transporter isoform 3 expression",
+          "journal": "Endocrinology",
+          "pages": "1598-611",
+          "pubMedIdentifier": 23493374,
+          "volume": 154,
+          "year": 2013,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/23493374",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 8986955,
+          "displayName": "Transcriptional regulation of the MET receptor tyrosine kinase gene by MeCP2 and sex-specific expression in autism and Rett syndrome",
+          "title": "Transcriptional regulation of the MET receptor tyrosine kinase gene by MeCP2 and sex-specific expression in autism and Rett syndrome",
+          "journal": "Transl Psychiatry",
+          "pages": "e316",
+          "pubMedIdentifier": 24150225,
+          "volume": 3,
+          "year": 2013,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/24150225",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9011208,
+          "displayName": "Methyl-CpG Binding Protein 2 (Mecp2) Regulates Sensory Function Through Sema5b and Robo2",
+          "title": "Methyl-CpG Binding Protein 2 (Mecp2) Regulates Sensory Function Through Sema5b and Robo2",
+          "journal": "Front Cell Neurosci",
+          "pages": "481",
+          "pubMedIdentifier": 26733807,
+          "volume": 9,
+          "year": 2015,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/26733807",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9022858,
+          "displayName": "Reversal of phenotypes in MECP2 duplication mice using genetic rescue or antisense oligonucleotides",
+          "title": "Reversal of phenotypes in MECP2 duplication mice using genetic rescue or antisense oligonucleotides",
+          "journal": "Nature",
+          "pages": "123-6",
+          "pubMedIdentifier": 26605526,
+          "volume": 528,
+          "year": 2015,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/26605526",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9021708,
+          "displayName": "Testing for association between MeCP2 and the brahma-associated SWI/SNF chromatin-remodeling complex",
+          "title": "Testing for association between MeCP2 and the brahma-associated SWI/SNF chromatin-remodeling complex",
+          "journal": "Nat. Genet.",
+          "pages": "962-4; author reply 964-7",
+          "pubMedIdentifier": 16940996,
+          "volume": 38,
+          "year": 2006,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/16940996",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9021710,
+          "displayName": "Brahma links the SWI/SNF chromatin-remodeling complex with MeCP2-dependent transcriptional silencing",
+          "title": "Brahma links the SWI/SNF chromatin-remodeling complex with MeCP2-dependent transcriptional silencing",
+          "journal": "Nat. Genet.",
+          "pages": "254-64",
+          "pubMedIdentifier": 15696166,
+          "volume": 37,
+          "year": 2005,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/15696166",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9017985,
+          "displayName": "Enhanced anxiety and stress-induced corticosterone release are associated with increased Crh expression in a mouse model of Rett syndrome",
+          "title": "Enhanced anxiety and stress-induced corticosterone release are associated with increased Crh expression in a mouse model of Rett syndrome",
+          "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+          "pages": "18267-72",
+          "pubMedIdentifier": 17108082,
+          "volume": 103,
+          "year": 2006,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/17108082",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9022592,
+          "displayName": "Decitabine alters the expression of Mecp2 isoforms via dynamic DNA methylation at the Mecp2 regulatory elements in neural stem cells",
+          "title": "Decitabine alters the expression of Mecp2 isoforms via dynamic DNA methylation at the Mecp2 regulatory elements in neural stem cells",
+          "journal": "Mol Autism",
+          "pages": "46",
+          "pubMedIdentifier": 24238559,
+          "volume": 4,
+          "year": 2013,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/24238559",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9022596,
+          "displayName": "Epigenetic transmission of the impact of early stress across generations",
+          "title": "Epigenetic transmission of the impact of early stress across generations",
+          "journal": "Biol. Psychiatry",
+          "pages": "408-15",
+          "pubMedIdentifier": 20673872,
+          "volume": 68,
+          "year": 2010,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/20673872",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9006983,
+          "displayName": "Phosphorylation of MeCP2 at Serine 80 regulates its chromatin association and neurological function",
+          "title": "Phosphorylation of MeCP2 at Serine 80 regulates its chromatin association and neurological function",
+          "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+          "pages": "4882-7",
+          "pubMedIdentifier": 19225110,
+          "volume": 106,
+          "year": 2009,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/19225110",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9020953,
+          "displayName": "N-CoR mediates DNA methylation-dependent repression through a methyl CpG binding protein Kaiso",
+          "title": "N-CoR mediates DNA methylation-dependent repression through a methyl CpG binding protein Kaiso",
+          "journal": "Mol. Cell",
+          "pages": "723-34",
+          "pubMedIdentifier": 14527417,
+          "volume": 12,
+          "year": 2003,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/14527417",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9022360,
+          "displayName": "The Rett syndrome protein MeCP2 regulates synaptic scaling",
+          "title": "The Rett syndrome protein MeCP2 regulates synaptic scaling",
+          "journal": "J. Neurosci.",
+          "pages": "989-94",
+          "pubMedIdentifier": 22262897,
+          "volume": 32,
+          "year": 2012,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/22262897",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9006491,
+          "displayName": "NMDA receptor regulation prevents regression of visual cortical function in the absence of Mecp2",
+          "title": "NMDA receptor regulation prevents regression of visual cortical function in the absence of Mecp2",
+          "journal": "Neuron",
+          "pages": "1078-90",
+          "pubMedIdentifier": 23259945,
+          "volume": 76,
+          "year": 2012,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/23259945",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9020954,
+          "displayName": "The major form of MeCP2 has a novel N-terminus generated by alternative splicing",
+          "title": "The major form of MeCP2 has a novel N-terminus generated by alternative splicing",
+          "journal": "Nucleic Acids Res.",
+          "pages": "1818-23",
+          "pubMedIdentifier": 15034150,
+          "volume": 32,
+          "year": 2004,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/15034150",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9005993,
+          "displayName": "Transcriptional repression by the methyl-CpG-binding protein MeCP2 involves a histone deacetylase complex",
+          "title": "Transcriptional repression by the methyl-CpG-binding protein MeCP2 involves a histone deacetylase complex",
+          "journal": "Nature",
+          "pages": "386-9",
+          "pubMedIdentifier": 9620804,
+          "volume": 393,
+          "year": 1998,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/9620804",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9021097,
+          "displayName": "BDNF deregulation in Rett syndrome",
+          "title": "BDNF deregulation in Rett syndrome",
+          "journal": "Neuropharmacology",
+          "pages": "737-46",
+          "pubMedIdentifier": 23597512,
+          "volume": 76,
+          "year": 2014,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/23597512",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9021089,
+          "displayName": "MeCP2, a key contributor to neurological disease, activates and represses transcription",
+          "title": "MeCP2, a key contributor to neurological disease, activates and represses transcription",
+          "journal": "Science",
+          "pages": "1224-9",
+          "pubMedIdentifier": 18511691,
+          "volume": 320,
+          "year": 2008,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/18511691",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9023137,
+          "displayName": "Cell cycle-linked MeCP2 phosphorylation modulates adult neurogenesis involving the Notch signalling pathway",
+          "title": "Cell cycle-linked MeCP2 phosphorylation modulates adult neurogenesis involving the Notch signalling pathway",
+          "journal": "Nat Commun",
+          "pages": "5601",
+          "pubMedIdentifier": 25420914,
+          "volume": 5,
+          "year": 2014,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/25420914",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9022244,
+          "displayName": "Global transcriptional and translational repression in human-embryonic-stem-cell-derived Rett syndrome neurons",
+          "title": "Global transcriptional and translational repression in human-embryonic-stem-cell-derived Rett syndrome neurons",
+          "journal": "Cell Stem Cell",
+          "pages": "446-58",
+          "pubMedIdentifier": 24094325,
+          "volume": 13,
+          "year": 2013,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/24094325",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9017785,
+          "displayName": "MeCP2 deficiency disrupts axonal guidance, fasciculation, and targeting by altering Semaphorin 3F function",
+          "title": "MeCP2 deficiency disrupts axonal guidance, fasciculation, and targeting by altering Semaphorin 3F function",
+          "journal": "Mol. Cell. Neurosci.",
+          "pages": "243-54",
+          "pubMedIdentifier": 19628041,
+          "volume": 42,
+          "year": 2009,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/19628041",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9023676,
+          "displayName": "Mutations in MECP2 exon 1 in classical Rett patients disrupt MECP2_e1 transcription, but not transcription of MECP2_e2",
+          "title": "Mutations in MECP2 exon 1 in classical Rett patients disrupt MECP2_e1 transcription, but not transcription of MECP2_e2",
+          "journal": "Am. J. Med. Genet. B Neuropsychiatr. Genet.",
+          "pages": "210-6",
+          "pubMedIdentifier": 22213695,
+          "volume": 159,
+          "year": 2012,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/22213695",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9017905,
+          "displayName": "Epigenetic programming of mu-opioid receptor gene in mouse brain is regulated by MeCP2 and Brg1 chromatin remodelling factor",
+          "title": "Epigenetic programming of mu-opioid receptor gene in mouse brain is regulated by MeCP2 and Brg1 chromatin remodelling factor",
+          "journal": "J. Cell. Mol. Med.",
+          "pages": "3591-615",
+          "pubMedIdentifier": 19602036,
+          "volume": 13,
+          "year": 2009,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/19602036",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9023536,
+          "displayName": "PTP1B inhibition suggests a therapeutic strategy for Rett syndrome",
+          "title": "PTP1B inhibition suggests a therapeutic strategy for Rett syndrome",
+          "journal": "J. Clin. Invest.",
+          "pages": "3163-77",
+          "pubMedIdentifier": 26214522,
+          "volume": 125,
+          "year": 2015,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/26214522",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9006006,
+          "displayName": "Activity-dependent BDNF release and TRPC signaling is impaired in hippocampal neurons of Mecp2 mutant mice",
+          "title": "Activity-dependent BDNF release and TRPC signaling is impaired in hippocampal neurons of Mecp2 mutant mice",
+          "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+          "pages": "17087-92",
+          "pubMedIdentifier": 23027959,
+          "volume": 109,
+          "year": 2012,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/23027959",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        }
+      ],
+      "species": [
+        48887
+      ],
+      "doi": "10.3180/R-HSA-8986944.1",
+      "hasDiagram": true,
+      "hasEHLD": false,
+      "diseasePathways": [
+        9022535
+      ],
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

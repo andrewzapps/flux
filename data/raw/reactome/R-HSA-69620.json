@@ -1,0 +1,1018 @@
+{
+  "pathway_id": "R-HSA-69620",
+  "details": {
+    "dbId": 69620,
+    "displayName": "Cell Cycle Checkpoints",
+    "stId": "R-HSA-69620",
+    "stIdVersion": "R-HSA-69620.5",
+    "created": {
+      "dbId": 69619,
+      "displayName": "Hoffmann, I, Khanna, KK, Walworth, N, Yen, Tim, O'Donnell, M, 2005-01-01",
+      "dateTime": "2005-01-01 05:00:00",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 11082479,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 09:17:55",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 7,
+    "name": [
+      "Cell Cycle Checkpoints"
+    ],
+    "releaseDate": "2005-01-24",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      69619
+    ],
+    "edited": [
+      {
+        "dbId": 165079,
+        "displayName": "Matthews, L, 0000-00-00 00:00:00",
+        "dateTime": "2013-11-25 18:15:42",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 1640170,
+        "displayName": "Cell Cycle",
+        "stId": "R-HSA-1640170",
+        "stIdVersion": "R-HSA-1640170.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 9,
+        "name": [
+          "Cell Cycle"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2020-06-17",
+        "hasEvent": [
+          69620
+        ],
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      }
+    ],
+    "figure": [
+      {
+        "dbId": 9645204,
+        "displayName": "/figures/static/R-HSA-69620.svg",
+        "url": "/figures/static/R-HSA-69620.svg",
+        "className": "Figure",
+        "schemaClass": "Figure"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 18630,
+      "displayName": "cell cycle checkpoint signaling",
+      "accession": "0000075",
+      "databaseName": "GO",
+      "definition": "A signaling process that controls cell cycle progression by monitoring the integrity of specific cell cycle events. A cell cycle checkpoint begins with detection of deficiencies or defects and ends with signal transduction.",
+      "name": "cell cycle checkpoint signaling",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0000075",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 9944005,
+        "displayName": "The Hammer and the Dance of Cell Cycle Control",
+        "title": "The Hammer and the Dance of Cell Cycle Control",
+        "journal": "Trends Biochem Sci",
+        "pages": "301-314",
+        "pubMedIdentifier": 33279370,
+        "volume": 46,
+        "year": 2021,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/33279370",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9944003,
+        "displayName": "Cell cycle checkpoints: the role and evaluation for early diagnosis of senescence, cardiovascular, cancer, and neurodegenerative diseases",
+        "title": "Cell cycle checkpoints: the role and evaluation for early diagnosis of senescence, cardiovascular, cancer, and neurodegenerative diseases",
+        "journal": "Amino Acids",
+        "pages": "359-71",
+        "pubMedIdentifier": 17136506,
+        "volume": 32,
+        "year": 2007,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/17136506",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9944001,
+        "displayName": "Time-keeping and decision-making in the cell cycle",
+        "title": "Time-keeping and decision-making in the cell cycle",
+        "journal": "Interface Focus",
+        "pages": "20210075",
+        "pubMedIdentifier": 35860005,
+        "volume": 12,
+        "year": 2022,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/35860005",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9944000,
+        "displayName": "Cell cycle control, checkpoint mechanisms, and genotoxic stress",
+        "title": "Cell cycle control, checkpoint mechanisms, and genotoxic stress",
+        "journal": "Environ Health Perspect",
+        "pages": "5-24",
+        "pubMedIdentifier": 10229703,
+        "volume": 107,
+        "year": 1999,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/10229703",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9943997,
+        "displayName": "Targeting DNA damage response pathways in cancer",
+        "title": "Targeting DNA damage response pathways in cancer",
+        "journal": "Nat Rev Cancer",
+        "pages": "78-94",
+        "pubMedIdentifier": 36471053,
+        "volume": 23,
+        "year": 2023,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/36471053",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9944008,
+        "displayName": "Cell Cycle Control: A System of Interlinking Oscillators",
+        "title": "Cell Cycle Control: A System of Interlinking Oscillators",
+        "journal": "Methods Mol Biol",
+        "pages": "3-19",
+        "pubMedIdentifier": 26254915,
+        "volume": 1342,
+        "year": 2016,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/26254915",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 11102781,
+        "displayName": "Cell Cycle Checkpoints",
+        "stId": "R-PFA-69620",
+        "stIdVersion": "R-PFA-69620.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Cell Cycle Checkpoints"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Plasmodium falciparum",
+        "inferredFrom": [
+          69620
+        ],
+        "species": [
+          {
+            "dbId": 170928,
+            "displayName": "Plasmodium falciparum",
+            "name": [
+              "Plasmodium falciparum",
+              "malaria parasite P. falciparum"
+            ],
+            "taxId": "5833",
+            "abbreviation": "PFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10085957,
+        "displayName": "Cell Cycle Checkpoints",
+        "stId": "R-MMU-69620",
+        "stIdVersion": "R-MMU-69620.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 7,
+        "name": [
+          "Cell Cycle Checkpoints"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          69620
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10201381,
+        "displayName": "Cell Cycle Checkpoints",
+        "stId": "R-RNO-69620",
+        "stIdVersion": "R-RNO-69620.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 7,
+        "name": [
+          "Cell Cycle Checkpoints"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          69620
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11080455,
+        "displayName": "Cell Cycle Checkpoints",
+        "stId": "R-SCE-69620",
+        "stIdVersion": "R-SCE-69620.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "Cell Cycle Checkpoints"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          69620
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10624281,
+        "displayName": "Cell Cycle Checkpoints",
+        "stId": "R-DRE-69620",
+        "stIdVersion": "R-DRE-69620.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 7,
+        "name": [
+          "Cell Cycle Checkpoints"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          69620
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11052282,
+        "displayName": "Cell Cycle Checkpoints",
+        "stId": "R-SPO-69620",
+        "stIdVersion": "R-SPO-69620.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "Cell Cycle Checkpoints"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          69620
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10885535,
+        "displayName": "Cell Cycle Checkpoints",
+        "stId": "R-DME-69620",
+        "stIdVersion": "R-DME-69620.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "Cell Cycle Checkpoints"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          69620
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10967932,
+        "displayName": "Cell Cycle Checkpoints",
+        "stId": "R-CEL-69620",
+        "stIdVersion": "R-CEL-69620.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "Cell Cycle Checkpoints"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          69620
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10800770,
+        "displayName": "Cell Cycle Checkpoints",
+        "stId": "R-GGA-69620",
+        "stIdVersion": "R-GGA-69620.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 7,
+        "name": [
+          "Cell Cycle Checkpoints"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          69620
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10420839,
+        "displayName": "Cell Cycle Checkpoints",
+        "stId": "R-BTA-69620",
+        "stIdVersion": "R-BTA-69620.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 7,
+        "name": [
+          "Cell Cycle Checkpoints"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          69620
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10307398,
+        "displayName": "Cell Cycle Checkpoints",
+        "stId": "R-CFA-69620",
+        "stIdVersion": "R-CFA-69620.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 7,
+        "name": [
+          "Cell Cycle Checkpoints"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          69620
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11023128,
+        "displayName": "Cell Cycle Checkpoints",
+        "stId": "R-DDI-69620",
+        "stIdVersion": "R-DDI-69620.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 7,
+        "name": [
+          "Cell Cycle Checkpoints"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          69620
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10532932,
+        "displayName": "Cell Cycle Checkpoints",
+        "stId": "R-SSC-69620",
+        "stIdVersion": "R-SSC-69620.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 7,
+        "name": [
+          "Cell Cycle Checkpoints"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          69620
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10704693,
+        "displayName": "Cell Cycle Checkpoints",
+        "stId": "R-XTR-69620",
+        "stIdVersion": "R-XTR-69620.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 7,
+        "name": [
+          "Cell Cycle Checkpoints"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          69620
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 165078,
+        "displayName": "Sanchez, Y, Knudsen, E, Hardwick, KG, 0000-00-00 00:00:00",
+        "dateTime": "2025-11-12 02:04:42",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "revised": [
+      {
+        "dbId": 9943650,
+        "displayName": "Orlic-Milacic, Marija, 2025-03-31",
+        "dateTime": "2025-03-31 13:27:57",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 69621,
+        "displayName": "<p>A hallmark of the human cell cycle in normal somatic cell...",
+        "text": "<p>A hallmark of the human cell cycle in normal somatic cells is its precision. This remarkable fidelity is achieved by a number of signal transduction pathways, known as checkpoints, which monitor cell cycle progression ensuring an interdependency of S phase and mitosis, the integrity of the genome and the fidelity of chromosome segregation (reviewed in Shackelford et al. 1999, Panagopoulos and Altmeyer 2021, Tyson and Novak 2022).</p><p>Checkpoints are layers of control that act to delay CDK activation when defects in the division program occur. As the CDKs functioning at different points in the cell cycle are regulated by different means, the various checkpoints differ in the biochemical mechanisms by which they elicit their effect. However, all checkpoints share a common hierarchy of a sensor, signal transducers, and effectors that interact with the CDKs (reviewed in Poon 2016).</p><p>Depending on the stage of the cell cycle that they regulate, the cell cycle checkpoints are divided into G1/S checkpoints, S phase checkpoints, G2/M checkpoints, and M/G1 checkpoints (reviewed in Poon 2016). Reactome currently has partial coverage of G1/S checkpoints (pathway G1/S DNA Damage Checkpoints), G2/M checkpoints (pathway G2/M Checkpoints), and M/G1 checkpoints (pathway Mitotic Spindle Checkpoint).</p><p>The stability of the genome in somatic cells contrasts to the almost universal genomic instability of tumor cells. There are a number of documented genetic lesions in checkpoint genes, or in cell cycle genes themselves, which result either directly in cancer or in a predisposition to certain cancer types. Indeed, restraint over cell cycle progression and failure to monitor genome integrity are likely prerequisites for the molecular evolution required for the development of a tumor. Perhaps most notable amongst these is the TP53 (p53) tumor suppressor gene, which is mutated in >50% of human tumors. Thus, the importance of the checkpoint pathways to human biology is clear (reviewed in Golubnitschaja 2007, Groelly et al. 2023).</p>",
+        "literatureReference": [
+          9944005,
+          9944003,
+          9944001,
+          9944000,
+          9943997,
+          9944008
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9788636,
+        "displayName": "Update Tracker - [Pathway:69620] Cell Cycle Checkpoints - v41:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          69620
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9791963,
+        "displayName": "Update Tracker - [Pathway:69620] Cell Cycle Checkpoints - v24:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          69620
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9784215,
+        "displayName": "Update Tracker - [Pathway:69620] Cell Cycle Checkpoints - v54:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          69620
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9789639,
+        "displayName": "Update Tracker - [Pathway:69620] Cell Cycle Checkpoints - v37:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          69620
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9786389,
+        "displayName": "Update Tracker - [Pathway:69620] Cell Cycle Checkpoints - v49:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          69620
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9790993,
+        "displayName": "Update Tracker - [Pathway:69620] Cell Cycle Checkpoints - v32:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          69620
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9789284,
+        "displayName": "Update Tracker - [Pathway:69620] Cell Cycle Checkpoints - v38:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          69620
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9953637,
+        "displayName": "Update Tracker - [Pathway:69620] Cell Cycle Checkpoints - v93:[modifyText, removeLiteratureReference]",
+        "action": [
+          "modifyText",
+          "removeLiteratureReference"
+        ],
+        "updatedInstance": [
+          69620
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9783546,
+        "displayName": "Update Tracker - [Pathway:69620] Cell Cycle Checkpoints - v56:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          69620
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9781241,
+        "displayName": "Update Tracker - [Pathway:69620] Cell Cycle Checkpoints - v61:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          69620
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": true,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2017-06-22",
+    "hasEvent": [
+      {
+        "dbId": 69615,
+        "displayName": "G1/S DNA Damage Checkpoints",
+        "stId": "R-HSA-69615",
+        "stIdVersion": "R-HSA-69615.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 6,
+        "name": [
+          "G1/S DNA Damage Checkpoints"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69620
+        ],
+        "literatureReference": [
+          9944000,
+          9944008
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/REACT_2254.1",
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2017-06-22",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 69481,
+        "displayName": "G2/M Checkpoints",
+        "stId": "R-HSA-69481",
+        "stIdVersion": "R-HSA-69481.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "G2/M Checkpoints"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12838788,
+            "displayName": "BioModels Database:BIOMD0000000939",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000939",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000939",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          69620
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/REACT_828.2",
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-09-15",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 69618,
+        "displayName": "Mitotic Spindle Checkpoint",
+        "stId": "R-HSA-69618",
+        "stIdVersion": "R-HSA-69618.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "Mitotic Spindle Checkpoint"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69620
+        ],
+        "literatureReference": [
+          {
+            "dbId": 143454,
+            "displayName": "The mitotic checkpoint: a signaling pathway that allows a single unattached kinetochore to inhibit mitotic exit",
+            "title": "The mitotic checkpoint: a signaling pathway that allows a single unattached kinetochore to inhibit mitotic exit",
+            "journal": "Prog Cell Cycle Res",
+            "pages": "431-9",
+            "pubMedIdentifier": 14593737,
+            "volume": 5,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14593737",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 143445,
+            "displayName": "The spindle checkpoint: structural insights into dynamic signalling",
+            "title": "The spindle checkpoint: structural insights into dynamic signalling",
+            "journal": "Nat Rev Mol Cell Biol",
+            "pages": "731-41",
+            "pubMedIdentifier": 12360190,
+            "volume": 3,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12360190",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/REACT_2137.1",
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2017-06-22",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

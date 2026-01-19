@@ -1,0 +1,559 @@
+{
+  "pathway_id": "R-HSA-9701190",
+  "details": {
+    "dbId": 9701190,
+    "displayName": "Defective homologous recombination repair (HRR) due to BRCA2 loss of function",
+    "stId": "R-HSA-9701190",
+    "stIdVersion": "R-HSA-9701190.3",
+    "created": {
+      "dbId": 9701191,
+      "displayName": "Orlic-Milacic, Marija, 2020-09-24",
+      "dateTime": "2020-09-24 15:43:28",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 9830342,
+      "displayName": "Matthews, Lisa, 2023-03-08",
+      "dateTime": "2023-03-08 14:40:28",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": true,
+    "isInferred": false,
+    "maxDepth": 3,
+    "name": [
+      "Defective homologous recombination repair (HRR) due to BRCA2 loss of function"
+    ],
+    "releaseDate": "2022-03-23",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 9709291,
+        "displayName": "Orlic-Milacic, Marija, 2020-12-11",
+        "dateTime": "2020-12-11 22:14:34",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "crossReference": [
+      {
+        "dbId": 12000628,
+        "displayName": "Mondo:0004992",
+        "databaseName": "Mondo",
+        "identifier": "0004992",
+        "url": "https://monarchinitiative.org/MONDO:0004992",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "disease": [
+      {
+        "dbId": 1500689,
+        "displayName": "cancer",
+        "databaseName": "DOID",
+        "definition": "A disease of cellular proliferation that is malignant and primary, characterized by uncontrolled cellular proliferation, local cell invasion and metastasis.",
+        "identifier": "162",
+        "name": [
+          "cancer"
+        ],
+        "synonym": [
+          "malignant tumor",
+          "malignant neoplasm",
+          "primary cancer"
+        ],
+        "url": "https://www.ebi.ac.uk/ols/ontologies/doid/terms?obo_id=DOID:162",
+        "className": "Disease",
+        "schemaClass": "Disease"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 9763742,
+        "displayName": "Orlic-Milacic, Marija, 2022-02-04",
+        "dateTime": "2022-02-04 15:36:50",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 9675136,
+        "displayName": "Diseases of DNA Double-Strand Break Repair",
+        "stId": "R-HSA-9675136",
+        "stIdVersion": "R-HSA-9675136.4",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "Diseases of DNA Double-Strand Break Repair"
+        ],
+        "releaseDate": "2020-12-08",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9707154,
+            "displayName": "DNA strand break repair and human genetic disease",
+            "title": "DNA strand break repair and human genetic disease",
+            "journal": "Annu Rev Genomics Hum Genet",
+            "pages": "37-55",
+            "pubMedIdentifier": 17887919,
+            "volume": 8,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17887919",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9707158,
+            "displayName": "DNA double-strand break repair pathway choice - from basic biology to clinical exploitation",
+            "title": "DNA double-strand break repair pathway choice - from basic biology to clinical exploitation",
+            "journal": "Cell Cycle",
+            "pages": "1423-1434",
+            "pubMedIdentifier": 31116084,
+            "volume": 18,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/31116084",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9707157,
+            "displayName": "Monogenic Diseases of DNA Repair",
+            "title": "Monogenic Diseases of DNA Repair",
+            "journal": "N Engl J Med",
+            "pages": "1868-1876",
+            "pubMedIdentifier": 29117491,
+            "volume": 377,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29117491",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2022-12-07",
+        "hasEvent": [
+          9701190
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "literatureReference": [
+      {
+        "dbId": 9764603,
+        "displayName": "Mechanism, cellular functions and cancer roles of polymerase-theta-mediated DNA end joining",
+        "title": "Mechanism, cellular functions and cancer roles of polymerase-theta-mediated DNA end joining",
+        "journal": "Nat Rev Mol Cell Biol",
+        "pages": "125-140",
+        "pubMedIdentifier": 34522048,
+        "volume": 23,
+        "year": 2022,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/34522048",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9710536,
+        "displayName": "Fanconi anaemia and cancer: an intricate relationship",
+        "title": "Fanconi anaemia and cancer: an intricate relationship",
+        "journal": "Nat Rev Cancer",
+        "pages": "168-185",
+        "pubMedIdentifier": 29376519,
+        "volume": 18,
+        "year": 2018,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/29376519",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9700984,
+        "displayName": "BRCA1 and BRCA2: different roles in a common pathway of genome protection",
+        "title": "BRCA1 and BRCA2: different roles in a common pathway of genome protection",
+        "journal": "Nat. Rev. Cancer",
+        "pages": "68-78",
+        "pubMedIdentifier": 22193408,
+        "volume": 12,
+        "year": 2011,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/22193408",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9710527,
+        "displayName": "How do mutations affecting the breast cancer genes BRCA1 and BRCA2 cause cancer susceptibility?",
+        "title": "How do mutations affecting the breast cancer genes BRCA1 and BRCA2 cause cancer susceptibility?",
+        "journal": "DNA Repair (Amst)",
+        "pages": "102668",
+        "pubMedIdentifier": 31337537,
+        "volume": 81,
+        "year": 2019,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/31337537",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9762593,
+        "displayName": "Delayed DNA break repair for genome stability",
+        "title": "Delayed DNA break repair for genome stability",
+        "journal": "Nat Cell Biol",
+        "pages": "1055-1057",
+        "pubMedIdentifier": 34616021,
+        "volume": 23,
+        "year": 2021,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/34616021",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9762599,
+        "displayName": "Guardians of the Genome: BRCA2 and Its Partners",
+        "title": "Guardians of the Genome: BRCA2 and Its Partners",
+        "journal": "Genes (Basel)",
+        "pubMedIdentifier": 34440403,
+        "volume": 12,
+        "year": 2021,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/34440403",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9710534,
+        "displayName": "Non-Coding Variants in <i>BRCA1</i> and <i>BRCA2</i> Genes: Potential Impact on Breast and Ovarian Cancer Predisposition",
+        "title": "Non-Coding Variants in <i>BRCA1</i> and <i>BRCA2</i> Genes: Potential Impact on Breast and Ovarian Cancer Predisposition",
+        "journal": "Cancers (Basel)",
+        "pubMedIdentifier": 30453575,
+        "volume": 10,
+        "year": 2018,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/30453575",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9762596,
+        "displayName": "Turning end-joining upside down in mitosis",
+        "title": "Turning end-joining upside down in mitosis",
+        "journal": "Mol Cell Oncol",
+        "pages": "2007029",
+        "pubMedIdentifier": 35419469,
+        "volume": 8,
+        "year": 2021,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/35419469",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 9763679,
+        "displayName": "Liu, Jie, 2022-01-26",
+        "dateTime": "2022-01-26 00:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 9763678,
+        "displayName": "Le, Hang Phuong, 2022-01-26",
+        "dateTime": "2022-01-26 00:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 9763681,
+        "displayName": "Heyer, Wolf-Dietrich, 2022-01-26",
+        "dateTime": "2022-01-26 00:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 9710530,
+        "displayName": "BRCA2 (FANCD1) is a tumor suppressor gene located on chromos...",
+        "text": "BRCA2 (FANCD1) is a tumor suppressor gene located on chromosomal arm 13q. BRCA2 protein is a mediator of the core mechanism of homologous recombination repair (HRR), essential for the recruitment of RAD51 recombinase to resected DNA double-strand breaks (DSBs). Monoallelic pathogenic germline mutations in BRCA2 are one of the underlying causes of the hereditary breast and ovarian cancer (HBOC) syndrome, with carriers having close to 50% lifetime risk for development of breast cancer and about 15% lifetime risk for development of ovarian cancer. In addition, BRCA2 germline mutation carriers are predisposed to cancers of the fallopian tube, pancreas, stomach, larynx and prostate. Biallelic germline mutations in BRCA2 cause Fanconi anemia subtype characterized by brain and soft tissue tumors, including medulloblastoma and Wilms tumor. BRCA2-deficient cells are defective in the formation of RAD51 foci upon treatment with DSB-inducing DNA damaging agents and accumulate chromatid breaks and radial chromosomes.<br><br>Besides its crucial role in HRR, BRCA2 is also implicated in protection of replication forks, centrosome duplication, spindle assembly checkpoint and cytokinesis. Recently published studies show the involvement of BRCA2 in the turnover of R-loops (hybrids between RNA and single strand DNA that are generated as intermediates of gene transcription). Unscheduled accumulated R-loops may be processed into DSBs, leading to genomic instability. Finally, BRCA2 is involved in pathway choice of DSB repair by inhibiting DNA polymerase theta-mediated end-joining (TMEJ) until M-phase (reviewed in Petropoulos and Halazonetis 2021, and Llorens-Agost et al. 2021). TMEJ is the predominant pathway for microhomology-mediated end joining MMEJ/alternative-nonhomologous end joining (alt-NHEJ, a-EJ) in mammals (reviewed in Ramsden et al. 2022).<br><br>BRCA2 haploinsufficiency is frequently observed in cancers, with close to 50% of BRCA2-mutant breast cancers retaining one wild type allele, suggesting that in some tissues at least heterozygous loss of BRCA2 function is sufficient for carcinogenesis. Promoter hypermethylation is not an obvious contributor to BRCA2 gene inactivation and no pathogenic mutations in the promoter region have been identified so far.<br><br>For review, please refer to Roy et al. 2011, Nalepa and Clapp 2018, Santana dos Santos et al. 2018, Venkitaraman 2019, Le et al. 2021, and Llorens-Agost et al. 2021. ",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "doi": "10.3180/R-HSA-9701190.1",
+    "hasDiagram": true,
+    "hasEHLD": false,
+    "hasEvent": [
+      {
+        "dbId": 9763198,
+        "displayName": "Impaired BRCA2 binding to SEM1 (DSS1)",
+        "stId": "R-HSA-9763198",
+        "stIdVersion": "R-HSA-9763198.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Impaired BRCA2 binding to SEM1 (DSS1)"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "eventOf": [
+          9701190
+        ],
+        "literatureReference": [
+          9762599
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 9709275,
+        "displayName": "Impaired BRCA2 translocation to the nucleus",
+        "stId": "R-HSA-9709275",
+        "stIdVersion": "R-HSA-9709275.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Impaired BRCA2 translocation to the nucleus"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "eventOf": [
+          9701190
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9709272,
+            "displayName": "Truncated BRCA2 is cytoplasmic: implications for cancer-linked mutations",
+            "title": "Truncated BRCA2 is cytoplasmic: implications for cancer-linked mutations",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "13920-5",
+            "pubMedIdentifier": 10570174,
+            "volume": 96,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10570174",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9709293,
+            "displayName": "A novel loss-of-function heterozygous BRCA2 c.8946_8947delAG mutation found in a Chinese woman with family history of breast cancer",
+            "title": "A novel loss-of-function heterozygous BRCA2 c.8946_8947delAG mutation found in a Chinese woman with family history of breast cancer",
+            "journal": "J Cancer Res Clin Oncol",
+            "pages": "631-637",
+            "pubMedIdentifier": 28058502,
+            "volume": 143,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28058502",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 9709570,
+        "displayName": "Impaired BRCA2 binding to RAD51",
+        "stId": "R-HSA-9709570",
+        "stIdVersion": "R-HSA-9709570.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Impaired BRCA2 binding to RAD51"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628,
+          {
+            "dbId": 12838788,
+            "displayName": "BioModels Database:BIOMD0000000939",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000939",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000939",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          9701190
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9762619,
+            "displayName": "Internal repeats in the BRCA2 protein sequence",
+            "title": "Internal repeats in the BRCA2 protein sequence",
+            "journal": "Nat Genet",
+            "pages": "22-3",
+            "pubMedIdentifier": 8673099,
+            "volume": 13,
+            "year": 1996,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8673099",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9762616,
+            "displayName": "Embryonic lethality and radiation hypersensitivity mediated by Rad51 in mice lacking Brca2",
+            "title": "Embryonic lethality and radiation hypersensitivity mediated by Rad51 in mice lacking Brca2",
+            "journal": "Nature",
+            "pages": "804-10",
+            "pubMedIdentifier": 9126738,
+            "volume": 386,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9126738",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9762612,
+            "displayName": "RAD51 interacts with the evolutionarily conserved BRC motifs in the human breast cancer susceptibility gene brca2",
+            "title": "RAD51 interacts with the evolutionarily conserved BRC motifs in the human breast cancer susceptibility gene brca2",
+            "journal": "J Biol Chem",
+            "pages": "31941-4",
+            "pubMedIdentifier": 9405383,
+            "volume": 272,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9405383",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 9709603,
+        "displayName": "Impaired BRCA2 binding to PALB2",
+        "stId": "R-HSA-9709603",
+        "stIdVersion": "R-HSA-9709603.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Impaired BRCA2 binding to PALB2"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628,
+          {
+            "dbId": 12838750,
+            "displayName": "BioModels Database:BIOMD0000000940",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000940",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000940",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          9701190
+        ],
+        "literatureReference": [
+          {
+            "dbId": 517910,
+            "displayName": "Control of BRCA2 cellular and clinical functions by a nuclear partner, PALB2",
+            "title": "Control of BRCA2 cellular and clinical functions by a nuclear partner, PALB2",
+            "journal": "Mol Cell",
+            "pages": "719-29",
+            "pubMedIdentifier": 16793542,
+            "volume": 22,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16793542",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

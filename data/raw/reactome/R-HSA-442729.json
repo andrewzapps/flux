@@ -1,0 +1,889 @@
+{
+  "pathway_id": "R-HSA-442729",
+  "details": {
+    "dbId": 442729,
+    "displayName": "CREB1 phosphorylation through the activation of CaMKII/CaMKK/CaMKIV cascasde",
+    "stId": "R-HSA-442729",
+    "stIdVersion": "R-HSA-442729.5",
+    "created": {
+      "dbId": 442716,
+      "displayName": "Mahajan, SS, 2009-09-29",
+      "dateTime": "2009-09-29 18:23:22",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 12838712,
+      "displayName": "Weiser, Joel, 2025-10-24",
+      "dateTime": "2025-10-24 18:04:13",
+      "note": "BioModels reference database creation",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "CREB1 phosphorylation through the activation of CaMKII/CaMKK/CaMKIV cascasde"
+    ],
+    "releaseDate": "2009-12-15",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 445353,
+        "displayName": "Mahajan, SS, 2009-10-29",
+        "dateTime": "2009-10-29 19:28:20",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "crossReference": [
+      {
+        "dbId": 12838810,
+        "displayName": "BioModels Database:BIOMD0000000468",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000468",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000468",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838744,
+        "displayName": "BioModels Database:BIOMD0000000088",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000088",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000088",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838796,
+        "displayName": "BioModels Database:BIOMD0000000467",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000467",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000467",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 876,
+        "displayName": "plasma membrane",
+        "accession": "0005886",
+        "databaseName": "GO",
+        "definition": "The membrane surrounding a cell that separates the cell from its external environment. It consists of a phospholipid bilayer and associated proteins.",
+        "name": "plasma membrane",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005886",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      },
+      {
+        "dbId": 70101,
+        "displayName": "cytosol",
+        "accession": "0005829",
+        "databaseName": "GO",
+        "definition": "The part of the cytoplasm that does not contain organelles but which does contain other particulate matter, such as protein complexes.",
+        "name": "cytosol",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005829",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      },
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 9628239,
+        "displayName": "Orlic-Milacic, Marija, 2018-11-07",
+        "dateTime": "2018-11-07 21:18:28",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 447013,
+        "displayName": "Gillespie, ME, 2009-11-19",
+        "dateTime": "2009-11-19 21:18:50",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 438064,
+        "displayName": "Post NMDA receptor activation events",
+        "stId": "R-HSA-438064",
+        "stIdVersion": "R-HSA-438064.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "Post NMDA receptor activation events"
+        ],
+        "releaseDate": "2009-12-15",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 9627678,
+            "displayName": "Synaptic plasticity of NMDA receptors: mechanisms and functional implications",
+            "title": "Synaptic plasticity of NMDA receptors: mechanisms and functional implications",
+            "journal": "Curr. Opin. Neurobiol.",
+            "pages": "496-508",
+            "pubMedIdentifier": 22325859,
+            "volume": 22,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22325859",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 444238,
+            "displayName": "Communication between the synapse and the nucleus in neuronal development, plasticity, and disease",
+            "title": "Communication between the synapse and the nucleus in neuronal development, plasticity, and disease",
+            "journal": "Annu Rev Cell Dev Biol",
+            "pages": "183-209",
+            "pubMedIdentifier": 18616423,
+            "volume": 24,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18616423",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2023-03-29",
+        "hasEvent": [
+          442729
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 645,
+      "displayName": "chemical synaptic transmission",
+      "accession": "0007268",
+      "databaseName": "GO",
+      "definition": "The vesicular release of classical neurotransmitter molecules from a presynapse, across a chemical synapse, the subsequent activation of neurotransmitter receptors at the postsynapse of a target cell (neuron, muscle, or secretory cell) and the effects of this activation on the postsynaptic membrane potential and ionic composition of the postsynaptic cytosol. This process encompasses both spontaneous and evoked release of neurotransmitter and all parts of synaptic vesicle exocytosis. Evoked transmission starts with the arrival of an action potential at the presynapse.",
+      "name": "chemical synaptic transmission",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0007268",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 9618772,
+        "displayName": "γCaMKII shuttles Ca²⁺/CaM to the nucleus to trigger CREB phosphorylation and gene expression",
+        "title": "γCaMKII shuttles Ca²⁺/CaM to the nucleus to trigger CREB phosphorylation and gene expression",
+        "journal": "Cell",
+        "pages": "281-94",
+        "pubMedIdentifier": 25303525,
+        "volume": 159,
+        "year": 2014,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/25303525",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9618774,
+        "displayName": "Calmodulin shuttling mediates cytonuclear signaling to trigger experience-dependent transcription and memory",
+        "title": "Calmodulin shuttling mediates cytonuclear signaling to trigger experience-dependent transcription and memory",
+        "journal": "Nat Commun",
+        "pages": "2451",
+        "pubMedIdentifier": 29934532,
+        "volume": 9,
+        "year": 2018,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/29934532",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 444790,
+        "displayName": "Molecular mechanism of neuronal plasticity: induction and maintenance of long-term potentiation in the hippocampus",
+        "title": "Molecular mechanism of neuronal plasticity: induction and maintenance of long-term potentiation in the hippocampus",
+        "journal": "J Pharmacol Sci",
+        "pages": "433-42",
+        "pubMedIdentifier": 16799259,
+        "volume": 100,
+        "year": 2006,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/16799259",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10969284,
+        "displayName": "CREB1 phosphorylation through the activation of CaMKII/CaMKK/CaMKIV cascasde",
+        "stId": "R-CEL-442729",
+        "stIdVersion": "R-CEL-442729.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "CREB1 phosphorylation through the activation of CaMKII/CaMKK/CaMKIV cascasde"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          442729
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10885967,
+        "displayName": "CREB1 phosphorylation through the activation of CaMKII/CaMKK/CaMKIV cascasde",
+        "stId": "R-DME-442729",
+        "stIdVersion": "R-DME-442729.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "CREB1 phosphorylation through the activation of CaMKII/CaMKK/CaMKIV cascasde"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          442729
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10421335,
+        "displayName": "CREB1 phosphorylation through the activation of CaMKII/CaMKK/CaMKIV cascasde",
+        "stId": "R-BTA-442729",
+        "stIdVersion": "R-BTA-442729.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "CREB1 phosphorylation through the activation of CaMKII/CaMKK/CaMKIV cascasde"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          442729
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10309202,
+        "displayName": "CREB1 phosphorylation through the activation of CaMKII/CaMKK/CaMKIV cascasde",
+        "stId": "R-CFA-442729",
+        "stIdVersion": "R-CFA-442729.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "CREB1 phosphorylation through the activation of CaMKII/CaMKK/CaMKIV cascasde"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          442729
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10201881,
+        "displayName": "CREB1 phosphorylation through the activation of CaMKII/CaMKK/CaMKIV cascasde",
+        "stId": "R-RNO-442729",
+        "stIdVersion": "R-RNO-442729.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "CREB1 phosphorylation through the activation of CaMKII/CaMKK/CaMKIV cascasde"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          442729
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10086479,
+        "displayName": "CREB1 phosphorylation through the activation of CaMKII/CaMKK/CaMKIV cascasde",
+        "stId": "R-MMU-442729",
+        "stIdVersion": "R-MMU-442729.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "CREB1 phosphorylation through the activation of CaMKII/CaMKK/CaMKIV cascasde"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          442729
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 446792,
+        "displayName": "Tukey, D, 2009-11-17",
+        "dateTime": "2009-11-18 01:11:05",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 9628437,
+        "displayName": "Hansen, Kasper B, 2018-11-02",
+        "dateTime": "2018-11-02 04:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 9627687,
+        "displayName": "Yi, Feng, 2018-11-02",
+        "dateTime": "2018-11-02 04:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "revised": [
+      {
+        "dbId": 9624342,
+        "displayName": "Orlic-Milacic, Marija, 2018-10-10",
+        "dateTime": "2018-10-10 23:40:56",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 9620251,
+        "displayName": "In addition to inducing long-term potentiation (LTP), NMDA r...",
+        "text": "In addition to inducing long-term potentiation (LTP), NMDA receptor-mediated activation of CaMKII leads to transcriptional changes that are implicated in LTP maintenance (reviewed by Miyamoto 2006). CaMKII-gamma (CAMK2G) isoform is involved in nuclear shuttling of the calcium/calmodulin complex (CALM1:4xCa2+), which enables CaMKK-mediated activation of the nuclear calcium/calmodulin dependent kinase CaMKIV (CAMK4). Activated CaMKIV phosphorylates the transcription factor CREB1 and activates CREB1-mediated transcription (Ma et al. 2014, Cohen et al. 2018).",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "deleted": [
+      {
+        "dbId": 9628529,
+        "displayName": "Deletion of instance: 442717",
+        "replacementInstances": [
+          442729
+        ],
+        "deletedInstanceDbId": [
+          442717
+        ],
+        "className": "Deleted",
+        "schemaClass": "Deleted"
+      },
+      {
+        "dbId": 9628808,
+        "displayName": "Deletion of instance: 442745",
+        "replacementInstances": [
+          442729
+        ],
+        "deletedInstanceDbId": [
+          442745
+        ],
+        "className": "Deleted",
+        "schemaClass": "Deleted"
+      }
+    ],
+    "updateTrackers": [
+      {
+        "dbId": 9778844,
+        "displayName": "Update Tracker - [Pathway:442729] CREB1 phosphorylation through the activation of CaMKII/CaMKK/CaMKIV cascasde - v67:[addLiteratureReference, add_removeHasEvent, add_removeSummation, updateContainedRLE]",
+        "action": [
+          "addLiteratureReference",
+          "add_removeHasEvent",
+          "add_removeSummation",
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          442729
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2018-12-13",
+    "hasEvent": [
+      {
+        "dbId": 444792,
+        "displayName": "Calmodulin-bound CaMKII-gamma enters the nucleus",
+        "stId": "R-HSA-444792",
+        "stIdVersion": "R-HSA-444792.3",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "Calmodulin-bound CaMKII-gamma enters the nucleus",
+          "p-T287-CAMK2G:CALM1:4xCa2+ enters nucleus"
+        ],
+        "releaseDate": "2009-12-15",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          442729
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 9624334,
+            "displayName": "Positive regulation by 'p-T287-CAMK2B dodecamer:CALM1:4xCa2+ [cytosol]'",
+            "regulatedEntity": [
+              444792
+            ],
+            "schemaClass": "PositiveRegulation",
+            "className": "PositiveRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 9618834,
+        "displayName": "Activated calmodulin dissociates from CaMKII-gamma",
+        "stId": "R-HSA-9618834",
+        "stIdVersion": "R-HSA-9618834.2",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "Activated calmodulin dissociates from CaMKII-gamma"
+        ],
+        "releaseDate": "2018-12-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          442729
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "dissociation",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9618863,
+        "displayName": "CaMKK binds activated calmodulin in the nucleus",
+        "stId": "R-HSA-9618863",
+        "stIdVersion": "R-HSA-9618863.2",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "CaMKK binds activated calmodulin in the nucleus"
+        ],
+        "releaseDate": "2009-12-15",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          442729
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 442749,
+        "displayName": "CaMKK autophosphorylates in the nucleus",
+        "stId": "R-HSA-442749",
+        "stIdVersion": "R-HSA-442749.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "CaMKK autophosphorylates in the nucleus"
+        ],
+        "releaseDate": "2009-12-15",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          442729
+        ],
+        "literatureReference": [
+          {
+            "dbId": 444224,
+            "displayName": "Calcium/calmodulin kinase IV pathway is involved in the transcriptional regulation of the corticotropin-releasing hormone gene promoter in neuronal cells",
+            "title": "Calcium/calmodulin kinase IV pathway is involved in the transcriptional regulation of the corticotropin-releasing hormone gene promoter in neuronal cells",
+            "journal": "J Mol Endocrinol",
+            "pages": "639-49",
+            "pubMedIdentifier": 15591024,
+            "volume": 33,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15591024",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9619127,
+        "displayName": "CAMK4 binds KPNA2",
+        "stId": "R-HSA-9619127",
+        "stIdVersion": "R-HSA-9619127.2",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "CAMK4 binds KPNA2"
+        ],
+        "releaseDate": "2018-12-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          442729
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 112282,
+        "displayName": "CAMK4 enters the nucleus",
+        "stId": "R-HSA-112282",
+        "stIdVersion": "R-HSA-112282.3",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "CAMK4 enters the nucleus"
+        ],
+        "releaseDate": "2008-12-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          442729
+        ],
+        "species": [
+          48887
+        ],
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 9619145,
+            "displayName": "Positive regulation by 'ATP [cytosol]'",
+            "regulatedEntity": [
+              112282
+            ],
+            "schemaClass": "PositiveRegulation",
+            "className": "PositiveRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 111913,
+        "displayName": "Calmodulin binds CAMK4",
+        "stId": "R-HSA-111913",
+        "stIdVersion": "R-HSA-111913.4",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "Calmodulin binds CAMK4"
+        ],
+        "releaseDate": "2008-12-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          442729
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9619125,
+        "displayName": "CaMKK phosphorylates CAMK4",
+        "stId": "R-HSA-9619125",
+        "stIdVersion": "R-HSA-9619125.2",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "CaMKK phosphorylates CAMK4"
+        ],
+        "releaseDate": "2018-12-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          442729
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 111915,
+        "displayName": "CAMK4 autophosphorylates",
+        "stId": "R-HSA-111915",
+        "stIdVersion": "R-HSA-111915.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "CAMK4 autophosphorylates"
+        ],
+        "releaseDate": "2008-12-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          442729
+        ],
+        "literatureReference": [
+          {
+            "dbId": 351352,
+            "displayName": "A unique phosphorylation-dependent mechanism for the activation of Ca2+/calmodulin-dependent protein kinase type IV/GR",
+            "title": "A unique phosphorylation-dependent mechanism for the activation of Ca2+/calmodulin-dependent protein kinase type IV/GR",
+            "journal": "J Biol Chem",
+            "pages": "21542-8",
+            "pubMedIdentifier": 8702940,
+            "volume": 271,
+            "year": 1996,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8702940",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 111912,
+        "displayName": "CaMK4 phosphorylates CREB1",
+        "stId": "R-HSA-111912",
+        "stIdVersion": "R-HSA-111912.4",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "CaMK4 phosphorylates CREB1"
+        ],
+        "releaseDate": "2008-12-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          442729
+        ],
+        "literatureReference": [
+          {
+            "dbId": 443482,
+            "displayName": "Loss of the Ca2+/calmodulin-dependent protein kinase type IV in dopaminoceptive neurons enhances behavioral effects of cocaine",
+            "title": "Loss of the Ca2+/calmodulin-dependent protein kinase type IV in dopaminoceptive neurons enhances behavioral effects of cocaine",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "17549-54",
+            "pubMedIdentifier": 19001277,
+            "volume": 105,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19001277",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

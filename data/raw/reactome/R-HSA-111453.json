@@ -1,0 +1,998 @@
+{
+  "pathway_id": "R-HSA-111453",
+  "details": {
+    "dbId": 111453,
+    "displayName": "BH3-only proteins associate with and inactivate anti-apoptotic BCL-2 members",
+    "stId": "R-HSA-111453",
+    "stIdVersion": "R-HSA-111453.7",
+    "created": {
+      "dbId": 139911,
+      "displayName": "Hardwick, JM, Tsujimoto, Y, 2004-08-09 19:10:09",
+      "dateTime": "2004-08-09 23:10:09",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 12838712,
+      "displayName": "Weiser, Joel, 2025-10-24",
+      "dateTime": "2025-10-24 18:04:13",
+      "note": "BioModels reference database creation",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "BH3-only proteins associate with and inactivate anti-apoptotic BCL-2 members"
+    ],
+    "releaseDate": "2004-10-27",
+    "speciesName": "Homo sapiens",
+    "crossReference": [
+      {
+        "dbId": 12838758,
+        "displayName": "BioModels Database:BIOMD0000000220",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000220",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000220",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838868,
+        "displayName": "BioModels Database:BIOMD0000000943",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000943",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000943",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 17906,
+        "displayName": "mitochondrial outer membrane",
+        "accession": "0005741",
+        "databaseName": "GO",
+        "definition": "The outer, i.e. cytoplasm-facing, lipid bilayer of the mitochondrial envelope.",
+        "name": "mitochondrial outer membrane",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005741",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 109606,
+        "displayName": "Intrinsic Pathway for Apoptosis",
+        "stId": "R-HSA-109606",
+        "stIdVersion": "R-HSA-109606.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 6,
+        "name": [
+          "Intrinsic Pathway for Apoptosis"
+        ],
+        "releaseDate": "2004-10-27",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 140369,
+            "displayName": "IAP proteins: blocking the road to death's door",
+            "title": "IAP proteins: blocking the road to death's door",
+            "journal": "Nat Rev Mol Cell Biol",
+            "pages": "401-10",
+            "pubMedIdentifier": 12042762,
+            "volume": 3,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12042762",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 140363,
+            "displayName": "The expanding role of mitochondria in apoptosis.",
+            "title": "The expanding role of mitochondria in apoptosis.",
+            "journal": "Genes Dev",
+            "pages": "2922-33",
+            "pubMedIdentifier": 11711427,
+            "volume": 15,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11711427",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 140365,
+            "displayName": "Toxic proteins released from mitochondria in cell death",
+            "title": "Toxic proteins released from mitochondria in cell death",
+            "journal": "Oncogene",
+            "pages": "2861-74",
+            "pubMedIdentifier": 15077149,
+            "volume": 23,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15077149",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/REACT_964.1",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2022-06-09",
+        "hasEvent": [
+          111453
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 2133703,
+      "displayName": "positive regulation of intrinsic apoptotic signaling pathway",
+      "accession": "2001244",
+      "databaseName": "GO",
+      "definition": "Any process that activates or increases the frequency, rate or extent of intrinsic apoptotic signaling pathway.",
+      "name": "positive regulation of intrinsic apoptotic signaling pathway",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:2001244",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "orthologousEvent": [
+      {
+        "dbId": 10970490,
+        "displayName": "BH3-only proteins associate with and inactivate anti-apoptotic BCL-2 members",
+        "stId": "R-CEL-111453",
+        "stIdVersion": "R-CEL-111453.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "BH3-only proteins associate with and inactivate anti-apoptotic BCL-2 members"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          111453
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10801270,
+        "displayName": "BH3-only proteins associate with and inactivate anti-apoptotic BCL-2 members",
+        "stId": "R-GGA-111453",
+        "stIdVersion": "R-GGA-111453.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "BH3-only proteins associate with and inactivate anti-apoptotic BCL-2 members"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          111453
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10705185,
+        "displayName": "BH3-only proteins associate with and inactivate anti-apoptotic BCL-2 members",
+        "stId": "R-XTR-111453",
+        "stIdVersion": "R-XTR-111453.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "BH3-only proteins associate with and inactivate anti-apoptotic BCL-2 members"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          111453
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10624813,
+        "displayName": "BH3-only proteins associate with and inactivate anti-apoptotic BCL-2 members",
+        "stId": "R-DRE-111453",
+        "stIdVersion": "R-DRE-111453.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "BH3-only proteins associate with and inactivate anti-apoptotic BCL-2 members"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          111453
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10533494,
+        "displayName": "BH3-only proteins associate with and inactivate anti-apoptotic BCL-2 members",
+        "stId": "R-SSC-111453",
+        "stIdVersion": "R-SSC-111453.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "BH3-only proteins associate with and inactivate anti-apoptotic BCL-2 members"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          111453
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10421405,
+        "displayName": "BH3-only proteins associate with and inactivate anti-apoptotic BCL-2 members",
+        "stId": "R-BTA-111453",
+        "stIdVersion": "R-BTA-111453.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "BH3-only proteins associate with and inactivate anti-apoptotic BCL-2 members"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          111453
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10307938,
+        "displayName": "BH3-only proteins associate with and inactivate anti-apoptotic BCL-2 members",
+        "stId": "R-CFA-111453",
+        "stIdVersion": "R-CFA-111453.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "BH3-only proteins associate with and inactivate anti-apoptotic BCL-2 members"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          111453
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10203351,
+        "displayName": "BH3-only proteins associate with and inactivate anti-apoptotic BCL-2 members",
+        "stId": "R-RNO-111453",
+        "stIdVersion": "R-RNO-111453.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "BH3-only proteins associate with and inactivate anti-apoptotic BCL-2 members"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          111453
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10086549,
+        "displayName": "BH3-only proteins associate with and inactivate anti-apoptotic BCL-2 members",
+        "stId": "R-MMU-111453",
+        "stIdVersion": "R-MMU-111453.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "BH3-only proteins associate with and inactivate anti-apoptotic BCL-2 members"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          111453
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 9028950,
+        "displayName": "Bcl-2 interacts with tBid (Yi et al. 2003), BIM (Puthalakath...",
+        "text": "Bcl-2 interacts with tBid (Yi et al. 2003), BIM (Puthalakath et al. 1999), PUMA (Nakano and Vousden 2001), NOXA (Oda et al. 2000), BAD (Yang et al. 2005), BMF (Puthalakath et al. 2001), resulting in inactivation of BCL2.  Binding of BCL2 to tBID inhibits BID-induced cytochrome C release and apoptosis (Yi et al. 2003). BH3 only proteins associate with and inactivate anti-apoptotic BCL-XL.",
+        "literatureReference": [
+          {
+            "dbId": 140457,
+            "displayName": "Bad, a heterodimeric partner for Bcl-XL and Bcl-2, displaces Bax and promotes cell death",
+            "title": "Bad, a heterodimeric partner for Bcl-XL and Bcl-2, displaces Bax and promotes cell death",
+            "journal": "Cell",
+            "pages": "285-91",
+            "pubMedIdentifier": 7834748,
+            "volume": 80,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7834748",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 140409,
+            "displayName": "Bmf: a proapoptotic BH3-only protein regulated by interaction with the myosin V actin motor complex, activated by anoikis",
+            "title": "Bmf: a proapoptotic BH3-only protein regulated by interaction with the myosin V actin motor complex, activated by anoikis",
+            "journal": "Science",
+            "pages": "1829-32",
+            "pubMedIdentifier": 11546872,
+            "volume": 293,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11546872",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 114451,
+            "displayName": "Inhibition of Bid-induced apoptosis by Bcl-2. tBid insertion, Bax translocation, and Bax/Bak oligomerization suppressed",
+            "title": "Inhibition of Bid-induced apoptosis by Bcl-2. tBid insertion, Bax translocation, and Bax/Bak oligomerization suppressed",
+            "journal": "J Biol Chem",
+            "pages": "16992-9",
+            "pubMedIdentifier": 12624108,
+            "volume": 278,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12624108",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 140387,
+            "displayName": "Noxa, a BH3-only member of the Bcl-2 family and candidate mediator of p53-induced apoptosis",
+            "title": "Noxa, a BH3-only member of the Bcl-2 family and candidate mediator of p53-induced apoptosis",
+            "journal": "Science",
+            "pages": "1053-8",
+            "pubMedIdentifier": 10807576,
+            "volume": 288,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10807576",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 140450,
+            "displayName": "PUMA, a novel proapoptotic gene, is induced by p53",
+            "title": "PUMA, a novel proapoptotic gene, is induced by p53",
+            "journal": "Mol Cell",
+            "pages": "683-94",
+            "pubMedIdentifier": 11463392,
+            "volume": 7,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11463392",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9791157,
+        "displayName": "Update Tracker - [Pathway:111453] BH3-only proteins associate with and inactivate anti-apoptotic BCL-2 members - v32:[add_removeHasEvent]",
+        "action": [
+          "add_removeHasEvent"
+        ],
+        "updatedInstance": [
+          111453
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9775853,
+        "displayName": "Update Tracker - [Pathway:111453] BH3-only proteins associate with and inactivate anti-apoptotic BCL-2 members - v78:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          111453
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9779751,
+        "displayName": "Update Tracker - [Pathway:111453] BH3-only proteins associate with and inactivate anti-apoptotic BCL-2 members - v64:[addHasEvent]",
+        "action": [
+          "addHasEvent"
+        ],
+        "updatedInstance": [
+          111453
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9790553,
+        "displayName": "Update Tracker - [Pathway:111453] BH3-only proteins associate with and inactivate anti-apoptotic BCL-2 members - v33:[addHasEvent]",
+        "action": [
+          "addHasEvent"
+        ],
+        "updatedInstance": [
+          111453
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9787774,
+        "displayName": "Update Tracker - [Pathway:111453] BH3-only proteins associate with and inactivate anti-apoptotic BCL-2 members - v44:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          111453
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9776348,
+        "displayName": "Update Tracker - [Pathway:111453] BH3-only proteins associate with and inactivate anti-apoptotic BCL-2 members - v76:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          111453
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9780215,
+        "displayName": "Update Tracker - [Pathway:111453] BH3-only proteins associate with and inactivate anti-apoptotic BCL-2 members - v63:[addSummation]",
+        "action": [
+          "addSummation"
+        ],
+        "updatedInstance": [
+          111453
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9774735,
+        "displayName": "Update Tracker - [Pathway:111453] BH3-only proteins associate with and inactivate anti-apoptotic BCL-2 members - v81:[addHasEvent]",
+        "action": [
+          "addHasEvent"
+        ],
+        "updatedInstance": [
+          111453
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2022-06-09",
+    "hasEvent": [
+      {
+        "dbId": 6790025,
+        "displayName": "Expression of BCL2, BCL2L1",
+        "stId": "R-HSA-6790025",
+        "stIdVersion": "R-HSA-6790025.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of BCL2, BCL2L1"
+        ],
+        "releaseDate": "2016-12-12",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          111453
+        ],
+        "literatureReference": [
+          {
+            "dbId": 6793963,
+            "displayName": "STAT3-mediated transcription of Bcl-2, Mcl-1 and c-IAP2 prevents apoptosis in polyamine-depleted cells",
+            "title": "STAT3-mediated transcription of Bcl-2, Mcl-1 and c-IAP2 prevents apoptosis in polyamine-depleted cells",
+            "journal": "Biochem. J.",
+            "pages": "335-44",
+            "pubMedIdentifier": 16048438,
+            "volume": 392,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16048438",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 6789552,
+            "displayName": "Constitutive activation of Stat3 signaling confers resistance to apoptosis in human U266 myeloma cells",
+            "title": "Constitutive activation of Stat3 signaling confers resistance to apoptosis in human U266 myeloma cells",
+            "journal": "Immunity",
+            "pages": "105-15",
+            "pubMedIdentifier": 10023775,
+            "volume": 10,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10023775",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 6789622,
+            "displayName": "STAT3 Target Genes Relevant to Human Cancers",
+            "title": "STAT3 Target Genes Relevant to Human Cancers",
+            "journal": "Cancers (Basel)",
+            "pages": "897-925",
+            "pubMedIdentifier": 24743777,
+            "volume": 6,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24743777",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 6797263,
+            "displayName": "Positive gene expression regulation by 'p-Y705-STAT3 dimer [nucleoplasm]'",
+            "stId": "R-HSA-6797263",
+            "stIdVersion": "R-HSA-6797263.1",
+            "regulatedEntity": [
+              6790025
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 508163,
+        "displayName": "BH3-only proteins associate with and inactivate anti-apoptotic BCL-2",
+        "stId": "R-HSA-508163",
+        "stIdVersion": "R-HSA-508163.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "BH3-only proteins associate with and inactivate anti-apoptotic BCL-2"
+        ],
+        "releaseDate": "2008-06-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          111453
+        ],
+        "literatureReference": [
+          140457,
+          140409,
+          114451,
+          140387,
+          140450,
+          {
+            "dbId": 140464,
+            "displayName": "The proapoptotic activity of the Bcl-2 family member Bim is regulated by interaction with the dynein motor complex",
+            "title": "The proapoptotic activity of the Bcl-2 family member Bim is regulated by interaction with the dynein motor complex",
+            "journal": "Mol Cell",
+            "pages": "287-96",
+            "pubMedIdentifier": 10198631,
+            "volume": 3,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10198631",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9692376,
+        "displayName": "BCL2 binds BCL2 antagonists",
+        "stId": "R-HSA-9692376",
+        "stIdVersion": "R-HSA-9692376.2",
+        "definition": "Antagonist",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "BCL2 binds BCL2 antagonists"
+        ],
+        "releaseDate": "2022-06-09",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          111453
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9692413,
+            "displayName": "The BH3-only mimetic ABT-737 synergizes the antineoplastic activity of proteasome inhibitors in lymphoid malignancies",
+            "title": "The BH3-only mimetic ABT-737 synergizes the antineoplastic activity of proteasome inhibitors in lymphoid malignancies",
+            "journal": "Blood",
+            "pages": "2906-16",
+            "pubMedIdentifier": 18591385,
+            "volume": 112,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18591385",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9692425,
+            "displayName": "ABT-199, a potent and selective BCL-2 inhibitor, achieves antitumor activity while sparing platelets",
+            "title": "ABT-199, a potent and selective BCL-2 inhibitor, achieves antitumor activity while sparing platelets",
+            "journal": "Nat. Med.",
+            "pages": "202-8",
+            "pubMedIdentifier": 23291630,
+            "volume": 19,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23291630",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9692331,
+            "displayName": "Studies leading to potent, dual inhibitors of Bcl-2 and Bcl-xL",
+            "title": "Studies leading to potent, dual inhibitors of Bcl-2 and Bcl-xL",
+            "journal": "J. Med. Chem.",
+            "pages": "641-62",
+            "pubMedIdentifier": 17256834,
+            "volume": 50,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17256834",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9692388,
+            "displayName": "Selective BCL-2 inhibition by ABT-199 causes on-target cell death in acute myeloid leukemia",
+            "title": "Selective BCL-2 inhibition by ABT-199 causes on-target cell death in acute myeloid leukemia",
+            "journal": "Cancer Discov",
+            "pages": "362-75",
+            "pubMedIdentifier": 24346116,
+            "volume": 4,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24346116",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9692356,
+            "displayName": "A novel paradigm for rapid ABT-737-induced apoptosis involving outer mitochondrial membrane rupture in primary leukemia and lymphoma cells",
+            "title": "A novel paradigm for rapid ABT-737-induced apoptosis involving outer mitochondrial membrane rupture in primary leukemia and lymphoma cells",
+            "journal": "Cell Death Differ.",
+            "pages": "820-30",
+            "pubMedIdentifier": 18309326,
+            "volume": 15,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18309326",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9692358,
+            "displayName": "ABT-263: a potent and orally bioavailable Bcl-2 family inhibitor",
+            "title": "ABT-263: a potent and orally bioavailable Bcl-2 family inhibitor",
+            "journal": "Cancer Res.",
+            "pages": "3421-8",
+            "pubMedIdentifier": 18451170,
+            "volume": 68,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18451170",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 114352,
+        "displayName": "Sequestration of tBID by BCL-2",
+        "stId": "R-HSA-114352",
+        "stIdVersion": "R-HSA-114352.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Sequestration of tBID by BCL-2"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          111453
+        ],
+        "literatureReference": [
+          114451
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 508162,
+        "displayName": "BH3 only proteins associate with and inactivate anti-apoptotic BCL-XL",
+        "stId": "R-HSA-508162",
+        "stIdVersion": "R-HSA-508162.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "BH3 only proteins associate with and inactivate anti-apoptotic BCL-XL"
+        ],
+        "releaseDate": "2010-03-16",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          111453
+        ],
+        "literatureReference": [
+          114451,
+          140387,
+          140450,
+          {
+            "dbId": 114467,
+            "displayName": "Ca2+-induced apoptosis through calcineurin dephosphorylation of BAD",
+            "title": "Ca2+-induced apoptosis through calcineurin dephosphorylation of BAD",
+            "journal": "Science",
+            "pages": "339-43",
+            "pubMedIdentifier": 10195903,
+            "volume": 284,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10195903",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          140464
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

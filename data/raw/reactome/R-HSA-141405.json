@@ -1,0 +1,955 @@
+{
+  "pathway_id": "R-HSA-141405",
+  "details": {
+    "dbId": 141405,
+    "displayName": "Inhibition of the proteolytic activity of APC/C required for the onset of anaphase by mitotic spindle checkpoint components",
+    "stId": "R-HSA-141405",
+    "stIdVersion": "R-HSA-141405.6",
+    "created": {
+      "dbId": 143430,
+      "displayName": "Yen, T, 2004-05-05 00:00:00",
+      "dateTime": "2004-05-05 04:00:00",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 12838712,
+      "displayName": "Weiser, Joel, 2025-10-24",
+      "dateTime": "2025-10-24 18:04:13",
+      "note": "BioModels reference database creation",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 3,
+    "name": [
+      "Inhibition of the proteolytic activity of APC/C required for the onset of anaphase by mitotic spindle checkpoint components"
+    ],
+    "releaseDate": "2005-02-01",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      143430
+    ],
+    "crossReference": [
+      {
+        "dbId": 12838926,
+        "displayName": "BioModels Database:BIOMD0000000194",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000194",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000194",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838792,
+        "displayName": "BioModels Database:BIOMD0000000187",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000187",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000187",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838790,
+        "displayName": "BioModels Database:BIOMD0000000186",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000186",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000186",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838928,
+        "displayName": "BioModels Database:BIOMD0000000193",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000193",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000193",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 70101,
+        "displayName": "cytosol",
+        "accession": "0005829",
+        "databaseName": "GO",
+        "definition": "The part of the cytoplasm that does not contain organelles but which does contain other particulate matter, such as protein complexes.",
+        "name": "cytosol",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005829",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 69618,
+        "displayName": "Mitotic Spindle Checkpoint",
+        "stId": "R-HSA-69618",
+        "stIdVersion": "R-HSA-69618.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "Mitotic Spindle Checkpoint"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 143454,
+            "displayName": "The mitotic checkpoint: a signaling pathway that allows a single unattached kinetochore to inhibit mitotic exit",
+            "title": "The mitotic checkpoint: a signaling pathway that allows a single unattached kinetochore to inhibit mitotic exit",
+            "journal": "Prog Cell Cycle Res",
+            "pages": "431-9",
+            "pubMedIdentifier": 14593737,
+            "volume": 5,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14593737",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 143445,
+            "displayName": "The spindle checkpoint: structural insights into dynamic signalling",
+            "title": "The spindle checkpoint: structural insights into dynamic signalling",
+            "journal": "Nat Rev Mol Cell Biol",
+            "pages": "731-41",
+            "pubMedIdentifier": 12360190,
+            "volume": 3,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12360190",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/REACT_2137.1",
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2017-06-22",
+        "hasEvent": [
+          141405
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 176408,
+        "displayName": "Regulation of APC/C activators between G1/S and early anaphase",
+        "stId": "R-HSA-176408",
+        "stIdVersion": "R-HSA-176408.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "Regulation of APC/C activators between G1/S and early anaphase"
+        ],
+        "releaseDate": "2006-04-24",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12838926,
+          12838792,
+          12838790,
+          12838928,
+          {
+            "dbId": 12838836,
+            "displayName": "BioModels Database:BIOMD0000000700",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000700",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000700",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838876,
+            "displayName": "BioModels Database:BIOMD0000000954",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000954",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000954",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838788,
+            "displayName": "BioModels Database:BIOMD0000000939",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000939",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000939",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838874,
+            "displayName": "BioModels Database:BIOMD0000000723",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000723",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000723",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "literatureReference": [
+          {
+            "dbId": 176424,
+            "displayName": "How APC/C orders destruction",
+            "title": "How APC/C orders destruction",
+            "journal": "Nat Cell Biol",
+            "pages": "209-11",
+            "pubMedIdentifier": 16508672,
+            "volume": 8,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16508672",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 174165,
+            "displayName": "The anaphase-promoting complex: proteolysis in mitosis and beyond",
+            "title": "The anaphase-promoting complex: proteolysis in mitosis and beyond",
+            "journal": "Mol Cell",
+            "pages": "931-43",
+            "pubMedIdentifier": 12049731,
+            "volume": 9,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12049731",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 174118,
+            "displayName": "The anaphase-promoting complex: a key factor in the regulation of cell cycle",
+            "title": "The anaphase-promoting complex: a key factor in the regulation of cell cycle",
+            "journal": "Oncogene",
+            "pages": "314-25",
+            "pubMedIdentifier": 15678131,
+            "volume": 24,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15678131",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 69008,
+            "displayName": "The anaphase-promoting complex: it's not just for mitosis any more",
+            "title": "The anaphase-promoting complex: it's not just for mitosis any more.",
+            "journal": "Genes Dev",
+            "pages": "2179-206",
+            "pubMedIdentifier": 12208841,
+            "volume": 16,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12208841",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2022-04-07",
+        "hasEvent": [
+          141405
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "figure": [
+      {
+        "dbId": 9645209,
+        "displayName": "/figures/static/R-HSA-141405.svg",
+        "url": "/figures/static/R-HSA-141405.svg",
+        "className": "Figure",
+        "schemaClass": "Figure"
+      }
+    ],
+    "precedingEvent": [
+      {
+        "dbId": 141424,
+        "displayName": "Amplification of signal from the kinetochores",
+        "stId": "R-HSA-141424",
+        "stIdVersion": "R-HSA-141424.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "Amplification of signal from the kinetochores"
+        ],
+        "releaseDate": "2005-02-01",
+        "speciesName": "Homo sapiens",
+        "followingEvent": [
+          141405
+        ],
+        "literatureReference": [
+          143454
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2017-06-22",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "literatureReference": [
+      143454
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 11080843,
+        "displayName": "Inhibition of the proteolytic activity of APC/C required for the onset of anaphase by mitotic spindle checkpoint components",
+        "stId": "R-SCE-141405",
+        "stIdVersion": "R-SCE-141405.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Inhibition of the proteolytic activity of APC/C required for the onset of anaphase by mitotic spindle checkpoint components"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          141405
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11052690,
+        "displayName": "Inhibition of the proteolytic activity of APC/C required for the onset of anaphase by mitotic spindle checkpoint components",
+        "stId": "R-SPO-141405",
+        "stIdVersion": "R-SPO-141405.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Inhibition of the proteolytic activity of APC/C required for the onset of anaphase by mitotic spindle checkpoint components"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          141405
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11023618,
+        "displayName": "Inhibition of the proteolytic activity of APC/C required for the onset of anaphase by mitotic spindle checkpoint components",
+        "stId": "R-DDI-141405",
+        "stIdVersion": "R-DDI-141405.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Inhibition of the proteolytic activity of APC/C required for the onset of anaphase by mitotic spindle checkpoint components"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          141405
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10968456,
+        "displayName": "Inhibition of the proteolytic activity of APC/C required for the onset of anaphase by mitotic spindle checkpoint components",
+        "stId": "R-CEL-141405",
+        "stIdVersion": "R-CEL-141405.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Inhibition of the proteolytic activity of APC/C required for the onset of anaphase by mitotic spindle checkpoint components"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          141405
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10886081,
+        "displayName": "Inhibition of the proteolytic activity of APC/C required for the onset of anaphase by mitotic spindle checkpoint components",
+        "stId": "R-DME-141405",
+        "stIdVersion": "R-DME-141405.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Inhibition of the proteolytic activity of APC/C required for the onset of anaphase by mitotic spindle checkpoint components"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          141405
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10801356,
+        "displayName": "Inhibition of the proteolytic activity of APC/C required for the onset of anaphase by mitotic spindle checkpoint components",
+        "stId": "R-GGA-141405",
+        "stIdVersion": "R-GGA-141405.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Inhibition of the proteolytic activity of APC/C required for the onset of anaphase by mitotic spindle checkpoint components"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          141405
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10705255,
+        "displayName": "Inhibition of the proteolytic activity of APC/C required for the onset of anaphase by mitotic spindle checkpoint components",
+        "stId": "R-XTR-141405",
+        "stIdVersion": "R-XTR-141405.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Inhibition of the proteolytic activity of APC/C required for the onset of anaphase by mitotic spindle checkpoint components"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          141405
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10624885,
+        "displayName": "Inhibition of the proteolytic activity of APC/C required for the onset of anaphase by mitotic spindle checkpoint components",
+        "stId": "R-DRE-141405",
+        "stIdVersion": "R-DRE-141405.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Inhibition of the proteolytic activity of APC/C required for the onset of anaphase by mitotic spindle checkpoint components"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          141405
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10533584,
+        "displayName": "Inhibition of the proteolytic activity of APC/C required for the onset of anaphase by mitotic spindle checkpoint components",
+        "stId": "R-SSC-141405",
+        "stIdVersion": "R-SSC-141405.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Inhibition of the proteolytic activity of APC/C required for the onset of anaphase by mitotic spindle checkpoint components"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          141405
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10421491,
+        "displayName": "Inhibition of the proteolytic activity of APC/C required for the onset of anaphase by mitotic spindle checkpoint components",
+        "stId": "R-BTA-141405",
+        "stIdVersion": "R-BTA-141405.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Inhibition of the proteolytic activity of APC/C required for the onset of anaphase by mitotic spindle checkpoint components"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          141405
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10308024,
+        "displayName": "Inhibition of the proteolytic activity of APC/C required for the onset of anaphase by mitotic spindle checkpoint components",
+        "stId": "R-CFA-141405",
+        "stIdVersion": "R-CFA-141405.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Inhibition of the proteolytic activity of APC/C required for the onset of anaphase by mitotic spindle checkpoint components"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          141405
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10202047,
+        "displayName": "Inhibition of the proteolytic activity of APC/C required for the onset of anaphase by mitotic spindle checkpoint components",
+        "stId": "R-RNO-141405",
+        "stIdVersion": "R-RNO-141405.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Inhibition of the proteolytic activity of APC/C required for the onset of anaphase by mitotic spindle checkpoint components"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          141405
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10086639,
+        "displayName": "Inhibition of the proteolytic activity of APC/C required for the onset of anaphase by mitotic spindle checkpoint components",
+        "stId": "R-MMU-141405",
+        "stIdVersion": "R-MMU-141405.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Inhibition of the proteolytic activity of APC/C required for the onset of anaphase by mitotic spindle checkpoint components"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          141405
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 177300,
+        "displayName": "Peters, JM, 2006-03-27 22:55:09",
+        "dateTime": "2006-03-28 03:55:09",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 141446,
+        "displayName": "The target of the mitotic checkpoint is the Anaphase Promoti...",
+        "text": "The target of the mitotic checkpoint is the Anaphase Promoting Complex/Cyclosome (APC/C) an E3 ubiquitin ligase that targets proteins whose destruction is essential for mitotic exit. Currently, there are two proposed mechanism by which inhibition of the APC/C is achieved. These mechanisms differ depending on the mechanism of signal transduction. The APC/C may be inhibited directly by association with the Mitotic Checkpoint Complex (MCC) or through the sequestration of its activator, Cdc20.\n",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9781026,
+        "displayName": "Update Tracker - [Pathway:141405] Inhibition of the proteolytic activity of APC/C required for the onset of anaphase by mitotic spindle checkpoint components - v61:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          141405
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2017-06-22",
+    "hasEvent": [
+      {
+        "dbId": 141429,
+        "displayName": "Inactivation of APC/C via CDC20 sequestration",
+        "stId": "R-HSA-141429",
+        "stIdVersion": "R-HSA-141429.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Inactivation of APC/C via CDC20 sequestration"
+        ],
+        "releaseDate": "2005-02-01",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          141405
+        ],
+        "literatureReference": [
+          {
+            "dbId": 143447,
+            "displayName": "The checkpoint protein MAD2 and the mitotic regulator CDC20 form a ternary complex with the anaphase-promoting complex to control anaphase initiation",
+            "title": "The checkpoint protein MAD2 and the mitotic regulator CDC20 form a ternary complex with the anaphase-promoting complex to control anaphase initiation",
+            "journal": "Genes Dev",
+            "pages": "1871-83",
+            "pubMedIdentifier": 9637688,
+            "volume": 12,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9637688",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 141430,
+        "displayName": "Inactivation of APC/C via direct inhibition of the APC/C complex",
+        "stId": "R-HSA-141430",
+        "stIdVersion": "R-HSA-141430.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Inactivation of APC/C via direct inhibition of the APC/C complex"
+        ],
+        "releaseDate": "2005-02-01",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12838926,
+          12838792,
+          12838790,
+          12838928
+        ],
+        "eventOf": [
+          141405
+        ],
+        "literatureReference": [
+          143454,
+          143447,
+          {
+            "dbId": 143450,
+            "displayName": "Checkpoint inhibition of the APC/C in HeLa cells is mediated by a complex of BUBR1, BUB3, CDC20, and MAD2",
+            "title": "Checkpoint inhibition of the APC/C in HeLa cells is mediated by a complex of BUBR1, BUB3, CDC20, and MAD2",
+            "journal": "J Cell Biol",
+            "pages": "925-36",
+            "pubMedIdentifier": 11535616,
+            "volume": 154,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11535616",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

@@ -1,0 +1,1867 @@
+{
+  "pathway_id": "R-HSA-5693606",
+  "details": {
+    "dbId": 5693606,
+    "displayName": "DNA Double Strand Break Response",
+    "stId": "R-HSA-5693606",
+    "stIdVersion": "R-HSA-5693606.4",
+    "created": {
+      "dbId": 5693618,
+      "displayName": "Orlic-Milacic, Marija, 2015-05-16",
+      "dateTime": "2015-05-16 10:55:28",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 11082479,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 09:17:55",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 3,
+    "name": [
+      "DNA Double Strand Break Response"
+    ],
+    "releaseDate": "2015-09-22",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 5692524,
+        "displayName": "Orlic-Milacic, Marija, 2015-05-12",
+        "dateTime": "2015-05-12 22:54:01",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "edited": [
+      5692524
+    ],
+    "eventOf": [
+      {
+        "dbId": 5693532,
+        "displayName": "DNA Double-Strand Break Repair",
+        "stId": "R-HSA-5693532",
+        "stIdVersion": "R-HSA-5693532.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 7,
+        "name": [
+          "DNA Double-Strand Break Repair"
+        ],
+        "releaseDate": "2003-11-03",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 5686229,
+            "displayName": "The DNA damage response: making it safe to play with knives",
+            "title": "The DNA damage response: making it safe to play with knives",
+            "journal": "Mol. Cell",
+            "pages": "179-204",
+            "pubMedIdentifier": 20965415,
+            "volume": 40,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20965415",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 83599,
+            "displayName": "Pathways of DNA double-strand break repair during the mammalian cell cycle.",
+            "title": "Pathways of DNA double-strand break repair during the mammalian cell cycle.",
+            "journal": "Mol Cell Biol",
+            "pages": "5706-15",
+            "pubMedIdentifier": 12897142,
+            "volume": 23,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12897142",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/r-hsa-5693532.1",
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2022-04-07",
+        "hasEvent": [
+          5693606
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "followingEvent": [
+      {
+        "dbId": 5693567,
+        "displayName": "HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)",
+        "stId": "R-HSA-5693567",
+        "stIdVersion": "R-HSA-5693567.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 5,
+        "name": [
+          "HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)"
+        ],
+        "releaseDate": "2003-11-03",
+        "speciesName": "Homo sapiens",
+        "precedingEvent": [
+          5693606
+        ],
+        "literatureReference": [
+          5686229
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2022-04-07",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 5693571,
+        "displayName": "Nonhomologous End-Joining (NHEJ)",
+        "stId": "R-HSA-5693571",
+        "stIdVersion": "R-HSA-5693571.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Nonhomologous End-Joining (NHEJ)"
+        ],
+        "releaseDate": "2003-11-03",
+        "speciesName": "Homo sapiens",
+        "precedingEvent": [
+          5693606
+        ],
+        "literatureReference": [
+          {
+            "dbId": 912403,
+            "displayName": "ATM activation by DNA double-strand breaks through the Mre11-Rad50-Nbs1 complex",
+            "title": "ATM activation by DNA double-strand breaks through the Mre11-Rad50-Nbs1 complex",
+            "journal": "Science",
+            "pages": "551-4",
+            "pubMedIdentifier": 15790808,
+            "volume": 308,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15790808",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5686698,
+            "displayName": "Human Ku70/80 protein blocks exonuclease 1-mediated DNA resection in the presence of human Mre11 or Mre11/Rad50 protein complex",
+            "title": "Human Ku70/80 protein blocks exonuclease 1-mediated DNA resection in the presence of human Mre11 or Mre11/Rad50 protein complex",
+            "journal": "J. Biol. Chem.",
+            "pages": "4936-45",
+            "pubMedIdentifier": 22179609,
+            "volume": 287,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22179609",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5682988,
+            "displayName": "RNF8- and RNF168-dependent degradation of KDM4A/JMJD2A triggers 53BP1 recruitment to DNA damage sites",
+            "title": "RNF8- and RNF168-dependent degradation of KDM4A/JMJD2A triggers 53BP1 recruitment to DNA damage sites",
+            "journal": "EMBO J.",
+            "pages": "1865-78",
+            "pubMedIdentifier": 22373579,
+            "volume": 31,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22373579",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5682158,
+            "displayName": "ATM-dependent phosphorylation of nibrin in response to radiation exposure",
+            "title": "ATM-dependent phosphorylation of nibrin in response to radiation exposure",
+            "journal": "Nat. Genet.",
+            "pages": "115-9",
+            "pubMedIdentifier": 10802669,
+            "volume": 25,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10802669",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5687201,
+            "displayName": "Defining interactions between DNA-PK and ligase IV/XRCC4",
+            "title": "Defining interactions between DNA-PK and ligase IV/XRCC4",
+            "journal": "DNA Repair (Amst.)",
+            "pages": "225-35",
+            "pubMedIdentifier": 12509254,
+            "volume": 1,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12509254",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5686691,
+            "displayName": "53BP1 regulates DSB repair using Rif1 to control 5' end resection",
+            "title": "53BP1 regulates DSB repair using Rif1 to control 5' end resection",
+            "journal": "Science",
+            "pages": "700-4",
+            "pubMedIdentifier": 23306437,
+            "volume": 339,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23306437",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5687191,
+            "displayName": "Ku recruits the XRCC4-ligase IV complex to DNA ends",
+            "title": "Ku recruits the XRCC4-ligase IV complex to DNA ends",
+            "journal": "Mol. Cell. Biol.",
+            "pages": "2996-3003",
+            "pubMedIdentifier": 10757784,
+            "volume": 20,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10757784",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5683732,
+            "displayName": "NFBD1/MDC1, 53BP1 and BRCA1 have both redundant and unique roles in the ATM pathway",
+            "title": "NFBD1/MDC1, 53BP1 and BRCA1 have both redundant and unique roles in the ATM pathway",
+            "journal": "Cell Cycle",
+            "pages": "3584-94",
+            "pubMedIdentifier": 19001859,
+            "volume": 7,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19001859",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 110405,
+            "displayName": "53BP1, a mediator of the DNA damage checkpoint.",
+            "title": "53BP1, a mediator of the DNA damage checkpoint.",
+            "journal": "Science",
+            "pages": "1435-8",
+            "pubMedIdentifier": 12364621,
+            "volume": 298,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12364621",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5687198,
+            "displayName": "The DNA-dependent protein kinase catalytic subunit phosphorylation sites in human Artemis",
+            "title": "The DNA-dependent protein kinase catalytic subunit phosphorylation sites in human Artemis",
+            "journal": "J. Biol. Chem.",
+            "pages": "33839-46",
+            "pubMedIdentifier": 16093244,
+            "volume": 280,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16093244",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5686687,
+            "displayName": "A cell cycle-dependent regulatory circuit composed of 53BP1-RIF1 and BRCA1-CtIP controls DNA repair pathway choice",
+            "title": "A cell cycle-dependent regulatory circuit composed of 53BP1-RIF1 and BRCA1-CtIP controls DNA repair pathway choice",
+            "journal": "Mol. Cell",
+            "pages": "872-83",
+            "pubMedIdentifier": 23333306,
+            "volume": 49,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23333306",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 76312,
+            "displayName": "Binding of inositol phosphate to DNA-PK and stimulation of double-strand break repair.",
+            "title": "Binding of inositol phosphate to DNA-PK and stimulation of double-strand break repair.",
+            "journal": "Cell",
+            "pages": "721-9",
+            "pubMedIdentifier": 11030616,
+            "volume": 102,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11030616",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 83547,
+            "displayName": "A critical role for histone H2AX in recruitment of repair factors to nuclear foci after DNA damage.",
+            "title": "A critical role for histone H2AX in recruitment of repair factors to nuclear foci after DNA damage.",
+            "journal": "Curr Biol",
+            "pages": "886-95",
+            "pubMedIdentifier": 10959836,
+            "volume": 10,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10959836",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5687244,
+            "displayName": "Cernunnos/XLF promotes the ligation of mismatched and noncohesive DNA ends",
+            "title": "Cernunnos/XLF promotes the ligation of mismatched and noncohesive DNA ends",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "7851-6",
+            "pubMedIdentifier": 17470781,
+            "volume": 104,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17470781",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5682186,
+            "displayName": "MDC1 directly binds phosphorylated histone H2AX to regulate cellular responses to DNA double-strand breaks",
+            "title": "MDC1 directly binds phosphorylated histone H2AX to regulate cellular responses to DNA double-strand breaks",
+            "journal": "Cell",
+            "pages": "1213-26",
+            "pubMedIdentifier": 16377563,
+            "volume": 123,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16377563",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5687240,
+            "displayName": "XLF interacts with the XRCC4-DNA ligase IV complex to promote DNA nonhomologous end-joining",
+            "title": "XLF interacts with the XRCC4-DNA ligase IV complex to promote DNA nonhomologous end-joining",
+            "journal": "Cell",
+            "pages": "301-13",
+            "pubMedIdentifier": 16439205,
+            "volume": 124,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16439205",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5683382,
+            "displayName": "Abraxas and RAP80 form a BRCA1 protein complex required for the DNA damage response",
+            "title": "Abraxas and RAP80 form a BRCA1 protein complex required for the DNA damage response",
+            "journal": "Science",
+            "pages": "1194-8",
+            "pubMedIdentifier": 17525340,
+            "volume": 316,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17525340",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5686902,
+            "displayName": "PTIP associates with Artemis to dictate DNA repair pathway choice",
+            "title": "PTIP associates with Artemis to dictate DNA repair pathway choice",
+            "journal": "Genes Dev.",
+            "pages": "2693-8",
+            "pubMedIdentifier": 25512557,
+            "volume": 28,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25512557",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5687415,
+            "displayName": "Implication of DNA polymerase lambda in alignment-based gap filling for nonhomologous DNA end joining in human nuclear extracts",
+            "title": "Implication of DNA polymerase lambda in alignment-based gap filling for nonhomologous DNA end joining in human nuclear extracts",
+            "journal": "J. Biol. Chem.",
+            "pages": "805-11",
+            "pubMedIdentifier": 14561766,
+            "volume": 279,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14561766",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5687412,
+            "displayName": "DNA polymerase lambda can elongate on DNA substrates mimicking non-homologous end joining and interact with XRCC4-ligase IV complex",
+            "title": "DNA polymerase lambda can elongate on DNA substrates mimicking non-homologous end joining and interact with XRCC4-ligase IV complex",
+            "journal": "Biochem. Biophys. Res. Commun.",
+            "pages": "1328-33",
+            "pubMedIdentifier": 15451442,
+            "volume": 323,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15451442",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5687410,
+            "displayName": "Association of DNA polymerase mu (pol mu) with Ku and ligase IV: role for pol mu in end-joining double-strand break repair",
+            "title": "Association of DNA polymerase mu (pol mu) with Ku and ligase IV: role for pol mu in end-joining double-strand break repair",
+            "journal": "Mol. Cell. Biol.",
+            "pages": "5194-202",
+            "pubMedIdentifier": 12077346,
+            "volume": 22,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12077346",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5686707,
+            "displayName": "A pathway of double-strand break rejoining dependent upon ATM, Artemis, and proteins locating to gamma-H2AX foci",
+            "title": "A pathway of double-strand break rejoining dependent upon ATM, Artemis, and proteins locating to gamma-H2AX foci",
+            "journal": "Mol. Cell",
+            "pages": "715-24",
+            "pubMedIdentifier": 15574327,
+            "volume": 16,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15574327",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 76260,
+            "displayName": "Structure of the Ku heterodimer bound to DNA and its implications for double-strand break repair.",
+            "title": "Structure of the Ku heterodimer bound to DNA and its implications for double-strand break repair.",
+            "journal": "Nature",
+            "pages": "607-14",
+            "pubMedIdentifier": 11493912,
+            "volume": 412,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11493912",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5687216,
+            "displayName": "DNA-PKcs dependence of Artemis endonucleolytic activity, differences between hairpins and 5' or 3' overhangs",
+            "title": "DNA-PKcs dependence of Artemis endonucleolytic activity, differences between hairpins and 5' or 3' overhangs",
+            "journal": "J. Biol. Chem.",
+            "pages": "33900-9",
+            "pubMedIdentifier": 16914548,
+            "volume": 281,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16914548",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 175594,
+            "displayName": "Conversion of phosphoglycolate to phosphate termini on 3' overhangs of DNA double strand breaks by the human tyrosyl-DNA phosphodiesterase hTdp1",
+            "title": "Conversion of phosphoglycolate to phosphate termini on 3' overhangs of DNA double strand breaks by the human tyrosyl-DNA phosphodiesterase hTdp1",
+            "journal": "J Biol Chem",
+            "pages": "27162-8",
+            "pubMedIdentifier": 12023295,
+            "volume": 277,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12023295",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 76264,
+            "displayName": "The DNA-dependent protein kinase: requirement for DNA ends and association with Ku antigen.",
+            "title": "The DNA-dependent protein kinase: requirement for DNA ends and association with Ku antigen.",
+            "journal": "Cell",
+            "pages": "131-42",
+            "pubMedIdentifier": 8422676,
+            "volume": 72,
+            "year": 1993,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8422676",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5687167,
+            "displayName": "Artemis C-terminal region facilitates V(D)J recombination through its interactions with DNA Ligase IV and DNA-PKcs",
+            "title": "Artemis C-terminal region facilitates V(D)J recombination through its interactions with DNA Ligase IV and DNA-PKcs",
+            "journal": "J. Exp. Med.",
+            "pages": "955-63",
+            "pubMedIdentifier": 22529269,
+            "volume": 209,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22529269",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 76267,
+            "displayName": "Geometry of a complex formed by double strand break repair proteins at a single DNA end: recruitment of DNA-PKcs induces inward translocation of Ku protein.",
+            "title": "Geometry of a complex formed by double strand break repair proteins at a single DNA end: recruitment of DNA-PKcs induces inward translocation of Ku protein.",
+            "journal": "Nucleic Acids Res",
+            "pages": "4679-86",
+            "pubMedIdentifier": 10572166,
+            "volume": 27,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10572166",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 83562,
+            "displayName": "MDC1 is a mediator of the mammalian DNA damage checkpoint.",
+            "title": "MDC1 is a mediator of the mammalian DNA damage checkpoint.",
+            "journal": "Nature",
+            "pages": "961-6",
+            "pubMedIdentifier": 12607005,
+            "volume": 421,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12607005",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5686906,
+            "displayName": "53BP1 mediates productive and mutagenic DNA repair through distinct phosphoprotein interactions",
+            "title": "53BP1 mediates productive and mutagenic DNA repair through distinct phosphoprotein interactions",
+            "journal": "Cell",
+            "pages": "1266-80",
+            "pubMedIdentifier": 23727112,
+            "volume": 153,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23727112",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5687398,
+            "displayName": "TDP2-dependent non-homologous end-joining protects against topoisomerase II-induced DNA breaks and genome instability in cells and in vivo",
+            "title": "TDP2-dependent non-homologous end-joining protects against topoisomerase II-induced DNA breaks and genome instability in cells and in vivo",
+            "journal": "PLoS Genet.",
+            "pages": "e1003226",
+            "pubMedIdentifier": 23505375,
+            "volume": 9,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23505375",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 76272,
+            "displayName": "Hairpin opening and overhang processing by an Artemis/DNA-dependent protein kinase complex in nonhomologous end joining and V(D)J recombination.",
+            "title": "Hairpin opening and overhang processing by an Artemis/DNA-dependent protein kinase complex in nonhomologous end joining and V(D)J recombination.",
+            "journal": "Cell",
+            "pages": "781-94",
+            "pubMedIdentifier": 11955432,
+            "volume": 108,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11955432",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5682980,
+            "displayName": "MMSET regulates histone H4K20 methylation and 53BP1 accumulation at DNA damage sites",
+            "title": "MMSET regulates histone H4K20 methylation and 53BP1 accumulation at DNA damage sites",
+            "journal": "Nature",
+            "pages": "124-8",
+            "pubMedIdentifier": 21293379,
+            "volume": 470,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21293379",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2022-04-07",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 9349,
+      "displayName": "double-strand break repair",
+      "accession": "0006302",
+      "databaseName": "GO",
+      "definition": "The repair of double-strand breaks in DNA via homologous and nonhomologous mechanisms to reform a continuous DNA helix.",
+      "name": "double-strand break repair",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0006302",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      5686229
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10201407,
+        "displayName": "DNA Double Strand Break Response",
+        "stId": "R-RNO-5693606",
+        "stIdVersion": "R-RNO-5693606.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "DNA Double Strand Break Response"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          5693606
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11101969,
+        "displayName": "DNA Double Strand Break Response",
+        "stId": "R-PFA-5693606",
+        "stIdVersion": "R-PFA-5693606.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "DNA Double Strand Break Response"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Plasmodium falciparum",
+        "inferredFrom": [
+          5693606
+        ],
+        "species": [
+          {
+            "dbId": 170928,
+            "displayName": "Plasmodium falciparum",
+            "name": [
+              "Plasmodium falciparum",
+              "malaria parasite P. falciparum"
+            ],
+            "taxId": "5833",
+            "abbreviation": "PFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11080659,
+        "displayName": "DNA Double Strand Break Response",
+        "stId": "R-SCE-5693606",
+        "stIdVersion": "R-SCE-5693606.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "DNA Double Strand Break Response"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          5693606
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11052484,
+        "displayName": "DNA Double Strand Break Response",
+        "stId": "R-SPO-5693606",
+        "stIdVersion": "R-SPO-5693606.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "DNA Double Strand Break Response"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          5693606
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10968170,
+        "displayName": "DNA Double Strand Break Response",
+        "stId": "R-CEL-5693606",
+        "stIdVersion": "R-CEL-5693606.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "DNA Double Strand Break Response"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          5693606
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10885773,
+        "displayName": "DNA Double Strand Break Response",
+        "stId": "R-DME-5693606",
+        "stIdVersion": "R-DME-5693606.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "DNA Double Strand Break Response"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          5693606
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10085997,
+        "displayName": "DNA Double Strand Break Response",
+        "stId": "R-MMU-5693606",
+        "stIdVersion": "R-MMU-5693606.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "DNA Double Strand Break Response"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          5693606
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11023350,
+        "displayName": "DNA Double Strand Break Response",
+        "stId": "R-DDI-5693606",
+        "stIdVersion": "R-DDI-5693606.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "DNA Double Strand Break Response"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          5693606
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10800784,
+        "displayName": "DNA Double Strand Break Response",
+        "stId": "R-GGA-5693606",
+        "stIdVersion": "R-GGA-5693606.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "DNA Double Strand Break Response"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          5693606
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10704951,
+        "displayName": "DNA Double Strand Break Response",
+        "stId": "R-XTR-5693606",
+        "stIdVersion": "R-XTR-5693606.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "DNA Double Strand Break Response"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          5693606
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10624557,
+        "displayName": "DNA Double Strand Break Response",
+        "stId": "R-DRE-5693606",
+        "stIdVersion": "R-DRE-5693606.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "DNA Double Strand Break Response"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          5693606
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10532952,
+        "displayName": "DNA Double Strand Break Response",
+        "stId": "R-SSC-5693606",
+        "stIdVersion": "R-SSC-5693606.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "DNA Double Strand Break Response"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          5693606
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10420857,
+        "displayName": "DNA Double Strand Break Response",
+        "stId": "R-BTA-5693606",
+        "stIdVersion": "R-BTA-5693606.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "DNA Double Strand Break Response"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          5693606
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10307426,
+        "displayName": "DNA Double Strand Break Response",
+        "stId": "R-CFA-5693606",
+        "stIdVersion": "R-CFA-5693606.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "DNA Double Strand Break Response"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          5693606
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 5693179,
+        "displayName": "Borowiec, James A, 2015-06-12",
+        "dateTime": "2015-06-12 04:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 5687762,
+        "displayName": "DNA double-strand break (DSB) response involves sensing of D...",
+        "text": "DNA double-strand break (DSB) response involves sensing of DNA DSBs by the MRN complex which triggers ATM activation. ATM phosphorylates a number of proteins involved in DNA damage checkpoint signaling, as well as proteins directly involved in the repair of DNA DSBs. For a recent review, please refer to Ciccia and Elledge, 2010.",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "deleted": [
+      {
+        "dbId": 6793413,
+        "displayName": "Deletion of instance: 5685940",
+        "replacementInstances": [
+          5693606
+        ],
+        "deletedInstanceDbId": [
+          5685940
+        ],
+        "className": "Deleted",
+        "schemaClass": "Deleted"
+      }
+    ],
+    "updateTrackers": [
+      {
+        "dbId": 9776574,
+        "displayName": "Update Tracker - [Pathway:5693606] DNA Double Strand Break Response - v75:[updateContainedPathway, updateIndirectRLE]",
+        "action": [
+          "updateContainedPathway",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          5693606
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9783325,
+        "displayName": "Update Tracker - [Pathway:5693606] DNA Double Strand Break Response - v57:[updateContainedPathway, updateIndirectRLE]",
+        "action": [
+          "updateContainedPathway",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          5693606
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9775914,
+        "displayName": "Update Tracker - [Pathway:5693606] DNA Double Strand Break Response - v78:[modifyText, updateIndirectRLE]",
+        "action": [
+          "modifyText",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          5693606
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9846644,
+        "displayName": "Update Tracker - [Pathway:5693606] DNA Double Strand Break Response - v84:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          5693606
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": true,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2023-03-29",
+    "hasEvent": [
+      {
+        "dbId": 5693548,
+        "displayName": "Sensing of DNA Double Strand Breaks",
+        "stId": "R-HSA-5693548",
+        "stIdVersion": "R-HSA-5693548.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Sensing of DNA Double Strand Breaks"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693606
+        ],
+        "literatureReference": [
+          5686229,
+          912403,
+          {
+            "dbId": 5682041,
+            "displayName": "A role for the Tip60 histone acetyltransferase in the acetylation and activation of ATM",
+            "title": "A role for the Tip60 histone acetyltransferase in the acetylation and activation of ATM",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "13182-7",
+            "pubMedIdentifier": 16141325,
+            "volume": 102,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16141325",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 83546,
+            "displayName": "Recombinational DNA repair and human disease.",
+            "title": "Recombinational DNA repair and human disease.",
+            "journal": "Mutat Res",
+            "pages": "49-78",
+            "pubMedIdentifier": 12427531,
+            "volume": 509,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12427531",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 83544,
+            "displayName": "Functional link between BLM defective in Bloom's syndrome and the ataxia-telangiectasia-mutated protein, ATM.",
+            "title": "Functional link between BLM defective in Bloom's syndrome and the ataxia-telangiectasia-mutated protein, ATM.",
+            "journal": "J Biol Chem",
+            "pages": "30515-23",
+            "pubMedIdentifier": 12034743,
+            "volume": 277,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12034743",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5682032,
+            "displayName": "DNA damage-induced acetylation of lysine 3016 of ATM activates ATM kinase activity",
+            "title": "DNA damage-induced acetylation of lysine 3016 of ATM activates ATM kinase activity",
+            "journal": "Mol. Cell. Biol.",
+            "pages": "8502-9",
+            "pubMedIdentifier": 17923702,
+            "volume": 27,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17923702",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 83540,
+            "displayName": "DNA damage activates ATM through intermolecular autophosphorylation and dimer dissociation",
+            "title": "DNA damage activates ATM through intermolecular autophosphorylation and dimer dissociation",
+            "journal": "Nature",
+            "pages": "499-506",
+            "pubMedIdentifier": 12556884,
+            "volume": 421,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12556884",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-09-15",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 5693565,
+        "displayName": "Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks",
+        "stId": "R-HSA-5693565",
+        "stIdVersion": "R-HSA-5693565.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12838880,
+            "displayName": "BioModels Database:BIOMD0000000634",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000634",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000634",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838878,
+            "displayName": "BioModels Database:BIOMD0000000188",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000188",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000188",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838750,
+            "displayName": "BioModels Database:BIOMD0000000940",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000940",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000940",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          5693606
+        ],
+        "literatureReference": [
+          5682988,
+          5682158,
+          5683732,
+          110405,
+          5686687,
+          5682186,
+          5683382,
+          5682980,
+          {
+            "dbId": 83579,
+            "displayName": "Requirement of ATM-dependent phosphorylation of brca1 in the DNA damage response to double-strand breaks",
+            "title": "Requirement of ATM-dependent phosphorylation of brca1 in the DNA damage response to double-strand breaks",
+            "journal": "Science",
+            "pages": "1162-6",
+            "pubMedIdentifier": 10550055,
+            "volume": 286,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10550055",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5682479,
+            "displayName": "Mdc1 couples DNA double-strand break recognition by Nbs1 with its H2AX-dependent chromatin retention",
+            "title": "Mdc1 couples DNA double-strand break recognition by Nbs1 with its H2AX-dependent chromatin retention",
+            "journal": "EMBO J.",
+            "pages": "2674-83",
+            "pubMedIdentifier": 15201865,
+            "volume": 23,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15201865",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5682918,
+            "displayName": "RNF168 binds and amplifies ubiquitin conjugates on damaged chromosomes to allow accumulation of repair proteins",
+            "title": "RNF168 binds and amplifies ubiquitin conjugates on damaged chromosomes to allow accumulation of repair proteins",
+            "journal": "Cell",
+            "pages": "435-46",
+            "pubMedIdentifier": 19203579,
+            "volume": 136,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19203579",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5682555,
+            "displayName": "Orchestration of the DNA-damage response by the RNF8 ubiquitin ligase",
+            "title": "Orchestration of the DNA-damage response by the RNF8 ubiquitin ligase",
+            "journal": "Science",
+            "pages": "1637-40",
+            "pubMedIdentifier": 18006705,
+            "volume": 318,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18006705",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5682943,
+            "displayName": "RNF8 transduces the DNA-damage signal via histone ubiquitylation and checkpoint protein assembly",
+            "title": "RNF8 transduces the DNA-damage signal via histone ubiquitylation and checkpoint protein assembly",
+            "journal": "Cell",
+            "pages": "901-14",
+            "pubMedIdentifier": 18001825,
+            "volume": 131,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18001825",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5682622,
+            "displayName": "Molecular insights into the function of RING finger (RNF)-containing proteins hRNF8 and hRNF168 in Ubc13/Mms2-dependent ubiquitylation",
+            "title": "Molecular insights into the function of RING finger (RNF)-containing proteins hRNF8 and hRNF168 in Ubc13/Mms2-dependent ubiquitylation",
+            "journal": "J. Biol. Chem.",
+            "pages": "23900-10",
+            "pubMedIdentifier": 22589545,
+            "volume": 287,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22589545",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5682930,
+            "displayName": "The RIDDLE syndrome protein mediates a ubiquitin-dependent signaling cascade at sites of DNA damage",
+            "title": "The RIDDLE syndrome protein mediates a ubiquitin-dependent signaling cascade at sites of DNA damage",
+            "journal": "Cell",
+            "pages": "420-34",
+            "pubMedIdentifier": 19203578,
+            "volume": 136,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19203578",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5683957,
+            "displayName": "Tyrosine dephosphorylation of H2AX modulates apoptosis and survival decisions",
+            "title": "Tyrosine dephosphorylation of H2AX modulates apoptosis and survival decisions",
+            "journal": "Nature",
+            "pages": "591-6",
+            "pubMedIdentifier": 19234442,
+            "volume": 458,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19234442",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5659849,
+            "displayName": "DNA damage-induced BARD1 phosphorylation is critical for the inhibition of messenger RNA processing by BRCA1/BARD1 complex",
+            "title": "DNA damage-induced BARD1 phosphorylation is critical for the inhibition of messenger RNA processing by BRCA1/BARD1 complex",
+            "journal": "Cancer Res.",
+            "pages": "4561-5",
+            "pubMedIdentifier": 16651405,
+            "volume": 66,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16651405",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5683725,
+            "displayName": "Role for ATM in DNA damage-induced phosphorylation of BRCA1",
+            "title": "Role for ATM in DNA damage-induced phosphorylation of BRCA1",
+            "journal": "Cancer Res.",
+            "pages": "3299-304",
+            "pubMedIdentifier": 10866324,
+            "volume": 60,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10866324",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5682944,
+            "displayName": "RNF8 ubiquitylates histones at DNA double-strand breaks and promotes assembly of repair proteins",
+            "title": "RNF8 ubiquitylates histones at DNA double-strand breaks and promotes assembly of repair proteins",
+            "journal": "Cell",
+            "pages": "887-900",
+            "pubMedIdentifier": 18001824,
+            "volume": 131,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18001824",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5683396,
+            "displayName": "Characterisation of the sites of DNA damage-induced 53BP1 phosphorylation catalysed by ATM and ATR",
+            "title": "Characterisation of the sites of DNA damage-induced 53BP1 phosphorylation catalysed by ATM and ATR",
+            "journal": "DNA Repair (Amst.)",
+            "pages": "1536-44",
+            "pubMedIdentifier": 17553757,
+            "volume": 6,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17553757",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5683739,
+            "displayName": "Threonine 68 is required for radiation-induced phosphorylation and activation of Cds1",
+            "title": "Threonine 68 is required for radiation-induced phosphorylation and activation of Cds1",
+            "journal": "Nat. Cell Biol.",
+            "pages": "762-5",
+            "pubMedIdentifier": 11025670,
+            "volume": 2,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11025670",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5682587,
+            "displayName": "HERC2 coordinates ubiquitin-dependent assembly of DNA repair factors on damaged chromosomes",
+            "title": "HERC2 coordinates ubiquitin-dependent assembly of DNA repair factors on damaged chromosomes",
+            "journal": "Nat. Cell Biol.",
+            "pages": "80-6; sup pp 1-12",
+            "pubMedIdentifier": 20023648,
+            "volume": 12,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20023648",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5683931,
+            "displayName": "WSTF regulates the H2A.X DNA damage response via a novel tyrosine kinase activity",
+            "title": "WSTF regulates the H2A.X DNA damage response via a novel tyrosine kinase activity",
+            "journal": "Nature",
+            "pages": "57-62",
+            "pubMedIdentifier": 19092802,
+            "volume": 457,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19092802",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5682526,
+            "displayName": "Structural mechanism of the phosphorylation-dependent dimerization of the MDC1 forkhead-associated domain",
+            "title": "Structural mechanism of the phosphorylation-dependent dimerization of the MDC1 forkhead-associated domain",
+            "journal": "Nucleic Acids Res.",
+            "pages": "3898-912",
+            "pubMedIdentifier": 22234877,
+            "volume": 40,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22234877",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 83590,
+            "displayName": "DNA double-stranded breaks induce histone H2AX phosphorylation on serine 139.",
+            "title": "DNA double-stranded breaks induce histone H2AX phosphorylation on serine 139.",
+            "journal": "J Biol Chem",
+            "pages": "5858-68",
+            "pubMedIdentifier": 9488723,
+            "volume": 273,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9488723",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5687895,
+            "displayName": "Activation of the cellular DNA damage response in the absence of DNA lesions",
+            "title": "Activation of the cellular DNA damage response in the absence of DNA lesions",
+            "journal": "Science",
+            "pages": "1507-10",
+            "pubMedIdentifier": 18483401,
+            "volume": 320,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18483401",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5683603,
+            "displayName": "Ubc13/Rnf8 ubiquitin ligases control foci formation of the Rap80/Abraxas/Brca1/Brcc36 complex in response to DNA damage",
+            "title": "Ubc13/Rnf8 ubiquitin ligases control foci formation of the Rap80/Abraxas/Brca1/Brcc36 complex in response to DNA damage",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "20759-63",
+            "pubMedIdentifier": 18077395,
+            "volume": 104,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18077395",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 914123,
+            "displayName": "ATM phosphorylates histone H2AX in response to DNA double-strand breaks",
+            "title": "ATM phosphorylates histone H2AX in response to DNA double-strand breaks",
+            "journal": "J Biol Chem",
+            "pages": "42462-7",
+            "pubMedIdentifier": 11571274,
+            "volume": 276,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11571274",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/R-HSA-5693565.3",
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2023-03-29",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "diseasePathways": [
+      {
+        "dbId": 9699150,
+        "displayName": "Defective DNA double strand break response due to BARD1 loss of function",
+        "stId": "R-HSA-9699150",
+        "stIdVersion": "R-HSA-9699150.3",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Defective DNA double strand break response due to BARD1 loss of function"
+        ],
+        "releaseDate": "2020-12-08",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12000628,
+            "displayName": "Mondo:0004992",
+            "databaseName": "Mondo",
+            "identifier": "0004992",
+            "url": "https://monarchinitiative.org/MONDO:0004992",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9707083,
+            "displayName": "Cancer predisposing missense and protein truncating BARD1 mutations in non-BRCA1 or BRCA2 breast cancer families",
+            "title": "Cancer predisposing missense and protein truncating BARD1 mutations in non-BRCA1 or BRCA2 breast cancer families",
+            "journal": "Hum Mutat",
+            "pages": "E1175-85",
+            "pubMedIdentifier": 20077502,
+            "volume": 31,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20077502",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9699157,
+            "displayName": "Functional Analysis of BARD1 Missense Variants in Homology-Directed Repair of DNA Double Strand Breaks",
+            "title": "Functional Analysis of BARD1 Missense Variants in Homology-Directed Repair of DNA Double Strand Breaks",
+            "journal": "Hum. Mutat.",
+            "pages": "1205-14",
+            "pubMedIdentifier": 26350354,
+            "volume": 36,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/26350354",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9699159,
+            "displayName": "Enhancement of BRCA1 E3 ubiquitin ligase activity through direct interaction with the BARD1 protein",
+            "title": "Enhancement of BRCA1 E3 ubiquitin ligase activity through direct interaction with the BARD1 protein",
+            "journal": "J. Biol. Chem.",
+            "pages": "5255-63",
+            "pubMedIdentifier": 12431996,
+            "volume": 278,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12431996",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9707078,
+            "displayName": "Literature Review of <i>BARD1</i> as a Cancer Predisposing Gene with a Focus on Breast and Ovarian Cancers",
+            "title": "Literature Review of <i>BARD1</i> as a Cancer Predisposing Gene with a Focus on Breast and Ovarian Cancers",
+            "journal": "Genes (Basel)",
+            "pubMedIdentifier": 32726901,
+            "volume": 11,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/32726901",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5659798,
+            "displayName": "Loss of Bard1, the heterodimeric partner of the Brca1 tumor suppressor, results in early embryonic lethality and chromosomal instability",
+            "title": "Loss of Bard1, the heterodimeric partner of the Brca1 tumor suppressor, results in early embryonic lethality and chromosomal instability",
+            "journal": "Mol. Cell. Biol.",
+            "pages": "5056-63",
+            "pubMedIdentifier": 12832489,
+            "volume": 23,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12832489",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/R-HSA-9699150.1",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "normalPathway": 5693606,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 9663199,
+        "displayName": "Defective DNA double strand break response due to BRCA1 loss of function",
+        "stId": "R-HSA-9663199",
+        "stIdVersion": "R-HSA-9663199.3",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Defective DNA double strand break response due to BRCA1 loss of function"
+        ],
+        "releaseDate": "2020-12-08",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9700984,
+            "displayName": "BRCA1 and BRCA2: different roles in a common pathway of genome protection",
+            "title": "BRCA1 and BRCA2: different roles in a common pathway of genome protection",
+            "journal": "Nat. Rev. Cancer",
+            "pages": "68-78",
+            "pubMedIdentifier": 22193408,
+            "volume": 12,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22193408",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9706961,
+            "displayName": "BRCA1 tumor suppression depends on BRCT phosphoprotein binding, but not its E3 ligase activity",
+            "title": "BRCA1 tumor suppression depends on BRCT phosphoprotein binding, but not its E3 ligase activity",
+            "journal": "Science",
+            "pages": "525-8",
+            "pubMedIdentifier": 22034435,
+            "volume": 334,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22034435",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9700977,
+            "displayName": "BRCA1 RING domain cancer-predisposing mutations. Structural consequences and effects on protein-protein interactions",
+            "title": "BRCA1 RING domain cancer-predisposing mutations. Structural consequences and effects on protein-protein interactions",
+            "journal": "J. Biol. Chem.",
+            "pages": "41399-406",
+            "pubMedIdentifier": 11526114,
+            "volume": 276,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11526114",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5659810,
+            "displayName": "Identification of a RING protein that can interact in vivo with the BRCA1 gene product",
+            "title": "Identification of a RING protein that can interact in vivo with the BRCA1 gene product",
+            "journal": "Nat. Genet.",
+            "pages": "430-40",
+            "pubMedIdentifier": 8944023,
+            "volume": 14,
+            "year": 1996,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8944023",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9663191,
+            "displayName": "Identification of breast tumor mutations in BRCA1 that abolish its function in homologous DNA recombination",
+            "title": "Identification of breast tumor mutations in BRCA1 that abolish its function in homologous DNA recombination",
+            "journal": "Cancer Res.",
+            "pages": "988-95",
+            "pubMedIdentifier": 20103620,
+            "volume": 70,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20103620",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/R-HSA-9663199.1",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "normalPathway": 5693606,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

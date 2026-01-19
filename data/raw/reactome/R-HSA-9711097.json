@@ -1,0 +1,1435 @@
+{
+  "pathway_id": "R-HSA-9711097",
+  "details": {
+    "dbId": 9711097,
+    "displayName": "Cellular response to starvation",
+    "stId": "R-HSA-9711097",
+    "stIdVersion": "R-HSA-9711097.5",
+    "created": {
+      "dbId": 9711127,
+      "displayName": "Stephan, Ralf, 2021-01-13",
+      "dateTime": "2021-01-13 10:17:26",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 11054342,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 08:41:05",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 3,
+    "name": [
+      "Cellular response to starvation"
+    ],
+    "releaseDate": "2021-03-23",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 9707568,
+        "displayName": "Stephan, Ralf, 2020-11-19",
+        "dateTime": "2020-11-19 11:30:09",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 9715957,
+        "displayName": "D'Eustachio, Peter, 2021-02-19",
+        "dateTime": "2021-02-19 09:04:59",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 2262752,
+        "displayName": "Cellular responses to stress",
+        "stId": "R-HSA-2262752",
+        "stIdVersion": "R-HSA-2262752.13",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 6,
+        "name": [
+          "Cellular responses to stress"
+        ],
+        "releaseDate": "2012-06-12",
+        "releaseStatus": "UPDATED",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 2265563,
+            "displayName": "Molecular and evolutionary basis of the cellular stress response",
+            "title": "Molecular and evolutionary basis of the cellular stress response",
+            "journal": "Annu. Rev. Physiol.",
+            "pages": "225-57",
+            "pubMedIdentifier": 15709958,
+            "volume": 67,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15709958",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2023-09-13",
+        "hasEvent": [
+          9711097
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "figure": [
+      {
+        "dbId": 9729925,
+        "displayName": "/figures/ehld/R-HSA-9711097.svg",
+        "url": "/figures/ehld/R-HSA-9711097.svg",
+        "className": "Figure",
+        "schemaClass": "Figure"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 6215,
+      "displayName": "cellular response to starvation",
+      "accession": "0009267",
+      "databaseName": "GO",
+      "definition": "Any process that results in a change in state or activity of a cell (in terms of movement, secretion, enzyme production, gene expression, etc.) as a result of deprivation of nourishment.",
+      "name": "cellular response to starvation",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0009267",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 9647564,
+        "displayName": "The Rheb switch 2 segment is critical for signaling to target of rapamycin complex 1",
+        "title": "The Rheb switch 2 segment is critical for signaling to target of rapamycin complex 1",
+        "journal": "J. Biol. Chem.",
+        "pages": "18542-51",
+        "pubMedIdentifier": 17470430,
+        "volume": 282,
+        "year": 2007,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/17470430",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5672040,
+        "displayName": "Regulation of TORC1 in response to amino acid starvation via lysosomal recruitment of TSC2",
+        "title": "Regulation of TORC1 in response to amino acid starvation via lysosomal recruitment of TSC2",
+        "journal": "Cell",
+        "pages": "786-99",
+        "pubMedIdentifier": 24529380,
+        "volume": 156,
+        "year": 2014,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/24529380",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9647598,
+        "displayName": "Twenty-five years of mTOR: Uncovering the link from nutrients to growth",
+        "title": "Twenty-five years of mTOR: Uncovering the link from nutrients to growth",
+        "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+        "pages": "11818-11825",
+        "pubMedIdentifier": 29078414,
+        "volume": 114,
+        "year": 2017,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/29078414",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9647592,
+        "displayName": "The Dawn of the Age of Amino Acid Sensors for the mTORC1 Pathway",
+        "title": "The Dawn of the Age of Amino Acid Sensors for the mTORC1 Pathway",
+        "journal": "Cell Metab.",
+        "pages": "301-309",
+        "pubMedIdentifier": 28768171,
+        "volume": 26,
+        "year": 2017,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/28768171",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9647561,
+        "displayName": "Mechanisms of mTORC1 activation by RHEB and inhibition by PRAS40",
+        "title": "Mechanisms of mTORC1 activation by RHEB and inhibition by PRAS40",
+        "journal": "Nature",
+        "pages": "368-373",
+        "pubMedIdentifier": 29236692,
+        "volume": 552,
+        "year": 2017,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/29236692",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9645578,
+        "displayName": "Keeping the eIF2 alpha kinase Gcn2 in check",
+        "title": "Keeping the eIF2 alpha kinase Gcn2 in check",
+        "journal": "Biochim. Biophys. Acta",
+        "pages": "1948-68",
+        "pubMedIdentifier": 24732012,
+        "volume": 1843,
+        "year": 2014,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/24732012",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9633771,
+        "displayName": "Amino acid sensing in dietary-restriction-mediated longevity: roles of signal-transducing kinases GCN2 and TOR",
+        "title": "Amino acid sensing in dietary-restriction-mediated longevity: roles of signal-transducing kinases GCN2 and TOR",
+        "journal": "Biochem. J.",
+        "pages": "1-10",
+        "pubMedIdentifier": 23216249,
+        "volume": 449,
+        "year": 2013,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/23216249",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9647595,
+        "displayName": "mTOR signaling in stem and progenitor cells",
+        "title": "mTOR signaling in stem and progenitor cells",
+        "journal": "Development",
+        "pubMedIdentifier": 29311260,
+        "volume": 145,
+        "year": 2018,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/29311260",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9645572,
+        "displayName": "Surviving Stress: Modulation of ATF4-Mediated Stress Responses in Normal and Malignant Cells",
+        "title": "Surviving Stress: Modulation of ATF4-Mediated Stress Responses in Normal and Malignant Cells",
+        "journal": "Trends Endocrinol. Metab.",
+        "pages": "794-806",
+        "pubMedIdentifier": 28797581,
+        "volume": 28,
+        "year": 2017,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/28797581",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9647589,
+        "displayName": "Lysosomal Regulation of mTORC1 by Amino Acids in Mammalian Cells",
+        "title": "Lysosomal Regulation of mTORC1 by Amino Acids in Mammalian Cells",
+        "journal": "Biomolecules",
+        "pubMedIdentifier": 28686218,
+        "volume": 7,
+        "year": 2017,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/28686218",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9647590,
+        "displayName": "mTOR as a central hub of nutrient signalling and cell growth",
+        "title": "mTOR as a central hub of nutrient signalling and cell growth",
+        "journal": "Nat. Cell Biol.",
+        "pages": "63-71",
+        "pubMedIdentifier": 30602761,
+        "volume": 21,
+        "year": 2019,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/30602761",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9645574,
+        "displayName": "Molecular mechanisms involved in the adaptation to amino acid limitation in mammals",
+        "title": "Molecular mechanisms involved in the adaptation to amino acid limitation in mammals",
+        "journal": "Biochimie",
+        "pages": "736-45",
+        "pubMedIdentifier": 20188139,
+        "volume": 92,
+        "year": 2010,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/20188139",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9633826,
+        "displayName": "Amino acid homeostasis and signalling in mammalian cells and organisms",
+        "title": "Amino acid homeostasis and signalling in mammalian cells and organisms",
+        "journal": "Biochem. J.",
+        "pages": "1935-1963",
+        "pubMedIdentifier": 28546457,
+        "volume": 474,
+        "year": 2017,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/28546457",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9646563,
+        "displayName": "Rheb binding to mammalian target of rapamycin (mTOR) is regulated by amino acid sufficiency",
+        "title": "Rheb binding to mammalian target of rapamycin (mTOR) is regulated by amino acid sufficiency",
+        "journal": "J. Biol. Chem.",
+        "pages": "23433-6",
+        "pubMedIdentifier": 15878852,
+        "volume": 280,
+        "year": 2005,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/15878852",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9645571,
+        "displayName": "The transcription factor network associated with the amino acid response in mammalian cells",
+        "title": "The transcription factor network associated with the amino acid response in mammalian cells",
+        "journal": "Adv Nutr",
+        "pages": "295-306",
+        "pubMedIdentifier": 22585903,
+        "volume": 3,
+        "year": 2012,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/22585903",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9645567,
+        "displayName": "Role of eIF2α Kinases in Translational Control and Adaptation to Cellular Stress",
+        "title": "Role of eIF2α Kinases in Translational Control and Adaptation to Cellular Stress",
+        "journal": "Cold Spring Harb Perspect Biol",
+        "pubMedIdentifier": 29440070,
+        "volume": 10,
+        "year": 2018,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/29440070",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9635263,
+        "displayName": "GCN2 whets the appetite for amino acids",
+        "title": "GCN2 whets the appetite for amino acids",
+        "journal": "Mol. Cell",
+        "pages": "141-2",
+        "pubMedIdentifier": 15837415,
+        "volume": 18,
+        "year": 2005,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/15837415",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9647579,
+        "displayName": "Recent advances in understanding of amino acid signaling to mTORC1 activation",
+        "title": "Recent advances in understanding of amino acid signaling to mTORC1 activation",
+        "journal": "Front Biosci (Landmark Ed)",
+        "pages": "971-982",
+        "pubMedIdentifier": 30844724,
+        "volume": 24,
+        "year": 2019,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/30844724",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 376999,
+        "displayName": "Rheb binds and regulates the mTOR kinase",
+        "title": "Rheb binds and regulates the mTOR kinase",
+        "journal": "Curr Biol",
+        "pages": "702-13",
+        "pubMedIdentifier": 15854902,
+        "volume": 15,
+        "year": 2005,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/15854902",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9647571,
+        "displayName": "Analysis of mTOR signaling by the small G-proteins, Rheb and RhebL1",
+        "title": "Analysis of mTOR signaling by the small G-proteins, Rheb and RhebL1",
+        "journal": "FEBS Lett.",
+        "pages": "4763-8",
+        "pubMedIdentifier": 16098514,
+        "volume": 579,
+        "year": 2005,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/16098514",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 11081963,
+        "displayName": "Cellular response to starvation",
+        "stId": "R-SCE-9711097",
+        "stIdVersion": "R-SCE-9711097.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cellular response to starvation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          9711097
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11053800,
+        "displayName": "Cellular response to starvation",
+        "stId": "R-SPO-9711097",
+        "stIdVersion": "R-SPO-9711097.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cellular response to starvation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          9711097
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11025058,
+        "displayName": "Cellular response to starvation",
+        "stId": "R-DDI-9711097",
+        "stIdVersion": "R-DDI-9711097.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cellular response to starvation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          9711097
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10970446,
+        "displayName": "Cellular response to starvation",
+        "stId": "R-CEL-9711097",
+        "stIdVersion": "R-CEL-9711097.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cellular response to starvation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          9711097
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10888215,
+        "displayName": "Cellular response to starvation",
+        "stId": "R-DME-9711097",
+        "stIdVersion": "R-DME-9711097.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cellular response to starvation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          9711097
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10803924,
+        "displayName": "Cellular response to starvation",
+        "stId": "R-GGA-9711097",
+        "stIdVersion": "R-GGA-9711097.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cellular response to starvation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          9711097
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10707635,
+        "displayName": "Cellular response to starvation",
+        "stId": "R-XTR-9711097",
+        "stIdVersion": "R-XTR-9711097.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cellular response to starvation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          9711097
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10627319,
+        "displayName": "Cellular response to starvation",
+        "stId": "R-DRE-9711097",
+        "stIdVersion": "R-DRE-9711097.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cellular response to starvation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          9711097
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10536178,
+        "displayName": "Cellular response to starvation",
+        "stId": "R-SSC-9711097",
+        "stIdVersion": "R-SSC-9711097.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cellular response to starvation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          9711097
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10424115,
+        "displayName": "Cellular response to starvation",
+        "stId": "R-BTA-9711097",
+        "stIdVersion": "R-BTA-9711097.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cellular response to starvation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          9711097
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10310618,
+        "displayName": "Cellular response to starvation",
+        "stId": "R-CFA-9711097",
+        "stIdVersion": "R-CFA-9711097.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cellular response to starvation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          9711097
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10204707,
+        "displayName": "Cellular response to starvation",
+        "stId": "R-RNO-9711097",
+        "stIdVersion": "R-RNO-9711097.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cellular response to starvation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          9711097
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10089309,
+        "displayName": "Cellular response to starvation",
+        "stId": "R-MMU-9711097",
+        "stIdVersion": "R-MMU-9711097.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cellular response to starvation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          9711097
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      9715957
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 9711096,
+        "displayName": "Deprivation of nutrients triggers diverse short- and long te...",
+        "text": "Deprivation of nutrients triggers diverse short- and long terms adaptations in cells. Here we have annotated two aspects of cellular responses to amino acid deprivation, ones mediated by EIF2AK4 and ones mediated by mTORC.<br><br>EIF2AK4 (GCN2) senses amino acid deficiency by binding uncharged tRNAs near the ribosome, and phosphorylating EIF2S1 (reviewed in Chaveroux et al. 2010, Castilho et al. 2014, Gallinetti et al. 2013, Bröer and Bröer 2017, Wek 2018). This reduces translation of most mRNAs but increases translation of mRNAs, notably ATF4, that mediate stress responses (reviewed in Kilberg et al. 2012, Wortel et al. 2017; Dever and Hinnebusch 2005).<br><br>The mTORC1 complex acts as an integrator that regulates translation, lipid synthesis, autophagy, and cell growth in response to multiple inputs, notably glucose, oxygen, amino acids, and growth factors such as insulin (reviewed in Sabatini 2017, Meng et al. 2018, Kim and Guan 2019).<br><br>MTOR, the kinase subunit of mTORC1, is activated by interaction with RHEB:GTP at the cytosolic face of lysosomal membrane (Long et al. 2005, Tee et al. 2005, Long et al. 2007, Yang et al. 2017). This process is regulated by various individual amino acids (reviewed in Zhuang et al. 2019, Wolfson and Sabatini 2017, Yao et al. 2017) and is reversed in response to the removal of amino acids, through the action of TSC1 (Demetriades et al. 2014).",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9775867,
+        "displayName": "Update Tracker - [Pathway:9711097] Cellular response to starvation - v78:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          9711097
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": true,
+    "hasEHLD": true,
+    "lastUpdatedDate": "2021-09-15",
+    "hasEvent": [
+      {
+        "dbId": 9633012,
+        "displayName": "Response of EIF2AK4 (GCN2) to amino acid deficiency",
+        "stId": "R-HSA-9633012",
+        "stIdVersion": "R-HSA-9633012.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Response of EIF2AK4 (GCN2) to amino acid deficiency"
+        ],
+        "releaseDate": "2019-12-10",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9711097
+        ],
+        "literatureReference": [
+          9645578,
+          9633771,
+          9645572,
+          9645574,
+          9633826,
+          9645571,
+          9645567,
+          9635263,
+          {
+            "dbId": 9645582,
+            "displayName": "The integrated stress response",
+            "title": "The integrated stress response",
+            "journal": "EMBO Rep.",
+            "pages": "1374-1395",
+            "pubMedIdentifier": 27629041,
+            "volume": 17,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27629041",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9635215,
+            "displayName": "Uncharged tRNA and sensing of amino acid deficiency in mammalian piriform cortex",
+            "title": "Uncharged tRNA and sensing of amino acid deficiency in mammalian piriform cortex",
+            "journal": "Science",
+            "pages": "1776-8",
+            "pubMedIdentifier": 15774759,
+            "volume": 307,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15774759",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9635304,
+            "displayName": "Re-examination of Dietary Amino Acid Sensing Reveals a GCN2-Independent Mechanism",
+            "title": "Re-examination of Dietary Amino Acid Sensing Reveals a GCN2-Independent Mechanism",
+            "journal": "Cell Rep",
+            "pages": "1081-1089",
+            "pubMedIdentifier": 26526991,
+            "volume": 13,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/26526991",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9635270,
+            "displayName": "Coping with stress: eIF2 kinases and translational control",
+            "title": "Coping with stress: eIF2 kinases and translational control",
+            "journal": "Biochem. Soc. Trans.",
+            "pages": "7-11",
+            "pubMedIdentifier": 16246168,
+            "volume": 34,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16246168",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9645575,
+            "displayName": "Translational control by 5'-untranslated regions of eukaryotic mRNAs",
+            "title": "Translational control by 5'-untranslated regions of eukaryotic mRNAs",
+            "journal": "Science",
+            "pages": "1413-6",
+            "pubMedIdentifier": 27313038,
+            "volume": 352,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27313038",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5672805,
+            "displayName": "Regulation of translation initiation in eukaryotes: mechanisms and biological targets",
+            "title": "Regulation of translation initiation in eukaryotes: mechanisms and biological targets",
+            "journal": "Cell",
+            "pages": "731-45",
+            "pubMedIdentifier": 19239892,
+            "volume": 136,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19239892",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9635264,
+            "displayName": "The eIF-2 alpha kinases: regulators of protein synthesis in starvation and stress",
+            "title": "The eIF-2 alpha kinases: regulators of protein synthesis in starvation and stress",
+            "journal": "Semin. Cell Biol.",
+            "pages": "417-26",
+            "pubMedIdentifier": 7711290,
+            "volume": 5,
+            "year": 1994,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7711290",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9645377,
+            "displayName": "Measuring the Ability of Mice to Sense Dietary Essential Amino Acid Deficiency: The Importance of Amino Acid Status and Timing",
+            "title": "Measuring the Ability of Mice to Sense Dietary Essential Amino Acid Deficiency: The Importance of Amino Acid Status and Timing",
+            "journal": "Cell Rep",
+            "pages": "2049-2050",
+            "pubMedIdentifier": 27558824,
+            "volume": 16,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27558824",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9635265,
+            "displayName": "The eIF2α kinases: their structures and functions",
+            "title": "The eIF2α kinases: their structures and functions",
+            "journal": "Cell. Mol. Life Sci.",
+            "pages": "3493-511",
+            "pubMedIdentifier": 23354059,
+            "volume": 70,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23354059",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 381002,
+            "displayName": "Reinitiation involving upstream ORFs regulates ATF4 mRNA translation in mammalian cells",
+            "title": "Reinitiation involving upstream ORFs regulates ATF4 mRNA translation in mammalian cells",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "11269-74",
+            "pubMedIdentifier": 15277680,
+            "volume": 101,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15277680",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9635261,
+            "displayName": "The GCN2 kinase biases feeding behavior to maintain amino acid homeostasis in omnivores",
+            "title": "The GCN2 kinase biases feeding behavior to maintain amino acid homeostasis in omnivores",
+            "journal": "Cell Metab.",
+            "pages": "273-7",
+            "pubMedIdentifier": 16054071,
+            "volume": 1,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16054071",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/R-HSA-9633012.1",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-09-15",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 9639288,
+        "displayName": "Amino acids regulate mTORC1",
+        "stId": "R-HSA-9639288",
+        "stIdVersion": "R-HSA-9639288.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Amino acids regulate mTORC1"
+        ],
+        "releaseDate": "2019-09-10",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9711097
+        ],
+        "literatureReference": [
+          9647564,
+          5672040,
+          9647598,
+          9647592,
+          9647561,
+          9647595,
+          9647589,
+          9647590,
+          9646563,
+          9647579,
+          376999,
+          9647571,
+          {
+            "dbId": 9646226,
+            "displayName": "mTORC1 Activator SLC38A9 Is Required to Efflux Essential Amino Acids from Lysosomes and Use Protein as a Nutrient",
+            "title": "mTORC1 Activator SLC38A9 Is Required to Efflux Essential Amino Acids from Lysosomes and Use Protein as a Nutrient",
+            "journal": "Cell",
+            "pages": "642-654.e12",
+            "pubMedIdentifier": 29053970,
+            "volume": 171,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29053970",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8952719,
+            "displayName": "SLC38A9 is a component of the lysosomal amino acid sensing machinery that controls mTORC1",
+            "title": "SLC38A9 is a component of the lysosomal amino acid sensing machinery that controls mTORC1",
+            "journal": "Nature",
+            "pages": "477-81",
+            "pubMedIdentifier": 25561175,
+            "volume": 519,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25561175",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9647576,
+            "displayName": "Amino Acid Availability Modulates Vacuolar H+-ATPase Assembly",
+            "title": "Amino Acid Availability Modulates Vacuolar H+-ATPase Assembly",
+            "journal": "J. Biol. Chem.",
+            "pages": "27360-9",
+            "pubMedIdentifier": 26378229,
+            "volume": 290,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/26378229",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9640286,
+            "displayName": "SAMTOR is an S-adenosylmethionine sensor for the mTORC1 pathway",
+            "title": "SAMTOR is an S-adenosylmethionine sensor for the mTORC1 pathway",
+            "journal": "Science",
+            "pages": "813-818",
+            "pubMedIdentifier": 29123071,
+            "volume": 358,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29123071",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8952709,
+            "displayName": "Metabolism. Lysosomal amino acid transporter SLC38A9 signals arginine sufficiency to mTORC1",
+            "title": "Metabolism. Lysosomal amino acid transporter SLC38A9 signals arginine sufficiency to mTORC1",
+            "journal": "Science",
+            "pages": "188-94",
+            "pubMedIdentifier": 25567906,
+            "volume": 347,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25567906",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9647581,
+            "displayName": "Metabolism. Differential regulation of mTORC1 by leucine and glutamine",
+            "title": "Metabolism. Differential regulation of mTORC1 by leucine and glutamine",
+            "journal": "Science",
+            "pages": "194-8",
+            "pubMedIdentifier": 25567907,
+            "volume": 347,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25567907",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9640284,
+            "displayName": "Ragulator and SLC38A9 activate the Rag GTPases through noncanonical GEF mechanisms",
+            "title": "Ragulator and SLC38A9 activate the Rag GTPases through noncanonical GEF mechanisms",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "9545-9550",
+            "pubMedIdentifier": 30181260,
+            "volume": 115,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/30181260",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5653913,
+            "displayName": "Ragulator-Rag complex targets mTORC1 to the lysosomal surface and is necessary for its activation by amino acids",
+            "title": "Ragulator-Rag complex targets mTORC1 to the lysosomal surface and is necessary for its activation by amino acids",
+            "journal": "Cell",
+            "pages": "290-303",
+            "pubMedIdentifier": 20381137,
+            "volume": 141,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20381137",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9646210,
+            "displayName": "Mechanism of arginine sensing by CASTOR1 upstream of mTORC1",
+            "title": "Mechanism of arginine sensing by CASTOR1 upstream of mTORC1",
+            "journal": "Nature",
+            "pages": "229-33",
+            "pubMedIdentifier": 27487210,
+            "volume": 536,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27487210",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9646209,
+            "displayName": "Structural mechanism for the arginine sensing and regulation of CASTOR1 in the mTORC1 signaling pathway",
+            "title": "Structural mechanism for the arginine sensing and regulation of CASTOR1 in the mTORC1 signaling pathway",
+            "journal": "Cell Discov",
+            "pages": "16051",
+            "pubMedIdentifier": 28066558,
+            "volume": 2,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28066558",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9646208,
+            "displayName": "Sestrins inhibit mTORC1 kinase activation through the GATOR complex",
+            "title": "Sestrins inhibit mTORC1 kinase activation through the GATOR complex",
+            "journal": "Cell Rep",
+            "pages": "1281-91",
+            "pubMedIdentifier": 25457612,
+            "volume": 9,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25457612",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9646214,
+            "displayName": "The Sestrins interact with GATOR2 to negatively regulate the amino-acid-sensing pathway upstream of mTORC1",
+            "title": "The Sestrins interact with GATOR2 to negatively regulate the amino-acid-sensing pathway upstream of mTORC1",
+            "journal": "Cell Rep",
+            "pages": "1-8",
+            "pubMedIdentifier": 25263562,
+            "volume": 9,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25263562",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9646213,
+            "displayName": "Structural insight into the arginine-binding specificity of CASTOR1 in amino acid-dependent mTORC1 signaling",
+            "title": "Structural insight into the arginine-binding specificity of CASTOR1 in amino acid-dependent mTORC1 signaling",
+            "journal": "Cell Discov",
+            "pages": "16035",
+            "pubMedIdentifier": 27648300,
+            "volume": 2,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27648300",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9646218,
+            "displayName": "The CASTOR Proteins Are Arginine Sensors for the mTORC1 Pathway",
+            "title": "The CASTOR Proteins Are Arginine Sensors for the mTORC1 Pathway",
+            "journal": "Cell",
+            "pages": "153-164",
+            "pubMedIdentifier": 26972053,
+            "volume": 165,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/26972053",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9639282,
+            "displayName": "Sestrin2 is a leucine sensor for the mTORC1 pathway",
+            "title": "Sestrin2 is a leucine sensor for the mTORC1 pathway",
+            "journal": "Science",
+            "pages": "43-8",
+            "pubMedIdentifier": 26449471,
+            "volume": 351,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/26449471",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9639285,
+            "displayName": "Structural basis for leucine sensing by the Sestrin2-mTORC1 pathway",
+            "title": "Structural basis for leucine sensing by the Sestrin2-mTORC1 pathway",
+            "journal": "Science",
+            "pages": "53-8",
+            "pubMedIdentifier": 26586190,
+            "volume": 351,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/26586190",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9646267,
+            "displayName": "KICSTOR recruits GATOR1 to the lysosome and is necessary for nutrients to regulate mTORC1",
+            "title": "KICSTOR recruits GATOR1 to the lysosome and is necessary for nutrients to regulate mTORC1",
+            "journal": "Nature",
+            "pages": "438-442",
+            "pubMedIdentifier": 28199306,
+            "volume": 543,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28199306",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5653951,
+            "displayName": "The Rag GTPases bind raptor and mediate amino acid signaling to mTORC1",
+            "title": "The Rag GTPases bind raptor and mediate amino acid signaling to mTORC1",
+            "journal": "Science",
+            "pages": "1496-501",
+            "pubMedIdentifier": 18497260,
+            "volume": 320,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18497260",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9646240,
+            "displayName": "A nutrient-induced affinity switch controls mTORC1 activation by its Rag GTPase-Ragulator lysosomal scaffold",
+            "title": "A nutrient-induced affinity switch controls mTORC1 activation by its Rag GTPase-Ragulator lysosomal scaffold",
+            "journal": "Nat. Cell Biol.",
+            "pages": "1052-1063",
+            "pubMedIdentifier": 30061680,
+            "volume": 20,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/30061680",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9646247,
+            "displayName": "Intersubunit Crosstalk in the Rag GTPase Heterodimer Enables mTORC1 to Respond Rapidly to Amino Acid Availability",
+            "title": "Intersubunit Crosstalk in the Rag GTPase Heterodimer Enables mTORC1 to Respond Rapidly to Amino Acid Availability",
+            "journal": "Mol. Cell",
+            "pages": "552-565.e8",
+            "pubMedIdentifier": 29056322,
+            "volume": 68,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29056322",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9646571,
+            "displayName": "Regulation of TORC1 by Rag GTPases in nutrient response",
+            "title": "Regulation of TORC1 by Rag GTPases in nutrient response",
+            "journal": "Nat. Cell Biol.",
+            "pages": "935-45",
+            "pubMedIdentifier": 18604198,
+            "volume": 10,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18604198",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9646570,
+            "displayName": "mTORC1 senses lysosomal amino acids through an inside-out mechanism that requires the vacuolar H(+)-ATPase",
+            "title": "mTORC1 senses lysosomal amino acids through an inside-out mechanism that requires the vacuolar H(+)-ATPase",
+            "journal": "Science",
+            "pages": "678-83",
+            "pubMedIdentifier": 22053050,
+            "volume": 334,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22053050",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/R-HSA-9639288.1",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

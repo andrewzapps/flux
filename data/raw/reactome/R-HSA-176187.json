@@ -1,0 +1,1366 @@
+{
+  "pathway_id": "R-HSA-176187",
+  "details": {
+    "dbId": 176187,
+    "displayName": "Activation of ATR in response to replication stress",
+    "stId": "R-HSA-176187",
+    "stIdVersion": "R-HSA-176187.4",
+    "created": {
+      "dbId": 176246,
+      "displayName": "D'Eustachio, P, 2006-03-03 16:44:08",
+      "dateTime": "2006-03-03 21:44:08",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 12838712,
+      "displayName": "Weiser, Joel, 2025-10-24",
+      "dateTime": "2025-10-24 18:04:13",
+      "note": "BioModels reference database creation",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "Activation of ATR in response to replication stress"
+    ],
+    "releaseDate": "2006-04-24",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 176227,
+        "displayName": "Borowiec, JA, 2006-02-25 17:40:15",
+        "dateTime": "2006-02-25 22:40:15",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "crossReference": [
+      {
+        "dbId": 12838788,
+        "displayName": "BioModels Database:BIOMD0000000939",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000939",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000939",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 176160,
+        "displayName": "D'Eustachio, P, 2006-02-25 17:41:28",
+        "dateTime": "2006-02-25 22:41:28",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 69481,
+        "displayName": "G2/M Checkpoints",
+        "stId": "R-HSA-69481",
+        "stIdVersion": "R-HSA-69481.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "G2/M Checkpoints"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12838788
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/REACT_828.2",
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-09-15",
+        "hasEvent": [
+          176187
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "figure": [
+      {
+        "dbId": 176321,
+        "displayName": "/figures/ATR_loading.jpg",
+        "url": "/figures/ATR_loading.jpg",
+        "className": "Figure",
+        "schemaClass": "Figure"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 7962,
+      "displayName": "DNA replication",
+      "accession": "0006260",
+      "databaseName": "GO",
+      "definition": "The cellular metabolic process in which a cell duplicates one or more molecules of DNA. DNA replication begins when specific sequences, known as origins of replication, are recognized and bound by the origin recognition complex, and ends when the original DNA molecule has been completely duplicated and the copies topologically separated. The unit of replication usually corresponds to the genome of the cell, an organelle, or a virus. The template for replication can either be an existing DNA molecule or RNA.",
+      "name": "DNA replication",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0006260",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 176216,
+        "displayName": "Sensing DNA damage through ATRIP recognition of RPA-ssDNA complexes",
+        "title": "Sensing DNA damage through ATRIP recognition of RPA-ssDNA complexes",
+        "journal": "Science",
+        "pages": "1542-8",
+        "pubMedIdentifier": 12791985,
+        "volume": 300,
+        "year": 2003,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/12791985",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 11080451,
+        "displayName": "Activation of ATR in response to replication stress",
+        "stId": "R-SCE-176187",
+        "stIdVersion": "R-SCE-176187.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of ATR in response to replication stress"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          176187
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11052284,
+        "displayName": "Activation of ATR in response to replication stress",
+        "stId": "R-SPO-176187",
+        "stIdVersion": "R-SPO-176187.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of ATR in response to replication stress"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          176187
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11023130,
+        "displayName": "Activation of ATR in response to replication stress",
+        "stId": "R-DDI-176187",
+        "stIdVersion": "R-DDI-176187.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of ATR in response to replication stress"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          176187
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10967946,
+        "displayName": "Activation of ATR in response to replication stress",
+        "stId": "R-CEL-176187",
+        "stIdVersion": "R-CEL-176187.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of ATR in response to replication stress"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          176187
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10885541,
+        "displayName": "Activation of ATR in response to replication stress",
+        "stId": "R-DME-176187",
+        "stIdVersion": "R-DME-176187.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of ATR in response to replication stress"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          176187
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10800776,
+        "displayName": "Activation of ATR in response to replication stress",
+        "stId": "R-GGA-176187",
+        "stIdVersion": "R-GGA-176187.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of ATR in response to replication stress"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          176187
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10705559,
+        "displayName": "Activation of ATR in response to replication stress",
+        "stId": "R-XTR-176187",
+        "stIdVersion": "R-XTR-176187.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of ATR in response to replication stress"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          176187
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10625205,
+        "displayName": "Activation of ATR in response to replication stress",
+        "stId": "R-DRE-176187",
+        "stIdVersion": "R-DRE-176187.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of ATR in response to replication stress"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          176187
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10532938,
+        "displayName": "Activation of ATR in response to replication stress",
+        "stId": "R-SSC-176187",
+        "stIdVersion": "R-SSC-176187.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of ATR in response to replication stress"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          176187
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10421855,
+        "displayName": "Activation of ATR in response to replication stress",
+        "stId": "R-BTA-176187",
+        "stIdVersion": "R-BTA-176187.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of ATR in response to replication stress"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          176187
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10307412,
+        "displayName": "Activation of ATR in response to replication stress",
+        "stId": "R-CFA-176187",
+        "stIdVersion": "R-CFA-176187.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of ATR in response to replication stress"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          176187
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10201395,
+        "displayName": "Activation of ATR in response to replication stress",
+        "stId": "R-RNO-176187",
+        "stIdVersion": "R-RNO-176187.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of ATR in response to replication stress"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          176187
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10085983,
+        "displayName": "Activation of ATR in response to replication stress",
+        "stId": "R-MMU-176187",
+        "stIdVersion": "R-MMU-176187.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of ATR in response to replication stress"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          176187
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 176245,
+        "displayName": "Genotoxic stress caused by DNA damage or stalled replication...",
+        "text": "Genotoxic stress caused by DNA damage or stalled replication forks can lead to genomic instability. To guard against such instability, genotoxically-stressed cells activate checkpoint factors that halt or slow cell cycle progression. Among the pathways affected are DNA replication by reduction of replication origin firing, and mitosis by inhibiting activation of cyclin-dependent kinases (Cdks). A key factor involved in the response to stalled replication forks is the ATM- and rad3-related (ATR) kinase, a member of the phosphoinositide-3-kinase-related kinase (PIKK) family. Rather than responding to particular lesions in DNA, ATR and its binding partner ATRIP (ATR-interacting protein) sense replication fork stalling indirectly by associating with persistent ssDNA bound by RPA. These structures would be formed, for example, by dissociation of the replicative helicase from the leading or lagging strand DNA polymerase when the polymerase encounters a DNA lesion that blocks DNA synthesis. Along with  phosphorylating the downstream transducer kinase Chk1 and the tumor suppressor p53, activated ATR modifies numerous factors that regulate cell cycle progression or the repair of DNA damage. The persistent ssDNA also stimulates recruitment of the RFC-like Rad17-Rfc2-5 alternative clamp-loading complex, which subsequently loads the Rad9-Hus1-Rad1 complex onto the DNA. The latter '9-1-1' complex serves to facilitate Chk1 binding to the stalled replication fork, where Chk1 is phosphorylated by ATR and thereby activated. Upon activation, Chk1 can phosphorylate additional substrates including the Cdc25 family of phosphatases (Cdc25A, Cdc25B, and Cdc25C). These enzymes catalyze the removal of inhibitory phosphate residues from cyclin-dependent kinases (Cdks), allowing their activation. In particular, Cdc25A primarily functions at the G1/S transition to dephosphorylate Cdk2 at Thr 14 and Tyr 15, thus positively regulating the Cdk2-cyclin E complex for S-phase entry.  Cdc25A also has mitotic functions. Phosphorylation of Cdc25A at Ser125 by Chk1 leads to Cdc25A ubiquitination and degradation, thus inhibiting DNA replication origin firing. In contrast, Cdc25B and Cdc25C regulate the onset of mitosis through dephosphorylation and activation of Cdk1-cyclin B complexes. In response to replication stress, Chk1 phosphorylates Cdc25B and Cdc25C leading to Cdc25B/C complex formation with 14-3-3 proteins. As these complexes are sequestered in the cytoplasm, they are unable to activate the nuclear Cdk1-cyclin B complex for mitotic entry.<p>These events are outlined in the figure. Persistent single-stranded DNA associated with RPA binds claspin (A) and ATR:ATRIP (B), leading to claspin phosphorylation (C). In parallel, the same single-stranded DNA:RPA complex binds RAD17:RFC (D), enabling the loading of RAD9:HUS1:RAD1 (9-1-1) complex onto the DNA (E). The resulting complex of proteins can then repeatedly bind (F) and phosphorylate (G) CHK1, activating multiple copies of CHK1.",
+        "literatureReference": [
+          {
+            "dbId": 176205,
+            "displayName": "DNA damage checkpoints in mammals",
+            "title": "DNA damage checkpoints in mammals",
+            "journal": "Mutagenesis",
+            "pubMedIdentifier": 16314342,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16314342",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 176124,
+            "displayName": "The DNA damage response: sensing and signaling",
+            "title": "The DNA damage response: sensing and signaling",
+            "journal": "Curr Opin Cell Biol",
+            "pages": "629-33",
+            "pubMedIdentifier": 15530773,
+            "volume": 16,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15530773",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 176342,
+            "displayName": "Chk1 and Chk2 kinases in checkpoint control and cancer",
+            "title": "Chk1 and Chk2 kinases in checkpoint control and cancer",
+            "journal": "Cancer Cell",
+            "pages": "421-9",
+            "pubMedIdentifier": 12781359,
+            "volume": 3,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12781359",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9791681,
+        "displayName": "Update Tracker - [Pathway:176187] Activation of ATR in response to replication stress - v27:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          176187
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9789840,
+        "displayName": "Update Tracker - [Pathway:176187] Activation of ATR in response to replication stress - v37:[modifyText]",
+        "action": [
+          "modifyText"
+        ],
+        "updatedInstance": [
+          176187
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9789131,
+        "displayName": "Update Tracker - [Pathway:176187] Activation of ATR in response to replication stress - v38:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          176187
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9786466,
+        "displayName": "Update Tracker - [Pathway:176187] Activation of ATR in response to replication stress - v49:[modifyText]",
+        "action": [
+          "modifyText"
+        ],
+        "updatedInstance": [
+          176187
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2014-07-15",
+    "hasEvent": [
+      {
+        "dbId": 176175,
+        "displayName": "Stalling of DNA replication fork and RPA binding",
+        "stId": "R-HSA-176175",
+        "stIdVersion": "R-HSA-176175.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Stalling of DNA replication fork and RPA binding"
+        ],
+        "releaseDate": "2006-04-24",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          176187
+        ],
+        "literatureReference": [
+          {
+            "dbId": 176317,
+            "displayName": "Nuclear foci of mammalian recombination proteins are located at single-stranded DNA regions formed after DNA damage",
+            "title": "Nuclear foci of mammalian recombination proteins are located at single-stranded DNA regions formed after DNA damage",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "1921-6",
+            "pubMedIdentifier": 10051570,
+            "volume": 96,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10051570",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 176190,
+            "displayName": "Functional uncoupling of MCM helicase and DNA polymerase activities activates the ATR-dependent checkpoint",
+            "title": "Functional uncoupling of MCM helicase and DNA polymerase activities activates the ATR-dependent checkpoint",
+            "journal": "Genes Dev",
+            "pages": "1040-52",
+            "pubMedIdentifier": 15833913,
+            "volume": 19,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15833913",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 176266,
+            "displayName": "Human replication protein A binds single-stranded DNA in two distinct complexes",
+            "title": "Human replication protein A binds single-stranded DNA in two distinct complexes",
+            "journal": "Mol Cell Biol",
+            "pages": "3993-4001",
+            "pubMedIdentifier": 8196638,
+            "volume": 14,
+            "year": 1994,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8196638",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 176362,
+            "displayName": "Analysis of DNA replication forks encountering a pyrimidine dimer in the template to the leading strand",
+            "title": "Analysis of DNA replication forks encountering a pyrimidine dimer in the template to the leading strand",
+            "journal": "J Mol Biol",
+            "pages": "1207-18",
+            "pubMedIdentifier": 10373362,
+            "volume": 289,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10373362",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 176250,
+        "displayName": "Binding of ATR-ATRIP to the RPA-ssDNA complex",
+        "stId": "R-HSA-176250",
+        "stIdVersion": "R-HSA-176250.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Binding of ATR-ATRIP to the RPA-ssDNA complex"
+        ],
+        "releaseDate": "2005-06-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          176187
+        ],
+        "literatureReference": [
+          176216,
+          {
+            "dbId": 176285,
+            "displayName": "ATM- and cell cycle-dependent regulation of ATR in response to DNA double-strand breaks",
+            "title": "ATM- and cell cycle-dependent regulation of ATR in response to DNA double-strand breaks",
+            "journal": "Nat Cell Biol",
+            "pages": "37-45",
+            "pubMedIdentifier": 16327781,
+            "volume": 8,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16327781",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 176176,
+            "displayName": "ATRIP binding to replication protein A-single-stranded DNA promotes ATR-ATRIP localization but is dispensable for Chk1 phosphorylation",
+            "title": "ATRIP binding to replication protein A-single-stranded DNA promotes ATR-ATRIP localization but is dispensable for Chk1 phosphorylation",
+            "journal": "Mol Biol Cell",
+            "pages": "2372-81",
+            "pubMedIdentifier": 15743907,
+            "volume": 16,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15743907",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 176163,
+            "displayName": "ATRIP associates with replication protein A-coated ssDNA through multiple interactions",
+            "title": "ATRIP associates with replication protein A-coated ssDNA through multiple interactions",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "580-5",
+            "pubMedIdentifier": 16407120,
+            "volume": 103,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16407120",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 176101,
+        "displayName": "Recruitment of Rad17-RFC complex to DNA",
+        "stId": "R-HSA-176101",
+        "stIdVersion": "R-HSA-176101.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Recruitment of Rad17-RFC complex to DNA"
+        ],
+        "releaseDate": "2005-06-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          176187
+        ],
+        "literatureReference": [
+          {
+            "dbId": 176117,
+            "displayName": "Biochemical characterization of DNA damage checkpoint complexes: clamp loader and clamp complexes with specificity for 5' recessed DNA",
+            "title": "Biochemical characterization of DNA damage checkpoint complexes: clamp loader and clamp complexes with specificity for 5' recessed DNA",
+            "journal": "PLoS Biol",
+            "pages": "E33",
+            "pubMedIdentifier": 14624239,
+            "volume": 1,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14624239",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 176209,
+            "displayName": "Loading of the human 9-1-1 checkpoint complex onto DNA by the checkpoint clamp loader hRad17-replication factor C complex in vitro",
+            "title": "Loading of the human 9-1-1 checkpoint complex onto DNA by the checkpoint clamp loader hRad17-replication factor C complex in vitro",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "1633-8",
+            "pubMedIdentifier": 12578958,
+            "volume": 100,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12578958",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 176370,
+            "displayName": "Replication protein A-mediated recruitment and activation of Rad17 complexes",
+            "title": "Replication protein A-mediated recruitment and activation of Rad17 complexes",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "13827-32",
+            "pubMedIdentifier": 14605214,
+            "volume": 100,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14605214",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 176264,
+        "displayName": "Recruitment of the Rad9-Hus1-Rad1 complex to DNA",
+        "stId": "R-HSA-176264",
+        "stIdVersion": "R-HSA-176264.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Recruitment of the Rad9-Hus1-Rad1 complex to DNA",
+          "Recruitment of the 9-1-1 complex to DNA"
+        ],
+        "releaseDate": "2005-04-11",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          176187
+        ],
+        "literatureReference": [
+          {
+            "dbId": 176110,
+            "displayName": "Expression of mammalian paralogues of HRAD9 and Mrad9 checkpoint control genes in normal and cancerous testicular tissue",
+            "title": "Expression of mammalian paralogues of HRAD9 and Mrad9 checkpoint control genes in normal and cancerous testicular tissue",
+            "journal": "Cancer Res",
+            "pages": "5291-8",
+            "pubMedIdentifier": 14500360,
+            "volume": 63,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14500360",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          176117,
+          {
+            "dbId": 176356,
+            "displayName": "Physical interactions among human checkpoint control proteins HUS1p, RAD1p, and RAD9p, and implications for the regulation of cell cycle progression",
+            "title": "Physical interactions among human checkpoint control proteins HUS1p, RAD1p, and RAD9p, and implications for the regulation of cell cycle progression",
+            "journal": "Genomics",
+            "pages": "24-33",
+            "pubMedIdentifier": 10777662,
+            "volume": 65,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10777662",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 176164,
+            "displayName": "A human homolog of the Schizosaccharomyces pombe rad9+ checkpoint control gene",
+            "title": "A human homolog of the Schizosaccharomyces pombe rad9+ checkpoint control gene",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "13890-5",
+            "pubMedIdentifier": 8943031,
+            "volume": 93,
+            "year": 1996,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8943031",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          176209,
+          176370
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 176318,
+        "displayName": "Loading of claspin onto DNA during replication origin firing",
+        "stId": "R-HSA-176318",
+        "stIdVersion": "R-HSA-176318.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Loading of claspin onto DNA during replication origin firing"
+        ],
+        "releaseDate": "2005-04-11",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          176187
+        ],
+        "literatureReference": [
+          {
+            "dbId": 176242,
+            "displayName": "Human claspin is a ring-shaped DNA-binding protein with high affinity to branched DNA structures",
+            "title": "Human claspin is a ring-shaped DNA-binding protein with high affinity to branched DNA structures",
+            "journal": "J Biol Chem",
+            "pages": "39289-95",
+            "pubMedIdentifier": 15226314,
+            "volume": 279,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15226314",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 176298,
+        "displayName": "Activation of claspin",
+        "stId": "R-HSA-176298",
+        "stIdVersion": "R-HSA-176298.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Activation of claspin"
+        ],
+        "releaseDate": "2006-04-24",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          176187
+        ],
+        "literatureReference": [
+          {
+            "dbId": 176239,
+            "displayName": "DNA-dependent phosphorylation of Chk1 and Claspin in a human cell-free system",
+            "title": "DNA-dependent phosphorylation of Chk1 and Claspin in a human cell-free system",
+            "journal": "Biochem J",
+            "pages": "705-12",
+            "pubMedIdentifier": 15707391,
+            "volume": 388,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15707391",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 176116,
+        "displayName": "Recruitment and activation of Chk1",
+        "stId": "R-HSA-176116",
+        "stIdVersion": "R-HSA-176116.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Recruitment and activation of Chk1"
+        ],
+        "releaseDate": "2005-06-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          176187
+        ],
+        "literatureReference": [
+          {
+            "dbId": 75006,
+            "displayName": "Chk1 is an essential kinase that is regulated by Atr and required for the G(2)/M DNA damage checkpoint.",
+            "title": "Chk1 is an essential kinase that is regulated by Atr and required for the G(2)/M DNA damage checkpoint.",
+            "journal": "Genes Dev",
+            "pages": "1448-59",
+            "pubMedIdentifier": 10859164,
+            "volume": 14,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10859164",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 176337,
+            "displayName": "ATR, Claspin and the Rad9-Rad1-Hus1 complex regulate Chk1 and Cdc25A in the absence of DNA damage",
+            "title": "ATR, Claspin and the Rad9-Rad1-Hus1 complex regulate Chk1 and Cdc25A in the absence of DNA damage",
+            "journal": "Cell Cycle",
+            "pages": "941-5",
+            "pubMedIdentifier": 15190204,
+            "volume": 3,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15190204",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 176273,
+            "displayName": "ATR-mediated checkpoint pathways regulate phosphorylation and activation of human Chk1",
+            "title": "ATR-mediated checkpoint pathways regulate phosphorylation and activation of human Chk1",
+            "journal": "Mol Cell Biol",
+            "pages": "4129-39",
+            "pubMedIdentifier": 11390642,
+            "volume": 21,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11390642",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 69604,
+        "displayName": "Phosphorylation of CDC25A by CHEK1",
+        "stId": "R-HSA-69604",
+        "stIdVersion": "R-HSA-69604.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Phosphorylation of CDC25A by CHEK1"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          176187
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9941816,
+            "displayName": "Chk1 mediates S and G2 arrests through Cdc25A degradation in response to DNA-damaging agents",
+            "title": "Chk1 mediates S and G2 arrests through Cdc25A degradation in response to DNA-damaging agents",
+            "journal": "J Biol Chem",
+            "pages": "21767-73",
+            "pubMedIdentifier": 12676925,
+            "volume": 278,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12676925",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9941611,
+            "displayName": "Conservation of the Chk1 checkpoint pathway in mammals: linkage of DNA damage to Cdk regulation through Cdc25",
+            "title": "Conservation of the Chk1 checkpoint pathway in mammals: linkage of DNA damage to Cdk regulation through Cdc25",
+            "journal": "Science",
+            "pages": "1497-501",
+            "pubMedIdentifier": 9278511,
+            "volume": 277,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9278511",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9941805,
+            "displayName": "Chk1 regulates the S phase checkpoint by coupling the physiological turnover and ionizing radiation-induced accelerated proteolysis of Cdc25A",
+            "title": "Chk1 regulates the S phase checkpoint by coupling the physiological turnover and ionizing radiation-induced accelerated proteolysis of Cdc25A",
+            "journal": "Cancer Cell",
+            "pages": "247-58",
+            "pubMedIdentifier": 12676583,
+            "volume": 3,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12676583",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 69451,
+            "displayName": "Disruption of the checkpoint kinase 1/cell division cycle 25A pathway abrogates ionizing radiation-induced S and G2 checkpoints.",
+            "title": "Disruption of the checkpoint kinase 1/cell division cycle 25A pathway abrogates ionizing radiation-induced S and G2 checkpoints.",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "14795-800",
+            "pubMedIdentifier": 12399544,
+            "volume": 99,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12399544",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9941775,
+            "displayName": "Degradation of Cdc25A by beta-TrCP during S phase and in response to DNA damage",
+            "title": "Degradation of Cdc25A by beta-TrCP during S phase and in response to DNA damage",
+            "journal": "Nature",
+            "pages": "87-91",
+            "pubMedIdentifier": 14603323,
+            "volume": 426,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14603323",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9942592,
+            "displayName": "Phosphorylation at serine 75 is required for UV-mediated degradation of human Cdc25A phosphatase at the S-phase checkpoint",
+            "title": "Phosphorylation at serine 75 is required for UV-mediated degradation of human Cdc25A phosphatase at the S-phase checkpoint",
+            "journal": "J Biol Chem",
+            "pages": "29824-9",
+            "pubMedIdentifier": 12759351,
+            "volume": 278,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12759351",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9943649,
+            "displayName": "Differential roles for checkpoint kinases in DNA damage-dependent degradation of the Cdc25A protein phosphatase",
+            "title": "Differential roles for checkpoint kinases in DNA damage-dependent degradation of the Cdc25A protein phosphatase",
+            "journal": "J Biol Chem",
+            "pages": "19322-8",
+            "pubMedIdentifier": 18480045,
+            "volume": 283,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18480045",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9942580,
+            "displayName": "Regulation of human Cdc25A stability by Serine 75 phosphorylation is not sufficient to activate a S phase checkpoint",
+            "title": "Regulation of human Cdc25A stability by Serine 75 phosphorylation is not sufficient to activate a S phase checkpoint",
+            "journal": "Cell Cycle",
+            "pages": "473-8",
+            "pubMedIdentifier": 12963847,
+            "volume": 2,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12963847",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 69264,
+            "displayName": "Rapid destruction of human Cdc25A in response to DNA damage.",
+            "title": "Rapid destruction of human Cdc25A in response to DNA damage.",
+            "journal": "Science",
+            "pages": "1425-9",
+            "pubMedIdentifier": 10827953,
+            "volume": 288,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10827953",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 75010,
+        "displayName": "Phosphorylation of Cdc25C at Ser 216 by Chk1",
+        "stId": "R-HSA-75010",
+        "stIdVersion": "R-HSA-75010.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Phosphorylation of Cdc25C at Ser 216 by Chk1"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          176187
+        ],
+        "literatureReference": [
+          9941611,
+          {
+            "dbId": 75011,
+            "displayName": "Mitotic and G2 checkpoint control: regulation of 14-3-3 protein binding by phosphorylation of Cdc25C on serine-216.",
+            "title": "Mitotic and G2 checkpoint control: regulation of 14-3-3 protein binding by phosphorylation of Cdc25C on serine-216.",
+            "journal": "Science",
+            "pages": "1501-5",
+            "pubMedIdentifier": 9278512,
+            "volume": 277,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9278512",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

@@ -1,0 +1,910 @@
+{
+  "pathway_id": "R-HSA-163680",
+  "details": {
+    "dbId": 163680,
+    "displayName": "AMPK inhibits chREBP transcriptional activation activity",
+    "stId": "R-HSA-163680",
+    "stIdVersion": "R-HSA-163680.7",
+    "created": {
+      "dbId": 163686,
+      "displayName": "Gopinathrao, G, 2005-05-04 21:08:21",
+      "dateTime": "2005-05-05 01:08:21",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 11054342,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 08:41:05",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "AMPK inhibits chREBP transcriptional activation activity"
+    ],
+    "releaseDate": "2005-04-11",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 164203,
+        "displayName": "Gopinathrao, G, 2005-05-12 21:32:40",
+        "dateTime": "2005-05-13 01:32:40",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 163685,
+        "displayName": "Integration of energy metabolism",
+        "stId": "R-HSA-163685",
+        "stIdVersion": "R-HSA-163685.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 5,
+        "name": [
+          "Integration of energy metabolism"
+        ],
+        "releaseDate": "2005-09-26",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 164248,
+            "displayName": "The AMP-activated protein kinase pathway--new players upstream and downstream",
+            "title": "The AMP-activated protein kinase pathway--new players upstream and downstream",
+            "journal": "J Cell Sci",
+            "pages": "5479-87",
+            "pubMedIdentifier": 15509864,
+            "volume": 117,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15509864",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 164226,
+            "displayName": "Glucagon and regulation of glucose metabolism",
+            "title": "Glucagon and regulation of glucose metabolism",
+            "journal": "Am J Physiol Endocrinol Metab",
+            "pages": "E671-8",
+            "pubMedIdentifier": 12626323,
+            "volume": 284,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12626323",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 164225,
+            "displayName": "A humble hexose monophosphate pathway metabolite regulates short- and long-term control of lipogenesis",
+            "title": "A humble hexose monophosphate pathway metabolite regulates short- and long-term control of lipogenesis",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "5578-80",
+            "pubMedIdentifier": 12721358,
+            "volume": 100,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12721358",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/R-HSA-163685.6",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2023-03-29",
+        "hasEvent": [
+          163680
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "figure": [
+      {
+        "dbId": 164061,
+        "displayName": "/figures/ampk_signal.jpg",
+        "url": "/figures/ampk_signal.jpg",
+        "className": "Figure",
+        "schemaClass": "Figure"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 11049,
+      "displayName": "regulation of fatty acid biosynthetic process",
+      "accession": "0042304",
+      "databaseName": "GO",
+      "definition": "Any process that modulates the frequency, rate or extent of the chemical reactions and pathways resulting in the formation of fatty acids, any of the aliphatic monocarboxylic acids that can be liberated by hydrolysis from naturally occurring fats and oils.",
+      "name": "regulation of fatty acid biosynthetic process",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0042304",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 164206,
+        "displayName": "Management of cellular energy by the AMP-activated protein kinase system",
+        "title": "Management of cellular energy by the AMP-activated protein kinase system",
+        "journal": "FEBS Lett",
+        "pages": "113-20",
+        "pubMedIdentifier": 12829246,
+        "volume": 546,
+        "year": 2003,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/12829246",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 164190,
+        "displayName": "Mechanism for fatty acid sparing effect on glucose-induced transcription: regulation of carbohydrate-responsive element-binding protein by AMP-activated protein kinase",
+        "title": "Mechanism for fatty acid sparing effect on glucose-induced transcription: regulation of carbohydrate-responsive element-binding protein by AMP-activated protein kinase",
+        "journal": "J Biol Chem",
+        "pages": "3829-35",
+        "pubMedIdentifier": 11724780,
+        "volume": 277,
+        "year": 2002,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/11724780",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      164248,
+      {
+        "dbId": 164074,
+        "displayName": "Characterization of AMP-activated protein kinase gamma-subunit isoforms and their role in AMP binding",
+        "title": "Characterization of AMP-activated protein kinase gamma-subunit isoforms and their role in AMP binding",
+        "journal": "Biochem J",
+        "pages": "659-69",
+        "pubMedIdentifier": 10698692,
+        "volume": 346,
+        "year": 2000,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/10698692",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 11080883,
+        "displayName": "AMPK inhibits chREBP transcriptional activation activity",
+        "stId": "R-SCE-163680",
+        "stIdVersion": "R-SCE-163680.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "AMPK inhibits chREBP transcriptional activation activity"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          163680
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11052746,
+        "displayName": "AMPK inhibits chREBP transcriptional activation activity",
+        "stId": "R-SPO-163680",
+        "stIdVersion": "R-SPO-163680.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "AMPK inhibits chREBP transcriptional activation activity"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          163680
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11023672,
+        "displayName": "AMPK inhibits chREBP transcriptional activation activity",
+        "stId": "R-DDI-163680",
+        "stIdVersion": "R-DDI-163680.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "AMPK inhibits chREBP transcriptional activation activity"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          163680
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10803600,
+        "displayName": "AMPK inhibits chREBP transcriptional activation activity",
+        "stId": "R-GGA-163680",
+        "stIdVersion": "R-GGA-163680.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "AMPK inhibits chREBP transcriptional activation activity"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          163680
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10707323,
+        "displayName": "AMPK inhibits chREBP transcriptional activation activity",
+        "stId": "R-XTR-163680",
+        "stIdVersion": "R-XTR-163680.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "AMPK inhibits chREBP transcriptional activation activity"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          163680
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10625005,
+        "displayName": "AMPK inhibits chREBP transcriptional activation activity",
+        "stId": "R-DRE-163680",
+        "stIdVersion": "R-DRE-163680.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "AMPK inhibits chREBP transcriptional activation activity"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          163680
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10533704,
+        "displayName": "AMPK inhibits chREBP transcriptional activation activity",
+        "stId": "R-SSC-163680",
+        "stIdVersion": "R-SSC-163680.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "AMPK inhibits chREBP transcriptional activation activity"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          163680
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10421611,
+        "displayName": "AMPK inhibits chREBP transcriptional activation activity",
+        "stId": "R-BTA-163680",
+        "stIdVersion": "R-BTA-163680.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "AMPK inhibits chREBP transcriptional activation activity"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          163680
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10308140,
+        "displayName": "AMPK inhibits chREBP transcriptional activation activity",
+        "stId": "R-CFA-163680",
+        "stIdVersion": "R-CFA-163680.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "AMPK inhibits chREBP transcriptional activation activity"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          163680
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10202171,
+        "displayName": "AMPK inhibits chREBP transcriptional activation activity",
+        "stId": "R-RNO-163680",
+        "stIdVersion": "R-RNO-163680.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "AMPK inhibits chREBP transcriptional activation activity"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          163680
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10086763,
+        "displayName": "AMPK inhibits chREBP transcriptional activation activity",
+        "stId": "R-MMU-163680",
+        "stIdVersion": "R-MMU-163680.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "AMPK inhibits chREBP transcriptional activation activity"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          163680
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 9953535,
+        "displayName": "Matthews, Lisa, 2025-06-03",
+        "dateTime": "2025-06-03 13:02:16",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 164217,
+        "displayName": "AMP-activated protein kinase (AMPK) is a sensor of cellular ...",
+        "text": "AMP-activated protein kinase (AMPK) is a sensor of cellular energy levels. A high cellular ratio of AMP:ATP triggers the phosphorylation and activation of AMPK. Activated AMPK in turn phosphorylates a wide array of target proteins, as shown in the figure below (reproduced from (Hardie et al. 2003), with the permission of D.G. Hardie). These targets include ChREBP (Carbohydrate Response Element Binding Protein), whose inactivation by phosphorylation reduces transcription of key enzymes of the glycolytic and lipogenic pathways.",
+        "literatureReference": [
+          164206
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "previousReviewStatus": {
+      "dbId": 9821385,
+      "displayName": "four stars",
+      "definition": "structure upated after externally reviewed and then internally reviewed",
+      "name": [
+        "four stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9846609,
+        "displayName": "Update Tracker - [Pathway:163680] AMPK inhibits chREBP transcriptional activation activity - v84:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          163680
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9790376,
+        "displayName": "Update Tracker - [Pathway:163680] AMPK inhibits chREBP transcriptional activation activity - v33:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          163680
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9864197,
+        "displayName": "Update Tracker - [Pathway:163680] AMPK inhibits chREBP transcriptional activation activity - v88:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          163680
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9783238,
+        "displayName": "Update Tracker - [Pathway:163680] AMPK inhibits chREBP transcriptional activation activity - v57:[addHasEvent]",
+        "action": [
+          "addHasEvent"
+        ],
+        "updatedInstance": [
+          163680
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9783742,
+        "displayName": "Update Tracker - [Pathway:163680] AMPK inhibits chREBP transcriptional activation activity - v56:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          163680
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "doi": "10.3180/R-HSA-163680.6",
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2023-03-29",
+    "hasEvent": [
+      {
+        "dbId": 8848663,
+        "displayName": "ADIPOQ trimer binds ADIPOR dimers",
+        "stId": "R-HSA-8848663",
+        "stIdVersion": "R-HSA-8848663.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "ADIPOQ trimer binds ADIPOR dimers"
+        ],
+        "releaseDate": "2016-06-15",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          163680
+        ],
+        "literatureReference": [
+          {
+            "dbId": 8849001,
+            "displayName": "Impaired multimerization of human adiponectin mutants associated with diabetes. Molecular structure and multimer formation of adiponectin",
+            "title": "Impaired multimerization of human adiponectin mutants associated with diabetes. Molecular structure and multimer formation of adiponectin",
+            "journal": "J. Biol. Chem.",
+            "pages": "40352-63",
+            "pubMedIdentifier": 12878598,
+            "volume": 278,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12878598",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8848963,
+            "displayName": "Cloning of adiponectin receptors that mediate antidiabetic metabolic effects",
+            "title": "Cloning of adiponectin receptors that mediate antidiabetic metabolic effects",
+            "journal": "Nature",
+            "pages": "762-9",
+            "pubMedIdentifier": 12802337,
+            "volume": 423,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12802337",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8848982,
+            "displayName": "Adipokines, diabetes and atherosclerosis: an inflammatory association",
+            "title": "Adipokines, diabetes and atherosclerosis: an inflammatory association",
+            "journal": "Front Physiol",
+            "pages": "304",
+            "pubMedIdentifier": 26578976,
+            "volume": 6,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/26578976",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 163664,
+        "displayName": "AMP binds to gamma subunit of AMP kinase heterotrimer",
+        "stId": "R-HSA-163664",
+        "stIdVersion": "R-HSA-163664.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "AMP binds to gamma subunit of AMP kinase heterotrimer"
+        ],
+        "releaseDate": "2005-09-26",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          163680
+        ],
+        "literatureReference": [
+          164074
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 164151,
+        "displayName": "LKB1 phosphorylates the alpha subunit of AMPK heterotrimer",
+        "stId": "R-HSA-164151",
+        "stIdVersion": "R-HSA-164151.4",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "LKB1 phosphorylates the alpha subunit of AMPK heterotrimer"
+        ],
+        "releaseDate": "2005-04-11",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 9857129,
+            "displayName": "RHEA:46609",
+            "databaseName": "RHEA",
+            "identifier": "46609",
+            "url": "https://www.rhea-db.org/rhea/46609",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          163680
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 163691,
+        "displayName": "Phosphorylation of ChREBP at Serine 556 by AMPK",
+        "stId": "R-HSA-163691",
+        "stIdVersion": "R-HSA-163691.6",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "Phosphorylation of ChREBP at Serine 556 by AMPK"
+        ],
+        "releaseDate": "2005-04-11",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 9857128,
+            "displayName": "RHEA:17990",
+            "databaseName": "RHEA",
+            "identifier": "17990",
+            "url": "https://www.rhea-db.org/rhea/17990",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          163680
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "regulatedBy": [
+          {
+            "dbId": 163735,
+            "displayName": "Negative regulation by 'AMP [nucleoplasm]'",
+            "stId": "R-HSA-163735",
+            "stIdVersion": "R-HSA-163735.1",
+            "regulatedEntity": [
+              163691
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

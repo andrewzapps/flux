@@ -1,0 +1,1604 @@
+{
+  "pathway_id": "R-HSA-73894",
+  "details": {
+    "dbId": 73894,
+    "displayName": "DNA Repair",
+    "stId": "R-HSA-73894",
+    "stIdVersion": "R-HSA-73894.5",
+    "created": {
+      "dbId": 73902,
+      "displayName": "Hoeijmakers, JH, Lees-Miller, S, Thompson, L, Gopinathrao, G, Matthews, L, Schultz, R, Pegg, A, 2003-07-10 00:12:38",
+      "dateTime": "2003-07-10 04:12:38",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 11082479,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 09:17:55",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 8,
+    "name": [
+      "DNA Repair"
+    ],
+    "releaseDate": "2004-07-06",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      73902
+    ],
+    "compartment": [
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 165098,
+        "displayName": "Matthews, L, Gopinathrao, G, 0000-00-00 00:00:00",
+        "dateTime": "2013-11-25 18:18:53",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "figure": [
+      {
+        "dbId": 9628911,
+        "displayName": "/figures/ehld/R-HSA-73894.svg",
+        "url": "/figures/ehld/R-HSA-73894.svg",
+        "className": "Figure",
+        "schemaClass": "Figure"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 9346,
+      "displayName": "DNA repair",
+      "accession": "0006281",
+      "databaseName": "GO",
+      "definition": "The process of restoring DNA after damage. Genomes are subject to damage by chemical and physical agents in the environment (e.g. UV and ionizing radiations, chemical mutagens, fungal and bacterial toxins, etc.) and by free radicals or alkylating agents endogenously generated in metabolism. DNA is also damaged because of errors during its replication. A variety of different DNA repair pathways have been reported that include direct reversal, base excision repair, nucleotide excision repair, photoreactivation, bypass, double-strand break repair pathway, and mismatch repair pathway.",
+      "name": "DNA repair",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0006281",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 6783908,
+        "displayName": "DNA repair dysregulation from cancer driver to therapeutic target",
+        "title": "DNA repair dysregulation from cancer driver to therapeutic target",
+        "journal": "Nat. Rev. Cancer",
+        "pages": "801-17",
+        "pubMedIdentifier": 23175119,
+        "volume": 12,
+        "year": 2012,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/23175119",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 110557,
+        "displayName": "Quality control by DNA repair",
+        "title": "Quality control by DNA repair",
+        "journal": "Science",
+        "pages": "1897-905",
+        "pubMedIdentifier": 10583946,
+        "volume": 286,
+        "year": 1999,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/10583946",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10086001,
+        "displayName": "DNA Repair",
+        "stId": "R-MMU-73894",
+        "stIdVersion": "R-MMU-73894.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 8,
+        "name": [
+          "DNA Repair"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          73894
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      },
+      {
+        "dbId": 10201411,
+        "displayName": "DNA Repair",
+        "stId": "R-RNO-73894",
+        "stIdVersion": "R-RNO-73894.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 8,
+        "name": [
+          "DNA Repair"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          73894
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      },
+      {
+        "dbId": 10307430,
+        "displayName": "DNA Repair",
+        "stId": "R-CFA-73894",
+        "stIdVersion": "R-CFA-73894.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 8,
+        "name": [
+          "DNA Repair"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          73894
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      },
+      {
+        "dbId": 10420861,
+        "displayName": "DNA Repair",
+        "stId": "R-BTA-73894",
+        "stIdVersion": "R-BTA-73894.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 8,
+        "name": [
+          "DNA Repair"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          73894
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      },
+      {
+        "dbId": 10532956,
+        "displayName": "DNA Repair",
+        "stId": "R-SSC-73894",
+        "stIdVersion": "R-SSC-73894.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 8,
+        "name": [
+          "DNA Repair"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          73894
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      },
+      {
+        "dbId": 10624467,
+        "displayName": "DNA Repair",
+        "stId": "R-DRE-73894",
+        "stIdVersion": "R-DRE-73894.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 8,
+        "name": [
+          "DNA Repair"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          73894
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      },
+      {
+        "dbId": 10704901,
+        "displayName": "DNA Repair",
+        "stId": "R-XTR-73894",
+        "stIdVersion": "R-XTR-73894.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 8,
+        "name": [
+          "DNA Repair"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          73894
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      },
+      {
+        "dbId": 10800788,
+        "displayName": "DNA Repair",
+        "stId": "R-GGA-73894",
+        "stIdVersion": "R-GGA-73894.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 8,
+        "name": [
+          "DNA Repair"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          73894
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      },
+      {
+        "dbId": 10885777,
+        "displayName": "DNA Repair",
+        "stId": "R-DME-73894",
+        "stIdVersion": "R-DME-73894.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 8,
+        "name": [
+          "DNA Repair"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          73894
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      },
+      {
+        "dbId": 10968174,
+        "displayName": "DNA Repair",
+        "stId": "R-CEL-73894",
+        "stIdVersion": "R-CEL-73894.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 8,
+        "name": [
+          "DNA Repair"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          73894
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      },
+      {
+        "dbId": 11023304,
+        "displayName": "DNA Repair",
+        "stId": "R-DDI-73894",
+        "stIdVersion": "R-DDI-73894.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 8,
+        "name": [
+          "DNA Repair"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          73894
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      },
+      {
+        "dbId": 11052488,
+        "displayName": "DNA Repair",
+        "stId": "R-SPO-73894",
+        "stIdVersion": "R-SPO-73894.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 8,
+        "name": [
+          "DNA Repair"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          73894
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      },
+      {
+        "dbId": 11080663,
+        "displayName": "DNA Repair",
+        "stId": "R-SCE-73894",
+        "stIdVersion": "R-SCE-73894.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 8,
+        "name": [
+          "DNA Repair"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          73894
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      },
+      {
+        "dbId": 11101973,
+        "displayName": "DNA Repair",
+        "stId": "R-PFA-73894",
+        "stIdVersion": "R-PFA-73894.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 8,
+        "name": [
+          "DNA Repair"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Plasmodium falciparum",
+        "inferredFrom": [
+          73894
+        ],
+        "species": [
+          {
+            "dbId": 170928,
+            "displayName": "Plasmodium falciparum",
+            "name": [
+              "Plasmodium falciparum",
+              "malaria parasite P. falciparum"
+            ],
+            "taxId": "5833",
+            "abbreviation": "PFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 165097,
+        "displayName": "Khanna, KK, Lindahl, T, West, SC, Wood, Richard D, 2004-06-01",
+        "dateTime": "2004-06-01 04:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      {
+        "dbId": 48887,
+        "displayName": "Homo sapiens",
+        "name": [
+          "Homo sapiens",
+          "H. sapiens",
+          "Hs",
+          "human",
+          "man"
+        ],
+        "taxId": "9606",
+        "crossReference": [
+          {
+            "dbId": 72938,
+            "displayName": "NCBI_taxonomy:9606",
+            "databaseName": "NCBI Taxonomy",
+            "identifier": "9606",
+            "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "abbreviation": "HSA",
+        "className": "Species",
+        "schemaClass": "Species"
+      }
+    ],
+    "summation": [
+      {
+        "dbId": 6788730,
+        "displayName": "DNA repair is a phenomenal multi-enzyme, multi-pathway syste...",
+        "text": "DNA repair is a phenomenal multi-enzyme, multi-pathway system required to ensure the integrity of the cellular genome. Living organisms are constantly exposed to harmful metabolic by-products, environmental chemicals and radiation that damage their DNA, thus corrupting genetic information. In addition, normal cellular pH and temperature create conditions that are hostile to the integrity of DNA and its nucleotide components. DNA damage can also arise as a consequence of spontaneous errors during DNA replication. The DNA repair machinery continuously scans the genome and maintains genome integrity by removing or mending any detected damage.<p>Depending on the type of DNA damage and the cell cycle status, the DNA repair machinery utilizes several different pathways to restore the genome to its original state. When the damage and circumstances are such that the DNA cannot be repaired with absolute fidelity, the DNA repair machinery attempts to minimize the harm and patch the insulted genome well enough to ensure cell viability.<p>Accumulation of DNA alterations that are the result of cumulative DNA damage and utilization of \"last resort\" low fidelity DNA repair mechanisms is associated with cellular senescence, aging, and cancer. In addition, germline mutations in DNA repair genes are the underlying cause of many familial cancer syndromes, such as Fanconi anemia, xeroderma pigmentosum, Nijmegen breakage syndrome and Lynch syndrome, to name a few.<p> When the level of DNA damage exceeds the capacity of the DNA repair machinery, apoptotic cell death ensues. Actively dividing cells have a very limited time available for DNA repair and are therefore particularly sensitive to DNA damaging agents. This is the main rationale for using DNA damaging chemotherapeutic drugs to kill rapidly replicating cancer cells.<p>There are seven main pathways employed in human DNA repair: DNA damage bypass, DNA damage reversal, base excision repair, nucleotide excision repair, mismatch repair, repair of double strand breaks and repair of interstrand crosslinks (Fanconi anemia pathway). DNA repair pathways are intimately associated with other cellular processes such as DNA replication, DNA recombination, cell cycle checkpoint arrest and apoptosis.<p>The DNA damage bypass pathway does not remove the damage, but instead allows translesion DNA synthesis (TLS) using a damaged template strand. Translesion synthesis allows cells to complete DNA replication, postponing the repair until cell division is finished. DNA polymerases that participate in translesion synthesis are error-prone, frequently introducing base substitutions and/or small insertions and deletions.<p>The DNA damage reversal pathway acts on a very narrow spectrum of damaging base modifications to remove modifying groups and restore DNA bases to their original state.<p>The base excision repair (BER) pathway involves a number of DNA glycosylases that cleave a vast array of damaged bases from the DNA sugar-phosphate backbone. DNA glycosylases produce a DNA strand with an abasic site. The abasic site is processed by DNA endonucleases, DNA polymerases and DNA ligases, the choice of which depends on the cell cycle stage, the identity of the participating DNA glycosylase and the presence of any additional damage. Base excision repair yields error-free DNA molecules.<p>Mismatch repair (MMR) proteins recognize mismatched base pairs or small insertion or deletion loops during DNA replication and correct erroneous base pairing by excising mismatched nucleotides exclusively from the nascent DNA strand, leaving the template strand intact.<p>Nucleotide excision repair pathway is involved in removal of bulky lesions that cause distortion of the DNA double helix. NER proteins excise the oligonucleotide that contains the lesion from the affected DNA strand, which is followed by gap-filling DNA synthesis and ligation of the repaired DNA molecule. <p>Double strand breaks (DSBs) in the DNA can be repaired via a highly accurate homologous recombination repair (HRR) pathway, or through error-prone nonhomologous end joining (NHEJ), single strand annealing (SSA) and microhomology-mediated end joining (MMEJ) pathways. DSBs can be directly generated by some DNA damaging agents, such as X-rays and reactive oxygen species (ROS). DSBs can also be intermediates of the Fanconi anemia pathway.<p>Interstrand crosslinking (ICL) agents damage the DNA by introducing covalent bonds between two DNA strands, which disables progression of the replication fork. The Fanconi anemia proteins repair the ICLs by unhooking them from one DNA strand. TLS enables the replication fork to bypass the unhooked ICL, resulting in two replicated DNA molecules, one of which contains a DSB and triggers double strand break repair, while the sister DNA molecule contains a bulky unhooked ICL, which is removed through NER.<p>Single strand breaks (SSBs) in the DNA, generated either by DNA damaging agents or as intermediates of DNA repair pathways such as BER, are converted into DSBs if the repair is not complete prior to DNA replication. Simultaneous inhibition of DSB repair and BER through cancer mutations and anti-cancer drugs, respectively, is synthetic lethal in at least some cancer settings, and is a promising new therapeutic strategy.<p>For reviews of DNA repair pathways, please refer to Lindahl and Wood 1999 and Curtin 2012.<br>",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9792128,
+        "displayName": "Update Tracker - [Pathway:73894] DNA Repair - v23:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          73894
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9790452,
+        "displayName": "Update Tracker - [Pathway:73894] DNA Repair - v33:[removeHasEvent]",
+        "action": [
+          "removeHasEvent"
+        ],
+        "updatedInstance": [
+          73894
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9780988,
+        "displayName": "Update Tracker - [Pathway:73894] DNA Repair - v61:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          73894
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9779522,
+        "displayName": "Update Tracker - [Pathway:73894] DNA Repair - v65:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          73894
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9790218,
+        "displayName": "Update Tracker - [Pathway:73894] DNA Repair - v34:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          73894
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9785519,
+        "displayName": "Update Tracker - [Pathway:73894] DNA Repair - v52:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          73894
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9791944,
+        "displayName": "Update Tracker - [Pathway:73894] DNA Repair - v24:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          73894
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9788819,
+        "displayName": "Update Tracker - [Pathway:73894] DNA Repair - v40:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          73894
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9784445,
+        "displayName": "Update Tracker - [Pathway:73894] DNA Repair - v54:[addLiteratureReference, add_removeHasEvent, add_removeSummation]",
+        "action": [
+          "addLiteratureReference",
+          "add_removeHasEvent",
+          "add_removeSummation"
+        ],
+        "updatedInstance": [
+          73894
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9783341,
+        "displayName": "Update Tracker - [Pathway:73894] DNA Repair - v57:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          73894
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9775623,
+        "displayName": "Update Tracker - [Pathway:73894] DNA Repair - v78:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          73894
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9789778,
+        "displayName": "Update Tracker - [Pathway:73894] DNA Repair - v37:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          73894
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9788559,
+        "displayName": "Update Tracker - [Pathway:73894] DNA Repair - v41:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          73894
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9781540,
+        "displayName": "Update Tracker - [Pathway:73894] DNA Repair - v60:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          73894
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9789335,
+        "displayName": "Update Tracker - [Pathway:73894] DNA Repair - v38:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          73894
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9791557,
+        "displayName": "Update Tracker - [Pathway:73894] DNA Repair - v29:[addHasEvent, updateContainedPathway]",
+        "action": [
+          "addHasEvent",
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          73894
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9786469,
+        "displayName": "Update Tracker - [Pathway:73894] DNA Repair - v49:[addHasEvent, updateContainedPathway]",
+        "action": [
+          "addHasEvent",
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          73894
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9789894,
+        "displayName": "Update Tracker - [Pathway:73894] DNA Repair - v36:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          73894
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9780219,
+        "displayName": "Update Tracker - [Pathway:73894] DNA Repair - v63:[updateContainedPathway, updateIndirectRLE]",
+        "action": [
+          "updateContainedPathway",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          73894
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9778378,
+        "displayName": "Update Tracker - [Pathway:73894] DNA Repair - v68:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          73894
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": true,
+    "hasEHLD": true,
+    "lastUpdatedDate": "2021-09-15",
+    "hasEvent": [
+      {
+        "dbId": 73884,
+        "displayName": "Base Excision Repair",
+        "stId": "R-HSA-73884",
+        "stIdVersion": "R-HSA-73884.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 5,
+        "name": [
+          "Base Excision Repair"
+        ],
+        "releaseDate": "2004-03-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          73894
+        ],
+        "literatureReference": [
+          110557,
+          {
+            "dbId": 111244,
+            "displayName": "A quantitative model of human DNA base excision repair. I. Mechanistic insights",
+            "title": "A quantitative model of human DNA base excision repair. I. Mechanistic insights",
+            "journal": "Nucleic Acids Res",
+            "pages": "1817-25",
+            "pubMedIdentifier": 11937636,
+            "volume": 30,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11937636",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/REACT_1104.3",
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2021-09-15",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 73893,
+        "displayName": "DNA Damage Bypass",
+        "stId": "R-HSA-73893",
+        "stIdVersion": "R-HSA-73893.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "DNA Damage Bypass"
+        ],
+        "releaseDate": "2004-03-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          73894
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5656175,
+            "displayName": "Tolerating DNA damage during eukaryotic chromosome replication",
+            "title": "Tolerating DNA damage during eukaryotic chromosome replication",
+            "journal": "Exp. Cell Res.",
+            "pages": "170-177",
+            "pubMedIdentifier": 25038291,
+            "volume": 329,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25038291",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5656177,
+            "displayName": "Timing and spacing of ubiquitin-dependent DNA damage bypass",
+            "title": "Timing and spacing of ubiquitin-dependent DNA damage bypass",
+            "journal": "FEBS Lett.",
+            "pages": "2861-7",
+            "pubMedIdentifier": 21605556,
+            "volume": 585,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21605556",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 110566,
+            "displayName": "Replication of UV-damaged DNA: new insights into links between DNA polymerases, mutagenesis and human disease.",
+            "title": "Replication of UV-damaged DNA: new insights into links between DNA polymerases, mutagenesis and human disease.",
+            "journal": "Gene",
+            "pages": "1-12",
+            "pubMedIdentifier": 10925197,
+            "volume": 253,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10925197",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 110567,
+            "displayName": "Error-prone DNA polymerases: novel structures and the benefits of infidelity.",
+            "title": "Error-prone DNA polymerases: novel structures and the benefits of infidelity.",
+            "journal": "Cell",
+            "pages": "9-12",
+            "pubMedIdentifier": 11595180,
+            "volume": 107,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11595180",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5656178,
+            "displayName": "Bypass specialists operate together",
+            "title": "Bypass specialists operate together",
+            "journal": "EMBO J.",
+            "pages": "313-4",
+            "pubMedIdentifier": 19225445,
+            "volume": 28,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19225445",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 110565,
+            "displayName": "DNA polymerase zeta: new insight into eukaryotic mutagenesis and mammalian embryonic development.",
+            "title": "DNA polymerase zeta: new insight into eukaryotic mutagenesis and mammalian embryonic development.",
+            "journal": "World J Gastroenterol",
+            "pages": "1165-9",
+            "pubMedIdentifier": 12800216,
+            "volume": 9,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12800216",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/REACT_2174.4",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2019-06-12",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 73942,
+        "displayName": "DNA Damage Reversal",
+        "stId": "R-HSA-73942",
+        "stIdVersion": "R-HSA-73942.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "DNA Damage Reversal"
+        ],
+        "releaseDate": "2004-03-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          73894
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5658008,
+            "displayName": "DNA binding, nucleotide flipping, and the helix-turn-helix motif in base repair by O6-alkylguanine-DNA alkyltransferase and its implications for cancer chemotherapy",
+            "title": "DNA binding, nucleotide flipping, and the helix-turn-helix motif in base repair by O6-alkylguanine-DNA alkyltransferase and its implications for cancer chemotherapy",
+            "journal": "DNA Repair (Amst.)",
+            "pages": "1100-15",
+            "pubMedIdentifier": 17485252,
+            "volume": 6,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17485252",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5657611,
+            "displayName": "Active and alkylated human AGT structures: a novel zinc site, inhibitor and extrahelical base binding",
+            "title": "Active and alkylated human AGT structures: a novel zinc site, inhibitor and extrahelical base binding",
+            "journal": "EMBO J.",
+            "pages": "1719-30",
+            "pubMedIdentifier": 10747039,
+            "volume": 19,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10747039",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5658010,
+            "displayName": "Active-site alkylation destabilizes human O6-alkylguanine DNA alkyltransferase",
+            "title": "Active-site alkylation destabilizes human O6-alkylguanine DNA alkyltransferase",
+            "journal": "Protein Sci.",
+            "pages": "301-5",
+            "pubMedIdentifier": 14691244,
+            "volume": 13,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14691244",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5657661,
+            "displayName": "The structure of the human AGT protein bound to DNA and its implications for damage detection",
+            "title": "The structure of the human AGT protein bound to DNA and its implications for damage detection",
+            "journal": "J. Mol. Biol.",
+            "pages": "657-66",
+            "pubMedIdentifier": 15964013,
+            "volume": 350,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15964013",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5656417,
+            "displayName": "DNA unwinding by ASCC3 helicase is coupled to ALKBH3-dependent DNA alkylation repair and cancer cell proliferation",
+            "title": "DNA unwinding by ASCC3 helicase is coupled to ALKBH3-dependent DNA alkylation repair and cancer cell proliferation",
+            "journal": "Mol. Cell",
+            "pages": "373-84",
+            "pubMedIdentifier": 22055184,
+            "volume": 44,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22055184",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 113684,
+            "displayName": "Reversal of DNA alkylation damage by two human dioxygenases.",
+            "title": "Reversal of DNA alkylation damage by two human dioxygenases.",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "16660-5",
+            "pubMedIdentifier": 12486230,
+            "volume": 99,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12486230",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 69939,
+            "displayName": "Regulation of repair of alkylation damage in mammalian genomes.",
+            "title": "Regulation of repair of alkylation damage in mammalian genomes.",
+            "journal": "Prog Nucleic Acid Res Mol Biol",
+            "pages": "109-42",
+            "pubMedIdentifier": 8434121,
+            "volume": 44,
+            "year": 1993,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8434121",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/REACT_127.1",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-09-15",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 5693532,
+        "displayName": "DNA Double-Strand Break Repair",
+        "stId": "R-HSA-5693532",
+        "stIdVersion": "R-HSA-5693532.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 7,
+        "name": [
+          "DNA Double-Strand Break Repair"
+        ],
+        "releaseDate": "2003-11-03",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          73894
+        ],
+        "literatureReference": [
+          {
+            "dbId": 83599,
+            "displayName": "Pathways of DNA double-strand break repair during the mammalian cell cycle.",
+            "title": "Pathways of DNA double-strand break repair during the mammalian cell cycle.",
+            "journal": "Mol Cell Biol",
+            "pages": "5706-15",
+            "pubMedIdentifier": 12897142,
+            "volume": 23,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12897142",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5686229,
+            "displayName": "The DNA damage response: making it safe to play with knives",
+            "title": "The DNA damage response: making it safe to play with knives",
+            "journal": "Mol. Cell",
+            "pages": "179-204",
+            "pubMedIdentifier": 20965415,
+            "volume": 40,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20965415",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/r-hsa-5693532.1",
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2022-04-07",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 5696398,
+        "displayName": "Nucleotide Excision Repair",
+        "stId": "R-HSA-5696398",
+        "stIdVersion": "R-HSA-5696398.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "Nucleotide Excision Repair"
+        ],
+        "releaseDate": "2004-03-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          73894
+        ],
+        "literatureReference": [
+          110557,
+          {
+            "dbId": 6790538,
+            "displayName": "Mammalian transcription-coupled excision repair",
+            "title": "Mammalian transcription-coupled excision repair",
+            "journal": "Cold Spring Harb Perspect Biol",
+            "pages": "a012625",
+            "pubMedIdentifier": 23906714,
+            "volume": 5,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23906714",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 110556,
+            "displayName": "Mechanisms of human DNA repair: an update.",
+            "title": "Mechanisms of human DNA repair: an update.",
+            "journal": "Toxicology",
+            "pages": "3-34",
+            "pubMedIdentifier": 14599765,
+            "volume": 193,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14599765",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 6782731,
+            "displayName": "Understanding nucleotide excision repair and its roles in cancer and ageing",
+            "title": "Understanding nucleotide excision repair and its roles in cancer and ageing",
+            "journal": "Nat. Rev. Mol. Cell Biol.",
+            "pages": "465-81",
+            "pubMedIdentifier": 24954209,
+            "volume": 15,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24954209",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 110555,
+            "displayName": "How nucleotide excision repair protects against cancer.",
+            "title": "How nucleotide excision repair protects against cancer.",
+            "journal": "Nat Rev Cancer",
+            "pages": "22-33",
+            "pubMedIdentifier": 11900249,
+            "volume": 1,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11900249",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 6782727,
+            "displayName": "Transcription-coupled DNA repair: two decades of progress and surprises",
+            "title": "Transcription-coupled DNA repair: two decades of progress and surprises",
+            "journal": "Nat. Rev. Mol. Cell Biol.",
+            "pages": "958-70",
+            "pubMedIdentifier": 19023283,
+            "volume": 9,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19023283",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/r-hsa-5696398.1",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2020-06-17",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 5358508,
+        "displayName": "Mismatch Repair",
+        "stId": "R-HSA-5358508",
+        "stIdVersion": "R-HSA-5358508.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "Mismatch Repair",
+          "MMR"
+        ],
+        "releaseDate": "2014-06-10",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          73894
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5358940,
+            "displayName": "The mechanism of mismatch repair and the functional analysis of mismatch repair defects in Lynch syndrome",
+            "title": "The mechanism of mismatch repair and the functional analysis of mismatch repair defects in Lynch syndrome",
+            "journal": "Fam. Cancer",
+            "pages": "159-68",
+            "pubMedIdentifier": 23572416,
+            "volume": 12,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23572416",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5358939,
+            "displayName": "DNA mismatch repair in eukaryotes and bacteria",
+            "title": "DNA mismatch repair in eukaryotes and bacteria",
+            "journal": "J Nucleic Acids",
+            "pubMedIdentifier": 20725617,
+            "volume": 2010,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20725617",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5359465,
+            "displayName": "DNA mismatch repair efficiency and fidelity are elevated during DNA synthesis in human cells",
+            "title": "DNA mismatch repair efficiency and fidelity are elevated during DNA synthesis in human cells",
+            "journal": "Mutat. Res.",
+            "pages": "59-66",
+            "pubMedIdentifier": 19138690,
+            "volume": 662,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19138690",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5358948,
+            "displayName": "Eukaryotic DNA mismatch repair",
+            "title": "Eukaryotic DNA mismatch repair",
+            "journal": "Curr. Opin. Genet. Dev.",
+            "pages": "89-96",
+            "pubMedIdentifier": 10072354,
+            "volume": 9,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10072354",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5358946,
+            "displayName": "Postreplicative mismatch repair",
+            "title": "Postreplicative mismatch repair",
+            "journal": "Cold Spring Harb Perspect Biol",
+            "pages": "a012633",
+            "pubMedIdentifier": 23545421,
+            "volume": 5,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23545421",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5358947,
+            "displayName": "DNA mismatch repair: functions and mechanisms",
+            "title": "DNA mismatch repair: functions and mechanisms",
+            "journal": "Chem. Rev.",
+            "pages": "302-23",
+            "pubMedIdentifier": 16464007,
+            "volume": 106,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16464007",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5358944,
+            "displayName": "Mechanisms and functions of DNA mismatch repair",
+            "title": "Mechanisms and functions of DNA mismatch repair",
+            "journal": "Cell Res.",
+            "pages": "85-98",
+            "pubMedIdentifier": 18157157,
+            "volume": 18,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18157157",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/REACT_228013.1",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2017-04-20",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 6783310,
+        "displayName": "Fanconi Anemia Pathway",
+        "stId": "R-HSA-6783310",
+        "stIdVersion": "R-HSA-6783310.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "Fanconi Anemia Pathway"
+        ],
+        "releaseDate": "2009-06-24",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          73894
+        ],
+        "literatureReference": [
+          {
+            "dbId": 6788725,
+            "displayName": "Deciphering the BRCA1 Tumor Suppressor Network",
+            "title": "Deciphering the BRCA1 Tumor Suppressor Network",
+            "journal": "J. Biol. Chem.",
+            "pages": "17724-32",
+            "pubMedIdentifier": 26048987,
+            "volume": 290,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/26048987",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 6786164,
+            "displayName": "Fanconi anaemia and the repair of Watson and Crick DNA crosslinks",
+            "title": "Fanconi anaemia and the repair of Watson and Crick DNA crosslinks",
+            "journal": "Nature",
+            "pages": "356-63",
+            "pubMedIdentifier": 23325218,
+            "volume": 493,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23325218",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 6786163,
+            "displayName": "DNA interstrand crosslink repair and cancer",
+            "title": "DNA interstrand crosslink repair and cancer",
+            "journal": "Nat. Rev. Cancer",
+            "pages": "467-80",
+            "pubMedIdentifier": 21701511,
+            "volume": 11,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21701511",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 421859,
+            "displayName": "A UAF1-containing multisubunit protein complex regulates the Fanconi anemia pathway",
+            "title": "A UAF1-containing multisubunit protein complex regulates the Fanconi anemia pathway",
+            "journal": "Mol Cell",
+            "pages": "786-97",
+            "pubMedIdentifier": 18082604,
+            "volume": 28,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18082604",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 6788722,
+            "displayName": "PALB2 mutations and breast-cancer risk",
+            "title": "PALB2 mutations and breast-cancer risk",
+            "journal": "N. Engl. J. Med.",
+            "pages": "566-8",
+            "pubMedIdentifier": 25099582,
+            "volume": 371,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25099582",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 425930,
+            "displayName": "Emergence of a DNA-damage response network consisting of Fanconi anaemia and BRCA proteins",
+            "title": "Emergence of a DNA-damage response network consisting of Fanconi anaemia and BRCA proteins",
+            "journal": "Nat Rev Genet",
+            "pages": "735-48",
+            "pubMedIdentifier": 17768402,
+            "volume": 8,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17768402",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 421848,
+            "displayName": "Chromatin recruitment of DNA repair proteins: lessons from the fanconi anemia and double-strand break repair pathways",
+            "title": "Chromatin recruitment of DNA repair proteins: lessons from the fanconi anemia and double-strand break repair pathways",
+            "journal": "Mol Cell",
+            "pages": "306-12",
+            "pubMedIdentifier": 18995829,
+            "volume": 32,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18995829",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 6792728,
+            "displayName": "Fancd2 counteracts the toxic effects of naturally produced aldehydes in mice",
+            "title": "Fancd2 counteracts the toxic effects of naturally produced aldehydes in mice",
+            "journal": "Nature",
+            "pages": "53-8",
+            "pubMedIdentifier": 21734703,
+            "volume": 475,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21734703",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/react_18410.1",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-09-15",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "TopLevelPathway",
+    "className": "TopLevelPathway"
+  },
+  "contained_events": null
+}

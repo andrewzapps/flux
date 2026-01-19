@@ -1,0 +1,1713 @@
+{
+  "pathway_id": "R-HSA-69205",
+  "details": {
+    "dbId": 69205,
+    "displayName": "G1/S-Specific Transcription",
+    "stId": "R-HSA-69205",
+    "stIdVersion": "R-HSA-69205.5",
+    "created": {
+      "dbId": 68869,
+      "displayName": "Walworth, N, O'Donnell, M, 2003-06-05",
+      "dateTime": "2003-06-05 12:03:09",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 9852745,
+      "displayName": "Matthews, Lisa, 2023-11-06",
+      "dateTime": "2023-11-06 19:24:12",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "G1/S-Specific Transcription"
+    ],
+    "releaseDate": "2009-09-30",
+    "speciesName": "Homo sapiens",
+    "crossReference": [
+      {
+        "dbId": 12838788,
+        "displayName": "BioModels Database:BIOMD0000000939",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000939",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000939",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838836,
+        "displayName": "BioModels Database:BIOMD0000000700",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000700",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000700",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 69206,
+        "displayName": "G1/S Transition",
+        "stId": "R-HSA-69206",
+        "stIdVersion": "R-HSA-69206.4",
+        "definition": "Progression from G1 phase to S phase of the standard mitotic cell cycle.",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "G1/S Transition"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/REACT_1783.2",
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-12-08",
+        "hasEvent": [
+          69205
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "precedingEvent": [
+      {
+        "dbId": 69227,
+        "displayName": "Cyclin D:CDK4/6 phosphorylates RB1 and prevents RB1 binding to E2F1/2/3:DP1/2 complexes",
+        "stId": "R-HSA-69227",
+        "stIdVersion": "R-HSA-69227.10",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Cyclin D:CDK4/6 phosphorylates RB1 and prevents RB1 binding to E2F1/2/3:DP1/2 complexes"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "followingEvent": [
+          69205
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9687329,
+            "displayName": "Cdk phosphorylation triggers sequential intramolecular interactions that progressively block Rb functions as cells move through G1",
+            "title": "Cdk phosphorylation triggers sequential intramolecular interactions that progressively block Rb functions as cells move through G1",
+            "journal": "Cell",
+            "pages": "859-69",
+            "pubMedIdentifier": 10499802,
+            "volume": 98,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10499802",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9687302,
+            "displayName": "A Code of Mono-phosphorylation Modulates the Function of RB",
+            "title": "A Code of Mono-phosphorylation Modulates the Function of RB",
+            "journal": "Mol. Cell",
+            "pages": "985-1000.e6",
+            "pubMedIdentifier": 30711375,
+            "volume": 73,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/30711375",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9687301,
+            "displayName": "Functional inactivation of the retinoblastoma protein requires sequential modification by at least two distinct cyclin-cdk complexes",
+            "title": "Functional inactivation of the retinoblastoma protein requires sequential modification by at least two distinct cyclin-cdk complexes",
+            "journal": "Mol. Cell. Biol.",
+            "pages": "753-61",
+            "pubMedIdentifier": 9447971,
+            "volume": 18,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9447971",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9687300,
+            "displayName": "Cumulative effect of phosphorylation of pRB on regulation of E2F activity",
+            "title": "Cumulative effect of phosphorylation of pRB on regulation of E2F activity",
+            "journal": "Mol. Cell. Biol.",
+            "pages": "3246-56",
+            "pubMedIdentifier": 10207050,
+            "volume": 19,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10207050",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9687305,
+            "displayName": "Transient Hysteresis in CDK4/6 Activity Underlies Passage of the Restriction Point in G1",
+            "title": "Transient Hysteresis in CDK4/6 Activity Underlies Passage of the Restriction Point in G1",
+            "journal": "Mol. Cell",
+            "pages": "562-573.e4",
+            "pubMedIdentifier": 31543423,
+            "volume": 76,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/31543423",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 113709,
+            "displayName": "Cyclin D1/Cdk4 regulates retinoblastoma protein-mediated cell cycle arrest by site-specific phosphorylation",
+            "title": "Cyclin D1/Cdk4 regulates retinoblastoma protein-mediated cell cycle arrest by site-specific phosphorylation",
+            "journal": "Mol Biol Cell",
+            "pages": "287-301",
+            "pubMedIdentifier": 9190208,
+            "volume": 8,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9190208",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9687327,
+            "displayName": "Cyclin D activates the Rb tumor suppressor by mono-phosphorylation",
+            "title": "Cyclin D activates the Rb tumor suppressor by mono-phosphorylation",
+            "journal": "Elife",
+            "pubMedIdentifier": 24876129,
+            "volume": 3,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24876129",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9687325,
+            "displayName": "Downregulation of cyclin D1 alters cdk 4- and cdk 2-specific phosphorylation of retinoblastoma protein",
+            "title": "Downregulation of cyclin D1 alters cdk 4- and cdk 2-specific phosphorylation of retinoblastoma protein",
+            "journal": "Mol. Cell Biol. Res. Commun.",
+            "pages": "352-9",
+            "pubMedIdentifier": 11032757,
+            "volume": 3,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11032757",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9687293,
+            "displayName": "Differential regulation of retinoblastoma tumor suppressor protein by G(1) cyclin-dependent kinase complexes in vivo",
+            "title": "Differential regulation of retinoblastoma tumor suppressor protein by G(1) cyclin-dependent kinase complexes in vivo",
+            "journal": "Mol. Cell. Biol.",
+            "pages": "4773-84",
+            "pubMedIdentifier": 11416152,
+            "volume": 21,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11416152",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "regulatedBy": [
+          {
+            "dbId": 9757606,
+            "displayName": "Negative regulation by 'p-T172-CDK4:CCND:CDK4 inhibitors [nucleoplasm]'",
+            "regulatedEntity": [
+              69227
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          },
+          {
+            "dbId": 9757607,
+            "displayName": "Negative regulation by 'p-T177-CDK6:CCND:CDK6 inhibitors [nucleoplasm]'",
+            "regulatedEntity": [
+              69227
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 20667,
+      "displayName": "G1/S transition of mitotic cell cycle",
+      "accession": "0000082",
+      "databaseName": "GO",
+      "definition": "The mitotic cell cycle transition by which a cell in G1 commits to S phase. The process begins with the build up of G1 cyclin-dependent kinase (G1 CDK), resulting in the activation of transcription of G1 cyclins. The process ends with the positive feedback of the G1 cyclins on the G1 CDK which commits the cell to S phase, in which DNA replication is initiated.",
+      "name": "G1/S transition of mitotic cell cycle",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0000082",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 113663,
+        "displayName": "Regulation of cell growth-dependent expression of mammalian CDC6 gene by the cell cycle transcription factor E2F.",
+        "title": "Regulation of cell growth-dependent expression of mammalian CDC6 gene by the cell cycle transcription factor E2F.",
+        "journal": "Oncogene",
+        "pages": "1777-85",
+        "pubMedIdentifier": 9778043,
+        "volume": 17,
+        "year": 1998,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/9778043",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 8961994,
+        "displayName": "G1/S-regulated E2F-containing protein complexes bind to the mouse thymidine kinase gene promoter",
+        "title": "G1/S-regulated E2F-containing protein complexes bind to the mouse thymidine kinase gene promoter",
+        "journal": "J. Biol. Chem.",
+        "pages": "1306-13",
+        "pubMedIdentifier": 8288595,
+        "volume": 269,
+        "year": 1994,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/8288595",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 141377,
+        "displayName": "CDC25A phosphatase is a target of E2F and is required for efficient E2F-induced S phase",
+        "title": "CDC25A phosphatase is a target of E2F and is required for efficient E2F-induced S phase",
+        "journal": "Mol Cell Biol",
+        "pages": "6379-95",
+        "pubMedIdentifier": 10454584,
+        "volume": 19,
+        "year": 1999,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/10454584",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 8961868,
+        "displayName": "Association of Pur alpha and E2F-1 suppresses transcriptional activity of E2F-1",
+        "title": "Association of Pur alpha and E2F-1 suppresses transcriptional activity of E2F-1",
+        "journal": "Oncogene",
+        "pages": "6398-402",
+        "pubMedIdentifier": 10597240,
+        "volume": 18,
+        "year": 1999,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/10597240",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 141380,
+        "displayName": "Cdk2-dependent and -independent pathways in E2F-mediated S phase induction",
+        "title": "Cdk2-dependent and -independent pathways in E2F-mediated S phase induction",
+        "journal": "J Biol Chem",
+        "pages": "6337-45",
+        "pubMedIdentifier": 10692433,
+        "volume": 275,
+        "year": 2000,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/10692433",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 141354,
+        "displayName": "Cellular targets for activation by the E2F1 transcription factor include DNA synthesis- and G1/S-regulatory genes",
+        "title": "Cellular targets for activation by the E2F1 transcription factor include DNA synthesis- and G1/S-regulatory genes",
+        "journal": "Mol Cell Biol",
+        "pages": "4215-24",
+        "pubMedIdentifier": 7623816,
+        "volume": 15,
+        "year": 1995,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/7623816",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 68682,
+        "displayName": "Cdc6 is regulated by E2F and is essential for DNA replication in mammalian cells",
+        "title": "Cdc6 is regulated by E2F and is essential for DNA replication in mammalian cells.",
+        "journal": "Proc Natl Acad Sci U S A",
+        "pages": "3603-8",
+        "pubMedIdentifier": 9520412,
+        "volume": 95,
+        "year": 1998,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/9520412",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 8961637,
+        "displayName": "Combinatorial gene control involving E2F and E Box family members",
+        "title": "Combinatorial gene control involving E2F and E Box family members",
+        "journal": "EMBO J.",
+        "pages": "1336-47",
+        "pubMedIdentifier": 15014447,
+        "volume": 23,
+        "year": 2004,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/15014447",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 113615,
+        "displayName": "Negative regulation of dE2F1 by cyclin-dependent kinases controls cell cycle timing",
+        "title": "Negative regulation of dE2F1 by cyclin-dependent kinases controls cell cycle timing",
+        "journal": "Cell",
+        "pages": "253-64",
+        "pubMedIdentifier": 15084262,
+        "volume": 117,
+        "year": 2004,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/15084262",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 8961926,
+        "displayName": "The role of cellular transcription factor E2F in the regulation of cdc2 mRNA expression and cell cycle control of human hematopoietic cells",
+        "title": "The role of cellular transcription factor E2F in the regulation of cdc2 mRNA expression and cell cycle control of human hematopoietic cells",
+        "journal": "J. Biol. Chem.",
+        "pages": "26249-58",
+        "pubMedIdentifier": 7929342,
+        "volume": 269,
+        "year": 1994,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/7929342",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 8961927,
+        "displayName": "E2Fs link the control of G1/S and G2/M transcription",
+        "title": "E2Fs link the control of G1/S and G2/M transcription",
+        "journal": "EMBO J.",
+        "pages": "4615-26",
+        "pubMedIdentifier": 15510213,
+        "volume": 23,
+        "year": 2004,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/15510213",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 176432,
+        "displayName": "E2F-dependent accumulation of hEmi1 regulates S phase entry by inhibiting APC(Cdh1)",
+        "title": "E2F-dependent accumulation of hEmi1 regulates S phase entry by inhibiting APC(Cdh1)",
+        "journal": "Nat Cell Biol",
+        "pages": "358-66",
+        "pubMedIdentifier": 11988738,
+        "volume": 4,
+        "year": 2002,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/11988738",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 8961884,
+        "displayName": "A new model of cell cycle-regulated transcription: repression of the cyclin A promoter by CDF-1 and anti-repression by E2F",
+        "title": "A new model of cell cycle-regulated transcription: repression of the cyclin A promoter by CDF-1 and anti-repression by E2F",
+        "journal": "Oncogene",
+        "pages": "2957-63",
+        "pubMedIdentifier": 9662327,
+        "volume": 16,
+        "year": 1998,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/9662327",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 113623,
+        "displayName": "Developmental control of a G1-S transcriptional program in Drosophila",
+        "title": "Developmental control of a G1-S transcriptional program in Drosophila",
+        "journal": "Development",
+        "pages": "1503-15",
+        "pubMedIdentifier": 8050359,
+        "volume": 120,
+        "year": 1994,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/8050359",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 8961854,
+        "displayName": "Accumulation of E2F-4.DP-1 DNA binding complexes correlates with induction of dhfr gene expression during the G1 to S phase transition",
+        "title": "Accumulation of E2F-4.DP-1 DNA binding complexes correlates with induction of dhfr gene expression during the G1 to S phase transition",
+        "journal": "J. Biol. Chem.",
+        "pages": "4483-92",
+        "pubMedIdentifier": 9020173,
+        "volume": 272,
+        "year": 1997,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/9020173",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 113627,
+        "displayName": "Regulation of Geminin and Cdt1 expression by E2F transcription factors",
+        "title": "Regulation of Geminin and Cdt1 expression by E2F transcription factors",
+        "journal": "Oncogene",
+        "pages": "3802-12",
+        "pubMedIdentifier": 14990995,
+        "volume": 23,
+        "year": 2004,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/14990995",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 113659,
+        "displayName": "E2F mediates developmental and cell cycle regulation of ORC1 in Drosophila",
+        "title": "E2F mediates developmental and cell cycle regulation of ORC1 in Drosophila",
+        "journal": "EMBO J",
+        "pages": "2435-48",
+        "pubMedIdentifier": 10228158,
+        "volume": 18,
+        "year": 1999,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/10228158",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 113626,
+        "displayName": "Regulation of the cyclin E gene by transcription factor E2F1",
+        "title": "Regulation of the cyclin E gene by transcription factor E2F1",
+        "journal": "Proc Natl Acad Sci U S A",
+        "pages": "12146-50",
+        "pubMedIdentifier": 8618861,
+        "volume": 92,
+        "year": 1995,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/8618861",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 113629,
+        "displayName": "Functional properties of a Drosophila homolog of the E2F1 gene",
+        "title": "Functional properties of a Drosophila homolog of the E2F1 gene",
+        "journal": "Mol Cell Biol",
+        "pages": "1603-12",
+        "pubMedIdentifier": 8114698,
+        "volume": 14,
+        "year": 1994,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/8114698",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 113660,
+        "displayName": "Expression of the HsOrc1 gene, a human ORC1 homolog, is regulated by cell proliferation via the E2F transcription factor",
+        "title": "Expression of the HsOrc1 gene, a human ORC1 homolog, is regulated by cell proliferation via the E2F transcription factor",
+        "journal": "Mol Cell Biol",
+        "pages": "6977-84",
+        "pubMedIdentifier": 8943353,
+        "volume": 16,
+        "year": 1996,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/8943353",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 213368,
+        "displayName": "The E2F family of transcription factors regulate the transit...",
+        "text": "The E2F family of transcription factors regulate the transition from the G1 to the S phase in the cell cycle. E2F activity is regulated by members of the retinoblastoma protein (pRb) family, resulting in the tight control of the expression of E2F-responsive genes. Phosphorylation of pRb by cyclin D:CDK complexes releases pRb from E2F, inducing E2F-targeted genes such as cyclin E.<p>E2F1 binds to E2F binding sites on the genome activating the synthesis of the target proteins. For annotation purposes, the reactions regulated by E2F1 are grouped under this pathway and information about the target genes alone are displayed for annotation purposes.<br>Cellular targets for activation by E2F1 include thymidylate synthase (TYMS) (DeGregori et al. 1995), Rir2 (RRM2) (DeGregori et al. 1995, Giangrande et al. 2004), Dihydrofolate reductase (DHFR) (DeGregori et al. 1995, Wells et al. 1997, Darbinian et al. 1999), Cdc2 (CDK1) (Furukawa et al. 1994, DeGregori et al. 1995, Zhu et al. 2004), Cyclin A1 (CCNA1) (DeGregori et al. 1995, Liu et al. 1998), CDC6 (DeGregori et al. 1995, Yan et al. 1998; Ohtani et al. 1998), CDT1 (Yoshida and Inoue 2004), CDC45 (Arata et al. 2000), Cyclin E (CCNE1) (Ohtani et al. 1995), Emi1 (FBXO5) (Hsu et al. 2002), and ORC1 (Ohtani et al. 1996, Ohtani et al. 1998). The activation of TK1 (Dnk1) (Dou et al. 1994, DeGregori et al. 1995, Giangrande et al. 2004) and CDC25A (DeGregori et al. 1995, Vigo et al. 1999) by E2F1 is conserved in Drosophila (Duronio and O'Farrell 1994, Reis and Edgar 2004).<br>RRM2 protein is involved in dNTP level regulation and activation of this enzyme results in higher levels of dNTPs in anticipation of S phase. E2F activation of RRM2 has been shown also in Drosophila by Duronio and O'Farrell (1994). E2F1 activation of CDC45 is shown in mouse cells by using human E2F1 construct (Arata et al. 2000). Cyclin E is also transcriptionally regulated by E2F1. Cyclin E protein plays important role in the transition of G1 in S phase by associating with CDK2 (Ohtani et al. 1996). E2F1-mediated activation of PCNA has been demonstrated in Drosophila (Duronio and O'Farrell 1994) and in some human cells by using recombinant adenovirus constructs (DeGregori et al. 1995). E2F1-mediated activation of the DNA polymerase alpha subunit p180 (POLA1) has been demonstrated in some human cells. It has also been demonstrated in Drosophila by Ohtani and Nevins (1994). It has been observed in Drosophila that E2F1 induced expression of Orc1 stimulates ORC1 6 complex formation and binding to the origin of replication (Asano and Wharton 1999). ORC1 6 recruit CDC6 and CDT1 that are required to recruit the MCM2 7 replication helicases. E2F1 regulation incorporates a feedback mechanism wherein Geminin (GMNN) can inhibit MCM2 7 recruitment of ORC1 6 complex by interacting with CDC6/CDT1. The activation of CDC25A and TK1 (Dnk1) by E2F1 has been inferred from similar events in Drosophila (Duronio RJ and O'Farrell 1994; Reis and Edgar 2004). E2F1 activates string (CDC25) that in turn activates the complex of Cyclin B and CDK1. A similar phenomenon has been observed in mouse NIH 3T3 cells and in Rat1 cells.",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "deleted": [
+      {
+        "dbId": 9632767,
+        "displayName": "Deletion of instance: 539107",
+        "replacementInstances": [
+          69205
+        ],
+        "deletedInstanceDbId": [
+          539107
+        ],
+        "className": "Deleted",
+        "schemaClass": "Deleted"
+      }
+    ],
+    "updateTrackers": [
+      {
+        "dbId": 9792041,
+        "displayName": "Update Tracker - [Pathway:69205] G1/S-Specific Transcription - v24:[addSummation]",
+        "action": [
+          "addSummation"
+        ],
+        "updatedInstance": [
+          69205
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9788757,
+        "displayName": "Update Tracker - [Pathway:69205] G1/S-Specific Transcription - v40:[modifyText]",
+        "action": [
+          "modifyText"
+        ],
+        "updatedInstance": [
+          69205
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9790502,
+        "displayName": "Update Tracker - [Pathway:69205] G1/S-Specific Transcription - v33:[addHasEvent]",
+        "action": [
+          "addHasEvent"
+        ],
+        "updatedInstance": [
+          69205
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9778599,
+        "displayName": "Update Tracker - [Pathway:69205] G1/S-Specific Transcription - v68:[addLiteratureReference, add_removeHasEvent, modifyText]",
+        "action": [
+          "addLiteratureReference",
+          "add_removeHasEvent",
+          "modifyText"
+        ],
+        "updatedInstance": [
+          69205
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2019-03-25",
+    "hasEvent": [
+      {
+        "dbId": 8961620,
+        "displayName": "E2F1 binds the CDC6 gene promoter",
+        "stId": "R-HSA-8961620",
+        "stIdVersion": "R-HSA-8961620.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "E2F1 binds the CDC6 gene promoter"
+        ],
+        "releaseDate": "2009-09-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69205
+        ],
+        "literatureReference": [
+          113663,
+          68682
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 8961619,
+        "displayName": "CDC6 gene expression is stimulated by E2F1 and repressed by the DREAM complex",
+        "stId": "R-HSA-8961619",
+        "stIdVersion": "R-HSA-8961619.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "CDC6 gene expression is stimulated by E2F1 and repressed by the DREAM complex"
+        ],
+        "releaseDate": "2009-09-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69205
+        ],
+        "literatureReference": [
+          113663,
+          68682,
+          {
+            "dbId": 1362256,
+            "displayName": "Evolutionarily conserved multisubunit RBL2/p130 and E2F4 protein complex represses human cell cycle-dependent genes in quiescence",
+            "title": "Evolutionarily conserved multisubunit RBL2/p130 and E2F4 protein complex represses human cell cycle-dependent genes in quiescence",
+            "journal": "Mol Cell",
+            "pages": "539-51",
+            "pubMedIdentifier": 17531812,
+            "volume": 26,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17531812",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 8964507,
+            "displayName": "Negative gene expression regulation by 'DREAM complex:CDC6 gene [nucleoplasm]'",
+            "stId": "R-HSA-8964507",
+            "stIdVersion": "R-HSA-8964507.1",
+            "regulatedEntity": [
+              8961619
+            ],
+            "schemaClass": "NegativeGeneExpressionRegulation",
+            "className": "NegativeGeneExpressionRegulation"
+          },
+          {
+            "dbId": 539112,
+            "displayName": "Positive gene expression regulation by 'E2F1:TFDP1,TFDP2:CDC6 gene [nucleoplasm]'",
+            "stId": "R-HSA-539112",
+            "stIdVersion": "R-HSA-539112.1",
+            "regulatedEntity": [
+              8961619
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 8961636,
+        "displayName": "E2F1 binds the POLA1 gene promoter",
+        "stId": "R-HSA-8961636",
+        "stIdVersion": "R-HSA-8961636.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "E2F1 binds the POLA1 gene promoter"
+        ],
+        "releaseDate": "2009-09-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69205
+        ],
+        "literatureReference": [
+          141354,
+          8961637
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 8961632,
+        "displayName": "POLA1 gene transcription is stimulated by E2F1",
+        "stId": "R-HSA-8961632",
+        "stIdVersion": "R-HSA-8961632.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "POLA1 gene transcription is stimulated by E2F1"
+        ],
+        "releaseDate": "2009-09-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69205
+        ],
+        "literatureReference": [
+          141354,
+          8961637,
+          113629
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 8961638,
+            "displayName": "Positive gene expression regulation by 'E2F1:TFDP1,TFDP2:POLA1 gene [nucleoplasm]'",
+            "stId": "R-HSA-8961638",
+            "stIdVersion": "R-HSA-8961638.1",
+            "regulatedEntity": [
+              8961632
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 8961651,
+        "displayName": "E2F1 binds the PCNA gene promoter",
+        "stId": "R-HSA-8961651",
+        "stIdVersion": "R-HSA-8961651.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "E2F1 binds the PCNA gene promoter"
+        ],
+        "releaseDate": "2009-09-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69205
+        ],
+        "literatureReference": [
+          141354,
+          {
+            "dbId": 8961656,
+            "displayName": "An E2F site in the 5'-promoter region contributes to serum-dependent up-regulation of the human proliferating cell nuclear antigen gene",
+            "title": "An E2F site in the 5'-promoter region contributes to serum-dependent up-regulation of the human proliferating cell nuclear antigen gene",
+            "journal": "FEBS Lett.",
+            "pages": "112-8",
+            "pubMedIdentifier": 12782299,
+            "volume": 544,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12782299",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 8961665,
+        "displayName": "PCNA gene expression is stimulated by E2F1 and repressed by the DREAM complex",
+        "stId": "R-HSA-8961665",
+        "stIdVersion": "R-HSA-8961665.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "PCNA gene expression is stimulated by E2F1 and repressed by the DREAM complex"
+        ],
+        "releaseDate": "2009-09-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69205
+        ],
+        "literatureReference": [
+          141354,
+          113623,
+          8961656
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 8964518,
+            "displayName": "Negative gene expression regulation by 'DREAM complex:PCNA gene [nucleoplasm]'",
+            "stId": "R-HSA-8964518",
+            "stIdVersion": "R-HSA-8964518.1",
+            "regulatedEntity": [
+              8961665
+            ],
+            "schemaClass": "NegativeGeneExpressionRegulation",
+            "className": "NegativeGeneExpressionRegulation"
+          },
+          {
+            "dbId": 8961663,
+            "displayName": "Positive gene expression regulation by 'E2F1:TFDP1,TFDP2:PCNA gene [nucleoplasm]'",
+            "stId": "R-HSA-8961663",
+            "stIdVersion": "R-HSA-8961663.1",
+            "regulatedEntity": [
+              8961665
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 8961671,
+        "displayName": "E2F1 binds the ORC1 gene promoter",
+        "stId": "R-HSA-8961671",
+        "stIdVersion": "R-HSA-8961671.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "E2F1 binds the ORC1 gene promoter"
+        ],
+        "releaseDate": "2009-09-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69205
+        ],
+        "literatureReference": [
+          113663,
+          113660
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 8961678,
+        "displayName": "ORC1 gene expression is stimulated by E2F1",
+        "stId": "R-HSA-8961678",
+        "stIdVersion": "R-HSA-8961678.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "ORC1 gene expression is stimulated by E2F1"
+        ],
+        "releaseDate": "2009-09-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69205
+        ],
+        "literatureReference": [
+          113663,
+          113659,
+          113660
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 8961682,
+            "displayName": "Positive gene expression regulation by 'E2F1:TFDP1,TFDP2:ORC1 gene [nucleoplasm]'",
+            "stId": "R-HSA-8961682",
+            "stIdVersion": "R-HSA-8961682.1",
+            "regulatedEntity": [
+              8961678
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 8961688,
+        "displayName": "E2F1 binds the FBXO5 gene promoter",
+        "stId": "R-HSA-8961688",
+        "stIdVersion": "R-HSA-8961688.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "E2F1 binds the FBXO5 gene promoter"
+        ],
+        "releaseDate": "2009-09-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69205
+        ],
+        "literatureReference": [
+          176432
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 8961699,
+        "displayName": "FBXO5 gene expression is stimulated by E2F1",
+        "stId": "R-HSA-8961699",
+        "stIdVersion": "R-HSA-8961699.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "FBXO5 gene expression is stimulated by E2F1"
+        ],
+        "releaseDate": "2009-09-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69205
+        ],
+        "literatureReference": [
+          176432
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 8961698,
+            "displayName": "Positive gene expression regulation by 'E2F1:TFDP1,TFDP2:FBXO5 gene [nucleoplasm]'",
+            "stId": "R-HSA-8961698",
+            "stIdVersion": "R-HSA-8961698.1",
+            "regulatedEntity": [
+              8961699
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 8961840,
+        "displayName": "E2F1 binds the CCNE1 gene promoter",
+        "stId": "R-HSA-8961840",
+        "stIdVersion": "R-HSA-8961840.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "E2F1 binds the CCNE1 gene promoter"
+        ],
+        "releaseDate": "2009-09-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69205
+        ],
+        "literatureReference": [
+          141354,
+          113626
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 8961846,
+        "displayName": "CCNE1 gene transcription is stimulated by E2F1",
+        "stId": "R-HSA-8961846",
+        "stIdVersion": "R-HSA-8961846.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "CCNE1 gene transcription is stimulated by E2F1"
+        ],
+        "releaseDate": "2009-09-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69205
+        ],
+        "literatureReference": [
+          141354,
+          113626
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 8961845,
+            "displayName": "Positive gene expression regulation by 'E2F1:TFDP1,TFDP2:CCNE1 gene [nucleoplasm]'",
+            "stId": "R-HSA-8961845",
+            "stIdVersion": "R-HSA-8961845.1",
+            "regulatedEntity": [
+              8961846
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 8961863,
+        "displayName": "E2F1 binds the DHFR gene promoter",
+        "stId": "R-HSA-8961863",
+        "stIdVersion": "R-HSA-8961863.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "E2F1 binds the DHFR gene promoter"
+        ],
+        "releaseDate": "2009-09-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69205
+        ],
+        "literatureReference": [
+          8961868,
+          141354,
+          8961854
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 8961874,
+        "displayName": "DHFR gene expression is stimulated by E2F1",
+        "stId": "R-HSA-8961874",
+        "stIdVersion": "R-HSA-8961874.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "DHFR gene expression is stimulated by E2F1"
+        ],
+        "releaseDate": "2009-09-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69205
+        ],
+        "literatureReference": [
+          8961868,
+          141354,
+          8961854
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 8961875,
+            "displayName": "Positive gene expression regulation by 'E2F1:TFDP1,TFDP2:DHFR gene [nucleoplasm]'",
+            "stId": "R-HSA-8961875",
+            "stIdVersion": "R-HSA-8961875.1",
+            "regulatedEntity": [
+              8961874
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 8961888,
+        "displayName": "E2F1 binds the CCNA1 gene promoter",
+        "stId": "R-HSA-8961888",
+        "stIdVersion": "R-HSA-8961888.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "E2F1 binds the CCNA1 gene promoter"
+        ],
+        "releaseDate": "2009-09-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69205
+        ],
+        "literatureReference": [
+          141354,
+          8961884
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 8961895,
+        "displayName": "CCNA1 gene expression is stimulated by E2F1",
+        "stId": "R-HSA-8961895",
+        "stIdVersion": "R-HSA-8961895.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "CCNA1 gene expression is stimulated by E2F1"
+        ],
+        "releaseDate": "2009-09-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69205
+        ],
+        "literatureReference": [
+          141354,
+          8961884
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 8961896,
+            "displayName": "Positive gene expression regulation by 'E2F1:TFDP1,TFDP2:CCNA1 gene [nucleoplasm]'",
+            "stId": "R-HSA-8961896",
+            "stIdVersion": "R-HSA-8961896.1",
+            "regulatedEntity": [
+              8961895
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 8961907,
+        "displayName": "E2F1 binds the CDC45 gene promoter",
+        "stId": "R-HSA-8961907",
+        "stIdVersion": "R-HSA-8961907.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "E2F1 binds the CDC45 gene promoter"
+        ],
+        "releaseDate": "2009-09-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69205
+        ],
+        "literatureReference": [
+          141380
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 8961915,
+        "displayName": "CDC45 gene expression is stimulated by E2F1",
+        "stId": "R-HSA-8961915",
+        "stIdVersion": "R-HSA-8961915.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "CDC45 gene expression is stimulated by E2F1"
+        ],
+        "releaseDate": "2009-09-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69205
+        ],
+        "literatureReference": [
+          141380
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 8961914,
+            "displayName": "Positive gene expression regulation by 'E2F1:TFDP1,TFDP2:CDC45 gene [nucleoplasm]'",
+            "stId": "R-HSA-8961914",
+            "stIdVersion": "R-HSA-8961914.1",
+            "regulatedEntity": [
+              8961915
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 8961920,
+        "displayName": "E2F1 binds the CDK1 gene promoter",
+        "stId": "R-HSA-8961920",
+        "stIdVersion": "R-HSA-8961920.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "E2F1 binds the CDK1 gene promoter"
+        ],
+        "releaseDate": "2009-09-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69205
+        ],
+        "literatureReference": [
+          141354,
+          8961926,
+          8961927
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 8961934,
+        "displayName": "CDK1 gene expression is stimulated by E2F1 and repressed by RBL1 and RBL2",
+        "stId": "R-HSA-8961934",
+        "stIdVersion": "R-HSA-8961934.4",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "CDK1 gene expression is stimulated by E2F1 and repressed by RBL1 and RBL2"
+        ],
+        "releaseDate": "2009-09-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69205
+        ],
+        "literatureReference": [
+          141354,
+          8961926,
+          8961927,
+          {
+            "dbId": 1362298,
+            "displayName": "E2F mediates cell cycle-dependent transcriptional repression in vivo by recruitment of an HDAC1/mSin3B corepressor complex",
+            "title": "E2F mediates cell cycle-dependent transcriptional repression in vivo by recruitment of an HDAC1/mSin3B corepressor complex",
+            "journal": "Genes Dev",
+            "pages": "933-47",
+            "pubMedIdentifier": 11959842,
+            "volume": 16,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11959842",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 8964594,
+            "displayName": "Negative gene expression regulation by 'HDAC1:RBL2:E2F4,E2F5:TFDP1,TFDP2; HDAC1:RBL1:E2F4:TFDP1,TFDP2:CDK1 gene [nucleoplasm]'",
+            "stId": "R-HSA-8964594",
+            "stIdVersion": "R-HSA-8964594.1",
+            "regulatedEntity": [
+              8961934
+            ],
+            "schemaClass": "NegativeGeneExpressionRegulation",
+            "className": "NegativeGeneExpressionRegulation"
+          },
+          {
+            "dbId": 8961933,
+            "displayName": "Positive gene expression regulation by 'E2F1:TFDP1,TFDP2:CDK1 gene [nucleoplasm]'",
+            "stId": "R-HSA-8961933",
+            "stIdVersion": "R-HSA-8961933.1",
+            "regulatedEntity": [
+              8961934
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 8961946,
+        "displayName": "E2F1 binds the CDT1 gene promoter",
+        "stId": "R-HSA-8961946",
+        "stIdVersion": "R-HSA-8961946.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "E2F1 binds the CDT1 gene promoter"
+        ],
+        "releaseDate": "2009-09-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69205
+        ],
+        "literatureReference": [
+          113627
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 8961952,
+        "displayName": "CDT1 gene expression is stimulated by E2F1",
+        "stId": "R-HSA-8961952",
+        "stIdVersion": "R-HSA-8961952.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "CDT1 gene expression is stimulated by E2F1"
+        ],
+        "releaseDate": "2009-09-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69205
+        ],
+        "literatureReference": [
+          113627
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 8961950,
+            "displayName": "Positive gene expression regulation by 'E2F1:TFDP1,TFDP2:CDT1 gene [nucleoplasm]'",
+            "stId": "R-HSA-8961950",
+            "stIdVersion": "R-HSA-8961950.1",
+            "regulatedEntity": [
+              8961952
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 8961961,
+        "displayName": "E2F1 binds the CDC25A gene promoter",
+        "stId": "R-HSA-8961961",
+        "stIdVersion": "R-HSA-8961961.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "E2F1 binds the CDC25A gene promoter"
+        ],
+        "releaseDate": "2009-09-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69205
+        ],
+        "literatureReference": [
+          141377,
+          141354
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 8961972,
+        "displayName": "E2F1 binds the RRM2 gene promoter",
+        "stId": "R-HSA-8961972",
+        "stIdVersion": "R-HSA-8961972.2",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "E2F1 binds the RRM2 gene promoter"
+        ],
+        "releaseDate": "2009-09-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69205
+        ],
+        "literatureReference": [
+          141354,
+          8961637
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 8961982,
+        "displayName": "RRM2 gene expression is stimulated by E2F1 and inhibited by E2F6",
+        "stId": "R-HSA-8961982",
+        "stIdVersion": "R-HSA-8961982.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "RRM2 gene expression is stimulated by E2F1 and inhibited by E2F6"
+        ],
+        "releaseDate": "2009-09-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69205
+        ],
+        "literatureReference": [
+          141354,
+          8961637,
+          {
+            "dbId": 9007091,
+            "displayName": "Chk1 inhibits E2F6 repressor function in response to replication stress to maintain cell-cycle transcription",
+            "title": "Chk1 inhibits E2F6 repressor function in response to replication stress to maintain cell-cycle transcription",
+            "journal": "Curr. Biol.",
+            "pages": "1629-37",
+            "pubMedIdentifier": 23954429,
+            "volume": 23,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23954429",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 8961985,
+            "displayName": "Positive gene expression regulation by 'E2F1:TFDP1,TFDP2:RRM2 gene [nucleoplasm]'",
+            "stId": "R-HSA-8961985",
+            "stIdVersion": "R-HSA-8961985.1",
+            "regulatedEntity": [
+              8961982
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          },
+          {
+            "dbId": 9007593,
+            "displayName": "Negative regulation by 'E2F6:(TFDP1,TFDP2):RRM2 gene [nucleoplasm]'",
+            "stId": "R-HSA-9007593",
+            "stIdVersion": "R-HSA-9007593.1",
+            "regulatedEntity": [
+              8961982
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 8961991,
+        "displayName": "E2F1 binds the TK1 gene promoter",
+        "stId": "R-HSA-8961991",
+        "stIdVersion": "R-HSA-8961991.2",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "E2F1 binds the TK1 gene promoter"
+        ],
+        "releaseDate": "2009-09-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69205
+        ],
+        "literatureReference": [
+          8961994,
+          141354,
+          8961637
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 8962039,
+        "displayName": "TK1 gene expression is stimulated by E2F1",
+        "stId": "R-HSA-8962039",
+        "stIdVersion": "R-HSA-8962039.5",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "TK1 gene expression is stimulated by E2F1"
+        ],
+        "releaseDate": "2009-09-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69205
+        ],
+        "literatureReference": [
+          8961994,
+          141354,
+          8961637
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 8962037,
+            "displayName": "Positive gene expression regulation by 'E2F1:TFDP1,TFDP2:TK1 gene [nucleoplasm]'",
+            "stId": "R-HSA-8962037",
+            "stIdVersion": "R-HSA-8962037.1",
+            "regulatedEntity": [
+              8962039
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 8962050,
+        "displayName": "TYMS gene expression",
+        "stId": "R-HSA-8962050",
+        "stIdVersion": "R-HSA-8962050.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "TYMS gene expression"
+        ],
+        "releaseDate": "2009-09-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69205
+        ],
+        "literatureReference": [
+          141354
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 8962049,
+            "displayName": "Positive regulation by 'E2F1:TFDP1,TFDP2 [nucleoplasm]'",
+            "stId": "R-HSA-8962049",
+            "stIdVersion": "R-HSA-8962049.1",
+            "regulatedEntity": [
+              8962050
+            ],
+            "schemaClass": "PositiveRegulation",
+            "className": "PositiveRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

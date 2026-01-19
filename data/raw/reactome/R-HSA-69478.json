@@ -1,0 +1,658 @@
+{
+  "pathway_id": "R-HSA-69478",
+  "details": {
+    "dbId": 69478,
+    "displayName": "G2/M DNA replication checkpoint",
+    "stId": "R-HSA-69478",
+    "stIdVersion": "R-HSA-69478.5",
+    "created": {
+      "dbId": 68869,
+      "displayName": "Walworth, N, O'Donnell, M, 2003-06-05",
+      "dateTime": "2003-06-05 12:03:09",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 12838712,
+      "displayName": "Weiser, Joel, 2025-10-24",
+      "dateTime": "2025-10-24 18:04:13",
+      "note": "BioModels reference database creation",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "G2/M DNA replication checkpoint"
+    ],
+    "releaseDate": "2004-07-06",
+    "speciesName": "Homo sapiens",
+    "crossReference": [
+      {
+        "dbId": 12838724,
+        "displayName": "BioModels Database:BIOMD0000000657",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000657",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000657",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838874,
+        "displayName": "BioModels Database:BIOMD0000000723",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000723",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000723",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838788,
+        "displayName": "BioModels Database:BIOMD0000000939",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000939",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000939",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 69481,
+        "displayName": "G2/M Checkpoints",
+        "stId": "R-HSA-69481",
+        "stIdVersion": "R-HSA-69481.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "G2/M Checkpoints"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12838788
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/REACT_828.2",
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-09-15",
+        "hasEvent": [
+          69478
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "figure": [
+      {
+        "dbId": 9689483,
+        "displayName": "/figures/static/R-HSA-69478.svg",
+        "url": "/figures/static/R-HSA-69478.svg",
+        "className": "Figure",
+        "schemaClass": "Figure"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10968600,
+        "displayName": "G2/M DNA replication checkpoint",
+        "stId": "R-CEL-69478",
+        "stIdVersion": "R-CEL-69478.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "G2/M DNA replication checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          69478
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10886249,
+        "displayName": "G2/M DNA replication checkpoint",
+        "stId": "R-DME-69478",
+        "stIdVersion": "R-DME-69478.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "G2/M DNA replication checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          69478
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10705463,
+        "displayName": "G2/M DNA replication checkpoint",
+        "stId": "R-XTR-69478",
+        "stIdVersion": "R-XTR-69478.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "G2/M DNA replication checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          69478
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10625111,
+        "displayName": "G2/M DNA replication checkpoint",
+        "stId": "R-DRE-69478",
+        "stIdVersion": "R-DRE-69478.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "G2/M DNA replication checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          69478
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10533830,
+        "displayName": "G2/M DNA replication checkpoint",
+        "stId": "R-SSC-69478",
+        "stIdVersion": "R-SSC-69478.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "G2/M DNA replication checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          69478
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10421737,
+        "displayName": "G2/M DNA replication checkpoint",
+        "stId": "R-BTA-69478",
+        "stIdVersion": "R-BTA-69478.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "G2/M DNA replication checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          69478
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10308262,
+        "displayName": "G2/M DNA replication checkpoint",
+        "stId": "R-CFA-69478",
+        "stIdVersion": "R-CFA-69478.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "G2/M DNA replication checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          69478
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10202301,
+        "displayName": "G2/M DNA replication checkpoint",
+        "stId": "R-RNO-69478",
+        "stIdVersion": "R-RNO-69478.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "G2/M DNA replication checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          69478
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10086889,
+        "displayName": "G2/M DNA replication checkpoint",
+        "stId": "R-MMU-69478",
+        "stIdVersion": "R-MMU-69478.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "G2/M DNA replication checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          69478
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 69480,
+        "displayName": "The G2/M DNA replication checkpoint ensures that mitosis is ...",
+        "text": "The G2/M DNA replication checkpoint ensures that mitosis is not initiated until DNA replication is complete. If replication is blocked, the DNA replication checkpoint signals to maintain Cyclin B - Cdc2 complexes in their T14Y15 phosphorylated and inactive state.  This prevents the phosphorylation of proteins involved in G2/M transition, and prevents mitotic entry.<p>Failure of these checkpoints results in changes of ploidy: in the case of mitosis without completion of DNA replication, aneuploidy of <2C will result, and the opposite is true if DNA replication is completed more than once in a single cell cycle with an overall increase in ploidy. The mechanism by which unreplicated DNA is first detected by the cell is unknown.",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9787052,
+        "displayName": "Update Tracker - [Pathway:69478] G2/M DNA replication checkpoint - v46:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          69478
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9792059,
+        "displayName": "Update Tracker - [Pathway:69478] G2/M DNA replication checkpoint - v24:[modifyText, removeHasEvent]",
+        "action": [
+          "modifyText",
+          "removeHasEvent"
+        ],
+        "updatedInstance": [
+          69478
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9781158,
+        "displayName": "Update Tracker - [Pathway:69478] G2/M DNA replication checkpoint - v61:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          69478
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2017-06-22",
+    "hasEvent": [
+      {
+        "dbId": 170055,
+        "displayName": "Myt-1 mediated phosphorylation of Cyclin B:Cdc2 complexes",
+        "stId": "R-HSA-170055",
+        "stIdVersion": "R-HSA-170055.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Myt-1 mediated phosphorylation of Cyclin B:Cdc2 complexes"
+        ],
+        "releaseDate": "2005-04-11",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69478
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 170070,
+        "displayName": "Wee1-mediated phosphorylation of Cyclin B1:phospho-Cdc2 complexes",
+        "stId": "R-HSA-170070",
+        "stIdVersion": "R-HSA-170070.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Wee1-mediated phosphorylation of Cyclin B1:phospho-Cdc2 complexes"
+        ],
+        "releaseDate": "2005-04-11",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69478
+        ],
+        "literatureReference": [
+          {
+            "dbId": 77500,
+            "displayName": "Regulation of the human WEE1Hu CDK tyrosine 15-kinase during the cell cycle",
+            "title": "Regulation of the human WEE1Hu CDK tyrosine 15-kinase during the cell cycle",
+            "journal": "EMBO J",
+            "pages": "1878-91",
+            "pubMedIdentifier": 7743995,
+            "volume": 14,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7743995",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8981828,
+            "displayName": "Specific activation of cdc25 tyrosine phosphatases by B-type cyclins: evidence for multiple roles of mitotic cyclins",
+            "title": "Specific activation of cdc25 tyrosine phosphatases by B-type cyclins: evidence for multiple roles of mitotic cyclins",
+            "journal": "Cell",
+            "pages": "1181-94",
+            "pubMedIdentifier": 1836978,
+            "volume": 67,
+            "year": 1991,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/1836978",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9928910,
+            "displayName": "Quantitative reconstitution of mitotic CDK1 activation in somatic cell extracts",
+            "title": "Quantitative reconstitution of mitotic CDK1 activation in somatic cell extracts",
+            "journal": "Mol Cell",
+            "pages": "753-67",
+            "pubMedIdentifier": 20347419,
+            "volume": 37,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20347419",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 170219,
+            "displayName": "Inactivation of the p34cdc2-cyclin B complex by the human WEE1 tyrosine kinase",
+            "title": "Inactivation of the p34cdc2-cyclin B complex by the human WEE1 tyrosine kinase",
+            "journal": "Science",
+            "pages": "1955-7",
+            "pubMedIdentifier": 1384126,
+            "volume": 257,
+            "year": 1992,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/1384126",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8981832,
+            "displayName": "Human Wee1 kinase inhibits cell division by phosphorylating p34cdc2 exclusively on Tyr15",
+            "title": "Human Wee1 kinase inhibits cell division by phosphorylating p34cdc2 exclusively on Tyr15",
+            "journal": "EMBO J.",
+            "pages": "75-85",
+            "pubMedIdentifier": 8428596,
+            "volume": 12,
+            "year": 1993,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8428596",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "regulatedBy": [
+          {
+            "dbId": 9929670,
+            "displayName": "Negative regulation by 'p-S-CCNA:p-T161-CDK1 [nucleoplasm]'",
+            "regulatedEntity": [
+              170070
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

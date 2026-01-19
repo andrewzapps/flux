@@ -1,0 +1,1293 @@
+{
+  "pathway_id": "R-HSA-140342",
+  "details": {
+    "dbId": 140342,
+    "displayName": "Apoptosis induced DNA fragmentation",
+    "stId": "R-HSA-140342",
+    "stIdVersion": "R-HSA-140342.5",
+    "created": {
+      "dbId": 111451,
+      "displayName": "Alnemri, E, 2004-02-17 00:23:30",
+      "dateTime": "2004-02-17 05:23:30",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 11082479,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 09:17:55",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "Apoptosis induced DNA fragmentation"
+    ],
+    "releaseDate": "2004-10-27",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 266145,
+        "displayName": "Matthews, L, 2008-04-25 11:29:13",
+        "dateTime": "2008-04-25 15:29:13",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 70101,
+        "displayName": "cytosol",
+        "accession": "0005829",
+        "databaseName": "GO",
+        "definition": "The part of the cytoplasm that does not contain organelles but which does contain other particulate matter, such as protein complexes.",
+        "name": "cytosol",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005829",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      },
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 350312,
+        "displayName": "Matthews, L, 2008-05-18 15:19:12",
+        "dateTime": "2008-05-18 19:19:12",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 75153,
+        "displayName": "Apoptotic execution phase",
+        "stId": "R-HSA-75153",
+        "stIdVersion": "R-HSA-75153.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "Apoptotic execution phase"
+        ],
+        "releaseDate": "2004-10-27",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12838860,
+            "displayName": "BioModels Database:BIOMD0000000243",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000243",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000243",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838758,
+            "displayName": "BioModels Database:BIOMD0000000220",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000220",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000220",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838760,
+            "displayName": "BioModels Database:BIOMD0000000407",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000407",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000407",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "literatureReference": [
+          {
+            "dbId": 201563,
+            "displayName": "Many cuts to ruin: a comprehensive update of caspase substrates",
+            "title": "Many cuts to ruin: a comprehensive update of caspase substrates",
+            "journal": "Cell Death Differ",
+            "pages": "76-100",
+            "pubMedIdentifier": 12655297,
+            "volume": 10,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12655297",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2019-03-25",
+        "hasEvent": [
+          140342
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 139817,
+      "displayName": "apoptotic DNA fragmentation",
+      "accession": "0006309",
+      "databaseName": "GO",
+      "definition": "The cleavage of DNA during apoptosis, which usually occurs in two stages: cleavage into fragments of about 50 kbp followed by cleavage between nucleosomes to yield 200 bp fragments.",
+      "name": "apoptotic DNA fragmentation",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0006309",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 266155,
+        "displayName": "Discovery, regulation, and action of the major apoptotic nucleases DFF40/CAD and endonuclease G",
+        "title": "Discovery, regulation, and action of the major apoptotic nucleases DFF40/CAD and endonuclease G",
+        "journal": "J Cell Biochem",
+        "pages": "1078-87",
+        "pubMedIdentifier": 15723341,
+        "volume": 94,
+        "year": 2005,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/15723341",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 350299,
+        "displayName": "Cleavage preferences of the apoptotic endonuclease DFF40 (caspase-activated DNase or nuclease) on naked DNA and chromatin substrates",
+        "title": "Cleavage preferences of the apoptotic endonuclease DFF40 (caspase-activated DNase or nuclease) on naked DNA and chromatin substrates",
+        "journal": "J Biol Chem",
+        "pages": "8226-32",
+        "pubMedIdentifier": 10713148,
+        "volume": 275,
+        "year": 2000,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/10713148",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 211197,
+        "displayName": "Activation of the apoptotic endonuclease DFF40 (caspase-activated DNase or nuclease). Oligomerization and direct interaction with histone H1",
+        "title": "Activation of the apoptotic endonuclease DFF40 (caspase-activated DNase or nuclease). Oligomerization and direct interaction with histone H1",
+        "journal": "J Biol Chem",
+        "pages": "13836-40",
+        "pubMedIdentifier": 10318789,
+        "volume": 274,
+        "year": 1999,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/10318789",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 266156,
+        "displayName": "Subunit structures and stoichiometries of human DNA fragmentation factor proteins before and after induction of apoptosis",
+        "title": "Subunit structures and stoichiometries of human DNA fragmentation factor proteins before and after induction of apoptosis",
+        "journal": "J Biol Chem",
+        "pages": "26915-22",
+        "pubMedIdentifier": 12748178,
+        "volume": 278,
+        "year": 2003,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/12748178",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 211222,
+        "displayName": "A caspase-activated DNase that degrades DNA during apoptosis, and its inhibitor ICAD",
+        "title": "A caspase-activated DNase that degrades DNA during apoptosis, and its inhibitor ICAD",
+        "journal": "Nature",
+        "pages": "43-50",
+        "pubMedIdentifier": 9422506,
+        "volume": 391,
+        "year": 1998,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/9422506",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 11102313,
+        "displayName": "Apoptosis induced DNA fragmentation",
+        "stId": "R-PFA-140342",
+        "stIdVersion": "R-PFA-140342.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Apoptosis induced DNA fragmentation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Plasmodium falciparum",
+        "inferredFrom": [
+          140342
+        ],
+        "species": [
+          {
+            "dbId": 170928,
+            "displayName": "Plasmodium falciparum",
+            "name": [
+              "Plasmodium falciparum",
+              "malaria parasite P. falciparum"
+            ],
+            "taxId": "5833",
+            "abbreviation": "PFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11081165,
+        "displayName": "Apoptosis induced DNA fragmentation",
+        "stId": "R-SCE-140342",
+        "stIdVersion": "R-SCE-140342.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Apoptosis induced DNA fragmentation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          140342
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11053012,
+        "displayName": "Apoptosis induced DNA fragmentation",
+        "stId": "R-SPO-140342",
+        "stIdVersion": "R-SPO-140342.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Apoptosis induced DNA fragmentation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          140342
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11024030,
+        "displayName": "Apoptosis induced DNA fragmentation",
+        "stId": "R-DDI-140342",
+        "stIdVersion": "R-DDI-140342.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Apoptosis induced DNA fragmentation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          140342
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10968996,
+        "displayName": "Apoptosis induced DNA fragmentation",
+        "stId": "R-CEL-140342",
+        "stIdVersion": "R-CEL-140342.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Apoptosis induced DNA fragmentation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          140342
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10886673,
+        "displayName": "Apoptosis induced DNA fragmentation",
+        "stId": "R-DME-140342",
+        "stIdVersion": "R-DME-140342.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Apoptosis induced DNA fragmentation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          140342
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10802096,
+        "displayName": "Apoptosis induced DNA fragmentation",
+        "stId": "R-GGA-140342",
+        "stIdVersion": "R-GGA-140342.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Apoptosis induced DNA fragmentation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          140342
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10705905,
+        "displayName": "Apoptosis induced DNA fragmentation",
+        "stId": "R-XTR-140342",
+        "stIdVersion": "R-XTR-140342.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Apoptosis induced DNA fragmentation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          140342
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10625575,
+        "displayName": "Apoptosis induced DNA fragmentation",
+        "stId": "R-DRE-140342",
+        "stIdVersion": "R-DRE-140342.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Apoptosis induced DNA fragmentation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          140342
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10534302,
+        "displayName": "Apoptosis induced DNA fragmentation",
+        "stId": "R-SSC-140342",
+        "stIdVersion": "R-SSC-140342.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Apoptosis induced DNA fragmentation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          140342
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10422243,
+        "displayName": "Apoptosis induced DNA fragmentation",
+        "stId": "R-BTA-140342",
+        "stIdVersion": "R-BTA-140342.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Apoptosis induced DNA fragmentation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          140342
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10308768,
+        "displayName": "Apoptosis induced DNA fragmentation",
+        "stId": "R-CFA-140342",
+        "stIdVersion": "R-CFA-140342.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Apoptosis induced DNA fragmentation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          140342
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10202827,
+        "displayName": "Apoptosis induced DNA fragmentation",
+        "stId": "R-RNO-140342",
+        "stIdVersion": "R-RNO-140342.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Apoptosis induced DNA fragmentation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          140342
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10087417,
+        "displayName": "Apoptosis induced DNA fragmentation",
+        "stId": "R-MMU-140342",
+        "stIdVersion": "R-MMU-140342.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Apoptosis induced DNA fragmentation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          140342
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 266205,
+        "displayName": "Widlak, P, 2008-04-25 14:11:44",
+        "dateTime": "2008-04-25 18:11:44",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "revised": [
+      350312
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 212491,
+        "displayName": " DNA fragmentation in response to apoptotic signals is achie...",
+        "text": " DNA fragmentation in response to apoptotic signals is achieved, in part, through the activity of apoptotic nucleases, termed DNA fragmentation factor (DFF) or caspase-activated DNase (CAD) (reviewed in Widlak  and Garrard, 2005). In non-apoptotic cells, DFF is a nuclear heterodimer consisting  of a 45 kD chaperone and inhibitor subunit (DFF45)/inhibitor of CAD (ICAD-L)] and a 40 kD  nuclease subunit (DFF40/CAD)( Liu et al. 1997, 1998; Enari et al. 1998).  During apoptosis, activated caspase-3 or -7 cleave DFF45/ICAD releasing  active DFF40/CAD nuclease. The activity of DFF is tightly controlled at multiple stages. During translation,  DFF45/ICAD, Hsp70, and Hsp40 proteins play a role in insuring the appropriate folding of DFF40 during translation(Sakahira and Nagata, 2002). The nuclease activity of DFF40 is enhanced by the chromosomal proteins histone H1, Topoisomerase II and HMGB1/2(Widlak et al., 2000). In addition, the inhibitors (DFF45/35; ICAD-S/L) are produced  in  stoichiometric excess (Widlak et al., 2003).",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "deleted": [
+      {
+        "dbId": 9632748,
+        "displayName": "Deletion of instance: 211227",
+        "replacementInstances": [
+          140342
+        ],
+        "deletedInstanceDbId": [
+          211227
+        ],
+        "className": "Deleted",
+        "schemaClass": "Deleted"
+      }
+    ],
+    "updateTrackers": [
+      {
+        "dbId": 9778488,
+        "displayName": "Update Tracker - [Pathway:140342] Apoptosis induced DNA fragmentation - v68:[addLiteratureReference, add_removeHasEvent, modifyText]",
+        "action": [
+          "addLiteratureReference",
+          "add_removeHasEvent",
+          "modifyText"
+        ],
+        "updatedInstance": [
+          140342
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9791902,
+        "displayName": "Update Tracker - [Pathway:140342] Apoptosis induced DNA fragmentation - v25:[addHasEvent, modifyText]",
+        "action": [
+          "addHasEvent",
+          "modifyText"
+        ],
+        "updatedInstance": [
+          140342
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9789273,
+        "displayName": "Update Tracker - [Pathway:140342] Apoptosis induced DNA fragmentation - v38:[addLiteratureReference]",
+        "action": [
+          "addLiteratureReference"
+        ],
+        "updatedInstance": [
+          140342
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9791979,
+        "displayName": "Update Tracker - [Pathway:140342] Apoptosis induced DNA fragmentation - v24:[addSummation]",
+        "action": [
+          "addSummation"
+        ],
+        "updatedInstance": [
+          140342
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2019-03-25",
+    "hasEvent": [
+      {
+        "dbId": 211224,
+        "displayName": "Association of DFF40 with DFF45",
+        "stId": "R-HSA-211224",
+        "stIdVersion": "R-HSA-211224.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Association of DFF40 with DFF45"
+        ],
+        "releaseDate": "2008-06-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140342
+        ],
+        "literatureReference": [
+          {
+            "dbId": 211226,
+            "displayName": "DFF, a heterodimeric protein that functions downstream of caspase-3 to trigger DNA fragmentation during apoptosis",
+            "title": "DFF, a heterodimeric protein that functions downstream of caspase-3 to trigger DNA fragmentation during apoptosis",
+            "journal": "Cell",
+            "pages": "175-84",
+            "pubMedIdentifier": 9108473,
+            "volume": 89,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9108473",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 211191,
+        "displayName": "Association of DFF with alpha:beta importin",
+        "stId": "R-HSA-211191",
+        "stIdVersion": "R-HSA-211191.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Association of DFF with alpha:beta importin"
+        ],
+        "releaseDate": "2008-06-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140342
+        ],
+        "literatureReference": [
+          {
+            "dbId": 350271,
+            "displayName": "Sequence elements in both subunits of the DNA fragmentation factor are essential for its nuclear transport",
+            "title": "Sequence elements in both subunits of the DNA fragmentation factor are essential for its nuclear transport",
+            "journal": "J Biol Chem",
+            "pages": "35821-30",
+            "pubMedIdentifier": 17938174,
+            "volume": 282,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17938174",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 211206,
+        "displayName": "Translocation of DFF to the nucleus",
+        "stId": "R-HSA-211206",
+        "stIdVersion": "R-HSA-211206.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Translocation of DFF to the nucleus"
+        ],
+        "releaseDate": "2008-06-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140342
+        ],
+        "literatureReference": [
+          350271
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9029667,
+        "displayName": "DFF dissociates from importin-alpha:importin-beta",
+        "stId": "R-HSA-9029667",
+        "stIdVersion": "R-HSA-9029667.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "DFF dissociates from importin-alpha:importin-beta"
+        ],
+        "releaseDate": "2008-06-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140342
+        ],
+        "literatureReference": [
+          350271
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 211219,
+        "displayName": "Translocation of caspase-3 to the nucleus",
+        "stId": "R-HSA-211219",
+        "stIdVersion": "R-HSA-211219.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Translocation of caspase-3 to the nucleus"
+        ],
+        "releaseDate": "2008-06-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140342
+        ],
+        "literatureReference": [
+          {
+            "dbId": 211217,
+            "displayName": "Nuclear translocation of caspase-3 is dependent on its proteolytic activation and recognition of a substrate-like protein(s)",
+            "title": "Nuclear translocation of caspase-3 is dependent on its proteolytic activation and recognition of a substrate-like protein(s)",
+            "journal": "J Biol Chem",
+            "pages": "857-60",
+            "pubMedIdentifier": 15569692,
+            "volume": 280,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15569692",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 211190,
+        "displayName": "Caspase 3-mediated cleavage of DFF45 (117)",
+        "stId": "R-HSA-211190",
+        "stIdVersion": "R-HSA-211190.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Caspase 3-mediated cleavage of DFF45 (117)"
+        ],
+        "releaseDate": "2008-03-12",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140342
+        ],
+        "literatureReference": [
+          211226
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 211186,
+        "displayName": "Cleavage of DFF45 (224) by caspase-3",
+        "stId": "R-HSA-211186",
+        "stIdVersion": "R-HSA-211186.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Cleavage of DFF45 (224) by caspase-3"
+        ],
+        "releaseDate": "2008-03-12",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140342
+        ],
+        "literatureReference": [
+          211226
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 211207,
+        "displayName": "Cleaved fragments of DFF45 dissociate from  DFF40",
+        "stId": "R-HSA-211207",
+        "stIdVersion": "R-HSA-211207.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Cleaved fragments of DFF45 dissociate from  DFF40"
+        ],
+        "releaseDate": "2008-06-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140342
+        ],
+        "literatureReference": [
+          211226
+        ],
+        "species": [
+          48887
+        ],
+        "category": "dissociation",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 211193,
+        "displayName": "Homodimerization  of DFF40",
+        "stId": "R-HSA-211193",
+        "stIdVersion": "R-HSA-211193.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Homodimerization  of DFF40"
+        ],
+        "releaseDate": "2008-06-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140342
+        ],
+        "literatureReference": [
+          211197,
+          266156,
+          {
+            "dbId": 350303,
+            "displayName": "Structural mechanism for inactivation and activation of CAD/DFF40 in the apoptotic pathway",
+            "title": "Structural mechanism for inactivation and activation of CAD/DFF40 in the apoptotic pathway",
+            "journal": "Mol Cell",
+            "pages": "531-9",
+            "pubMedIdentifier": 15149602,
+            "volume": 14,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15149602",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 211239,
+        "displayName": "Association of DFF40 with chromatin",
+        "stId": "R-HSA-211239",
+        "stIdVersion": "R-HSA-211239.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Association of DFF40 with chromatin"
+        ],
+        "releaseDate": "2008-06-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140342
+        ],
+        "literatureReference": [
+          211197,
+          {
+            "dbId": 211244,
+            "displayName": "The histone H1 C-terminal domain binds to the apoptotic nuclease, DNA fragmentation factor (DFF40/CAD) and stimulates DNA cleavage",
+            "title": "The histone H1 C-terminal domain binds to the apoptotic nuclease, DNA fragmentation factor (DFF40/CAD) and stimulates DNA cleavage",
+            "journal": "Biochemistry",
+            "pages": "7871-8",
+            "pubMedIdentifier": 15910001,
+            "volume": 44,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15910001",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 266204,
+        "displayName": "Association of HMGB1/HMGB2 with chromatin",
+        "stId": "R-HSA-266204",
+        "stIdVersion": "R-HSA-266204.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Association of HMGB1/HMGB2 with chromatin"
+        ],
+        "releaseDate": "2008-06-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140342
+        ],
+        "literatureReference": [
+          {
+            "dbId": 266206,
+            "displayName": "High mobility group proteins stimulate DNA cleavage by apoptotic endonuclease DFF40/CAD due to HMG-box interactions with DNA",
+            "title": "High mobility group proteins stimulate DNA cleavage by apoptotic endonuclease DFF40/CAD due to HMG-box interactions with DNA",
+            "journal": "Acta Biochim Pol",
+            "pages": "21-6",
+            "pubMedIdentifier": 18239742,
+            "volume": 55,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18239742",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 211247,
+        "displayName": "Cleavage of DNA by DFF40",
+        "stId": "R-HSA-211247",
+        "stIdVersion": "R-HSA-211247.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Cleavage of DNA by DFF40"
+        ],
+        "releaseDate": "2008-06-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140342
+        ],
+        "literatureReference": [
+          350299,
+          {
+            "dbId": 350295,
+            "displayName": "The major apoptotic endonuclease DFF40/CAD is a deoxyribose-specific and double-strand-specific enzyme",
+            "title": "The major apoptotic endonuclease DFF40/CAD is a deoxyribose-specific and double-strand-specific enzyme",
+            "journal": "Apoptosis",
+            "pages": "377-82",
+            "pubMedIdentifier": 18283539,
+            "volume": 13,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18283539",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "regulatedBy": [
+          {
+            "dbId": 266218,
+            "displayName": "Positive regulation by 'HMGB1/HMGB2- bound chromatin [nucleoplasm]'",
+            "stId": "R-HSA-266218",
+            "stIdVersion": "R-HSA-266218.1",
+            "regulatedEntity": [
+              211247
+            ],
+            "schemaClass": "PositiveRegulation",
+            "className": "PositiveRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

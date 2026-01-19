@@ -1,0 +1,1266 @@
+{
+  "pathway_id": "R-HSA-166187",
+  "details": {
+    "dbId": 166187,
+    "displayName": "Mitochondrial Uncoupling",
+    "stId": "R-HSA-166187",
+    "stIdVersion": "R-HSA-166187.7",
+    "created": {
+      "dbId": 166186,
+      "displayName": "Jassal, B, 2005-08-22 12:18:35",
+      "dateTime": "2005-08-22 16:18:35",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 11082479,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 09:17:55",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 3,
+    "name": [
+      "Mitochondrial Uncoupling"
+    ],
+    "releaseDate": "2005-04-11",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 167828,
+        "displayName": "Brand, Martin D, Esteves, TC, Jassal, Bijay, 2005-11-09",
+        "dateTime": "2005-11-09 15:46:33",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 1428517,
+        "displayName": "Aerobic respiration and respiratory electron transport",
+        "stId": "R-HSA-1428517",
+        "stIdVersion": "R-HSA-1428517.8",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 5,
+        "name": [
+          "Aerobic respiration and respiratory electron transport"
+        ],
+        "releaseDate": "2003-02-03",
+        "speciesName": "Homo sapiens",
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/R-HSA-1428517.5",
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2020-03-16",
+        "hasEvent": [
+          166187
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 6808273,
+      "displayName": "adaptive thermogenesis",
+      "accession": "1990845",
+      "databaseName": "GO",
+      "definition": "The regulated production of heat in response to short term environmental changes, such as stress, diet or reduced temperature.",
+      "name": "adaptive thermogenesis",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:1990845",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 167836,
+        "displayName": "Brown adipose tissue: function and physiological significance",
+        "title": "Brown adipose tissue: function and physiological significance",
+        "journal": "Physiol Rev",
+        "pages": "277-359",
+        "pubMedIdentifier": 14715917,
+        "volume": 84,
+        "year": 2004,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/14715917",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 167835,
+        "displayName": "The mitochondrial uncoupling-protein homologues",
+        "title": "The mitochondrial uncoupling-protein homologues",
+        "journal": "Nat Rev Mol Cell Biol",
+        "pages": "248-61",
+        "pubMedIdentifier": 15738989,
+        "volume": 6,
+        "year": 2005,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/15738989",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 167834,
+        "displayName": "Uncoupling protein 1 in fish uncovers an ancient evolutionary history of mammalian nonshivering thermogenesis",
+        "title": "Uncoupling protein 1 in fish uncovers an ancient evolutionary history of mammalian nonshivering thermogenesis",
+        "journal": "Physiol Genomics",
+        "pages": "150-6",
+        "pubMedIdentifier": 15886331,
+        "volume": 22,
+        "year": 2005,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/15886331",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 167844,
+        "displayName": "Structure of mitochondrial ADP/ATP carrier in complex with carboxyatractyloside",
+        "title": "Structure of mitochondrial ADP/ATP carrier in complex with carboxyatractyloside",
+        "journal": "Nature",
+        "pages": "39-44",
+        "pubMedIdentifier": 14603310,
+        "volume": 426,
+        "year": 2003,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/14603310",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9864403,
+        "displayName": "Mitochondrial H<sup>+</sup> Leak and Thermogenesis",
+        "title": "Mitochondrial H<sup>+</sup> Leak and Thermogenesis",
+        "journal": "Annu Rev Physiol",
+        "pages": "381-407",
+        "pubMedIdentifier": 34758268,
+        "volume": 84,
+        "year": 2022,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/34758268",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 167846,
+        "displayName": "The reactions catalysed by the mitochondrial uncoupling proteins UCP2 and UCP3",
+        "title": "The reactions catalysed by the mitochondrial uncoupling proteins UCP2 and UCP3",
+        "journal": "Biochim Biophys Acta",
+        "pages": "35-44",
+        "pubMedIdentifier": 16005426,
+        "volume": 1709,
+        "year": 2005,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/16005426",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 167840,
+        "displayName": "The role and structure of mitochondrial carriers",
+        "title": "The role and structure of mitochondrial carriers",
+        "journal": "FEBS Lett",
+        "pages": "239-44",
+        "pubMedIdentifier": 15111103,
+        "volume": 564,
+        "year": 2004,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/15111103",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9673058,
+        "displayName": "The Secreted Enzyme PM20D1 Regulates Lipidated Amino Acid Uncouplers of Mitochondria",
+        "title": "The Secreted Enzyme PM20D1 Regulates Lipidated Amino Acid Uncouplers of Mitochondria",
+        "journal": "Cell",
+        "pages": "424-435",
+        "pubMedIdentifier": 27374330,
+        "volume": 166,
+        "year": 2016,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/27374330",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 167843,
+        "displayName": "Physiological functions of the mitochondrial uncoupling proteins UCP2 and UCP3",
+        "title": "Physiological functions of the mitochondrial uncoupling proteins UCP2 and UCP3",
+        "journal": "Cell Metab",
+        "pages": "85-93",
+        "pubMedIdentifier": 16098826,
+        "volume": 2,
+        "year": 2005,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/16098826",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10421635,
+        "displayName": "Mitochondrial Uncoupling",
+        "stId": "R-BTA-166187",
+        "stIdVersion": "R-BTA-166187.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mitochondrial Uncoupling"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          166187
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11103065,
+        "displayName": "Mitochondrial Uncoupling",
+        "stId": "R-PFA-166187",
+        "stIdVersion": "R-PFA-166187.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Mitochondrial Uncoupling"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Plasmodium falciparum",
+        "inferredFrom": [
+          166187
+        ],
+        "species": [
+          {
+            "dbId": 170928,
+            "displayName": "Plasmodium falciparum",
+            "name": [
+              "Plasmodium falciparum",
+              "malaria parasite P. falciparum"
+            ],
+            "taxId": "5833",
+            "abbreviation": "PFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11081991,
+        "displayName": "Mitochondrial Uncoupling",
+        "stId": "R-SCE-166187",
+        "stIdVersion": "R-SCE-166187.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mitochondrial Uncoupling"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          166187
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11053830,
+        "displayName": "Mitochondrial Uncoupling",
+        "stId": "R-SPO-166187",
+        "stIdVersion": "R-SPO-166187.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mitochondrial Uncoupling"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          166187
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11025084,
+        "displayName": "Mitochondrial Uncoupling",
+        "stId": "R-DDI-166187",
+        "stIdVersion": "R-DDI-166187.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mitochondrial Uncoupling"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          166187
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10968546,
+        "displayName": "Mitochondrial Uncoupling",
+        "stId": "R-CEL-166187",
+        "stIdVersion": "R-CEL-166187.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mitochondrial Uncoupling"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          166187
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10886171,
+        "displayName": "Mitochondrial Uncoupling",
+        "stId": "R-DME-166187",
+        "stIdVersion": "R-DME-166187.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mitochondrial Uncoupling"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          166187
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10801486,
+        "displayName": "Mitochondrial Uncoupling",
+        "stId": "R-GGA-166187",
+        "stIdVersion": "R-GGA-166187.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mitochondrial Uncoupling"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          166187
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10705381,
+        "displayName": "Mitochondrial Uncoupling",
+        "stId": "R-XTR-166187",
+        "stIdVersion": "R-XTR-166187.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mitochondrial Uncoupling"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          166187
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10625029,
+        "displayName": "Mitochondrial Uncoupling",
+        "stId": "R-DRE-166187",
+        "stIdVersion": "R-DRE-166187.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mitochondrial Uncoupling"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          166187
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10533732,
+        "displayName": "Mitochondrial Uncoupling",
+        "stId": "R-SSC-166187",
+        "stIdVersion": "R-SSC-166187.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mitochondrial Uncoupling"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          166187
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10308166,
+        "displayName": "Mitochondrial Uncoupling",
+        "stId": "R-CFA-166187",
+        "stIdVersion": "R-CFA-166187.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mitochondrial Uncoupling"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          166187
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10202199,
+        "displayName": "Mitochondrial Uncoupling",
+        "stId": "R-RNO-166187",
+        "stIdVersion": "R-RNO-166187.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mitochondrial Uncoupling"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          166187
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10086789,
+        "displayName": "Mitochondrial Uncoupling",
+        "stId": "R-MMU-166187",
+        "stIdVersion": "R-MMU-166187.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mitochondrial Uncoupling"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          166187
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 9910688,
+        "displayName": "Hill, David P, 2024-05-16",
+        "dateTime": "2024-05-16 14:33:29",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 167824,
+        "displayName": "The protonmotive force across the inner mitochondrial membra...",
+        "text": "The protonmotive force across the inner mitochondrial membrane built up by respiratory electron transport does not go entirely into ATP production. Transport proteins of the SLC25 type utilize the gradient to symport small molecules with protons into the matrix, simultaneously generating heat (\"thermogenesis\"). UCP1 and AAC1 have been shown to import protons exclusively and are responsible for most heat generated in brown fat and other tissue, respectively (reviewed in Bertholet & Kirichok, 2022).<br><br>Uncoupling proteins (UCPs) are members of the mitochondrial transport carrier family. The crystal structure of one member of the family, the adenine nucleotide translocase, is known, and UCPs can be successfully folded into this structure to indicate their probable 3D arrangement (Pebay-Peyroula et al. 2003, Kunji 2004, Esteves & Brand 2005).<br><br>The most studied member of the family, UCP1, catalyzes adaptive thermogenesis (i.e., heat generation) in mammalian brown adipose tissue. It does so by promoting a leak of protons through the mitochondrial inner membrane, which uncouples ATP production from substrate oxidation, leading to fast oxygen consumption and ultimately to heat production. The thermogenic activity of UCP1 in brown adipose tissue plays an important role when the organism needs extra heat, e.g., during cold weather conditions (for small rodents), the cold stress of birth, or arousal from hibernation. UCP1 homologs have been found in lower vertebrates such as fish, where their role is unclear (Cannon & Nedergaard 2004, Jastroch et al. 2005).<br><br>The proton conductance of UCP1 in brown adipose tissue is tightly controlled. It is strongly inhibited by physiological concentrations of purine nucleotides. This inhibition is overcome by fatty acids released from intracellular triacylglycerol stores following adrenergic activation in response to cold or overfeeding. Other activators include superoxide, retinoic acid, the retinoid 4-[(E)-2-(5,6,7,8-tetrahydro-5,5,8,8-tetra-methyl-2-naphtalenyl)-1-propenyl]benzoic acid (TTNPB) and reactive alkenals, such as hydroxynonenal. <br><br>There is strong evidence that the regulated uncoupling caused by these proteins attenuates mitochondrial reactive oxygen species production, protects against cellular damage, and (in beta-cells) diminishes insulin secretion. There are also untested suggestions that their transport of fatty acids may be physiologically important (Brand & Esteves 2005,  Esteves & Brand 2005, Krauss et al. 2005). <br><br> Several models have been proposed for the molecular mechanism by which fatty acids lead to increased proton conductance by UCP1 in brown adipose tissue mitochondria and presumably by the other UCPs. We have depicted the most likely model, the \"fatty acid cycling\" model, in this pathway .<br><br>Studies of mouse models and cultured human cells have suggested that oleoyl-phenylalanine, synthesized by extracellular PM20D1, may play a role in uncoupling independent of the action of UCPs (Long et al., 2016). Its synthesis and hydrolysis are annotated here.",
+        "literatureReference": [
+          167836,
+          167834,
+          167844,
+          167846,
+          167840,
+          167843,
+          {
+            "dbId": 5657592,
+            "displayName": "Oxidative stress and energy crises in neuronal dysfunction",
+            "title": "Oxidative stress and energy crises in neuronal dysfunction",
+            "journal": "Ann. N. Y. Acad. Sci.",
+            "pages": "53-60",
+            "pubMedIdentifier": 19076430,
+            "volume": 1147,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19076430",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5657576,
+            "displayName": "High levels of mitochondrial DNA deletions in substantia nigra neurons in aging and Parkinson disease",
+            "title": "High levels of mitochondrial DNA deletions in substantia nigra neurons in aging and Parkinson disease",
+            "journal": "Nat. Genet.",
+            "pages": "515-7",
+            "pubMedIdentifier": 16604074,
+            "volume": 38,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16604074",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5657571,
+            "displayName": "Toward understanding the mechanism of ion transport activity of neuronal uncoupling proteins UCP2, UCP4, and UCP5",
+            "title": "Toward understanding the mechanism of ion transport activity of neuronal uncoupling proteins UCP2, UCP4, and UCP5",
+            "journal": "Biochemistry",
+            "pages": "4004-14",
+            "pubMedIdentifier": 22524567,
+            "volume": 51,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22524567",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5657573,
+            "displayName": "Oxidant stress evoked by pacemaking in dopaminergic neurons is attenuated by DJ-1",
+            "title": "Oxidant stress evoked by pacemaking in dopaminergic neurons is attenuated by DJ-1",
+            "journal": "Nature",
+            "pages": "696-700",
+            "pubMedIdentifier": 21068725,
+            "volume": 468,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21068725",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "previousReviewStatus": {
+      "dbId": 9821385,
+      "displayName": "four stars",
+      "definition": "structure upated after externally reviewed and then internally reviewed",
+      "name": [
+        "four stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9777079,
+        "displayName": "Update Tracker - [Pathway:166187] Mitochondrial Uncoupling - v72:[addHasEvent, addLiteratureReference, modifyText]",
+        "action": [
+          "addHasEvent",
+          "addLiteratureReference",
+          "modifyText"
+        ],
+        "updatedInstance": [
+          166187
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9785164,
+        "displayName": "Update Tracker - [Pathway:166187] Mitochondrial Uncoupling - v52:[modifyText]",
+        "action": [
+          "modifyText"
+        ],
+        "updatedInstance": [
+          166187
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9780969,
+        "displayName": "Update Tracker - [Pathway:166187] Mitochondrial Uncoupling - v61:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          166187
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9790392,
+        "displayName": "Update Tracker - [Pathway:166187] Mitochondrial Uncoupling - v33:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          166187
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9911023,
+        "displayName": "Update Tracker - [Pathway:166187] Mitochondrial Uncoupling - v89:[addLiteratureReference, add_removeHasEvent, modifyText, updateContainedRLE]",
+        "action": [
+          "addLiteratureReference",
+          "add_removeHasEvent",
+          "modifyText",
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          166187
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9789602,
+        "displayName": "Update Tracker - [Pathway:166187] Mitochondrial Uncoupling - v37:[modifyText]",
+        "action": [
+          "modifyText"
+        ],
+        "updatedInstance": [
+          166187
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9786536,
+        "displayName": "Update Tracker - [Pathway:166187] Mitochondrial Uncoupling - v49:[modifyText]",
+        "action": [
+          "modifyText"
+        ],
+        "updatedInstance": [
+          166187
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "doi": "10.3180/R-HSA-166187.6",
+    "hasDiagram": true,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2020-03-16",
+    "hasEvent": [
+      {
+        "dbId": 170026,
+        "displayName": "UCP1 imports a proton",
+        "stId": "R-HSA-170026",
+        "stIdVersion": "R-HSA-170026.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "UCP1 imports a proton",
+          "Protons are translocated from the intermembrane space to the matrix"
+        ],
+        "releaseDate": "2005-04-11",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12686488,
+            "displayName": "RHEA:34979",
+            "databaseName": "RHEA",
+            "identifier": "34979",
+            "url": "https://www.rhea-db.org/rhea/34979",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 9864454,
+            "displayName": "RHEA:34981",
+            "databaseName": "RHEA",
+            "identifier": "34981",
+            "url": "https://www.rhea-db.org/rhea/34981",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          166187
+        ],
+        "literatureReference": [
+          9864403,
+          {
+            "dbId": 9864461,
+            "displayName": "Expression, folding, and proton transport activity of human uncoupling protein-1 (UCP1) in lipid membranes: evidence for associated functional forms",
+            "title": "Expression, folding, and proton transport activity of human uncoupling protein-1 (UCP1) in lipid membranes: evidence for associated functional forms",
+            "journal": "J Biol Chem",
+            "pages": "36244-58",
+            "pubMedIdentifier": 24196960,
+            "volume": 288,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24196960",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9864444,
+            "displayName": "Uncoupling Protein 1 Does Not Produce Heat without Activation",
+            "title": "Uncoupling Protein 1 Does Not Produce Heat without Activation",
+            "journal": "Int J Mol Sci",
+            "pubMedIdentifier": 35269549,
+            "volume": 23,
+            "year": 2022,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/35269549",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9864480,
+            "displayName": "Mitochondrial phosphatidylethanolamine modulates UCP1 to promote brown adipose thermogenesis",
+            "title": "Mitochondrial phosphatidylethanolamine modulates UCP1 to promote brown adipose thermogenesis",
+            "journal": "Sci Adv",
+            "pages": "eade7864",
+            "pubMedIdentifier": 36827367,
+            "volume": 9,
+            "year": 2023,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/36827367",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9864498,
+            "displayName": "Structural basis for the binding of DNP and purine nucleotides onto UCP1",
+            "title": "Structural basis for the binding of DNP and purine nucleotides onto UCP1",
+            "journal": "Nature",
+            "pages": "226-231",
+            "pubMedIdentifier": 37336486,
+            "volume": 620,
+            "year": 2023,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/37336486",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9864453,
+            "displayName": "Specific Interaction of the Human Mitochondrial Uncoupling Protein 1 with Free Long-Chain Fatty Acid",
+            "title": "Specific Interaction of the Human Mitochondrial Uncoupling Protein 1 with Free Long-Chain Fatty Acid",
+            "journal": "Structure",
+            "pages": "1371-1379.e3",
+            "pubMedIdentifier": 28781081,
+            "volume": 25,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28781081",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "regulatedBy": [
+          {
+            "dbId": 170038,
+            "displayName": "Requirement by 'LCFA(-) [mitochondrial inner membrane]'",
+            "stId": "R-HSA-170038",
+            "stIdVersion": "R-HSA-170038.1",
+            "regulatedEntity": [
+              {
+                "dbId": 9864415,
+                "displayName": "AAC1 imports a proton",
+                "stId": "R-HSA-9864415",
+                "stIdVersion": "R-HSA-9864415.1",
+                "isInDisease": false,
+                "isInferred": false,
+                "maxDepth": 1,
+                "name": [
+                  "AAC1 imports a proton"
+                ],
+                "releaseDate": "2024-06-15",
+                "speciesName": "Homo sapiens",
+                "crossReference": [
+                  12686488
+                ],
+                "eventOf": [
+                  166187
+                ],
+                "literatureReference": [
+                  9864403,
+                  {
+                    "dbId": 9864412,
+                    "displayName": "H<sup>+</sup> transport is an integral function of the mitochondrial ADP/ATP carrier",
+                    "title": "H<sup>+</sup> transport is an integral function of the mitochondrial ADP/ATP carrier",
+                    "journal": "Nature",
+                    "pages": "515-520",
+                    "pubMedIdentifier": 31341297,
+                    "volume": 571,
+                    "year": 2019,
+                    "url": "http://www.ncbi.nlm.nih.gov/pubmed/31341297",
+                    "className": "LiteratureReference",
+                    "schemaClass": "LiteratureReference"
+                  },
+                  {
+                    "dbId": 9864419,
+                    "displayName": "FA Sliding as the Mechanism for the ANT1-Mediated Fatty Acid Anion Transport in Lipid Bilayers",
+                    "title": "FA Sliding as the Mechanism for the ANT1-Mediated Fatty Acid Anion Transport in Lipid Bilayers",
+                    "journal": "Int J Mol Sci",
+                    "pubMedIdentifier": 37762012,
+                    "volume": 24,
+                    "year": 2023,
+                    "url": "http://www.ncbi.nlm.nih.gov/pubmed/37762012",
+                    "className": "LiteratureReference",
+                    "schemaClass": "LiteratureReference"
+                  },
+                  {
+                    "dbId": 9864405,
+                    "displayName": "Adenine nucleotide carrier protein dysfunction in human disease",
+                    "title": "Adenine nucleotide carrier protein dysfunction in human disease",
+                    "journal": "IUBMB Life",
+                    "pages": "911-925",
+                    "pubMedIdentifier": 37449547,
+                    "volume": 75,
+                    "year": 2023,
+                    "url": "http://www.ncbi.nlm.nih.gov/pubmed/37449547",
+                    "className": "LiteratureReference",
+                    "schemaClass": "LiteratureReference"
+                  }
+                ],
+                "species": [
+                  48887
+                ],
+                "isChimeric": false,
+                "category": "transition",
+                "regulatedBy": [
+                  {
+                    "dbId": 9864398,
+                    "displayName": "Negative regulation by 'ADP [cytosol]'",
+                    "regulatedEntity": [
+                      9864415
+                    ],
+                    "schemaClass": "NegativeRegulation",
+                    "className": "NegativeRegulation"
+                  },
+                  170038
+                ],
+                "className": "Reaction",
+                "schemaClass": "Reaction"
+              },
+              170026
+            ],
+            "schemaClass": "Requirement",
+            "className": "Requirement"
+          },
+          {
+            "dbId": 170035,
+            "displayName": "Negative regulation by 'Purine nucleotide [cytosol]'",
+            "stId": "R-HSA-170035",
+            "stIdVersion": "R-HSA-170035.1",
+            "regulatedEntity": [
+              170026
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          },
+          {
+            "dbId": 9864470,
+            "displayName": "Positive regulation by 'PE [mitochondrial inner membrane]'",
+            "regulatedEntity": [
+              170026
+            ],
+            "schemaClass": "PositiveRegulation",
+            "className": "PositiveRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      9864415,
+      {
+        "dbId": 167826,
+        "displayName": "The fatty acid cycling model",
+        "stId": "R-HSA-167826",
+        "stIdVersion": "R-HSA-167826.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "The fatty acid cycling model"
+        ],
+        "releaseDate": "2006-01-23",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          166187
+        ],
+        "literatureReference": [
+          {
+            "dbId": 167854,
+            "displayName": "The mechanism of proton transport mediated by mitochondrial uncoupling proteins",
+            "title": "The mechanism of proton transport mediated by mitochondrial uncoupling proteins",
+            "journal": "FEBS Lett",
+            "pages": "10-4",
+            "pubMedIdentifier": 9821950,
+            "volume": 438,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9821950",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 167833,
+            "displayName": "Anion carriers in fatty acid-mediated physiological uncoupling",
+            "title": "Anion carriers in fatty acid-mediated physiological uncoupling",
+            "journal": "J Bioenerg Biomembr",
+            "pages": "431-45",
+            "pubMedIdentifier": 10653472,
+            "volume": 31,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10653472",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 166292,
+            "displayName": "On the mechanism of fatty acid-induced proton transport by mitochondrial uncoupling protein",
+            "title": "On the mechanism of fatty acid-induced proton transport by mitochondrial uncoupling protein",
+            "journal": "J Biol Chem",
+            "pages": "2615-20",
+            "pubMedIdentifier": 8576230,
+            "volume": 271,
+            "year": 1996,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8576230",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2017-06-22",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 9673163,
+        "displayName": "Oleoyl-phe metabolism",
+        "stId": "R-HSA-9673163",
+        "stIdVersion": "R-HSA-9673163.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Oleoyl-phe metabolism"
+        ],
+        "releaseDate": "2020-03-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          166187
+        ],
+        "literatureReference": [
+          9673058
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/R-HSA-9673163.3",
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

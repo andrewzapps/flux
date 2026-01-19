@@ -1,0 +1,1190 @@
+{
+  "pathway_id": "R-HSA-1592230",
+  "details": {
+    "dbId": 1592230,
+    "displayName": "Mitochondrial biogenesis",
+    "stId": "R-HSA-1592230",
+    "stIdVersion": "R-HSA-1592230.4",
+    "created": {
+      "dbId": 1592237,
+      "displayName": "May, B, 2011-09-09",
+      "dateTime": "2011-09-09 16:30:07",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 11082479,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 09:17:55",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 3,
+    "name": [
+      "Mitochondrial biogenesis"
+    ],
+    "releaseDate": "2014-03-12",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 1592225,
+        "displayName": "May, B, 2011-08-20",
+        "dateTime": "2011-08-20 04:24:11",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 70101,
+        "displayName": "cytosol",
+        "accession": "0005829",
+        "databaseName": "GO",
+        "definition": "The part of the cytoplasm that does not contain organelles but which does contain other particulate matter, such as protein complexes.",
+        "name": "cytosol",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005829",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      },
+      {
+        "dbId": 5460,
+        "displayName": "mitochondrial matrix",
+        "accession": "0005759",
+        "databaseName": "GO",
+        "definition": "The gel-like material, with considerable fine structure, that lies in the matrix space, or lumen, of a mitochondrion. It contains the enzymes of the tricarboxylic acid cycle and, in some organisms, the enzymes concerned with fatty acid oxidation.",
+        "name": "mitochondrial matrix",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005759",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      },
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      1592225
+    ],
+    "eventOf": [
+      {
+        "dbId": 1852241,
+        "displayName": "Organelle biogenesis and maintenance",
+        "stId": "R-HSA-1852241",
+        "stIdVersion": "R-HSA-1852241.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 5,
+        "name": [
+          "Organelle biogenesis and maintenance"
+        ],
+        "releaseDate": "2014-03-12",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 5210029,
+            "displayName": "Regulation of organelle biogenesis",
+            "title": "Regulation of organelle biogenesis",
+            "journal": "Cell",
+            "pages": "389-94",
+            "pubMedIdentifier": 8608592,
+            "volume": 84,
+            "year": 1996,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8608592",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5210030,
+            "displayName": "Molecular mechanisms of organelle biogenesis and related metabolic diseases",
+            "title": "Molecular mechanisms of organelle biogenesis and related metabolic diseases",
+            "journal": "Med Princ Pract",
+            "pages": "49-57",
+            "pubMedIdentifier": 16103713,
+            "volume": 14,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16103713",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2023-06-07",
+        "hasEvent": [
+          1592230
+        ],
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 12049,
+      "displayName": "mitochondrion organization",
+      "accession": "0007005",
+      "databaseName": "GO",
+      "definition": "A process that is carried out at the cellular level which results in the assembly, arrangement of constituent parts, or disassembly of a mitochondrion; includes mitochondrial morphogenesis and distribution, and replication of the mitochondrial genome as well as synthesis of new mitochondrial components.",
+      "name": "mitochondrion organization",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0007005",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 1592184,
+        "displayName": "AMPK regulates energy expenditure by modulating NAD+ metabolism and SIRT1 activity",
+        "title": "AMPK regulates energy expenditure by modulating NAD+ metabolism and SIRT1 activity",
+        "journal": "Nature",
+        "pages": "1056-60",
+        "pubMedIdentifier": 19262508,
+        "volume": 458,
+        "year": 2009,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/19262508",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 3270608,
+        "displayName": "Nutrient control of glucose homeostasis through a complex of PGC-1alpha and SIRT1",
+        "title": "Nutrient control of glucose homeostasis through a complex of PGC-1alpha and SIRT1",
+        "journal": "Nature",
+        "pages": "113-8",
+        "pubMedIdentifier": 15744310,
+        "volume": 434,
+        "year": 2005,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/15744310",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 1638160,
+        "displayName": "Sirtuin 1 (SIRT1) Deacetylase Activity Is Not Required for Mitochondrial Biogenesis or Peroxisome Proliferator-activated Receptor-{gamma} Coactivator-1{alpha} (PGC-1{alpha}) Deacetylation following Endurance Exercise",
+        "title": "Sirtuin 1 (SIRT1) Deacetylase Activity Is Not Required for Mitochondrial Biogenesis or Peroxisome Proliferator-activated Receptor-{gamma} Coactivator-1{alpha} (PGC-1{alpha}) Deacetylation following Endurance Exercise",
+        "journal": "J Biol Chem",
+        "pages": "30561-70",
+        "pubMedIdentifier": 21757760,
+        "volume": 286,
+        "year": 2011,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/21757760",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 3270587,
+        "displayName": "Redefining the role of mitochondria in exercise: a dynamic remodeling",
+        "title": "Redefining the role of mitochondria in exercise: a dynamic remodeling",
+        "journal": "Ann. N. Y. Acad. Sci.",
+        "pages": "121-8",
+        "pubMedIdentifier": 20649548,
+        "volume": 1201,
+        "year": 2010,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/20649548",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 3270588,
+        "displayName": "Transcriptional integration of mitochondrial biogenesis",
+        "title": "Transcriptional integration of mitochondrial biogenesis",
+        "journal": "Trends Endocrinol. Metab.",
+        "pages": "459-66",
+        "pubMedIdentifier": 22817841,
+        "volume": 23,
+        "year": 2012,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/22817841",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 1605526,
+        "displayName": "PGC-1alpha, SIRT1 and AMPK, an energy sensing network that controls energy expenditure",
+        "title": "PGC-1alpha, SIRT1 and AMPK, an energy sensing network that controls energy expenditure",
+        "journal": "Curr Opin Lipidol",
+        "pages": "98-105",
+        "pubMedIdentifier": 19276888,
+        "volume": 20,
+        "year": 2009,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/19276888",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 3270593,
+        "displayName": "Mitochondria and PGC-1? in Aging and Age-Associated Diseases",
+        "title": "Mitochondria and PGC-1? in Aging and Age-Associated Diseases",
+        "journal": "J Aging Res",
+        "pages": "810619",
+        "pubMedIdentifier": 21629705,
+        "volume": 2011,
+        "year": 2011,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/21629705",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 3318531,
+        "displayName": "Redox regulation of mitochondrial function",
+        "title": "Redox regulation of mitochondrial function",
+        "journal": "Antioxid. Redox Signal.",
+        "pages": "1323-67",
+        "pubMedIdentifier": 22146081,
+        "volume": 16,
+        "year": 2012,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/22146081",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 1605452,
+        "displayName": "Transcriptional control of mitochondrial biogenesis and function",
+        "title": "Transcriptional control of mitochondrial biogenesis and function",
+        "journal": "Annu Rev Physiol",
+        "pages": "177-203",
+        "pubMedIdentifier": 19575678,
+        "volume": 71,
+        "year": 2009,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/19575678",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 2527250,
+        "displayName": "Transcriptional control of mitochondrial biogenesis and its interface with inflammatory processes",
+        "title": "Transcriptional control of mitochondrial biogenesis and its interface with inflammatory processes",
+        "journal": "Biochim. Biophys. Acta",
+        "pages": "532-41",
+        "pubMedIdentifier": 22265687,
+        "volume": 1820,
+        "year": 2012,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/22265687",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 1605453,
+        "displayName": "Transcriptional and post-transcriptional regulation of mitochondrial biogenesis in skeletal muscle: effects of exercise and aging",
+        "title": "Transcriptional and post-transcriptional regulation of mitochondrial biogenesis in skeletal muscle: effects of exercise and aging",
+        "journal": "Biochim Biophys Acta",
+        "pages": "223-34",
+        "pubMedIdentifier": 19682549,
+        "volume": 1800,
+        "year": 2010,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/19682549",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 1605507,
+        "displayName": "Nuclear control of respiratory chain expression by nuclear respiratory factors and PGC-1-related coactivator",
+        "title": "Nuclear control of respiratory chain expression by nuclear respiratory factors and PGC-1-related coactivator",
+        "journal": "Ann N Y Acad Sci",
+        "pages": "321-34",
+        "pubMedIdentifier": 19076454,
+        "volume": 1147,
+        "year": 2008,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/19076454",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 1638148,
+        "displayName": "Nuclear SIRT1 activity, but not protein content, regulates mitochondrial biogenesis in rat and human skeletal muscle",
+        "title": "Nuclear SIRT1 activity, but not protein content, regulates mitochondrial biogenesis in rat and human skeletal muscle",
+        "journal": "Am J Physiol Regul Integr Comp Physiol",
+        "pages": "R67-75",
+        "pubMedIdentifier": 21543634,
+        "volume": 301,
+        "year": 2011,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/21543634",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 3318542,
+        "displayName": "Regulation of mitochondrial biogenesis",
+        "title": "Regulation of mitochondrial biogenesis",
+        "journal": "Essays Biochem.",
+        "pages": "69-84",
+        "pubMedIdentifier": 20533901,
+        "volume": 47,
+        "year": 2010,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/20533901",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 1605445,
+        "displayName": "Metabolic control of mitochondrial biogenesis through the PGC-1 family regulatory network",
+        "title": "Metabolic control of mitochondrial biogenesis through the PGC-1 family regulatory network",
+        "journal": "Biochim Biophys Acta",
+        "pages": "1269-78",
+        "pubMedIdentifier": 20933024,
+        "volume": 1813,
+        "year": 2011,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/20933024",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 3318543,
+        "displayName": "Minireview: the PGC-1 coactivator networks: chromatin-remodeling and mitochondrial energy metabolism",
+        "title": "Minireview: the PGC-1 coactivator networks: chromatin-remodeling and mitochondrial energy metabolism",
+        "journal": "Mol. Endocrinol.",
+        "pages": "2-10",
+        "pubMedIdentifier": 19008463,
+        "volume": 23,
+        "year": 2009,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/19008463",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 3318540,
+        "displayName": "Transcriptional control of mitochondrial biogenesis: the central role of PGC-1alpha",
+        "title": "Transcriptional control of mitochondrial biogenesis: the central role of PGC-1alpha",
+        "journal": "Cardiovasc. Res.",
+        "pages": "208-17",
+        "pubMedIdentifier": 18430751,
+        "volume": 79,
+        "year": 2008,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/18430751",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10088263,
+        "displayName": "Mitochondrial biogenesis",
+        "stId": "R-MMU-1592230",
+        "stIdVersion": "R-MMU-1592230.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mitochondrial biogenesis"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          1592230
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10203667,
+        "displayName": "Mitochondrial biogenesis",
+        "stId": "R-RNO-1592230",
+        "stIdVersion": "R-RNO-1592230.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mitochondrial biogenesis"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          1592230
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10309596,
+        "displayName": "Mitochondrial biogenesis",
+        "stId": "R-CFA-1592230",
+        "stIdVersion": "R-CFA-1592230.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mitochondrial biogenesis"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          1592230
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10423085,
+        "displayName": "Mitochondrial biogenesis",
+        "stId": "R-BTA-1592230",
+        "stIdVersion": "R-BTA-1592230.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mitochondrial biogenesis"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          1592230
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10535124,
+        "displayName": "Mitochondrial biogenesis",
+        "stId": "R-SSC-1592230",
+        "stIdVersion": "R-SSC-1592230.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mitochondrial biogenesis"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          1592230
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10626303,
+        "displayName": "Mitochondrial biogenesis",
+        "stId": "R-DRE-1592230",
+        "stIdVersion": "R-DRE-1592230.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mitochondrial biogenesis"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          1592230
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10706655,
+        "displayName": "Mitochondrial biogenesis",
+        "stId": "R-XTR-1592230",
+        "stIdVersion": "R-XTR-1592230.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mitochondrial biogenesis"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          1592230
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10802896,
+        "displayName": "Mitochondrial biogenesis",
+        "stId": "R-GGA-1592230",
+        "stIdVersion": "R-GGA-1592230.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mitochondrial biogenesis"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          1592230
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10887337,
+        "displayName": "Mitochondrial biogenesis",
+        "stId": "R-DME-1592230",
+        "stIdVersion": "R-DME-1592230.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mitochondrial biogenesis"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          1592230
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10970050,
+        "displayName": "Mitochondrial biogenesis",
+        "stId": "R-CEL-1592230",
+        "stIdVersion": "R-CEL-1592230.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mitochondrial biogenesis"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          1592230
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11024762,
+        "displayName": "Mitochondrial biogenesis",
+        "stId": "R-DDI-1592230",
+        "stIdVersion": "R-DDI-1592230.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mitochondrial biogenesis"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          1592230
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11102799,
+        "displayName": "Mitochondrial biogenesis",
+        "stId": "R-PFA-1592230",
+        "stIdVersion": "R-PFA-1592230.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mitochondrial biogenesis"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Plasmodium falciparum",
+        "inferredFrom": [
+          1592230
+        ],
+        "species": [
+          {
+            "dbId": 170928,
+            "displayName": "Plasmodium falciparum",
+            "name": [
+              "Plasmodium falciparum",
+              "malaria parasite P. falciparum"
+            ],
+            "taxId": "5833",
+            "abbreviation": "PFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 5210062,
+        "displayName": "Lezza, Angela M S, 2013-12-07",
+        "dateTime": "2013-12-07 08:44:19",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 1605462,
+        "displayName": "Mitochondrial biogenesis and remodeling occur in response to...",
+        "text": "Mitochondrial biogenesis and remodeling occur in response to exercise and redox state (reviewed in Scarpulla et al. 2012, Handy and Loscalzo 2012, Piantadosi and Suliman 2012, Scarpulla 2011, Wenz et al. 2011, Bo et al. 2010, Jornayvaz and Shulman 2010, Ljubicic et al. 2010, Hock and Kralli 2009, Canto and Auwerx 2009, Lin 2009, Scarpulla 2008, Ventura-Clapier et al. 2008). It is hypothesized that calcium influx and energy depletion are the signals that initiate changes in gene expression leading to new mitochondrial proteins. Energy depletion causes a reduction in ATP and an increase in AMP which activates AMPK. AMPK in turn phosphorylates the coactivator PGC-1alpha (PPARGC1A), one of the master regulators of mitochondrial biosynthesis. Likewise, p38 MAPK is activated by muscle contraction (possibly via calcium and CaMKII) and phosphorylates PGC-1alpha. CaMKIV responds to intracellular calcium by phosphorylating CREB, which activates expression of PGC-1alpha.<br>Deacetylation of PGC-1alpha by SIRT1 may also play a role in activation (Canto et al. 2009, Gurd et al. 2011), however Sirt11 deacetylation of Ppargc1a in mouse impacted genes related to glucose metabolism rather than mitochondrial biogenesis (Rodgers et al. 2005) and mice lacking SIRT1 in muscle had normal levels of mitochondrial biogenesis in response to exercise (Philp et al. 2011) so the role of deacetylation is not fully defined. PGC-1beta and PPRC appear to act similarly to PGC-1alpha but they have not been as well studied.<br>Phosphorylated PGC-1alpha does not bind DNA directly but instead interacts with other transcription factors, notably NRF1 and NRF2 (via HCF1). NRF1 and NRF2 together with PGC-1alpha activate the transcription of nuclear-encoded, mitochondrially targeted proteins such as TFB2M, TFB1M, and TFAM.",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9779238,
+        "displayName": "Update Tracker - [Pathway:1592230] Mitochondrial biogenesis - v66:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          1592230
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9776397,
+        "displayName": "Update Tracker - [Pathway:1592230] Mitochondrial biogenesis - v76:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          1592230
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9775628,
+        "displayName": "Update Tracker - [Pathway:1592230] Mitochondrial biogenesis - v78:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          1592230
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9781846,
+        "displayName": "Update Tracker - [Pathway:1592230] Mitochondrial biogenesis - v60:[updateContainedPathway, updateIndirectRLE]",
+        "action": [
+          "updateContainedPathway",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          1592230
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9776174,
+        "displayName": "Update Tracker - [Pathway:1592230] Mitochondrial biogenesis - v77:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          1592230
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9778834,
+        "displayName": "Update Tracker - [Pathway:1592230] Mitochondrial biogenesis - v67:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          1592230
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9786377,
+        "displayName": "Update Tracker - [Pathway:1592230] Mitochondrial biogenesis - v49:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          1592230
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9782996,
+        "displayName": "Update Tracker - [Pathway:1592230] Mitochondrial biogenesis - v58:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          1592230
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9781117,
+        "displayName": "Update Tracker - [Pathway:1592230] Mitochondrial biogenesis - v61:[addHasEvent]",
+        "action": [
+          "addHasEvent"
+        ],
+        "updatedInstance": [
+          1592230
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9785078,
+        "displayName": "Update Tracker - [Pathway:1592230] Mitochondrial biogenesis - v52:[updateContainedPathway, updateIndirectRLE]",
+        "action": [
+          "updateContainedPathway",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          1592230
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "doi": "10.3180/REACT_200788.1",
+    "hasDiagram": true,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2021-09-15",
+    "hasEvent": [
+      {
+        "dbId": 2151209,
+        "displayName": "Activation of PPARGC1A (PGC-1alpha) by phosphorylation",
+        "stId": "R-HSA-2151209",
+        "stIdVersion": "R-HSA-2151209.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Activation of PPARGC1A (PGC-1alpha) by phosphorylation"
+        ],
+        "releaseDate": "2014-03-12",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1592230
+        ],
+        "literatureReference": [
+          1592184,
+          1638160,
+          1605526,
+          1638148,
+          1605445
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 2151201,
+        "displayName": "Transcriptional activation of mitochondrial biogenesis",
+        "stId": "R-HSA-2151201",
+        "stIdVersion": "R-HSA-2151201.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Transcriptional activation of mitochondrial biogenesis"
+        ],
+        "releaseDate": "2014-03-12",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1592230
+        ],
+        "literatureReference": [
+          3270588,
+          1605452,
+          2527250,
+          1605453,
+          1605445
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-09-15",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 8949613,
+        "displayName": "Cristae formation",
+        "stId": "R-HSA-8949613",
+        "stIdVersion": "R-HSA-8949613.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Cristae formation"
+        ],
+        "releaseDate": "2017-03-27",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1592230
+        ],
+        "literatureReference": [
+          {
+            "dbId": 8953542,
+            "displayName": "The MICOS complex of human mitochondria",
+            "title": "The MICOS complex of human mitochondria",
+            "journal": "Cell Tissue Res.",
+            "pubMedIdentifier": 27245231,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27245231",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8953699,
+            "displayName": "ATP synthase oligomerization: from the enzyme models to the mitochondrial morphology",
+            "title": "ATP synthase oligomerization: from the enzyme models to the mitochondrial morphology",
+            "journal": "Int. J. Biochem. Cell Biol.",
+            "pages": "99-105",
+            "pubMedIdentifier": 22664329,
+            "volume": 45,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22664329",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8949597,
+            "displayName": "Role of the mitochondrial contact site and cristae organizing system in membrane architecture and dynamics",
+            "title": "Role of the mitochondrial contact site and cristae organizing system in membrane architecture and dynamics",
+            "journal": "Biochim. Biophys. Acta",
+            "pubMedIdentifier": 27614134,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27614134",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8961772,
+            "displayName": "ChChd3, an inner mitochondrial membrane protein, is essential for maintaining crista integrity and mitochondrial function",
+            "title": "ChChd3, an inner mitochondrial membrane protein, is essential for maintaining crista integrity and mitochondrial function",
+            "journal": "J. Biol. Chem.",
+            "pages": "2918-32",
+            "pubMedIdentifier": 21081504,
+            "volume": 286,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21081504",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8953707,
+            "displayName": "Cristae formation-linking ultrastructure and function of mitochondria",
+            "title": "Cristae formation-linking ultrastructure and function of mitochondria",
+            "journal": "Biochim. Biophys. Acta",
+            "pages": "5-19",
+            "pubMedIdentifier": 18620004,
+            "volume": 1793,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18620004",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8953691,
+            "displayName": "ATP synthase superassemblies in animals and plants: two or more are better",
+            "title": "ATP synthase superassemblies in animals and plants: two or more are better",
+            "journal": "Biochim. Biophys. Acta",
+            "pages": "1185-97",
+            "pubMedIdentifier": 21679683,
+            "volume": 1807,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21679683",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8949563,
+            "displayName": "Mitochondrial contact site and cristae organizing system",
+            "title": "Mitochondrial contact site and cristae organizing system",
+            "journal": "Curr. Opin. Cell Biol.",
+            "pages": "33-42",
+            "pubMedIdentifier": 27062547,
+            "volume": 41,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27062547",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8961770,
+            "displayName": "Optic Atrophy 1 Is Epistatic to the Core MICOS Component MIC60 in Mitochondrial Cristae Shape Control",
+            "title": "Optic Atrophy 1 Is Epistatic to the Core MICOS Component MIC60 in Mitochondrial Cristae Shape Control",
+            "journal": "Cell Rep",
+            "pages": "3024-3034",
+            "pubMedIdentifier": 27974214,
+            "volume": 17,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27974214",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/R-HSA-8949613.1",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

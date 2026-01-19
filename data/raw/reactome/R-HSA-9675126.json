@@ -1,0 +1,580 @@
+{
+  "pathway_id": "R-HSA-9675126",
+  "details": {
+    "dbId": 9675126,
+    "displayName": "Diseases of mitotic cell cycle",
+    "stId": "R-HSA-9675126",
+    "stIdVersion": "R-HSA-9675126.4",
+    "created": {
+      "dbId": 9675125,
+      "displayName": "Orlic-Milacic, Marija, 2020-01-31",
+      "dateTime": "2020-01-31 18:48:32",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 9847082,
+      "displayName": "Weiser, Joel, 2023-10-12",
+      "dateTime": "2023-10-12 00:40:25",
+      "note": "Pathway updated date",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": true,
+    "isInferred": false,
+    "maxDepth": 6,
+    "name": [
+      "Diseases of mitotic cell cycle"
+    ],
+    "releaseDate": "2020-06-10",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 9687445,
+        "displayName": "Orlic-Milacic, Marija, 2020-05-07",
+        "dateTime": "2020-05-07 16:34:08",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "crossReference": [
+      {
+        "dbId": 12000841,
+        "displayName": "Mondo:0005070",
+        "databaseName": "Mondo",
+        "identifier": "0005070",
+        "url": "https://monarchinitiative.org/MONDO:0005070",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "disease": [
+      {
+        "dbId": 9675156,
+        "displayName": "disease of cellular proliferation",
+        "databaseName": "DOID",
+        "definition": "A disease that is characterized by abnormally rapid cell division.",
+        "identifier": "14566",
+        "name": [
+          "disease of cellular proliferation"
+        ],
+        "synonym": [
+          "neoplasm",
+          "cell process disease"
+        ],
+        "url": "https://www.ebi.ac.uk/ols/ontologies/doid/terms?obo_id=DOID:14566",
+        "className": "Disease",
+        "schemaClass": "Disease"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 9690155,
+        "displayName": "Orlic-Milacic, Marija, 2020-05-27",
+        "dateTime": "2020-05-27 01:32:07",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 1643685,
+        "displayName": "Disease",
+        "stId": "R-HSA-1643685",
+        "stIdVersion": "R-HSA-1643685.19",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 11,
+        "name": [
+          "Disease"
+        ],
+        "releaseDate": "2011-12-06",
+        "releaseStatus": "UPDATED",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12000659,
+            "displayName": "Mondo:0000001",
+            "databaseName": "Mondo",
+            "identifier": "0000001",
+            "url": "https://monarchinitiative.org/MONDO:0000001",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2023-06-07",
+        "hasEvent": [
+          9675126
+        ],
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      }
+    ],
+    "figure": [
+      {
+        "dbId": 9698295,
+        "displayName": "/figures/ehld/R-HSA-9675126.svg",
+        "url": "/figures/ehld/R-HSA-9675126.svg",
+        "className": "Figure",
+        "schemaClass": "Figure"
+      }
+    ],
+    "literatureReference": [
+      {
+        "dbId": 9689768,
+        "displayName": "Targeting cell cycle regulation in cancer therapy",
+        "title": "Targeting cell cycle regulation in cancer therapy",
+        "journal": "Pharmacol. Ther.",
+        "pages": "255-71",
+        "pubMedIdentifier": 23356980,
+        "volume": 138,
+        "year": 2013,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/23356980",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9689770,
+        "displayName": "Targeting the cell division cycle in cancer: CDK and cell cycle checkpoint kinase inhibitors",
+        "title": "Targeting the cell division cycle in cancer: CDK and cell cycle checkpoint kinase inhibitors",
+        "journal": "Curr Opin Pharmacol",
+        "pages": "366-73",
+        "pubMedIdentifier": 15964238,
+        "volume": 5,
+        "year": 2005,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/15964238",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9673034,
+        "displayName": "Molecular basis of telomere dysfunction in human genetic diseases",
+        "title": "Molecular basis of telomere dysfunction in human genetic diseases",
+        "journal": "Nat. Struct. Mol. Biol.",
+        "pages": "867-74",
+        "pubMedIdentifier": 26581521,
+        "volume": 22,
+        "year": 2015,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/26581521",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9689771,
+        "displayName": "The cell cycle in Alzheimer disease: a unique target for neuropharmacology",
+        "title": "The cell cycle in Alzheimer disease: a unique target for neuropharmacology",
+        "journal": "Mech. Ageing Dev.",
+        "pages": "1019-25",
+        "pubMedIdentifier": 15936057,
+        "volume": 126,
+        "year": 2005,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/15936057",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9661125,
+        "displayName": "The retinoblastoma tumour suppressor in development and cancer",
+        "title": "The retinoblastoma tumour suppressor in development and cancer",
+        "journal": "Nat. Rev. Cancer",
+        "pages": "910-7",
+        "pubMedIdentifier": 12459729,
+        "volume": 2,
+        "year": 2002,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/12459729",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 9690160,
+        "displayName": "Matthews, Lisa, 2020-05-27",
+        "dateTime": "2020-05-27 00:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 9689762,
+        "displayName": "Diseases of mitotic cell cycle are caused by mutations in ce...",
+        "text": "Diseases of mitotic cell cycle are caused by mutations in cell cycle regulators (Collins and Garrett 2005, Diaz-Moralli et al. 2013), such as retinoblastoma protein RB1 (Classon and Harlow 2002), as well as proteins involved in telomere maintenance, such as ATRX and DAXX (Sarek et al. 2015). These diseases mainly include different types of cancer, hereditary syndromes such as dyskeratosis congenita that may predispose affected patients to cancer, and neurodegenerative diseases (Webber et al. 2005).",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9776495,
+        "displayName": "Update Tracker - [Pathway:9675126] Diseases of mitotic cell cycle - v75:[addHasEvent]",
+        "action": [
+          "addHasEvent"
+        ],
+        "updatedInstance": [
+          9675126
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": true,
+    "hasEHLD": true,
+    "lastUpdatedDate": "2020-12-07",
+    "hasEvent": [
+      {
+        "dbId": 9687139,
+        "displayName": "Aberrant regulation of mitotic cell cycle due to RB1 defects",
+        "stId": "R-HSA-9687139",
+        "stIdVersion": "R-HSA-9687139.4",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "Aberrant regulation of mitotic cell cycle due to RB1 defects"
+        ],
+        "releaseDate": "2020-06-10",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12000628,
+            "displayName": "Mondo:0004992",
+            "databaseName": "Mondo",
+            "identifier": "0004992",
+            "url": "https://monarchinitiative.org/MONDO:0004992",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          9675126
+        ],
+        "literatureReference": [
+          9661125,
+          {
+            "dbId": 9646957,
+            "displayName": "Integrated genomic analyses of ovarian carcinoma",
+            "title": "Integrated genomic analyses of ovarian carcinoma",
+            "journal": "Nature",
+            "pages": "609-15",
+            "pubMedIdentifier": 21720365,
+            "volume": 474,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21720365",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9661101,
+            "displayName": "One hit, two hits, three hits, more? Genomic changes in the development of retinoblastoma",
+            "title": "One hit, two hits, three hits, more? Genomic changes in the development of retinoblastoma",
+            "journal": "Genes Chromosomes Cancer",
+            "pages": "617-34",
+            "pubMedIdentifier": 17437278,
+            "volume": 46,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17437278",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9661098,
+            "displayName": "Comprehensive molecular characterization of urothelial bladder carcinoma",
+            "title": "Comprehensive molecular characterization of urothelial bladder carcinoma",
+            "journal": "Nature",
+            "pages": "315-22",
+            "pubMedIdentifier": 24476821,
+            "volume": 507,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24476821",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9661099,
+            "displayName": "Retinoblastoma",
+            "title": "Retinoblastoma",
+            "pubMedIdentifier": 20301625,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20301625",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9661188,
+            "displayName": "Non-canonical functions of the RB protein in cancer",
+            "title": "Non-canonical functions of the RB protein in cancer",
+            "journal": "Nat. Rev. Cancer",
+            "pages": "442-451",
+            "pubMedIdentifier": 29692417,
+            "volume": 18,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29692417",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9661157,
+            "displayName": "Structure-function analysis of the retinoblastoma tumor suppressor protein - is the whole a sum of its parts?",
+            "title": "Structure-function analysis of the retinoblastoma tumor suppressor protein - is the whole a sum of its parts?",
+            "journal": "Cell Div",
+            "pages": "26",
+            "pubMedIdentifier": 17854503,
+            "volume": 2,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17854503",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9661095,
+            "displayName": "Analysis of DNA copy number alterations in ovarian serous tumors identifies new molecular genetic changes in low-grade and high-grade carcinomas",
+            "title": "Analysis of DNA copy number alterations in ovarian serous tumors identifies new molecular genetic changes in low-grade and high-grade carcinomas",
+            "journal": "Cancer Res.",
+            "pages": "4036-42",
+            "pubMedIdentifier": 19383911,
+            "volume": 69,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19383911",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9661152,
+            "displayName": "Coordinated regulation of life and death by RB",
+            "title": "Coordinated regulation of life and death by RB",
+            "journal": "Nat. Rev. Cancer",
+            "pages": "130-8",
+            "pubMedIdentifier": 12563312,
+            "volume": 3,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12563312",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2206354,
+            "displayName": "Molecular analysis of the retinoblastoma gene in primary ovarian cancer cells",
+            "title": "Molecular analysis of the retinoblastoma gene in primary ovarian cancer cells",
+            "journal": "Int J Cancer",
+            "pages": "663-7",
+            "pubMedIdentifier": 8077050,
+            "volume": 58,
+            "year": 1994,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8077050",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9661212,
+            "displayName": "Cellular mechanisms of tumour suppression by the retinoblastoma gene",
+            "title": "Cellular mechanisms of tumour suppression by the retinoblastoma gene",
+            "journal": "Nat. Rev. Cancer",
+            "pages": "671-82",
+            "pubMedIdentifier": 18650841,
+            "volume": 8,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18650841",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9661145,
+            "displayName": "RB: mitotic implications of a tumour suppressor",
+            "title": "RB: mitotic implications of a tumour suppressor",
+            "journal": "Nat. Rev. Cancer",
+            "pages": "220-6",
+            "pubMedIdentifier": 22318235,
+            "volume": 12,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22318235",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9661115,
+            "displayName": "RB1: a prototype tumor suppressor and an enigma",
+            "title": "RB1: a prototype tumor suppressor and an enigma",
+            "journal": "Genes Dev.",
+            "pages": "1492-502",
+            "pubMedIdentifier": 27401552,
+            "volume": 30,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27401552",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9661104,
+            "displayName": "Two genetic hits (more or less) to cancer",
+            "title": "Two genetic hits (more or less) to cancer",
+            "journal": "Nat. Rev. Cancer",
+            "pages": "157-62",
+            "pubMedIdentifier": 11905807,
+            "volume": 1,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11905807",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/R-HSA-9687139.1",
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 9673013,
+        "displayName": "Diseases of Telomere Maintenance",
+        "stId": "R-HSA-9673013",
+        "stIdVersion": "R-HSA-9673013.3",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 5,
+        "name": [
+          "Diseases of Telomere Maintenance"
+        ],
+        "releaseDate": "2020-12-08",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12000840,
+            "displayName": "Mondo:0003847",
+            "databaseName": "Mondo",
+            "identifier": "0003847",
+            "url": "https://monarchinitiative.org/MONDO:0003847",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          9675126
+        ],
+        "literatureReference": [
+          9673034,
+          {
+            "dbId": 9006820,
+            "displayName": "The Role of ATRX in the Alternative Lengthening of Telomeres (ALT) Phenotype",
+            "title": "The Role of ATRX in the Alternative Lengthening of Telomeres (ALT) Phenotype",
+            "journal": "Genes (Basel)",
+            "pubMedIdentifier": 27657132,
+            "volume": 7,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27657132",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9673017,
+            "displayName": "Mechanisms underlying the activation of TERT transcription and telomerase activity in human cancer: old actors and new players",
+            "title": "Mechanisms underlying the activation of TERT transcription and telomerase activity in human cancer: old actors and new players",
+            "journal": "Oncogene",
+            "pages": "6172-6183",
+            "pubMedIdentifier": 31285550,
+            "volume": 38,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/31285550",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9673024,
+            "displayName": "TERT promoter mutations occur frequently in gliomas and a subset of tumors derived from cells with low rates of self-renewal",
+            "title": "TERT promoter mutations occur frequently in gliomas and a subset of tumors derived from cells with low rates of self-renewal",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "6021-6",
+            "pubMedIdentifier": 23530248,
+            "volume": 110,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23530248",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9673025,
+            "displayName": "Alternative mechanisms of telomere lengthening: permissive mutations, DNA repair proteins and tumorigenic progression",
+            "title": "Alternative mechanisms of telomere lengthening: permissive mutations, DNA repair proteins and tumorigenic progression",
+            "journal": "Mutat. Res.",
+            "pages": "142-50",
+            "pubMedIdentifier": 23219603,
+            "volume": 743,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23219603",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9006808,
+            "displayName": "Molecular mechanisms of activity and derepression of alternative lengthening of telomeres",
+            "title": "Molecular mechanisms of activity and derepression of alternative lengthening of telomeres",
+            "journal": "Nat. Struct. Mol. Biol.",
+            "pages": "875-80",
+            "pubMedIdentifier": 26581522,
+            "volume": 22,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/26581522",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

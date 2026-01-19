@@ -1,0 +1,1076 @@
+{
+  "pathway_id": "R-HSA-140834",
+  "details": {
+    "dbId": 140834,
+    "displayName": "Extrinsic Pathway of Fibrin Clot Formation",
+    "stId": "R-HSA-140834",
+    "stIdVersion": "R-HSA-140834.4",
+    "created": {
+      "dbId": 140579,
+      "displayName": "D'Eustachio, P, 2004-08-24 14:00:00",
+      "dateTime": "2004-08-24 18:00:00",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 12838712,
+      "displayName": "Weiser, Joel, 2025-10-24",
+      "dateTime": "2025-10-24 18:04:13",
+      "note": "BioModels reference database creation",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "Extrinsic Pathway of Fibrin Clot Formation",
+      "Generation of extrinsic Factor X activating complex"
+    ],
+    "releaseDate": "2004-10-27",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      140579
+    ],
+    "crossReference": [
+      {
+        "dbId": 12838736,
+        "displayName": "BioModels Database:BIOMD0000000340",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000340",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000340",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838746,
+        "displayName": "BioModels Database:BIOMD0000000339",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000339",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000339",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838732,
+        "displayName": "BioModels Database:BIOMD0000000336",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000336",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000336",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838740,
+        "displayName": "BioModels Database:BIOMD0000000335",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000335",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000335",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838742,
+        "displayName": "BioModels Database:BIOMD0000000951",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000951",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000951",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838734,
+        "displayName": "BioModels Database:BIOMD0000000338",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000338",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000338",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838738,
+        "displayName": "BioModels Database:BIOMD0000000755",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000755",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000755",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 984,
+        "displayName": "extracellular region",
+        "accession": "0005576",
+        "databaseName": "GO",
+        "definition": "The space external to the outermost structure of a cell. For cells without external protective or external encapsulating structures this refers to space outside of the plasma membrane. This term covers the host cell environment outside an intracellular parasite.",
+        "name": "extracellular region",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005576",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 140877,
+        "displayName": "Formation of Fibrin Clot (Clotting Cascade)",
+        "stId": "R-HSA-140877",
+        "stIdVersion": "R-HSA-140877.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "Formation of Fibrin Clot (Clotting Cascade)"
+        ],
+        "releaseDate": "2004-10-27",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 140914,
+            "displayName": "The coagulation cascade: initiation, maintenance, and regulation",
+            "title": "The coagulation cascade: initiation, maintenance, and regulation",
+            "journal": "Biochemistry",
+            "pages": "10363-70",
+            "pubMedIdentifier": 1931959,
+            "volume": 30,
+            "year": 1991,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/1931959",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 140899,
+            "displayName": "The dynamics of thrombin formation",
+            "title": "The dynamics of thrombin formation",
+            "journal": "Arterioscler Thromb Vasc Biol",
+            "pages": "17-25",
+            "pubMedIdentifier": 12524220,
+            "volume": 23,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12524220",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/REACT_2051.1",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2023-03-29",
+        "hasEvent": [
+          140834
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "figure": [
+      {
+        "dbId": 141395,
+        "displayName": "/figures/extrinsic_path.jpg",
+        "url": "/figures/extrinsic_path.jpg",
+        "className": "Figure",
+        "schemaClass": "Figure"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 23207,
+      "displayName": "blood coagulation, extrinsic pathway",
+      "accession": "0007598",
+      "databaseName": "GO",
+      "definition": "A protein activation cascade that initiates blood coagulation, starting with a signal from tissue factor (TF), a cell-surface, integral-membrane protein, which converts Factor IX to IXa, and Factor IXa converts Factor X to Xa. Factor Xa then initiates the common pathway.",
+      "name": "blood coagulation, extrinsic pathway",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0007598",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 140839,
+        "displayName": "Tissue factor pathway inhibitor and the revised theory of coagulation",
+        "title": "Tissue factor pathway inhibitor and the revised theory of coagulation",
+        "journal": "Annu Rev Med",
+        "pages": "103-12",
+        "pubMedIdentifier": 7598447,
+        "volume": 46,
+        "year": 1995,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/7598447",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10801328,
+        "displayName": "Extrinsic Pathway of Fibrin Clot Formation",
+        "stId": "R-GGA-140834",
+        "stIdVersion": "R-GGA-140834.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Extrinsic Pathway of Fibrin Clot Formation",
+          "Generation of extrinsic Factor X activating complex"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          140834
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10705231,
+        "displayName": "Extrinsic Pathway of Fibrin Clot Formation",
+        "stId": "R-XTR-140834",
+        "stIdVersion": "R-XTR-140834.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Extrinsic Pathway of Fibrin Clot Formation",
+          "Generation of extrinsic Factor X activating complex"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          140834
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10624861,
+        "displayName": "Extrinsic Pathway of Fibrin Clot Formation",
+        "stId": "R-DRE-140834",
+        "stIdVersion": "R-DRE-140834.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Extrinsic Pathway of Fibrin Clot Formation",
+          "Generation of extrinsic Factor X activating complex"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          140834
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10533558,
+        "displayName": "Extrinsic Pathway of Fibrin Clot Formation",
+        "stId": "R-SSC-140834",
+        "stIdVersion": "R-SSC-140834.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Extrinsic Pathway of Fibrin Clot Formation",
+          "Generation of extrinsic Factor X activating complex"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          140834
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10421465,
+        "displayName": "Extrinsic Pathway of Fibrin Clot Formation",
+        "stId": "R-BTA-140834",
+        "stIdVersion": "R-BTA-140834.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Extrinsic Pathway of Fibrin Clot Formation",
+          "Generation of extrinsic Factor X activating complex"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          140834
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10307998,
+        "displayName": "Extrinsic Pathway of Fibrin Clot Formation",
+        "stId": "R-CFA-140834",
+        "stIdVersion": "R-CFA-140834.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Extrinsic Pathway of Fibrin Clot Formation",
+          "Generation of extrinsic Factor X activating complex"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          140834
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10202021,
+        "displayName": "Extrinsic Pathway of Fibrin Clot Formation",
+        "stId": "R-RNO-140834",
+        "stIdVersion": "R-RNO-140834.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Extrinsic Pathway of Fibrin Clot Formation",
+          "Generation of extrinsic Factor X activating complex"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          140834
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10086613,
+        "displayName": "Extrinsic Pathway of Fibrin Clot Formation",
+        "stId": "R-MMU-140834",
+        "stIdVersion": "R-MMU-140834.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Extrinsic Pathway of Fibrin Clot Formation",
+          "Generation of extrinsic Factor X activating complex"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          140834
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 140898,
+        "displayName": "Factor VII, the protease that initiates the normal blood clo...",
+        "text": "Factor VII, the protease that initiates the normal blood clotting cascade, circulates in the blood in both its proenzyme (factor VII) and its activated (factor VIIa) forms.  No clotting occurs, however, because neither form of the protein has any catalytic activity when free in solution. Blood clotting is normally initiated when tissue factor (TF), an intrinsic plasma membrane protein, is exposed to the blood by injury to the wall of a blood vessel. TF is then able to bind factor VIIa from plasma, and possibly also factor VII, to form complexes capable of catalyzing the conversion of factor X, from plasma, into its activated form, factor Xa. Factor Xa catalyzes the conversion of additional factor VII molecules to their activated form, increasing the amount of tissue factor:factor VIIa complex available at the site of injury, accelerating the generation of factor Xa, and allowing the activation of factor IXa as well. This process is self-limiting because as levels of factor Xa increase, tissue factor:factor VIIa complexes become trapped in the form of catalytically inactive heterotetramers with factor Xa and the protein TFPI (tissue pathway factor inhibitor). At this point the intinsic pathway, as an independent source of activated factor X, is thought to become critical for the continuation of clot formation (Broze 1995; Mann et al. 2003).<br>The nature of the initial tissue factor:factor VII complexes formed is controversial. One model, building on the observation that the complex of factor VII and TF has low but measurable proteolytic activity on factor X, suggests that this complex begins the activation of factor X, and that as factor VIIa accumulates, tissue factor:factor VIIa complexes also form, accelerating the process (Nemerson 1988).  A second model, building on the observation that normal plasma contains low levels of activated factor VII constitutively, suggests that complexes with factor VIIa form immediately at the onset of clotting (Rapaport and Rao 1995). The two models are not mutually exclusive, and in any event, the central roles of tissue factor and factor VIIa in generating an initial supply of factors IXa and Xa, and the self-limiting nature of the process due to the action of TFPI, are all well-established.",
+        "literatureReference": [
+          140839,
+          140899,
+          {
+            "dbId": 140782,
+            "displayName": "Tissue factor and hemostasis",
+            "title": "Tissue factor and hemostasis",
+            "journal": "Blood",
+            "pages": "1-8",
+            "pubMedIdentifier": 3275472,
+            "volume": 71,
+            "year": 1988,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/3275472",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 140745,
+            "displayName": "The tissue factor pathway: how it has become a \"prima ballerina\"",
+            "title": "The tissue factor pathway: how it has become a &quot;prima ballerina&quot;",
+            "journal": "Thromb Haemost",
+            "pages": "7-17",
+            "pubMedIdentifier": 8578528,
+            "volume": 74,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8578528",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9777093,
+        "displayName": "Update Tracker - [Pathway:140834] Extrinsic Pathway of Fibrin Clot Formation - v72:[modifyText, updateContainedRLE]",
+        "action": [
+          "modifyText",
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          140834
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9781990,
+        "displayName": "Update Tracker - [Pathway:140834] Extrinsic Pathway of Fibrin Clot Formation - v60:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          140834
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9846927,
+        "displayName": "Update Tracker - [Pathway:140834] Extrinsic Pathway of Fibrin Clot Formation - v83:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          140834
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9774807,
+        "displayName": "Update Tracker - [Pathway:140834] Extrinsic Pathway of Fibrin Clot Formation - v81:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          140834
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9846648,
+        "displayName": "Update Tracker - [Pathway:140834] Extrinsic Pathway of Fibrin Clot Formation - v84:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          140834
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2023-03-29",
+    "hasEvent": [
+      {
+        "dbId": 140761,
+        "displayName": "sequestered tissue factor -> tissue factor",
+        "stId": "R-HSA-140761",
+        "stIdVersion": "R-HSA-140761.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "sequestered tissue factor -> tissue factor"
+        ],
+        "releaseDate": "2004-10-27",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140834
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9671196,
+            "displayName": "Regulation of tissue factor coagulant activity on cell surfaces",
+            "title": "Regulation of tissue factor coagulant activity on cell surfaces",
+            "journal": "J. Thromb. Haemost.",
+            "pages": "2242-53",
+            "pubMedIdentifier": 23006890,
+            "volume": 10,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23006890",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 140764,
+            "displayName": "Localization of tissue factor in the normal vessel wall and in the atherosclerotic plaque",
+            "title": "Localization of tissue factor in the normal vessel wall and in the atherosclerotic plaque",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "2839-43",
+            "pubMedIdentifier": 2704749,
+            "volume": 86,
+            "year": 1989,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/2704749",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9671220,
+            "displayName": "Analysis of tissue factor expression in various cell model systems: cryptic vs. active",
+            "title": "Analysis of tissue factor expression in various cell model systems: cryptic vs. active",
+            "journal": "J. Thromb. Haemost.",
+            "pages": "1353-63",
+            "pubMedIdentifier": 23621622,
+            "volume": 11,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23621622",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9671748,
+            "displayName": "Tissue Factor: An Essential Mediator of Hemostasis and Trigger of Thrombosis",
+            "title": "Tissue Factor: An Essential Mediator of Hemostasis and Trigger of Thrombosis",
+            "journal": "Arterioscler. Thromb. Vasc. Biol.",
+            "pages": "709-725",
+            "pubMedIdentifier": 29437578,
+            "volume": 38,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29437578",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 140783,
+        "displayName": "tissue factor (TF) + factor VII (F7) -> TF:F7 complex",
+        "stId": "R-HSA-140783",
+        "stIdVersion": "R-HSA-140783.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "tissue factor (TF) + factor VII (F7) -> TF:F7 complex",
+          "formation of TF:F7 complex"
+        ],
+        "releaseDate": "2004-10-27",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140834
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9671743,
+            "displayName": "Characterization of factor VII association with tissue factor in solution. High and low affinity calcium binding sites in factor VII contribute to functionally distinct interactions",
+            "title": "Characterization of factor VII association with tissue factor in solution. High and low affinity calcium binding sites in factor VII contribute to functionally distinct interactions",
+            "journal": "J. Biol. Chem.",
+            "pages": "15719-25",
+            "pubMedIdentifier": 1874730,
+            "volume": 266,
+            "year": 1991,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/1874730",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 140779,
+            "displayName": "Factor VII binding to tissue factor in reconstituted phospholipid vesicles: induction of cooperativity by phosphatidylserine",
+            "title": "Factor VII binding to tissue factor in reconstituted phospholipid vesicles: induction of cooperativity by phosphatidylserine",
+            "journal": "Biochemistry",
+            "pages": "4007-20",
+            "pubMedIdentifier": 3527261,
+            "volume": 25,
+            "year": 1986,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/3527261",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "regulatedBy": [
+          {
+            "dbId": 158643,
+            "displayName": "Positive regulation by 'Ca2+ [extracellular region]'",
+            "stId": "R-HSA-158643",
+            "stIdVersion": "R-HSA-158643.1",
+            "regulatedEntity": [
+              {
+                "dbId": 140748,
+                "displayName": "tissue factor (TF) + activated factor VII (F7a) -> TF:F7a complex",
+                "stId": "R-HSA-140748",
+                "stIdVersion": "R-HSA-140748.4",
+                "isInDisease": false,
+                "isInferred": false,
+                "maxDepth": 1,
+                "name": [
+                  "tissue factor (TF) + activated factor VII (F7a) -> TF:F7a complex",
+                  "formation of TF:F7a complex"
+                ],
+                "releaseDate": "2004-10-27",
+                "speciesName": "Homo sapiens",
+                "eventOf": [
+                  140834
+                ],
+                "literatureReference": [
+                  {
+                    "dbId": 9671038,
+                    "displayName": "Structural biology of factor VIIa/tissue factor initiated coagulation",
+                    "title": "Structural biology of factor VIIa/tissue factor initiated coagulation",
+                    "journal": "Front Biosci (Landmark Ed)",
+                    "pages": "2476-94",
+                    "pubMedIdentifier": 22652793,
+                    "volume": 17,
+                    "year": 2012,
+                    "url": "http://www.ncbi.nlm.nih.gov/pubmed/22652793",
+                    "className": "LiteratureReference",
+                    "schemaClass": "LiteratureReference"
+                  },
+                  {
+                    "dbId": 9671755,
+                    "displayName": "Allostery in Coagulation Factor VIIa Revealed by Ensemble Refinement of Crystallographic Structures",
+                    "title": "Allostery in Coagulation Factor VIIa Revealed by Ensemble Refinement of Crystallographic Structures",
+                    "journal": "Biophys. J.",
+                    "pages": "1823-1835",
+                    "pubMedIdentifier": 31003762,
+                    "volume": 116,
+                    "year": 2019,
+                    "url": "http://www.ncbi.nlm.nih.gov/pubmed/31003762",
+                    "className": "LiteratureReference",
+                    "schemaClass": "LiteratureReference"
+                  },
+                  {
+                    "dbId": 140753,
+                    "displayName": "The crystal structure of the complex of blood coagulation factor VIIa with soluble tissue factor",
+                    "title": "The crystal structure of the complex of blood coagulation factor VIIa with soluble tissue factor",
+                    "journal": "Nature",
+                    "pages": "41-6",
+                    "pubMedIdentifier": 8598903,
+                    "volume": 380,
+                    "year": 1996,
+                    "url": "http://www.ncbi.nlm.nih.gov/pubmed/8598903",
+                    "className": "LiteratureReference",
+                    "schemaClass": "LiteratureReference"
+                  }
+                ],
+                "species": [
+                  48887
+                ],
+                "category": "binding",
+                "regulatedBy": [
+                  158643
+                ],
+                "className": "Reaction",
+                "schemaClass": "Reaction"
+              },
+              140783,
+              {
+                "dbId": 140823,
+                "displayName": "factor IX -> factor IXa + factor IX activation peptide (TF:F7a catalyst)",
+                "stId": "R-HSA-140823",
+                "stIdVersion": "R-HSA-140823.4",
+                "isInDisease": false,
+                "isInferred": false,
+                "maxDepth": 1,
+                "name": [
+                  "factor IX -> factor IXa + factor IX activation peptide (TF:F7a catalyst)",
+                  "activation of factor IX (TF:F7a catalyst)"
+                ],
+                "releaseDate": "2004-10-27",
+                "speciesName": "Homo sapiens",
+                "eventOf": [
+                  140834
+                ],
+                "literatureReference": [
+                  {
+                    "dbId": 140892,
+                    "displayName": "Cooperative activation of human factor IX by the human extrinsic pathway of blood coagulation",
+                    "title": "Cooperative activation of human factor IX by the human extrinsic pathway of blood coagulation",
+                    "journal": "J Biol Chem",
+                    "pages": "11317-27",
+                    "pubMedIdentifier": 2040636,
+                    "volume": 266,
+                    "year": 1991,
+                    "url": "http://www.ncbi.nlm.nih.gov/pubmed/2040636",
+                    "className": "LiteratureReference",
+                    "schemaClass": "LiteratureReference"
+                  },
+                  {
+                    "dbId": 140741,
+                    "displayName": "Proteolytic activation of human factors IX and X by recombinant human factor VIIa: effects of calcium, phospholipids, and tissue factor",
+                    "title": "Proteolytic activation of human factors IX and X by recombinant human factor VIIa: effects of calcium, phospholipids, and tissue factor",
+                    "journal": "Biochemistry",
+                    "pages": "9418-25",
+                    "pubMedIdentifier": 2248955,
+                    "volume": 29,
+                    "year": 1990,
+                    "url": "http://www.ncbi.nlm.nih.gov/pubmed/2248955",
+                    "className": "LiteratureReference",
+                    "schemaClass": "LiteratureReference"
+                  }
+                ],
+                "species": [
+                  48887
+                ],
+                "category": "transition",
+                "regulatedBy": [
+                  158643
+                ],
+                "className": "Reaction",
+                "schemaClass": "Reaction"
+              }
+            ],
+            "schemaClass": "PositiveRegulation",
+            "className": "PositiveRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 140777,
+        "displayName": "factor X -> factor Xa + factor X activation peptide (TF:F7 catalyst)",
+        "stId": "R-HSA-140777",
+        "stIdVersion": "R-HSA-140777.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "factor X -> factor Xa + factor X activation peptide (TF:F7 catalyst)",
+          "activation of factor X by TF:F7"
+        ],
+        "releaseDate": "2004-10-27",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140834
+        ],
+        "literatureReference": [
+          140782,
+          140779,
+          {
+            "dbId": 140743,
+            "displayName": "Binding of human factor VII and VIIa to monocytes",
+            "title": "Binding of human factor VII and VIIa to monocytes",
+            "journal": "J Clin Invest",
+            "pages": "526-35",
+            "pubMedIdentifier": 6980899,
+            "volume": 70,
+            "year": 1982,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/6980899",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 140769,
+        "displayName": "factor VII -> factor VIIa",
+        "stId": "R-HSA-140769",
+        "stIdVersion": "R-HSA-140769.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "factor VII -> factor VIIa",
+          "activation of factor VII"
+        ],
+        "releaseDate": "2004-10-27",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140834
+        ],
+        "literatureReference": [
+          {
+            "dbId": 140773,
+            "displayName": "Kinetics of human factor VII activation",
+            "title": "Kinetics of human factor VII activation",
+            "journal": "Biochemistry",
+            "pages": "1904-10",
+            "pubMedIdentifier": 8639673,
+            "volume": 35,
+            "year": 1996,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8639673",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      140748,
+      {
+        "dbId": 140736,
+        "displayName": "factor X -> factor Xa + factor X activation peptide (TF:F7a catalyst)",
+        "stId": "R-HSA-140736",
+        "stIdVersion": "R-HSA-140736.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "factor X -> factor Xa + factor X activation peptide (TF:F7a catalyst)",
+          "activation of factor X by TF:F7a"
+        ],
+        "releaseDate": "2004-10-27",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140834
+        ],
+        "literatureReference": [
+          140745,
+          140743,
+          140741
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      140823,
+      {
+        "dbId": 140825,
+        "displayName": "TFPI + TF:F7a + factor Xa -> TFPI:TF:F7a:factor Xa",
+        "stId": "R-HSA-140825",
+        "stIdVersion": "R-HSA-140825.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "TFPI + TF:F7a + factor Xa -> TFPI:TF:F7a:factor Xa",
+          "Inactivation of factor VIIa by TFPI"
+        ],
+        "releaseDate": "2004-10-27",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          140834
+        ],
+        "literatureReference": [
+          {
+            "dbId": 140829,
+            "displayName": "Regulation of coagulation by a multivalent Kunitz-type inhibitor",
+            "title": "Regulation of coagulation by a multivalent Kunitz-type inhibitor",
+            "journal": "Biochemistry",
+            "pages": "7539-46",
+            "pubMedIdentifier": 2271516,
+            "volume": 29,
+            "year": 1990,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/2271516",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

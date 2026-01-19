@@ -1,0 +1,1415 @@
+{
+  "pathway_id": "R-HSA-983168",
+  "details": {
+    "dbId": 983168,
+    "displayName": "Antigen processing: Ubiquitination & Proteasome degradation",
+    "stId": "R-HSA-983168",
+    "stIdVersion": "R-HSA-983168.4",
+    "created": {
+      "dbId": 983164,
+      "displayName": "Garapati, P V, 2010-10-29",
+      "dateTime": "2010-10-29 13:53:17",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 12838712,
+      "displayName": "Weiser, Joel, 2025-10-24",
+      "dateTime": "2025-10-24 18:04:13",
+      "note": "BioModels reference database creation",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "Antigen processing: Ubiquitination & Proteasome degradation"
+    ],
+    "releaseDate": "2011-06-14",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      983164
+    ],
+    "crossReference": [
+      {
+        "dbId": 12838758,
+        "displayName": "BioModels Database:BIOMD0000000220",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000220",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000220",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838756,
+        "displayName": "BioModels Database:BIOMD0000000293",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000293",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000293",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838870,
+        "displayName": "BioModels Database:BIOMD0000000575",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000575",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000575",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 70101,
+        "displayName": "cytosol",
+        "accession": "0005829",
+        "databaseName": "GO",
+        "definition": "The part of the cytoplasm that does not contain organelles but which does contain other particulate matter, such as protein complexes.",
+        "name": "cytosol",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005829",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      983164
+    ],
+    "eventOf": [
+      {
+        "dbId": 983169,
+        "displayName": "Class I MHC mediated antigen processing & presentation",
+        "stId": "R-HSA-983169",
+        "stIdVersion": "R-HSA-983169.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "Class I MHC mediated antigen processing & presentation"
+        ],
+        "releaseDate": "2011-06-14",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 982850,
+            "displayName": "Antigen presentation and the ubiquitin-proteasome system in host-pathogen interactions",
+            "title": "Antigen presentation and the ubiquitin-proteasome system in host-pathogen interactions",
+            "journal": "Adv Immunol",
+            "pages": "225-305",
+            "pubMedIdentifier": 17145306,
+            "volume": 92,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17145306",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1177553,
+            "displayName": "The complex route to MHC class I-peptide complexes",
+            "title": "The complex route to MHC class I-peptide complexes",
+            "journal": "Cell",
+            "pages": "249-51",
+            "pubMedIdentifier": 17055423,
+            "volume": 127,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17055423",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1177552,
+            "displayName": "Molecular machinations of the MHC-I peptide loading complex",
+            "title": "Molecular machinations of the MHC-I peptide loading complex",
+            "journal": "Curr Opin Immunol",
+            "pages": "75-81",
+            "pubMedIdentifier": 18243674,
+            "volume": 20,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18243674",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 982854,
+            "displayName": "Assembly and export of MHC class I peptide ligands",
+            "title": "Assembly and export of MHC class I peptide ligands",
+            "journal": "Curr Opin Immunol",
+            "pages": "75-81",
+            "pubMedIdentifier": 12495737,
+            "volume": 15,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12495737",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 982853,
+            "displayName": "The known unknowns of antigen processing and presentation",
+            "title": "The known unknowns of antigen processing and presentation",
+            "journal": "Nat Rev Immunol",
+            "pages": "607-18",
+            "pubMedIdentifier": 18641646,
+            "volume": 8,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18641646",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 982930,
+            "displayName": "Antigen processing and presentation by the class I major histocompatibility complex",
+            "title": "Antigen processing and presentation by the class I major histocompatibility complex",
+            "journal": "Annu Rev Immunol",
+            "pages": "369-96",
+            "pubMedIdentifier": 8717519,
+            "volume": 14,
+            "year": 1996,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8717519",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 982897,
+            "displayName": "The quality control of MHC class I peptide loading",
+            "title": "The quality control of MHC class I peptide loading",
+            "journal": "Curr Opin Cell Biol",
+            "pages": "624-31",
+            "pubMedIdentifier": 18926908,
+            "volume": 20,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18926908",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2022-04-07",
+        "hasEvent": [
+          983168
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 22583,
+      "displayName": "protein polyubiquitination",
+      "accession": "0000209",
+      "databaseName": "GO",
+      "definition": "Addition of multiple ubiquitin groups to a protein, forming a ubiquitin chain.",
+      "name": "protein polyubiquitination",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0000209",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 982833,
+        "displayName": "The ubiquitin-proteasome proteolytic pathway: destruction for the sake of construction",
+        "title": "The ubiquitin-proteasome proteolytic pathway: destruction for the sake of construction",
+        "journal": "Physiol Rev",
+        "pages": "373-428",
+        "pubMedIdentifier": 11917093,
+        "volume": 82,
+        "year": 2002,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/11917093",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      982850,
+      {
+        "dbId": 982980,
+        "displayName": "Characterizing the specificity and cooperation of aminopeptidases in the cytosol and endoplasmic reticulum during MHC class I antigen presentation",
+        "title": "Characterizing the specificity and cooperation of aminopeptidases in the cytosol and endoplasmic reticulum during MHC class I antigen presentation",
+        "journal": "J Immunol",
+        "pages": "4725-32",
+        "pubMedIdentifier": 20351195,
+        "volume": 184,
+        "year": 2010,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/20351195",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 982871,
+        "displayName": "Quantitating protein synthesis, degradation, and endogenous antigen processing",
+        "title": "Quantitating protein synthesis, degradation, and endogenous antigen processing",
+        "journal": "Immunity",
+        "pages": "343-54",
+        "pubMedIdentifier": 12648452,
+        "volume": 18,
+        "year": 2003,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/12648452",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 982870,
+        "displayName": "RING domain E3 ubiquitin ligases",
+        "title": "RING domain E3 ubiquitin ligases",
+        "journal": "Annu Rev Biochem",
+        "pages": "399-434",
+        "pubMedIdentifier": 19489725,
+        "volume": 78,
+        "year": 2009,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/19489725",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 982846,
+        "displayName": "Proteasome and peptidase function in MHC-class-I-mediated antigen presentation",
+        "title": "Proteasome and peptidase function in MHC-class-I-mediated antigen presentation",
+        "journal": "Curr Opin Immunol",
+        "pages": "76-81",
+        "pubMedIdentifier": 14734113,
+        "volume": 16,
+        "year": 2004,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/14734113",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 11102507,
+        "displayName": "Antigen processing: Ubiquitination & Proteasome degradation",
+        "stId": "R-PFA-983168",
+        "stIdVersion": "R-PFA-983168.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Antigen processing: Ubiquitination & Proteasome degradation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Plasmodium falciparum",
+        "inferredFrom": [
+          983168
+        ],
+        "species": [
+          {
+            "dbId": 170928,
+            "displayName": "Plasmodium falciparum",
+            "name": [
+              "Plasmodium falciparum",
+              "malaria parasite P. falciparum"
+            ],
+            "taxId": "5833",
+            "abbreviation": "PFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11081397,
+        "displayName": "Antigen processing: Ubiquitination & Proteasome degradation",
+        "stId": "R-SCE-983168",
+        "stIdVersion": "R-SCE-983168.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Antigen processing: Ubiquitination & Proteasome degradation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          983168
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11053244,
+        "displayName": "Antigen processing: Ubiquitination & Proteasome degradation",
+        "stId": "R-SPO-983168",
+        "stIdVersion": "R-SPO-983168.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Antigen processing: Ubiquitination & Proteasome degradation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          983168
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11024340,
+        "displayName": "Antigen processing: Ubiquitination & Proteasome degradation",
+        "stId": "R-DDI-983168",
+        "stIdVersion": "R-DDI-983168.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Antigen processing: Ubiquitination & Proteasome degradation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          983168
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10969432,
+        "displayName": "Antigen processing: Ubiquitination & Proteasome degradation",
+        "stId": "R-CEL-983168",
+        "stIdVersion": "R-CEL-983168.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Antigen processing: Ubiquitination & Proteasome degradation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          983168
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10887183,
+        "displayName": "Antigen processing: Ubiquitination & Proteasome degradation",
+        "stId": "R-DME-983168",
+        "stIdVersion": "R-DME-983168.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Antigen processing: Ubiquitination & Proteasome degradation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          983168
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10802716,
+        "displayName": "Antigen processing: Ubiquitination & Proteasome degradation",
+        "stId": "R-GGA-983168",
+        "stIdVersion": "R-GGA-983168.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Antigen processing: Ubiquitination & Proteasome degradation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          983168
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10706489,
+        "displayName": "Antigen processing: Ubiquitination & Proteasome degradation",
+        "stId": "R-XTR-983168",
+        "stIdVersion": "R-XTR-983168.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Antigen processing: Ubiquitination & Proteasome degradation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          983168
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10626141,
+        "displayName": "Antigen processing: Ubiquitination & Proteasome degradation",
+        "stId": "R-DRE-983168",
+        "stIdVersion": "R-DRE-983168.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Antigen processing: Ubiquitination & Proteasome degradation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          983168
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10534942,
+        "displayName": "Antigen processing: Ubiquitination & Proteasome degradation",
+        "stId": "R-SSC-983168",
+        "stIdVersion": "R-SSC-983168.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Antigen processing: Ubiquitination & Proteasome degradation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          983168
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10422901,
+        "displayName": "Antigen processing: Ubiquitination & Proteasome degradation",
+        "stId": "R-BTA-983168",
+        "stIdVersion": "R-BTA-983168.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Antigen processing: Ubiquitination & Proteasome degradation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          983168
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10309420,
+        "displayName": "Antigen processing: Ubiquitination & Proteasome degradation",
+        "stId": "R-CFA-983168",
+        "stIdVersion": "R-CFA-983168.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Antigen processing: Ubiquitination & Proteasome degradation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          983168
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10203485,
+        "displayName": "Antigen processing: Ubiquitination & Proteasome degradation",
+        "stId": "R-RNO-983168",
+        "stIdVersion": "R-RNO-983168.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Antigen processing: Ubiquitination & Proteasome degradation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          983168
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10088079,
+        "displayName": "Antigen processing: Ubiquitination & Proteasome degradation",
+        "stId": "R-MMU-983168",
+        "stIdVersion": "R-MMU-983168.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Antigen processing: Ubiquitination & Proteasome degradation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          983168
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 1213482,
+        "displayName": "Elliott, T, 2011-02-10",
+        "dateTime": "2011-02-11 03:09:30",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 982868,
+        "displayName": "Intracellular foreign or aberrant host proteins are cleaved ...",
+        "text": "Intracellular foreign or aberrant host proteins are cleaved into peptide fragments of a precise size, such that they can be loaded on to class I MHC molecules and presented externally to cytotoxic T cells. The ubiquitin-26S proteasome system plays a central role in the generation of these class I MHC antigens. <br>Ubiquitination is the mechanism of adding ubiquitin to lysine residues on substrate protein leading to the formation of a polyubiquitinated substrate. This process involves three classes of enzyme, an E1 ubiquitin-activating enzyme, an E2 ubiquitin-conjugating enzyme, and an E3 ubiquitin ligase. Polyubiquitination through lysine-48 (K48) generally targets the substrate protein for proteasomal destruction. The protease responsible for the degradation of K48-polyubiquitinated proteins is the 26S proteasome. This proteasome is a two subunit protein complex composed of the 20S (catalytic core particle) and 19S (regulatory particle) proteasome complexes. The proteasome eliminates most of the foreign and non-functional proteins from the cell by degrading them into short peptides; only a small fraction of the peptides generated are of the correct length to be presented by the MHC class I system. It has been calculated that between 994 and 3122 protein molecules have to be degraded for the formation of a single, stable MHC class I complex at the cell surface, with an average efficiency of 1 in 2000 (Kloetzel et al. 2004, Princiotta et al. 2003). ",
+        "literatureReference": [
+          982833,
+          982850,
+          982871,
+          982846
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9783507,
+        "displayName": "Update Tracker - [Pathway:983168] Antigen processing: Ubiquitination & Proteasome degradation - v56:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          983168
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9782348,
+        "displayName": "Update Tracker - [Pathway:983168] Antigen processing: Ubiquitination & Proteasome degradation - v59:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          983168
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9781630,
+        "displayName": "Update Tracker - [Pathway:983168] Antigen processing: Ubiquitination & Proteasome degradation - v60:[addHasEvent]",
+        "action": [
+          "addHasEvent"
+        ],
+        "updatedInstance": [
+          983168
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9919365,
+        "displayName": "Update Tracker - [Pathway:983168] Antigen processing: Ubiquitination & Proteasome degradation - v90:[modifyText]",
+        "action": [
+          "modifyText"
+        ],
+        "updatedInstance": [
+          983168
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2017-04-20",
+    "hasEvent": [
+      {
+        "dbId": 983153,
+        "displayName": "E1 mediated ubiquitin activation",
+        "stId": "R-HSA-983153",
+        "stIdVersion": "R-HSA-983153.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "E1 mediated ubiquitin activation"
+        ],
+        "releaseDate": "2011-06-14",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          983168
+        ],
+        "literatureReference": [
+          {
+            "dbId": 976179,
+            "displayName": "Pleiotropic effects of ATP.Mg2+ binding in the catalytic cycle of ubiquitin-activating enzyme",
+            "title": "Pleiotropic effects of ATP.Mg2+ binding in the catalytic cycle of ubiquitin-activating enzyme",
+            "journal": "J Biol Chem",
+            "pages": "14729-37",
+            "pubMedIdentifier": 16595681,
+            "volume": 281,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16595681",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 976168,
+            "displayName": "Ubiquitin-like protein activation by E1 enzymes: the apex for downstream signalling pathways",
+            "title": "Ubiquitin-like protein activation by E1 enzymes: the apex for downstream signalling pathways",
+            "journal": "Nat Rev Mol Cell Biol",
+            "pages": "319-31",
+            "pubMedIdentifier": 19352404,
+            "volume": 10,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19352404",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 976173,
+            "displayName": "Structural insights into E1-catalyzed ubiquitin activation and transfer to conjugating enzymes",
+            "title": "Structural insights into E1-catalyzed ubiquitin activation and transfer to conjugating enzymes",
+            "journal": "Cell",
+            "pages": "268-78",
+            "pubMedIdentifier": 18662542,
+            "volume": 134,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18662542",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 983152,
+        "displayName": "Transfer of ubiquitin from E1 to E2",
+        "stId": "R-HSA-983152",
+        "stIdVersion": "R-HSA-983152.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Transfer of ubiquitin from E1 to E2"
+        ],
+        "releaseDate": "2011-06-14",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          983168
+        ],
+        "literatureReference": [
+          {
+            "dbId": 982966,
+            "displayName": "The family of ubiquitin-conjugating enzymes (E2s): deciding between life and death of proteins",
+            "title": "The family of ubiquitin-conjugating enzymes (E2s): deciding between life and death of proteins",
+            "journal": "FASEB J",
+            "pages": "981-93",
+            "pubMedIdentifier": 19940261,
+            "volume": 24,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19940261",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 982937,
+            "displayName": "Building ubiquitin chains: E2 enzymes at work",
+            "title": "Building ubiquitin chains: E2 enzymes at work",
+            "journal": "Nat Rev Mol Cell Biol",
+            "pages": "755-64",
+            "pubMedIdentifier": 19851334,
+            "volume": 10,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19851334",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 976172,
+            "displayName": "What was the set of ubiquitin and ubiquitin-like conjugating enzymes in the eukaryote common ancestor?",
+            "title": "What was the set of ubiquitin and ubiquitin-like conjugating enzymes in the eukaryote common ancestor?",
+            "journal": "J Mol Evol",
+            "pages": "616-28",
+            "pubMedIdentifier": 19452197,
+            "volume": 68,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19452197",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 983157,
+        "displayName": "Interaction of E3 with substrate and E2-Ub complex",
+        "stId": "R-HSA-983157",
+        "stIdVersion": "R-HSA-983157.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Interaction of E3 with substrate and E2-Ub complex"
+        ],
+        "releaseDate": "2011-06-14",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          983168
+        ],
+        "literatureReference": [
+          982870,
+          {
+            "dbId": 982903,
+            "displayName": "U-box proteins as a new family of ubiquitin ligases",
+            "title": "U-box proteins as a new family of ubiquitin ligases",
+            "journal": "Biochem Biophys Res Commun",
+            "pages": "635-45",
+            "pubMedIdentifier": 12646216,
+            "volume": 302,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12646216",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 982919,
+            "displayName": "A novel family of membrane-bound E3 ubiquitin ligases",
+            "title": "A novel family of membrane-bound E3 ubiquitin ligases",
+            "journal": "J Biochem",
+            "pages": "147-54",
+            "pubMedIdentifier": 16954532,
+            "volume": 140,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16954532",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8850915,
+            "displayName": "Maturation of human dendritic cells is accompanied by functional remodelling of the ubiquitin-proteasome system",
+            "title": "Maturation of human dendritic cells is accompanied by functional remodelling of the ubiquitin-proteasome system",
+            "journal": "Int. J. Biochem. Cell Biol.",
+            "pages": "1205-15",
+            "pubMedIdentifier": 19028597,
+            "volume": 41,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19028597",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 983140,
+        "displayName": "Transfer of Ub from E2 to substrate and release of E2",
+        "stId": "R-HSA-983140",
+        "stIdVersion": "R-HSA-983140.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Transfer of Ub from E2 to substrate and release of E2"
+        ],
+        "releaseDate": "2011-06-14",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          983168
+        ],
+        "literatureReference": [
+          982870,
+          982903,
+          982919
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 983156,
+        "displayName": "Polyubiquitination of substrate",
+        "stId": "R-HSA-983156",
+        "stIdVersion": "R-HSA-983156.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Polyubiquitination of substrate"
+        ],
+        "releaseDate": "2011-06-14",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          983168
+        ],
+        "literatureReference": [
+          982870,
+          982903,
+          982919,
+          {
+            "dbId": 983291,
+            "displayName": "Mechanisms of ubiquitin transfer by the anaphase-promoting complex",
+            "title": "Mechanisms of ubiquitin transfer by the anaphase-promoting complex",
+            "journal": "J Biol",
+            "pages": "92",
+            "pubMedIdentifier": 19874575,
+            "volume": 8,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19874575",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 983147,
+        "displayName": "Release of E3 from polyubiquitinated substrate",
+        "stId": "R-HSA-983147",
+        "stIdVersion": "R-HSA-983147.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Release of E3 from polyubiquitinated substrate"
+        ],
+        "releaseDate": "2011-06-14",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          983168
+        ],
+        "literatureReference": [
+          982870,
+          982903,
+          982919
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "dissociation",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 983150,
+        "displayName": "Proteasomal cleavage of substrate",
+        "stId": "R-HSA-983150",
+        "stIdVersion": "R-HSA-983150.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Proteasomal cleavage of substrate"
+        ],
+        "releaseDate": "2011-06-14",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          983168
+        ],
+        "literatureReference": [
+          982846,
+          {
+            "dbId": 983431,
+            "displayName": "Generation of major histocompatibility complex class I antigens: functional interplay between proteasomes and TPPII",
+            "title": "Generation of major histocompatibility complex class I antigens: functional interplay between proteasomes and TPPII",
+            "journal": "Nat Immunol",
+            "pages": "661-9",
+            "pubMedIdentifier": 15224091,
+            "volume": 5,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15224091",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 982859,
+            "displayName": "Post-proteasomal antigen processing for major histocompatibility complex class I presentation",
+            "title": "Post-proteasomal antigen processing for major histocompatibility complex class I presentation",
+            "journal": "Nat Immunol",
+            "pages": "670-7",
+            "pubMedIdentifier": 15224092,
+            "volume": 5,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15224092",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 982999,
+            "displayName": "26S proteasomes and immunoproteasomes produce mainly N-extended versions of an antigenic peptide",
+            "title": "26S proteasomes and immunoproteasomes produce mainly N-extended versions of an antigenic peptide",
+            "journal": "EMBO J",
+            "pages": "2357-66",
+            "pubMedIdentifier": 11350924,
+            "volume": 20,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11350924",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 982907,
+            "displayName": "Two distinct proteolytic processes in the generation of a major histocompatibility complex class I-presented peptide",
+            "title": "Two distinct proteolytic processes in the generation of a major histocompatibility complex class I-presented peptide",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "10850-5",
+            "pubMedIdentifier": 9380723,
+            "volume": 94,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9380723",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 982892,
+            "displayName": "The proteasome and MHC class I antigen processing",
+            "title": "The proteasome and MHC class I antigen processing",
+            "journal": "Biochim Biophys Acta",
+            "pages": "225-33",
+            "pubMedIdentifier": 15571818,
+            "volume": 1695,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15571818",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 983162,
+        "displayName": "Trimming of N-ter extended precursor fragments by cytosolic aminopeptidases",
+        "stId": "R-HSA-983162",
+        "stIdVersion": "R-HSA-983162.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Trimming of N-ter extended precursor fragments by cytosolic aminopeptidases"
+        ],
+        "releaseDate": "2011-06-14",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          983168
+        ],
+        "literatureReference": [
+          {
+            "dbId": 982976,
+            "displayName": "Interferon-gamma can stimulate post-proteasomal trimming of the N terminus of an antigenic peptide by inducing leucine aminopeptidase",
+            "title": "Interferon-gamma can stimulate post-proteasomal trimming of the N terminus of an antigenic peptide by inducing leucine aminopeptidase",
+            "journal": "J Biol Chem",
+            "pages": "18734-42",
+            "pubMedIdentifier": 9668046,
+            "volume": 273,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9668046",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 982928,
+            "displayName": "Tripeptidyl peptidase II is the major peptidase needed to trim long antigenic precursors, but is not required for most MHC class I antigen presentation",
+            "title": "Tripeptidyl peptidase II is the major peptidase needed to trim long antigenic precursors, but is not required for most MHC class I antigen presentation",
+            "journal": "J Immunol",
+            "pages": "1434-43",
+            "pubMedIdentifier": 16849449,
+            "volume": 177,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16849449",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 982951,
+            "displayName": "Two new proteases in the MHC class I processing pathway",
+            "title": "Two new proteases in the MHC class I processing pathway",
+            "journal": "Nat Immunol",
+            "pages": "413-8",
+            "pubMedIdentifier": 11062501,
+            "volume": 1,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11062501",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          983431,
+          982859
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 8940641,
+        "displayName": "THOP1 cleaves oligopeptide fragment (8-16aa)",
+        "stId": "R-HSA-8940641",
+        "stIdVersion": "R-HSA-8940641.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "THOP1 cleaves oligopeptide fragment (8-16aa)"
+        ],
+        "releaseDate": "2017-03-27",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          983168
+        ],
+        "literatureReference": [
+          {
+            "dbId": 8940633,
+            "displayName": "Molecular cloning and primary structure of rat testes metalloendopeptidase EC 3.4.24.15",
+            "title": "Molecular cloning and primary structure of rat testes metalloendopeptidase EC 3.4.24.15",
+            "journal": "Biochemistry",
+            "pages": "10323-9",
+            "pubMedIdentifier": 2261476,
+            "volume": 29,
+            "year": 1990,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/2261476",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

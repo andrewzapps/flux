@@ -1,0 +1,737 @@
+{
+  "pathway_id": "R-HSA-9686347",
+  "details": {
+    "dbId": 9686347,
+    "displayName": "Microbial modulation of RIPK1-mediated regulated necrosis",
+    "stId": "R-HSA-9686347",
+    "stIdVersion": "R-HSA-9686347.3",
+    "created": {
+      "dbId": 9686330,
+      "displayName": "Shamovsky, Veronica, 2020-04-30",
+      "dateTime": "2020-04-30 04:45:43",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 12838712,
+      "displayName": "Weiser, Joel, 2025-10-24",
+      "dateTime": "2025-10-24 18:04:13",
+      "note": "BioModels reference database creation",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": true,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "Microbial modulation of RIPK1-mediated regulated necrosis"
+    ],
+    "releaseDate": "2020-09-15",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 9689635,
+        "displayName": "Shamovsky, Veronica, 2020-05-21",
+        "dateTime": "2020-05-21 01:19:33",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "crossReference": [
+      {
+        "dbId": 12838760,
+        "displayName": "BioModels Database:BIOMD0000000407",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000407",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000407",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12000645,
+        "displayName": "Mondo:0005108",
+        "databaseName": "Mondo",
+        "identifier": "0005108",
+        "url": "https://monarchinitiative.org/MONDO:0005108",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "disease": [
+      {
+        "dbId": 3134792,
+        "displayName": "bacterial infectious disease",
+        "databaseName": "DOID",
+        "definition": "A disease by infectious agent that results_in infection, has_material_basis_in Bacteria.",
+        "identifier": "104",
+        "name": [
+          "bacterial infectious disease"
+        ],
+        "url": "https://www.ebi.ac.uk/ols/ontologies/doid/terms?obo_id=DOID:104",
+        "className": "Disease",
+        "schemaClass": "Disease"
+      },
+      {
+        "dbId": 3134794,
+        "displayName": "viral infectious disease",
+        "databaseName": "DOID",
+        "definition": "A disease by infectious agent that results_in infection, has_material_basis_in Viruses.",
+        "identifier": "934",
+        "name": [
+          "viral infectious disease"
+        ],
+        "synonym": [
+          "Viral disease",
+          "virus infection",
+          "virus infection"
+        ],
+        "url": "https://www.ebi.ac.uk/ols/ontologies/doid/terms?obo_id=DOID:934",
+        "className": "Disease",
+        "schemaClass": "Disease"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 9698642,
+        "displayName": "Shamovsky, Veronica, 2020-08-28",
+        "dateTime": "2020-08-28 13:09:54",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 9693928,
+        "displayName": "Defective RIPK1-mediated regulated necrosis",
+        "stId": "R-HSA-9693928",
+        "stIdVersion": "R-HSA-9693928.5",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "Defective RIPK1-mediated regulated necrosis"
+        ],
+        "releaseDate": "2020-09-15",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12838760,
+          {
+            "dbId": 12000840,
+            "displayName": "Mondo:0003847",
+            "databaseName": "Mondo",
+            "identifier": "0003847",
+            "url": "https://monarchinitiative.org/MONDO:0003847",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9693924,
+            "displayName": "Necroptosis in development and diseases",
+            "title": "Necroptosis in development and diseases",
+            "journal": "Genes Dev.",
+            "pages": "327-340",
+            "pubMedIdentifier": 29593066,
+            "volume": 32,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29593066",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/R-HSA-9693928.1",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2022-09-14",
+        "hasEvent": [
+          9686347
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 9698846,
+        "displayName": "Murphy, James M, 2020-08-28",
+        "dateTime": "2020-08-28 15:31:41",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 9692900,
+        "displayName": "D'Eustachio, Peter, 2020-06-26",
+        "dateTime": "2020-06-26 14:29:52",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 9693143,
+        "displayName": "Activation of receptor-interacting serine/threonine protein ...",
+        "text": "Activation of receptor-interacting serine/threonine protein (RIP) kinases RIPK1 and RIPK3  coordinate an immunogenic form of programmed cell death known as regulated necrosis or necroptosis (Upton JW et al. 2017). This form of necrosis leads to anti-viral inflammation in host through cell death-associated release of damage-associated molecular patterns (DAMPs) (Nailwal H & Ka-Ming Chan F 2019; Upton JW et al. 2017). Microbial pathogens are able to modulate host regulated necrosis through different triggers and pathways. The promotion and inhibition of host cell death vary and depend on the microbe types, virulence, and phenotypes (Upton JW et al. 2010, 2012, 2017; Jaclyn S Pearson JS et al. 2017; Petrie EJ et al. 2019; Fletcher-Etherington A et al. 2020; Nailwal H & Ka-Ming Chan F 2019; ).",
+        "literatureReference": [
+          {
+            "dbId": 9698840,
+            "displayName": "DAI/ZBP1/DLM-1 complexes with RIP3 to mediate virus-induced programmed necrosis that is targeted by murine cytomegalovirus vIRA",
+            "title": "DAI/ZBP1/DLM-1 complexes with RIP3 to mediate virus-induced programmed necrosis that is targeted by murine cytomegalovirus vIRA",
+            "journal": "Cell Host Microbe",
+            "pages": "290-7",
+            "pubMedIdentifier": 22423968,
+            "volume": 11,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22423968",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9693145,
+            "displayName": "RIPK3-driven cell death during virus infections",
+            "title": "RIPK3-driven cell death during virus infections",
+            "journal": "Immunol. Rev.",
+            "pages": "90-101",
+            "pubMedIdentifier": 28462524,
+            "volume": 277,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28462524",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9698843,
+            "displayName": "Virus inhibition of RIP3-dependent necrosis",
+            "title": "Virus inhibition of RIP3-dependent necrosis",
+            "journal": "Cell Host Microbe",
+            "pages": "302-13",
+            "pubMedIdentifier": 20413098,
+            "volume": 7,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20413098",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9693141,
+            "displayName": "Necroptosis in anti-viral inflammation",
+            "title": "Necroptosis in anti-viral inflammation",
+            "journal": "Cell Death Differ.",
+            "pages": "4-13",
+            "pubMedIdentifier": 30050058,
+            "volume": 26,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/30050058",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9697415,
+            "displayName": "Viral MLKL Homologs Subvert Necroptotic Cell Death by Sequestering Cellular RIPK3",
+            "title": "Viral MLKL Homologs Subvert Necroptotic Cell Death by Sequestering Cellular RIPK3",
+            "journal": "Cell Rep",
+            "pages": "3309-3319.e5",
+            "pubMedIdentifier": 31553902,
+            "volume": 28,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/31553902",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9698689,
+            "displayName": "EspL is a bacterial cysteine protease effector that cleaves RHIM proteins to block necroptosis and inflammation",
+            "title": "EspL is a bacterial cysteine protease effector that cleaves RHIM proteins to block necroptosis and inflammation",
+            "journal": "Nat Microbiol",
+            "pages": "16258",
+            "pubMedIdentifier": 28085133,
+            "volume": 2,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28085133",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9776385,
+        "displayName": "Update Tracker - [Pathway:9686347] Microbial modulation of RIPK1-mediated regulated necrosis - v76:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          9686347
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9776512,
+        "displayName": "Update Tracker - [Pathway:9686347] Microbial modulation of RIPK1-mediated regulated necrosis - v75:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          9686347
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2021-03-24",
+    "hasEvent": [
+      {
+        "dbId": 9686345,
+        "displayName": "SARS-CoV-1 3a binds RIPK1:RIPK3 oligomer",
+        "stId": "R-HSA-9686345",
+        "stIdVersion": "R-HSA-9686345.3",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-1 3a binds RIPK1:RIPK3 oligomer"
+        ],
+        "releaseDate": "2020-09-15",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12000647,
+            "displayName": "Mondo:0005091",
+            "databaseName": "Mondo",
+            "identifier": "0005091",
+            "url": "https://monarchinitiative.org/MONDO:0005091",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          9686347
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9686326,
+            "displayName": "SARS-Coronavirus Open Reading Frame-3a drives multimodal necrotic cell death",
+            "title": "SARS-Coronavirus Open Reading Frame-3a drives multimodal necrotic cell death",
+            "journal": "Cell Death Dis",
+            "pages": "904",
+            "pubMedIdentifier": 30185776,
+            "volume": 9,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/30185776",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "systematicName": "p-S-RIPK1:p-S199,227-RIPK3 binds 3a",
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9686336,
+        "displayName": "SARS-CoV-1 3a oligomerizes",
+        "stId": "R-HSA-9686336",
+        "stIdVersion": "R-HSA-9686336.3",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-1 3a oligomerizes"
+        ],
+        "releaseDate": "2020-09-15",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647
+        ],
+        "eventOf": [
+          9686347
+        ],
+        "literatureReference": [
+          9686326
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Polymerisation"
+      },
+      {
+        "dbId": 9686338,
+        "displayName": "SARS-CoV-1 3a binds the lysosomal membrane",
+        "stId": "R-HSA-9686338",
+        "stIdVersion": "R-HSA-9686338.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-1 3a binds the lysosomal membrane"
+        ],
+        "releaseDate": "2020-09-15",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647
+        ],
+        "eventOf": [
+          9686347
+        ],
+        "literatureReference": [
+          9686326
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 9686343,
+        "displayName": "NS1 binds MLKL",
+        "stId": "R-HSA-9686343",
+        "stIdVersion": "R-HSA-9686343.3",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "NS1 binds MLKL",
+          "IAV NS1 binds MLKL"
+        ],
+        "releaseDate": "2020-09-15",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12000646,
+            "displayName": "Mondo:0005812",
+            "databaseName": "Mondo",
+            "identifier": "0005812",
+            "url": "https://monarchinitiative.org/MONDO:0005812",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          9686347
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9686325,
+            "displayName": "The NS1 Protein of Influenza A Virus Participates in Necroptosis by Interacting with MLKL and Increasing Its Oligomerization and Membrane Translocation",
+            "title": "The NS1 Protein of Influenza A Virus Participates in Necroptosis by Interacting with MLKL and Increasing Its Oligomerization and Membrane Translocation",
+            "journal": "J. Virol.",
+            "pubMedIdentifier": 30355688,
+            "volume": 93,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/30355688",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9687465,
+        "displayName": "HSV1 RIR1 binds RIPK1",
+        "stId": "R-HSA-9687465",
+        "stIdVersion": "R-HSA-9687465.3",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "HSV1 RIR1 binds RIPK1"
+        ],
+        "releaseDate": "2020-09-15",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000645
+        ],
+        "eventOf": [
+          9686347
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9687472,
+            "displayName": "Herpes Simplex Virus 1 (HSV-1) and HSV-2 Mediate Species-Specific Modulations of Programmed Necrosis through the Viral Ribonucleotide Reductase Large Subunit R1",
+            "title": "Herpes Simplex Virus 1 (HSV-1) and HSV-2 Mediate Species-Specific Modulations of Programmed Necrosis through the Viral Ribonucleotide Reductase Large Subunit R1",
+            "journal": "J. Virol.",
+            "pages": "1088-95",
+            "pubMedIdentifier": 26559832,
+            "volume": 90,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/26559832",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9687474,
+            "displayName": "Herpes simplex virus suppresses necroptosis in human cells",
+            "title": "Herpes simplex virus suppresses necroptosis in human cells",
+            "journal": "Cell Host Microbe",
+            "pages": "243-51",
+            "pubMedIdentifier": 25674983,
+            "volume": 17,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25674983",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9687455,
+        "displayName": "HSV1 RIR1 binds RIPK3",
+        "stId": "R-HSA-9687455",
+        "stIdVersion": "R-HSA-9687455.3",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "HSV1 RIR1 binds RIPK3"
+        ],
+        "releaseDate": "2020-09-15",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000645
+        ],
+        "eventOf": [
+          9686347
+        ],
+        "literatureReference": [
+          9687472,
+          9687474
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9687458,
+        "displayName": "HSV1 RIR1 binds CASP8",
+        "stId": "R-HSA-9687458",
+        "stIdVersion": "R-HSA-9687458.3",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "HSV1 RIR1 binds CASP8"
+        ],
+        "releaseDate": "2020-09-15",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000645
+        ],
+        "eventOf": [
+          9686347
+        ],
+        "literatureReference": [
+          9687474
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 2672196,
+        "displayName": "Viral serpin blocks caspase-8 activity",
+        "stId": "R-HSA-2672196",
+        "stIdVersion": "R-HSA-2672196.5",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Viral serpin blocks caspase-8 activity"
+        ],
+        "releaseDate": "2015-03-19",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000645
+        ],
+        "eventOf": [
+          9686347
+        ],
+        "literatureReference": [
+          {
+            "dbId": 2672165,
+            "displayName": "Target protease specificity of the viral serpin CrmA. Analysis of five caspases",
+            "title": "Target protease specificity of the viral serpin CrmA. Analysis of five caspases",
+            "journal": "J. Biol. Chem.",
+            "pages": "7797-800",
+            "pubMedIdentifier": 9065443,
+            "volume": 272,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9065443",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2672213,
+            "displayName": "Vaccinia virus serpin B13R (SPI-2) inhibits interleukin-1beta-converting enzyme and protects virus-infected cells from TNF- and Fas-mediated apoptosis, but does not prevent IL-1beta-induced fever",
+            "title": "Vaccinia virus serpin B13R (SPI-2) inhibits interleukin-1beta-converting enzyme and protects virus-infected cells from TNF- and Fas-mediated apoptosis, but does not prevent IL-1beta-induced fever",
+            "journal": "J. Gen. Virol.",
+            "pages": "677-85",
+            "pubMedIdentifier": 9049422,
+            "volume": 78,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9049422",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2672173,
+            "displayName": "Tumor necrosis factor-induced apoptosis is mediated by a CrmA-sensitive cell death pathway",
+            "title": "Tumor necrosis factor-induced apoptosis is mediated by a CrmA-sensitive cell death pathway",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "8318-22",
+            "pubMedIdentifier": 7667287,
+            "volume": 92,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7667287",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2672185,
+            "displayName": "Fas- and tumor necrosis factor-induced apoptosis is inhibited by the poxvirus crmA gene product",
+            "title": "Fas- and tumor necrosis factor-induced apoptosis is inhibited by the poxvirus crmA gene product",
+            "journal": "J. Biol. Chem.",
+            "pages": "3255-60",
+            "pubMedIdentifier": 7531702,
+            "volume": 270,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7531702",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "systematicName": "Viral serpins bind active caspase-8",
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9698677,
+        "displayName": "HCMV UL36 binds MLKL",
+        "stId": "R-HSA-9698677",
+        "stIdVersion": "R-HSA-9698677.3",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "HCMV UL36 binds MLKL"
+        ],
+        "releaseDate": "2020-09-15",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000645
+        ],
+        "eventOf": [
+          9686347
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9698672,
+            "displayName": "Human cytomegalovirus protein pUL36: A dual cell death pathway inhibitor",
+            "title": "Human cytomegalovirus protein pUL36: A dual cell death pathway inhibitor",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "18771-18779",
+            "pubMedIdentifier": 32690704,
+            "volume": 117,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/32690704",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "systematicName": "UL36 binds MLKL",
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

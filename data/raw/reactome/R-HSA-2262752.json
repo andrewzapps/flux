@@ -1,0 +1,2878 @@
+{
+  "pathway_id": "R-HSA-2262752",
+  "details": {
+    "dbId": 2262752,
+    "displayName": "Cellular responses to stress",
+    "stId": "R-HSA-2262752",
+    "stIdVersion": "R-HSA-2262752.13",
+    "created": {
+      "dbId": 2262746,
+      "displayName": "Matthews, L, 2012-05-20",
+      "dateTime": "2012-05-20 22:35:57",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 11082479,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 09:17:55",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 6,
+    "name": [
+      "Cellular responses to stress"
+    ],
+    "releaseDate": "2012-06-12",
+    "releaseStatus": "UPDATED",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      2262746
+    ],
+    "edited": [
+      {
+        "dbId": 2262750,
+        "displayName": "Matthews, L, 2012-05-20",
+        "dateTime": "2012-05-20 21:49:46",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 8953897,
+        "displayName": "Cellular responses to stimuli",
+        "stId": "R-HSA-8953897",
+        "stIdVersion": "R-HSA-8953897.9",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 7,
+        "name": [
+          "Cellular responses to stimuli"
+        ],
+        "releaseDate": "2017-03-27",
+        "releaseStatus": "UPDATED",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 2265563,
+            "displayName": "Molecular and evolutionary basis of the cellular stress response",
+            "title": "Molecular and evolutionary basis of the cellular stress response",
+            "journal": "Annu. Rev. Physiol.",
+            "pages": "225-57",
+            "pubMedIdentifier": 15709958,
+            "volume": 67,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15709958",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2023-06-07",
+        "hasEvent": [
+          2262752
+        ],
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      }
+    ],
+    "figure": [
+      {
+        "dbId": 9628886,
+        "displayName": "/figures/ehld/R-HSA-2262752.svg",
+        "url": "/figures/ehld/R-HSA-2262752.svg",
+        "className": "Figure",
+        "schemaClass": "Figure"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 258408,
+      "displayName": "cellular response to stress",
+      "accession": "0033554",
+      "databaseName": "GO",
+      "definition": "Any process that results in a change in state or activity of a cell (in terms of movement, secretion, enzyme production, gene expression, etc.) as a result of a stimulus indicating the organism is under stress. The stress is usually, but not necessarily, exogenous (e.g. temperature, humidity, ionizing radiation).",
+      "name": "cellular response to stress",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0033554",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      2265563
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10085963,
+        "displayName": "Cellular responses to stress",
+        "stId": "R-MMU-2262752",
+        "stIdVersion": "R-MMU-2262752.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "Cellular responses to stress"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          2262752
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10201387,
+        "displayName": "Cellular responses to stress",
+        "stId": "R-RNO-2262752",
+        "stIdVersion": "R-RNO-2262752.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "Cellular responses to stress"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          2262752
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10307404,
+        "displayName": "Cellular responses to stress",
+        "stId": "R-CFA-2262752",
+        "stIdVersion": "R-CFA-2262752.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "Cellular responses to stress"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          2262752
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10420817,
+        "displayName": "Cellular responses to stress",
+        "stId": "R-BTA-2262752",
+        "stIdVersion": "R-BTA-2262752.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "Cellular responses to stress"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          2262752
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10532910,
+        "displayName": "Cellular responses to stress",
+        "stId": "R-SSC-2262752",
+        "stIdVersion": "R-SSC-2262752.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "Cellular responses to stress"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          2262752
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10624287,
+        "displayName": "Cellular responses to stress",
+        "stId": "R-DRE-2262752",
+        "stIdVersion": "R-DRE-2262752.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "Cellular responses to stress"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          2262752
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10704711,
+        "displayName": "Cellular responses to stress",
+        "stId": "R-XTR-2262752",
+        "stIdVersion": "R-XTR-2262752.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "Cellular responses to stress"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          2262752
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10800748,
+        "displayName": "Cellular responses to stress",
+        "stId": "R-GGA-2262752",
+        "stIdVersion": "R-GGA-2262752.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "Cellular responses to stress"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          2262752
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10885525,
+        "displayName": "Cellular responses to stress",
+        "stId": "R-DME-2262752",
+        "stIdVersion": "R-DME-2262752.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "Cellular responses to stress"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          2262752
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10967938,
+        "displayName": "Cellular responses to stress",
+        "stId": "R-CEL-2262752",
+        "stIdVersion": "R-CEL-2262752.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "Cellular responses to stress"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          2262752
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11023232,
+        "displayName": "Cellular responses to stress",
+        "stId": "R-DDI-2262752",
+        "stIdVersion": "R-DDI-2262752.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "Cellular responses to stress"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          2262752
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11052384,
+        "displayName": "Cellular responses to stress",
+        "stId": "R-SPO-2262752",
+        "stIdVersion": "R-SPO-2262752.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "Cellular responses to stress"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          2262752
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11080563,
+        "displayName": "Cellular responses to stress",
+        "stId": "R-SCE-2262752",
+        "stIdVersion": "R-SCE-2262752.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "Cellular responses to stress"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          2262752
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11102341,
+        "displayName": "Cellular responses to stress",
+        "stId": "R-PFA-2262752",
+        "stIdVersion": "R-PFA-2262752.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "Cellular responses to stress"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Plasmodium falciparum",
+        "inferredFrom": [
+          2262752
+        ],
+        "species": [
+          {
+            "dbId": 170928,
+            "displayName": "Plasmodium falciparum",
+            "name": [
+              "Plasmodium falciparum",
+              "malaria parasite P. falciparum"
+            ],
+            "taxId": "5833",
+            "abbreviation": "PFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 9863300,
+        "displayName": "Matthews, Lisa, 2024-02-28",
+        "dateTime": "2024-02-28 19:42:30",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 2262747,
+        "displayName": "D'Eustachio, P, 2012-05-20",
+        "dateTime": "2012-05-20 21:48:23",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 2265564,
+        "displayName": "Cells are subject to external molecular and physical stresse...",
+        "text": "Cells are subject to external molecular and physical stresses such as foreign molecules that perturb metabolic or signaling processes, and changes in temperature or pH. Cells are also subject to internal molecular stresses such as production of reactive metabolic byproducts. The ability of cells and tissues to modulate molecular processes in response to such stresses is essential to the maintenance of tissue homeostasis (Kultz 2005). Specific stress-related processes annotated here are <b>cellular response to hypoxia</b>, <b>cellular response to heat stress</b>, <b>cellular senescence</b>, <b>HSP90 chaperone cycle for steroid hormone receptors (SHR) in the presence of ligand</b>, <b>response of EIF2AK1 (HRI) to heme deficiency</b>, <b>heme signaling</b>, <b>cellular response to chemical stress</b>, <b>cellular response to starvation</b>, and <b>unfolded protein response</b>.",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "previousReviewStatus": {
+      "dbId": 9821384,
+      "displayName": "two stars",
+      "definition": "structure updated after externally and internally reviewed",
+      "name": [
+        "two stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "deleted": [
+      {
+        "dbId": 9632607,
+        "displayName": "Deletion of instance: 2262749",
+        "replacementInstances": [
+          2262752
+        ],
+        "deletedInstanceDbId": [
+          2262749
+        ],
+        "className": "Deleted",
+        "schemaClass": "Deleted"
+      }
+    ],
+    "updateTrackers": [
+      {
+        "dbId": 9846930,
+        "displayName": "Update Tracker - [Pathway:2262752] Cellular responses to stress - v83:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          2262752
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9786059,
+        "displayName": "Update Tracker - [Pathway:2262752] Cellular responses to stress - v50:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          2262752
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9777789,
+        "displayName": "Update Tracker - [Pathway:2262752] Cellular responses to stress - v69:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          2262752
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9774970,
+        "displayName": "Update Tracker - [Pathway:2262752] Cellular responses to stress - v80:[updateContainedPathway, updateIndirectRLE]",
+        "action": [
+          "updateContainedPathway",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          2262752
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9774684,
+        "displayName": "Update Tracker - [Pathway:2262752] Cellular responses to stress - v81:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          2262752
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9784538,
+        "displayName": "Update Tracker - [Pathway:2262752] Cellular responses to stress - v54:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          2262752
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9777618,
+        "displayName": "Update Tracker - [Pathway:2262752] Cellular responses to stress - v70:[addHasEvent, updateContainedPathway]",
+        "action": [
+          "addHasEvent",
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          2262752
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9776614,
+        "displayName": "Update Tracker - [Pathway:2262752] Cellular responses to stress - v75:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          2262752
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9842230,
+        "displayName": "Update Tracker - [Pathway:2262752] Cellular responses to stress - v86:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          2262752
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9786363,
+        "displayName": "Update Tracker - [Pathway:2262752] Cellular responses to stress - v49:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          2262752
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9786939,
+        "displayName": "Update Tracker - [Pathway:2262752] Cellular responses to stress - v47:[addHasEvent, updateContainedPathway]",
+        "action": [
+          "addHasEvent",
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          2262752
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9919331,
+        "displayName": "Update Tracker - [Pathway:2262752] Cellular responses to stress - v90:[removeHasEvent]",
+        "action": [
+          "removeHasEvent"
+        ],
+        "updatedInstance": [
+          2262752
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9775854,
+        "displayName": "Update Tracker - [Pathway:2262752] Cellular responses to stress - v78:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          2262752
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9784627,
+        "displayName": "Update Tracker - [Pathway:2262752] Cellular responses to stress - v53:[addHasEvent, updateContainedPathway]",
+        "action": [
+          "addHasEvent",
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          2262752
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9782630,
+        "displayName": "Update Tracker - [Pathway:2262752] Cellular responses to stress - v59:[updateContainedPathway, updateIndirectRLE]",
+        "action": [
+          "updateContainedPathway",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          2262752
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9776329,
+        "displayName": "Update Tracker - [Pathway:2262752] Cellular responses to stress - v76:[add_removeHasEvent]",
+        "action": [
+          "add_removeHasEvent"
+        ],
+        "updatedInstance": [
+          2262752
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9781893,
+        "displayName": "Update Tracker - [Pathway:2262752] Cellular responses to stress - v60:[add_removeHasEvent, updateContainedPathway, updateIndirectRLE]",
+        "action": [
+          "add_removeHasEvent",
+          "updateContainedPathway",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          2262752
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9778638,
+        "displayName": "Update Tracker - [Pathway:2262752] Cellular responses to stress - v68:[add_removeHasEvent, updateContainedPathway, updateIndirectRLE]",
+        "action": [
+          "add_removeHasEvent",
+          "updateContainedPathway",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          2262752
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9777413,
+        "displayName": "Update Tracker - [Pathway:2262752] Cellular responses to stress - v71:[addHasEvent]",
+        "action": [
+          "addHasEvent"
+        ],
+        "updatedInstance": [
+          2262752
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9782927,
+        "displayName": "Update Tracker - [Pathway:2262752] Cellular responses to stress - v58:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          2262752
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9780875,
+        "displayName": "Update Tracker - [Pathway:2262752] Cellular responses to stress - v62:[modifyText, updateContainedPathway]",
+        "action": [
+          "modifyText",
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          2262752
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9777270,
+        "displayName": "Update Tracker - [Pathway:2262752] Cellular responses to stress - v72:[updateContainedPathway, updateIndirectRLE]",
+        "action": [
+          "updateContainedPathway",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          2262752
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9785334,
+        "displayName": "Update Tracker - [Pathway:2262752] Cellular responses to stress - v52:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          2262752
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9783419,
+        "displayName": "Update Tracker - [Pathway:2262752] Cellular responses to stress - v56:[updateContainedPathway, updateIndirectRLE]",
+        "action": [
+          "updateContainedPathway",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          2262752
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9776842,
+        "displayName": "Update Tracker - [Pathway:2262752] Cellular responses to stress - v74:[updateContainedPathway, updateIndirectRLE]",
+        "action": [
+          "updateContainedPathway",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          2262752
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9787017,
+        "displayName": "Update Tracker - [Pathway:2262752] Cellular responses to stress - v46:[addHasEvent]",
+        "action": [
+          "addHasEvent"
+        ],
+        "updatedInstance": [
+          2262752
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9853200,
+        "displayName": "Update Tracker - [Pathway:2262752] Cellular responses to stress - v87:[addHasEvent]",
+        "action": [
+          "addHasEvent"
+        ],
+        "updatedInstance": [
+          2262752
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9776181,
+        "displayName": "Update Tracker - [Pathway:2262752] Cellular responses to stress - v77:[addHasEvent, modifyText, updateContainedPathway, updateIndirectRLE]",
+        "action": [
+          "addHasEvent",
+          "modifyText",
+          "updateContainedPathway",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          2262752
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9786766,
+        "displayName": "Update Tracker - [Pathway:2262752] Cellular responses to stress - v48:[addHasEvent]",
+        "action": [
+          "addHasEvent"
+        ],
+        "updatedInstance": [
+          2262752
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9835761,
+        "displayName": "Update Tracker - [Pathway:2262752] Cellular responses to stress - v85:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          2262752
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9783088,
+        "displayName": "Update Tracker - [Pathway:2262752] Cellular responses to stress - v57:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          2262752
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": true,
+    "hasEHLD": true,
+    "lastUpdatedDate": "2023-09-13",
+    "hasEvent": [
+      {
+        "dbId": 1234174,
+        "displayName": "Cellular response to hypoxia",
+        "stId": "R-HSA-1234174",
+        "stIdVersion": "R-HSA-1234174.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "Cellular response to hypoxia",
+          "Regulation of Hypoxia-inducible Factor (HIF) by oxygen"
+        ],
+        "releaseDate": "2012-06-12",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12838884,
+            "displayName": "BioModels Database:BIOMD0000000300",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000300",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000300",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          2262752
+        ],
+        "literatureReference": [
+          {
+            "dbId": 2265565,
+            "displayName": "Hydroxylation of HIF-1: oxygen sensing at the molecular level",
+            "title": "Hydroxylation of HIF-1: oxygen sensing at the molecular level",
+            "journal": "Physiology (Bethesda)",
+            "pages": "176-82",
+            "pubMedIdentifier": 15304631,
+            "volume": 19,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15304631",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1233964,
+            "displayName": "HIF at a glance",
+            "title": "HIF at a glance",
+            "journal": "J Cell Sci",
+            "pages": "1055-7",
+            "pubMedIdentifier": 19339544,
+            "volume": 122,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19339544",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1234009,
+            "displayName": "Hypoxia signalling in cancer and approaches to enforce tumour regression",
+            "title": "Hypoxia signalling in cancer and approaches to enforce tumour regression",
+            "journal": "Nature",
+            "pages": "437-43",
+            "pubMedIdentifier": 16724055,
+            "volume": 441,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16724055",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1234075,
+            "displayName": "Interdependence of hypoxic and innate immune responses",
+            "title": "Interdependence of hypoxic and innate immune responses",
+            "journal": "Nat Rev Immunol",
+            "pages": "609-17",
+            "pubMedIdentifier": 19704417,
+            "volume": 9,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19704417",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1234026,
+            "displayName": "Physiological and biochemical aspects of hydroxylations and demethylations catalyzed by human 2-oxoglutarate oxygenases",
+            "title": "Physiological and biochemical aspects of hydroxylations and demethylations catalyzed by human 2-oxoglutarate oxygenases",
+            "journal": "Trends Biochem Sci",
+            "pages": "7-18",
+            "pubMedIdentifier": 20728359,
+            "volume": 36,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20728359",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1234053,
+            "displayName": "Life with oxygen",
+            "title": "Life with oxygen",
+            "journal": "Science",
+            "pages": "62-4",
+            "pubMedIdentifier": 17916722,
+            "volume": 318,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17916722",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1233991,
+            "displayName": "Hypoxia-inducible factors and the response to hypoxic stress",
+            "title": "Hypoxia-inducible factors and the response to hypoxic stress",
+            "journal": "Mol Cell",
+            "pages": "294-309",
+            "pubMedIdentifier": 20965423,
+            "volume": 40,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20965423",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1234067,
+            "displayName": "Differential sensitivity of HIF hydroxylation sites to hypoxia and hydroxylase inhibitors",
+            "title": "Differential sensitivity of HIF hydroxylation sites to hypoxia and hydroxylase inhibitors",
+            "journal": "J Biol Chem",
+            "pubMedIdentifier": 21335549,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21335549",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1233971,
+            "displayName": "Oxygen sensing by metazoans: the central role of the HIF hydroxylase pathway",
+            "title": "Oxygen sensing by metazoans: the central role of the HIF hydroxylase pathway",
+            "journal": "Mol Cell",
+            "pages": "393-402",
+            "pubMedIdentifier": 18498744,
+            "volume": 30,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18498744",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/REACT_120815.1",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2022-04-07",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 3371556,
+        "displayName": "Cellular response to heat stress",
+        "stId": "R-HSA-3371556",
+        "stIdVersion": "R-HSA-3371556.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "Cellular response to heat stress"
+        ],
+        "releaseDate": "2014-03-12",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          2262752
+        ],
+        "literatureReference": [
+          {
+            "dbId": 4793691,
+            "displayName": "Activation of human heat shock genes is accompanied by oligomerization, modification, and rapid translocation of heat shock transcription factor HSF1",
+            "title": "Activation of human heat shock genes is accompanied by oligomerization, modification, and rapid translocation of heat shock transcription factor HSF1",
+            "journal": "Mol. Cell. Biol.",
+            "pages": "2486-96",
+            "pubMedIdentifier": 8455624,
+            "volume": 13,
+            "year": 1993,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8455624",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 4793704,
+            "displayName": "Activation of heat shock gene transcription by heat shock factor 1 involves oligomerization, acquisition of DNA-binding activity, and nuclear localization and can occur in the absence of stress",
+            "title": "Activation of heat shock gene transcription by heat shock factor 1 involves oligomerization, acquisition of DNA-binding activity, and nuclear localization and can occur in the absence of stress",
+            "journal": "Mol. Cell. Biol.",
+            "pages": "1392-407",
+            "pubMedIdentifier": 8441385,
+            "volume": 13,
+            "year": 1993,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8441385",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/REACT_200819.1",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2018-09-30",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 2559583,
+        "displayName": "Cellular Senescence",
+        "stId": "R-HSA-2559583",
+        "stIdVersion": "R-HSA-2559583.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "Cellular Senescence"
+        ],
+        "releaseDate": "2013-09-18",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          2262752
+        ],
+        "literatureReference": [
+          {
+            "dbId": 4608711,
+            "displayName": "The hallmarks of aging",
+            "title": "The hallmarks of aging",
+            "journal": "Cell",
+            "pages": "1194-217",
+            "pubMedIdentifier": 23746838,
+            "volume": 153,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23746838",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 4608704,
+            "displayName": "The biology of replicative senescence",
+            "title": "The biology of replicative senescence",
+            "journal": "Eur. J. Cancer",
+            "pages": "703-9",
+            "pubMedIdentifier": 9282108,
+            "volume": 33,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9282108",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 3857340,
+            "displayName": "Oncogene-induced senescence relayed by an interleukin-dependent inflammatory network",
+            "title": "Oncogene-induced senescence relayed by an interleukin-dependent inflammatory network",
+            "journal": "Cell",
+            "pages": "1019-31",
+            "pubMedIdentifier": 18555778,
+            "volume": 133,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18555778",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 4608718,
+            "displayName": "The serial cultivation of human diploid cell strains",
+            "title": "The serial cultivation of human diploid cell strains",
+            "journal": "Exp. Cell Res.",
+            "pages": "585-621",
+            "pubMedIdentifier": 13905658,
+            "volume": 25,
+            "year": 1961,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/13905658",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 3877107,
+            "displayName": "Persistent DNA damage signalling triggers senescence-associated inflammatory cytokine secretion",
+            "title": "Persistent DNA damage signalling triggers senescence-associated inflammatory cytokine secretion",
+            "journal": "Nat. Cell Biol.",
+            "pages": "973-9",
+            "pubMedIdentifier": 19597488,
+            "volume": 11,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19597488",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 3877072,
+            "displayName": "Senescence-associated secretory phenotypes reveal cell-nonautonomous functions of oncogenic RAS and the p53 tumor suppressor",
+            "title": "Senescence-associated secretory phenotypes reveal cell-nonautonomous functions of oncogenic RAS and the p53 tumor suppressor",
+            "journal": "PLoS Biol.",
+            "pages": "2853-68",
+            "pubMedIdentifier": 19053174,
+            "volume": 6,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19053174",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 3245917,
+            "displayName": "Healing and hurting: molecular mechanisms, functions, and pathologies of cellular senescence",
+            "title": "Healing and hurting: molecular mechanisms, functions, and pathologies of cellular senescence",
+            "journal": "Mol. Cell",
+            "pages": "2-14",
+            "pubMedIdentifier": 19818705,
+            "volume": 36,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19818705",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 4608715,
+            "displayName": "Clearance of p16Ink4a-positive senescent cells delays ageing-associated disorders",
+            "title": "Clearance of p16Ink4a-positive senescent cells delays ageing-associated disorders",
+            "journal": "Nature",
+            "pages": "232-6",
+            "pubMedIdentifier": 22048312,
+            "volume": 479,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22048312",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 3245921,
+            "displayName": "Cellular senescence in cancer and aging",
+            "title": "Cellular senescence in cancer and aging",
+            "journal": "Cell",
+            "pages": "223-33",
+            "pubMedIdentifier": 17662938,
+            "volume": 130,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17662938",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 4608726,
+            "displayName": "Critical pathways in cellular senescence and immortalization revealed by gene expression profiling",
+            "title": "Critical pathways in cellular senescence and immortalization revealed by gene expression profiling",
+            "journal": "Oncogene",
+            "pages": "5975-87",
+            "pubMedIdentifier": 18711403,
+            "volume": 27,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18711403",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 3245922,
+            "displayName": "The essence of senescence",
+            "title": "The essence of senescence",
+            "journal": "Genes Dev.",
+            "pages": "2463-79",
+            "pubMedIdentifier": 21078816,
+            "volume": 24,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21078816",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 3877102,
+            "displayName": "Chemokine signaling via the CXCR2 receptor reinforces senescence",
+            "title": "Chemokine signaling via the CXCR2 receptor reinforces senescence",
+            "journal": "Cell",
+            "pages": "1006-18",
+            "pubMedIdentifier": 18555777,
+            "volume": 133,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18555777",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 3899334,
+            "displayName": "Cellular senescence: when bad things happen to good cells",
+            "title": "Cellular senescence: when bad things happen to good cells",
+            "journal": "Nat. Rev. Mol. Cell Biol.",
+            "pages": "729-40",
+            "pubMedIdentifier": 17667954,
+            "volume": 8,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17667954",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/REACT_169274.2",
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2021-09-15",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 3371497,
+        "displayName": "HSP90 chaperone cycle for steroid hormone receptors (SHR) in the presence of ligand",
+        "stId": "R-HSA-3371497",
+        "stIdVersion": "R-HSA-3371497.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "HSP90 chaperone cycle for steroid hormone receptors (SHR) in the presence of ligand",
+          "HSP90 chaperone cycle for SHRs"
+        ],
+        "releaseDate": "2017-03-27",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          2262752
+        ],
+        "literatureReference": [
+          {
+            "dbId": 8948280,
+            "displayName": "Molecular chaperones, essential partners of steroid hormone receptors for activity and mobility",
+            "title": "Molecular chaperones, essential partners of steroid hormone receptors for activity and mobility",
+            "journal": "Biochim. Biophys. Acta",
+            "pages": "641-9",
+            "pubMedIdentifier": 20006655,
+            "volume": 1803,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20006655",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8936890,
+            "displayName": "Structure, function and regulation of the hsp90 machinery",
+            "title": "Structure, function and regulation of the hsp90 machinery",
+            "journal": "Biomed J",
+            "pages": "106-17",
+            "pubMedIdentifier": 23806880,
+            "volume": 36,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23806880",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8936892,
+            "displayName": "Hsp90: structure and function",
+            "title": "Hsp90: structure and function",
+            "journal": "Top Curr Chem",
+            "pages": "155-240",
+            "pubMedIdentifier": 22955504,
+            "volume": 328,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22955504",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/R-HSA-3371497.1",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2022-06-09",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 9648895,
+        "displayName": "Response of EIF2AK1 (HRI) to heme deficiency",
+        "stId": "R-HSA-9648895",
+        "stIdVersion": "R-HSA-9648895.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Response of EIF2AK1 (HRI) to heme deficiency"
+        ],
+        "releaseDate": "2019-12-10",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          2262752
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9656236,
+            "displayName": "HRI coordinates translation by eIF2αP and mTORC1 to mitigate ineffective erythropoiesis in mice during iron deficiency",
+            "title": "HRI coordinates translation by eIF2αP and mTORC1 to mitigate ineffective erythropoiesis in mice during iron deficiency",
+            "journal": "Blood",
+            "pages": "450-461",
+            "pubMedIdentifier": 29101239,
+            "volume": 131,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29101239",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9655276,
+            "displayName": "Translational control by heme-regulated eIF2α kinase during erythropoiesis",
+            "title": "Translational control by heme-regulated eIF2α kinase during erythropoiesis",
+            "journal": "Curr. Opin. Hematol.",
+            "pages": "172-8",
+            "pubMedIdentifier": 24714526,
+            "volume": 21,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24714526",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9655533,
+            "displayName": "Multiple autophosphorylation is essential for the formation of the active and stable homodimer of heme-regulated eIF2alpha kinase",
+            "title": "Multiple autophosphorylation is essential for the formation of the active and stable homodimer of heme-regulated eIF2alpha kinase",
+            "journal": "Biochemistry",
+            "pages": "11543-51",
+            "pubMedIdentifier": 11560503,
+            "volume": 40,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11560503",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9655534,
+            "displayName": "Autophosphorylation of threonine 485 in the activation loop is essential for attaining eIF2alpha kinase activity of HRI",
+            "title": "Autophosphorylation of threonine 485 in the activation loop is essential for attaining eIF2alpha kinase activity of HRI",
+            "journal": "Biochemistry",
+            "pages": "6536-44",
+            "pubMedIdentifier": 12767237,
+            "volume": 42,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12767237",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9655279,
+            "displayName": "Translation initiation control by heme-regulated eukaryotic initiation factor 2alpha kinase in erythroid cells under cytoplasmic stresses",
+            "title": "Translation initiation control by heme-regulated eukaryotic initiation factor 2alpha kinase in erythroid cells under cytoplasmic stresses",
+            "journal": "Mol. Cell. Biol.",
+            "pages": "7971-80",
+            "pubMedIdentifier": 11689689,
+            "volume": 21,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11689689",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9650728,
+            "displayName": "HRI coordinates translation necessary for protein homeostasis and mitochondrial function in erythropoiesis",
+            "title": "HRI coordinates translation necessary for protein homeostasis and mitochondrial function in erythropoiesis",
+            "journal": "Elife",
+            "pubMedIdentifier": 31033440,
+            "volume": 8,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/31033440",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9655528,
+            "displayName": "Elucidation of the heme binding site of heme-regulated eukaryotic initiation factor 2alpha kinase and the role of the regulatory motif in heme sensing by spectroscopic and catalytic studies of mutant proteins",
+            "title": "Elucidation of the heme binding site of heme-regulated eukaryotic initiation factor 2alpha kinase and the role of the regulatory motif in heme sensing by spectroscopic and catalytic studies of mutant proteins",
+            "journal": "J. Biol. Chem.",
+            "pages": "18782-91",
+            "pubMedIdentifier": 18450746,
+            "volume": 283,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18450746",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9655560,
+            "displayName": "Heme-regulated eIF-2alpha kinase purifies as a hemoprotein",
+            "title": "Heme-regulated eIF-2alpha kinase purifies as a hemoprotein",
+            "journal": "Eur. J. Biochem.",
+            "pages": "820-30",
+            "pubMedIdentifier": 9874252,
+            "volume": 258,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9874252",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9635265,
+            "displayName": "The eIF2α kinases: their structures and functions",
+            "title": "The eIF2α kinases: their structures and functions",
+            "journal": "Cell. Mol. Life Sci.",
+            "pages": "3493-511",
+            "pubMedIdentifier": 23354059,
+            "volume": 70,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23354059",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9655874,
+            "displayName": "Elucidation of molecular mechanism of stability of the heme-regulated eIF2α kinase upon binding of its ligand, hemin in its catalytic kinase domain",
+            "title": "Elucidation of molecular mechanism of stability of the heme-regulated eIF2α kinase upon binding of its ligand, hemin in its catalytic kinase domain",
+            "journal": "J. Biomol. Struct. Dyn.",
+            "pages": "2845-2861",
+            "pubMedIdentifier": 28814160,
+            "volume": 36,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28814160",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9655550,
+            "displayName": "Autophosphorylation of heme-regulated eukaryotic initiation factor 2α kinase and the role of the modification in catalysis",
+            "title": "Autophosphorylation of heme-regulated eukaryotic initiation factor 2α kinase and the role of the modification in catalysis",
+            "journal": "FEBS J.",
+            "pages": "918-28",
+            "pubMedIdentifier": 21223507,
+            "volume": 278,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21223507",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9655582,
+            "displayName": "Identification of Cys385 in the isolated kinase insertion domain of heme-regulated eIF2 alpha kinase (HRI) as the heme axial ligand by site-directed mutagenesis and spectral characterization",
+            "title": "Identification of Cys385 in the isolated kinase insertion domain of heme-regulated eIF2 alpha kinase (HRI) as the heme axial ligand by site-directed mutagenesis and spectral characterization",
+            "journal": "J. Inorg. Biochem.",
+            "pages": "1172-9",
+            "pubMedIdentifier": 17597215,
+            "volume": 101,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17597215",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9655551,
+            "displayName": "Heme-regulated eIF2alpha kinase (HRI) is required for translational regulation and survival of erythroid precursors in iron deficiency",
+            "title": "Heme-regulated eIF2alpha kinase (HRI) is required for translational regulation and survival of erythroid precursors in iron deficiency",
+            "journal": "EMBO J.",
+            "pages": "6909-18",
+            "pubMedIdentifier": 11726526,
+            "volume": 20,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11726526",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9655576,
+            "displayName": "Two heme-binding domains of heme-regulated eukaryotic initiation factor-2alpha kinase. N terminus and kinase insertion",
+            "title": "Two heme-binding domains of heme-regulated eukaryotic initiation factor-2alpha kinase. N terminus and kinase insertion",
+            "journal": "J. Biol. Chem.",
+            "pages": "5171-8",
+            "pubMedIdentifier": 10671563,
+            "volume": 275,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10671563",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9664250,
+            "displayName": "Heme-regulated eIF2alpha kinase in erythropoiesis and hemoglobinopthies",
+            "title": "Heme-regulated eIF2alpha kinase in erythropoiesis and hemoglobinopthies",
+            "journal": "Blood",
+            "pubMedIdentifier": 31554636,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/31554636",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9664251,
+            "displayName": "The function of heme-regulated eIF2alpha kinase in murine iron homeostasis and macrophage maturation",
+            "title": "The function of heme-regulated eIF2alpha kinase in murine iron homeostasis and macrophage maturation",
+            "journal": "J. Clin. Invest.",
+            "pages": "3296-305",
+            "pubMedIdentifier": 17932563,
+            "volume": 117,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17932563",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9633883,
+            "displayName": "Regulated translation initiation controls stress-induced gene expression in mammalian cells",
+            "title": "Regulated translation initiation controls stress-induced gene expression in mammalian cells",
+            "journal": "Mol. Cell",
+            "pages": "1099-108",
+            "pubMedIdentifier": 11106749,
+            "volume": 6,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11106749",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9655579,
+            "displayName": "Characterization of heme-regulated eIF2alpha kinase: roles of the N-terminal domain in the oligomeric state, heme binding, catalysis, and inhibition",
+            "title": "Characterization of heme-regulated eIF2alpha kinase: roles of the N-terminal domain in the oligomeric state, heme binding, catalysis, and inhibition",
+            "journal": "Biochemistry",
+            "pages": "9894-905",
+            "pubMedIdentifier": 16893190,
+            "volume": 45,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16893190",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/R-HSA-9648895.1",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-09-15",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 9707616,
+        "displayName": "Heme signaling",
+        "stId": "R-HSA-9707616",
+        "stIdVersion": "R-HSA-9707616.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Heme signaling"
+        ],
+        "releaseDate": "2021-03-23",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          2262752
+        ],
+        "literatureReference": [
+          {
+            "dbId": 400269,
+            "displayName": "Molecular components of the mammalian circadian clock",
+            "title": "Molecular components of the mammalian circadian clock",
+            "journal": "Hum Mol Genet",
+            "pages": "R271-7",
+            "pubMedIdentifier": 16987893,
+            "volume": 15,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16987893",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9707533,
+            "displayName": "Red alert: labile heme is an alarmin",
+            "title": "Red alert: labile heme is an alarmin",
+            "journal": "Curr Opin Immunol",
+            "pages": "94-100",
+            "pubMedIdentifier": 26741528,
+            "volume": 38,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/26741528",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9707538,
+            "displayName": "The macrophage heme-heme oxygenase-1 system and its role in inflammation",
+            "title": "The macrophage heme-heme oxygenase-1 system and its role in inflammation",
+            "journal": "Biochem Pharmacol",
+            "pages": "159-167",
+            "pubMedIdentifier": 29452096,
+            "volume": 153,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29452096",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9707491,
+            "displayName": "TLR4 Signaling by Heme and the Role of Heme-Binding Blood Proteins",
+            "title": "TLR4 Signaling by Heme and the Role of Heme-Binding Blood Proteins",
+            "journal": "Front Immunol",
+            "pages": "1964",
+            "pubMedIdentifier": 32983129,
+            "volume": 11,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/32983129",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/R-HSA-9707616.1",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2022-04-07",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 9711123,
+        "displayName": "Cellular response to chemical stress",
+        "stId": "R-HSA-9711123",
+        "stIdVersion": "R-HSA-9711123.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 5,
+        "name": [
+          "Cellular response to chemical stress"
+        ],
+        "releaseDate": "2021-03-23",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          2262752
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9711081,
+            "displayName": "Common Chemical Inductors of Replication Stress:  Focus on Cell-Based Studies",
+            "title": "Common Chemical Inductors of Replication Stress:  Focus on Cell-Based Studies",
+            "journal": "Biomolecules",
+            "pubMedIdentifier": 28230817,
+            "volume": 7,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28230817",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9708926,
+            "displayName": "Cytoprotective role of heme oxygenase-1 and heme degradation derived end products in liver injury",
+            "title": "Cytoprotective role of heme oxygenase-1 and heme degradation derived end products in liver injury",
+            "journal": "World journal of hepatology",
+            "pages": "541-549",
+            "pubMedIdentifier": 24179613,
+            "volume": 5,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24179613",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9711084,
+            "displayName": "Quantitative phosphoproteomics to unravel the cellular response to chemical stressors with different modes of action",
+            "title": "Quantitative phosphoproteomics to unravel the cellular response to chemical stressors with different modes of action",
+            "journal": "Arch Toxicol",
+            "pages": "1655-1671",
+            "pubMedIdentifier": 32189037,
+            "volume": 94,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/32189037",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9711091,
+            "displayName": "Chemical activation of estrogen and aryl hydrocarbon receptor signaling pathways and their interaction in toxicology and metabolism",
+            "title": "Chemical activation of estrogen and aryl hydrocarbon receptor signaling pathways and their interaction in toxicology and metabolism",
+            "journal": "Expert Opin Drug Metab Toxicol",
+            "pages": "219-229",
+            "pubMedIdentifier": 30644759,
+            "volume": 15,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/30644759",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9711105,
+            "displayName": "Comparative analysis of perturbed molecular pathways identified in in vitro and in vivo toxicology studies",
+            "title": "Comparative analysis of perturbed molecular pathways identified in in vitro and in vivo toxicology studies",
+            "journal": "Toxicol In Vitro",
+            "pages": "956-62",
+            "pubMedIdentifier": 22515967,
+            "volume": 26,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22515967",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9708949,
+            "displayName": "Heme oxygenase-1/carbon monoxide: from basic science to therapeutic applications",
+            "title": "Heme oxygenase-1/carbon monoxide: from basic science to therapeutic applications",
+            "journal": "Physiol Rev",
+            "pages": "583-650",
+            "pubMedIdentifier": 16601269,
+            "volume": 86,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16601269",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9711109,
+            "displayName": "Reactive Oxygen and Nitrogen Species-Induced Protein Modifications: Implication in Carcinogenesis and Anticancer Therapy",
+            "title": "Reactive Oxygen and Nitrogen Species-Induced Protein Modifications: Implication in Carcinogenesis and Anticancer Therapy",
+            "journal": "Cancer Res",
+            "pages": "6040-6047",
+            "pubMedIdentifier": 30327380,
+            "volume": 78,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/30327380",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9711124,
+            "displayName": "Oxidative stress, inflammation, and cancer: how are they linked?",
+            "title": "Oxidative stress, inflammation, and cancer: how are they linked?",
+            "journal": "Free Radic Biol Med",
+            "pages": "1603-16",
+            "pubMedIdentifier": 20840865,
+            "volume": 49,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20840865",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2023-09-13",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 9711097,
+        "displayName": "Cellular response to starvation",
+        "stId": "R-HSA-9711097",
+        "stIdVersion": "R-HSA-9711097.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "Cellular response to starvation"
+        ],
+        "releaseDate": "2021-03-23",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          2262752
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9645567,
+            "displayName": "Role of eIF2α Kinases in Translational Control and Adaptation to Cellular Stress",
+            "title": "Role of eIF2α Kinases in Translational Control and Adaptation to Cellular Stress",
+            "journal": "Cold Spring Harb Perspect Biol",
+            "pubMedIdentifier": 29440070,
+            "volume": 10,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29440070",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9647564,
+            "displayName": "The Rheb switch 2 segment is critical for signaling to target of rapamycin complex 1",
+            "title": "The Rheb switch 2 segment is critical for signaling to target of rapamycin complex 1",
+            "journal": "J. Biol. Chem.",
+            "pages": "18542-51",
+            "pubMedIdentifier": 17470430,
+            "volume": 282,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17470430",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5672040,
+            "displayName": "Regulation of TORC1 in response to amino acid starvation via lysosomal recruitment of TSC2",
+            "title": "Regulation of TORC1 in response to amino acid starvation via lysosomal recruitment of TSC2",
+            "journal": "Cell",
+            "pages": "786-99",
+            "pubMedIdentifier": 24529380,
+            "volume": 156,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24529380",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9647598,
+            "displayName": "Twenty-five years of mTOR: Uncovering the link from nutrients to growth",
+            "title": "Twenty-five years of mTOR: Uncovering the link from nutrients to growth",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "11818-11825",
+            "pubMedIdentifier": 29078414,
+            "volume": 114,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29078414",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9647592,
+            "displayName": "The Dawn of the Age of Amino Acid Sensors for the mTORC1 Pathway",
+            "title": "The Dawn of the Age of Amino Acid Sensors for the mTORC1 Pathway",
+            "journal": "Cell Metab.",
+            "pages": "301-309",
+            "pubMedIdentifier": 28768171,
+            "volume": 26,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28768171",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9647561,
+            "displayName": "Mechanisms of mTORC1 activation by RHEB and inhibition by PRAS40",
+            "title": "Mechanisms of mTORC1 activation by RHEB and inhibition by PRAS40",
+            "journal": "Nature",
+            "pages": "368-373",
+            "pubMedIdentifier": 29236692,
+            "volume": 552,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29236692",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9645578,
+            "displayName": "Keeping the eIF2 alpha kinase Gcn2 in check",
+            "title": "Keeping the eIF2 alpha kinase Gcn2 in check",
+            "journal": "Biochim. Biophys. Acta",
+            "pages": "1948-68",
+            "pubMedIdentifier": 24732012,
+            "volume": 1843,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24732012",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9633771,
+            "displayName": "Amino acid sensing in dietary-restriction-mediated longevity: roles of signal-transducing kinases GCN2 and TOR",
+            "title": "Amino acid sensing in dietary-restriction-mediated longevity: roles of signal-transducing kinases GCN2 and TOR",
+            "journal": "Biochem. J.",
+            "pages": "1-10",
+            "pubMedIdentifier": 23216249,
+            "volume": 449,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23216249",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9647595,
+            "displayName": "mTOR signaling in stem and progenitor cells",
+            "title": "mTOR signaling in stem and progenitor cells",
+            "journal": "Development",
+            "pubMedIdentifier": 29311260,
+            "volume": 145,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29311260",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9645572,
+            "displayName": "Surviving Stress: Modulation of ATF4-Mediated Stress Responses in Normal and Malignant Cells",
+            "title": "Surviving Stress: Modulation of ATF4-Mediated Stress Responses in Normal and Malignant Cells",
+            "journal": "Trends Endocrinol. Metab.",
+            "pages": "794-806",
+            "pubMedIdentifier": 28797581,
+            "volume": 28,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28797581",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9647589,
+            "displayName": "Lysosomal Regulation of mTORC1 by Amino Acids in Mammalian Cells",
+            "title": "Lysosomal Regulation of mTORC1 by Amino Acids in Mammalian Cells",
+            "journal": "Biomolecules",
+            "pubMedIdentifier": 28686218,
+            "volume": 7,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28686218",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9647590,
+            "displayName": "mTOR as a central hub of nutrient signalling and cell growth",
+            "title": "mTOR as a central hub of nutrient signalling and cell growth",
+            "journal": "Nat. Cell Biol.",
+            "pages": "63-71",
+            "pubMedIdentifier": 30602761,
+            "volume": 21,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/30602761",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9645574,
+            "displayName": "Molecular mechanisms involved in the adaptation to amino acid limitation in mammals",
+            "title": "Molecular mechanisms involved in the adaptation to amino acid limitation in mammals",
+            "journal": "Biochimie",
+            "pages": "736-45",
+            "pubMedIdentifier": 20188139,
+            "volume": 92,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20188139",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9633826,
+            "displayName": "Amino acid homeostasis and signalling in mammalian cells and organisms",
+            "title": "Amino acid homeostasis and signalling in mammalian cells and organisms",
+            "journal": "Biochem. J.",
+            "pages": "1935-1963",
+            "pubMedIdentifier": 28546457,
+            "volume": 474,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28546457",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9646563,
+            "displayName": "Rheb binding to mammalian target of rapamycin (mTOR) is regulated by amino acid sufficiency",
+            "title": "Rheb binding to mammalian target of rapamycin (mTOR) is regulated by amino acid sufficiency",
+            "journal": "J. Biol. Chem.",
+            "pages": "23433-6",
+            "pubMedIdentifier": 15878852,
+            "volume": 280,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15878852",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9645571,
+            "displayName": "The transcription factor network associated with the amino acid response in mammalian cells",
+            "title": "The transcription factor network associated with the amino acid response in mammalian cells",
+            "journal": "Adv Nutr",
+            "pages": "295-306",
+            "pubMedIdentifier": 22585903,
+            "volume": 3,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22585903",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9635263,
+            "displayName": "GCN2 whets the appetite for amino acids",
+            "title": "GCN2 whets the appetite for amino acids",
+            "journal": "Mol. Cell",
+            "pages": "141-2",
+            "pubMedIdentifier": 15837415,
+            "volume": 18,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15837415",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9647579,
+            "displayName": "Recent advances in understanding of amino acid signaling to mTORC1 activation",
+            "title": "Recent advances in understanding of amino acid signaling to mTORC1 activation",
+            "journal": "Front Biosci (Landmark Ed)",
+            "pages": "971-982",
+            "pubMedIdentifier": 30844724,
+            "volume": 24,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/30844724",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 376999,
+            "displayName": "Rheb binds and regulates the mTOR kinase",
+            "title": "Rheb binds and regulates the mTOR kinase",
+            "journal": "Curr Biol",
+            "pages": "702-13",
+            "pubMedIdentifier": 15854902,
+            "volume": 15,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15854902",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9647571,
+            "displayName": "Analysis of mTOR signaling by the small G-proteins, Rheb and RhebL1",
+            "title": "Analysis of mTOR signaling by the small G-proteins, Rheb and RhebL1",
+            "journal": "FEBS Lett.",
+            "pages": "4763-8",
+            "pubMedIdentifier": 16098514,
+            "volume": 579,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16098514",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2021-09-15",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 381119,
+        "displayName": "Unfolded Protein Response (UPR)",
+        "stId": "R-HSA-381119",
+        "stIdVersion": "R-HSA-381119.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "Unfolded Protein Response (UPR)"
+        ],
+        "releaseDate": "2009-06-24",
+        "releaseStatus": "UPDATED",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          2262752
+        ],
+        "literatureReference": [
+          {
+            "dbId": 380997,
+            "displayName": "The unfolded protein response: a pathway that links insulin demand with beta-cell failure and diabetes",
+            "title": "The unfolded protein response: a pathway that links insulin demand with beta-cell failure and diabetes",
+            "journal": "Endocr Rev",
+            "pages": "317-33",
+            "pubMedIdentifier": 18436705,
+            "volume": 29,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18436705",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 381191,
+            "displayName": "On the mechanism of sensing unfolded protein in the endoplasmic reticulum",
+            "title": "On the mechanism of sensing unfolded protein in the endoplasmic reticulum",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "18773-84",
+            "pubMedIdentifier": 16365312,
+            "volume": 102,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16365312",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8936331,
+            "displayName": "Endoplasmic reticulum stress and the unfolded protein response in pancreatic islet inflammation",
+            "title": "Endoplasmic reticulum stress and the unfolded protein response in pancreatic islet inflammation",
+            "journal": "J. Mol. Endocrinol.",
+            "pages": "R1-R17",
+            "pubMedIdentifier": 27067637,
+            "volume": 57,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27067637",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 381027,
+            "displayName": "Endoplasmic reticulum stress responses",
+            "title": "Endoplasmic reticulum stress responses",
+            "journal": "Cell Mol Life Sci",
+            "pages": "862-94",
+            "pubMedIdentifier": 18038217,
+            "volume": 65,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18038217",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 381139,
+            "displayName": "The mammalian unfolded protein response",
+            "title": "The mammalian unfolded protein response",
+            "journal": "Annu Rev Biochem",
+            "pages": "739-89",
+            "pubMedIdentifier": 15952902,
+            "volume": 74,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15952902",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 381103,
+            "displayName": "The role for endoplasmic reticulum stress in diabetes mellitus",
+            "title": "The role for endoplasmic reticulum stress in diabetes mellitus",
+            "journal": "Endocr Rev",
+            "pages": "42-61",
+            "pubMedIdentifier": 18048764,
+            "volume": 29,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18048764",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2023-06-07",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 9840373,
+        "displayName": "Cellular response to mitochondrial stress",
+        "stId": "R-HSA-9840373",
+        "stIdVersion": "R-HSA-9840373.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Cellular response to mitochondrial stress"
+        ],
+        "releaseDate": "2023-12-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          2262752
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9840393,
+            "displayName": "Mitochondrial signal transduction",
+            "title": "Mitochondrial signal transduction",
+            "journal": "Cell Metab",
+            "pages": "1620-1653",
+            "pubMedIdentifier": 36323233,
+            "volume": 34,
+            "year": 2022,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/36323233",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9840395,
+            "displayName": "DELE1 tracks perturbed protein import and processing in human mitochondria",
+            "title": "DELE1 tracks perturbed protein import and processing in human mitochondria",
+            "journal": "Nat Commun",
+            "pages": "1853",
+            "pubMedIdentifier": 35388015,
+            "volume": 13,
+            "year": 2022,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/35388015",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9840427,
+            "displayName": "Metabolic sensing and control in mitochondria",
+            "title": "Metabolic sensing and control in mitochondria",
+            "journal": "Mol Cell",
+            "pages": "877-889",
+            "pubMedIdentifier": 36931256,
+            "volume": 83,
+            "year": 2023,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/36931256",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9840367,
+            "displayName": "A pathway coordinated by DELE1 relays mitochondrial stress to the cytosol",
+            "title": "A pathway coordinated by DELE1 relays mitochondrial stress to the cytosol",
+            "journal": "Nature",
+            "pages": "433-437",
+            "pubMedIdentifier": 32132706,
+            "volume": 579,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/32132706",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9840417,
+            "displayName": "The Mitochondrial PHB2/OMA1/DELE1 Pathway Cooperates with Endoplasmic Reticulum Stress to Facilitate the Response to Chemotherapeutics in Ovarian Cancer",
+            "title": "The Mitochondrial PHB2/OMA1/DELE1 Pathway Cooperates with Endoplasmic Reticulum Stress to Facilitate the Response to Chemotherapeutics in Ovarian Cancer",
+            "journal": "Int J Mol Sci",
+            "pubMedIdentifier": 35163244,
+            "volume": 23,
+            "year": 2022,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/35163244",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9840384,
+            "displayName": "Sensing, signaling and surviving mitochondrial stress",
+            "title": "Sensing, signaling and surviving mitochondrial stress",
+            "journal": "Cell Mol Life Sci",
+            "pages": "5925-5951",
+            "pubMedIdentifier": 34228161,
+            "volume": 78,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/34228161",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9840546,
+            "displayName": "Membrane depolarization activates the mitochondrial protease OMA1 by stimulating self-cleavage",
+            "title": "Membrane depolarization activates the mitochondrial protease OMA1 by stimulating self-cleavage",
+            "journal": "EMBO Rep",
+            "pages": "576-85",
+            "pubMedIdentifier": 24719224,
+            "volume": 15,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24719224",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9840418,
+            "displayName": "A mitochondrial iron-responsive pathway regulated by DELE1",
+            "title": "A mitochondrial iron-responsive pathway regulated by DELE1",
+            "journal": "Mol Cell",
+            "pages": "2059-2076.e6",
+            "pubMedIdentifier": 37327776,
+            "volume": 83,
+            "year": 2023,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/37327776",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9851301,
+            "displayName": "DELE1 oligomerization promotes integrated stress response activation",
+            "title": "DELE1 oligomerization promotes integrated stress response activation",
+            "journal": "Nat Struct Mol Biol",
+            "pages": "1295-1302",
+            "pubMedIdentifier": 37550454,
+            "volume": 30,
+            "year": 2023,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/37550454",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9840536,
+            "displayName": "Stress-induced OMA1 activation and autocatalytic turnover regulate OPA1-dependent mitochondrial dynamics",
+            "title": "Stress-induced OMA1 activation and autocatalytic turnover regulate OPA1-dependent mitochondrial dynamics",
+            "journal": "EMBO J",
+            "pages": "578-93",
+            "pubMedIdentifier": 24550258,
+            "volume": 33,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24550258",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9840411,
+            "displayName": "Mitochondrial Unfolded Protein Response and Integrated Stress Response as Promising Therapeutic Targets for Mitochondrial Diseases",
+            "title": "Mitochondrial Unfolded Protein Response and Integrated Stress Response as Promising Therapeutic Targets for Mitochondrial Diseases",
+            "journal": "Cells",
+            "pubMedIdentifier": 36611815,
+            "volume": 12,
+            "year": 2022,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/36611815",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          9645567,
+          {
+            "dbId": 9840412,
+            "displayName": "Mitochondrial stress is relayed to the cytosol by an OMA1-DELE1-HRI pathway",
+            "title": "Mitochondrial stress is relayed to the cytosol by an OMA1-DELE1-HRI pathway",
+            "journal": "Nature",
+            "pages": "427-432",
+            "pubMedIdentifier": 32132707,
+            "volume": 579,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/32132707",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9840658,
+            "displayName": "Role of Mitochondrial Stress Response in Cancer Progression",
+            "title": "Role of Mitochondrial Stress Response in Cancer Progression",
+            "journal": "Cells",
+            "pubMedIdentifier": 35269393,
+            "volume": 11,
+            "year": 2022,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/35269393",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/R-HSA-9840373.1",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 9841251,
+        "displayName": "Mitochondrial unfolded protein response (UPRmt)",
+        "stId": "R-HSA-9841251",
+        "stIdVersion": "R-HSA-9841251.1",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Mitochondrial unfolded protein response (UPRmt)"
+        ],
+        "releaseDate": "2024-09-11",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          2262752
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9842070,
+            "displayName": "A mitochondrial specific stress response in mammalian cells",
+            "title": "A mitochondrial specific stress response in mammalian cells",
+            "journal": "EMBO J",
+            "pages": "4411-9",
+            "pubMedIdentifier": 12198143,
+            "volume": 21,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12198143",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9842069,
+            "displayName": "Multi-omics analysis identifies ATF4 as a key regulator of the mitochondrial stress response in mammals",
+            "title": "Multi-omics analysis identifies ATF4 as a key regulator of the mitochondrial stress response in mammals",
+            "journal": "J Cell Biol",
+            "pages": "2027-2045",
+            "pubMedIdentifier": 28566324,
+            "volume": 216,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28566324",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9858677,
+            "displayName": "Mitochondrial Quality Control via Mitochondrial Unfolded Protein Response (mtUPR) in Ageing and Neurodegenerative Diseases",
+            "title": "Mitochondrial Quality Control via Mitochondrial Unfolded Protein Response (mtUPR) in Ageing and Neurodegenerative Diseases",
+            "journal": "Biomolecules",
+            "pubMedIdentifier": 38136659,
+            "volume": 13,
+            "year": 2023,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/38136659",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9842067,
+            "displayName": "The mitochondrial unfolded protein response: A multitasking giant in the fight against human diseases",
+            "title": "The mitochondrial unfolded protein response: A multitasking giant in the fight against human diseases",
+            "journal": "Ageing Res Rev",
+            "pages": "101702",
+            "pubMedIdentifier": 35908669,
+            "volume": 81,
+            "year": 2022,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/35908669",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9842077,
+            "displayName": "Mitochondrial unfolded protein response controls matrix pre-RNA processing and translation",
+            "title": "Mitochondrial unfolded protein response controls matrix pre-RNA processing and translation",
+            "journal": "Nature",
+            "pages": "710-3",
+            "pubMedIdentifier": 27350246,
+            "volume": 534,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27350246",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9841818,
+            "displayName": "mtDNA, Metastasis, and the Mitochondrial Unfolded Protein Response (UPR<sup>mt</sup>)",
+            "title": "mtDNA, Metastasis, and the Mitochondrial Unfolded Protein Response (UPR<sup>mt</sup>)",
+            "journal": "Front Cell Dev Biol",
+            "pages": "37",
+            "pubMedIdentifier": 28470001,
+            "volume": 5,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28470001",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9841851,
+            "displayName": "The Transcription Factor ATF5 Mediates a Mammalian Mitochondrial UPR",
+            "title": "The Transcription Factor ATF5 Mediates a Mammalian Mitochondrial UPR",
+            "journal": "Curr Biol",
+            "pages": "2037-2043",
+            "pubMedIdentifier": 27426517,
+            "volume": 26,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27426517",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9857048,
+            "displayName": "A cytosolic surveillance mechanism activates the mitochondrial UPR",
+            "title": "A cytosolic surveillance mechanism activates the mitochondrial UPR",
+            "journal": "Nature",
+            "pages": "849-854",
+            "pubMedIdentifier": 37286597,
+            "volume": 618,
+            "year": 2023,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/37286597",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9842084,
+            "displayName": "Discovery of genes activated by the mitochondrial unfolded protein response (mtUPR) and cognate promoter elements",
+            "title": "Discovery of genes activated by the mitochondrial unfolded protein response (mtUPR) and cognate promoter elements",
+            "journal": "PLoS One",
+            "pages": "e874",
+            "pubMedIdentifier": 17849004,
+            "volume": 2,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17849004",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9841859,
+            "displayName": "From discovery of the CHOP axis and targeting ClpP to the identification of additional axes of the UPRmt driven by the estrogen receptor and SIRT3",
+            "title": "From discovery of the CHOP axis and targeting ClpP to the identification of additional axes of the UPRmt driven by the estrogen receptor and SIRT3",
+            "journal": "J Bioenerg Biomembr",
+            "pages": "297-305",
+            "pubMedIdentifier": 28799020,
+            "volume": 49,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28799020",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9622885,
+            "displayName": "Sirt3 blocks the cardiac hypertrophic response by augmenting Foxo3a-dependent antioxidant defense mechanisms in mice",
+            "title": "Sirt3 blocks the cardiac hypertrophic response by augmenting Foxo3a-dependent antioxidant defense mechanisms in mice",
+            "journal": "J. Clin. Invest.",
+            "pages": "2758-71",
+            "pubMedIdentifier": 19652361,
+            "volume": 119,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19652361",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9841262,
+            "displayName": "Estrogen receptor mediates a distinct mitochondrial unfolded protein response",
+            "title": "Estrogen receptor mediates a distinct mitochondrial unfolded protein response",
+            "journal": "J Cell Sci",
+            "pages": "1396-402",
+            "pubMedIdentifier": 21486948,
+            "volume": 124,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21486948",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9841263,
+            "displayName": "The different axes of the mammalian mitochondrial unfolded protein response",
+            "title": "The different axes of the mammalian mitochondrial unfolded protein response",
+            "journal": "BMC Biol",
+            "pages": "81",
+            "pubMedIdentifier": 30049264,
+            "volume": 16,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/30049264",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9841839,
+            "displayName": "The mitochondrial UPR: mechanisms, physiological functions and implications in ageing",
+            "title": "The mitochondrial UPR: mechanisms, physiological functions and implications in ageing",
+            "journal": "Nat Rev Mol Cell Biol",
+            "pages": "109-120",
+            "pubMedIdentifier": 29165426,
+            "volume": 19,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29165426",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9841261,
+            "displayName": "Phosphatidylinositol 3-kinase/AKT-mediated activation of estrogen receptor alpha: a new model for anti-estrogen resistance",
+            "title": "Phosphatidylinositol 3-kinase/AKT-mediated activation of estrogen receptor alpha: a new model for anti-estrogen resistance",
+            "journal": "J Biol Chem",
+            "pages": "9817-24",
+            "pubMedIdentifier": 11139588,
+            "volume": 276,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11139588",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9841865,
+            "displayName": "SirT3 regulates the mitochondrial unfolded protein response",
+            "title": "SirT3 regulates the mitochondrial unfolded protein response",
+            "journal": "Mol Cell Biol",
+            "pages": "699-710",
+            "pubMedIdentifier": 24324009,
+            "volume": 34,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24324009",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

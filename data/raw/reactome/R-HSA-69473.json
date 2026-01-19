@@ -1,0 +1,1188 @@
+{
+  "pathway_id": "R-HSA-69473",
+  "details": {
+    "dbId": 69473,
+    "displayName": "G2/M DNA damage checkpoint",
+    "stId": "R-HSA-69473",
+    "stIdVersion": "R-HSA-69473.7",
+    "created": {
+      "dbId": 68869,
+      "displayName": "Walworth, N, O'Donnell, M, 2003-06-05",
+      "dateTime": "2003-06-05 12:03:09",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 12838712,
+      "displayName": "Weiser, Joel, 2025-10-24",
+      "dateTime": "2025-10-24 18:04:13",
+      "note": "BioModels reference database creation",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 3,
+    "name": [
+      "G2/M DNA damage checkpoint"
+    ],
+    "releaseDate": "2004-07-06",
+    "speciesName": "Homo sapiens",
+    "crossReference": [
+      {
+        "dbId": 12838788,
+        "displayName": "BioModels Database:BIOMD0000000939",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000939",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000939",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 69481,
+        "displayName": "G2/M Checkpoints",
+        "stId": "R-HSA-69481",
+        "stIdVersion": "R-HSA-69481.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "G2/M Checkpoints"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12838788
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/REACT_828.2",
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-09-15",
+        "hasEvent": [
+          69473
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "figure": [
+      {
+        "dbId": 9689490,
+        "displayName": "/figures/static/R-HSA-69473.svg",
+        "url": "/figures/static/R-HSA-69473.svg",
+        "className": "Figure",
+        "schemaClass": "Figure"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 11102777,
+        "displayName": "G2/M DNA damage checkpoint",
+        "stId": "R-PFA-69473",
+        "stIdVersion": "R-PFA-69473.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "G2/M DNA damage checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Plasmodium falciparum",
+        "inferredFrom": [
+          69473
+        ],
+        "species": [
+          {
+            "dbId": 170928,
+            "displayName": "Plasmodium falciparum",
+            "name": [
+              "Plasmodium falciparum",
+              "malaria parasite P. falciparum"
+            ],
+            "taxId": "5833",
+            "abbreviation": "PFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11080645,
+        "displayName": "G2/M DNA damage checkpoint",
+        "stId": "R-SCE-69473",
+        "stIdVersion": "R-SCE-69473.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "G2/M DNA damage checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          69473
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11052466,
+        "displayName": "G2/M DNA damage checkpoint",
+        "stId": "R-SPO-69473",
+        "stIdVersion": "R-SPO-69473.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "G2/M DNA damage checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          69473
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11023344,
+        "displayName": "G2/M DNA damage checkpoint",
+        "stId": "R-DDI-69473",
+        "stIdVersion": "R-DDI-69473.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "G2/M DNA damage checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          69473
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10968148,
+        "displayName": "G2/M DNA damage checkpoint",
+        "stId": "R-CEL-69473",
+        "stIdVersion": "R-CEL-69473.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "G2/M DNA damage checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          69473
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10885759,
+        "displayName": "G2/M DNA damage checkpoint",
+        "stId": "R-DME-69473",
+        "stIdVersion": "R-DME-69473.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "G2/M DNA damage checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          69473
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10800780,
+        "displayName": "G2/M DNA damage checkpoint",
+        "stId": "R-GGA-69473",
+        "stIdVersion": "R-GGA-69473.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "G2/M DNA damage checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          69473
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10705469,
+        "displayName": "G2/M DNA damage checkpoint",
+        "stId": "R-XTR-69473",
+        "stIdVersion": "R-XTR-69473.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "G2/M DNA damage checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          69473
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10624523,
+        "displayName": "G2/M DNA damage checkpoint",
+        "stId": "R-DRE-69473",
+        "stIdVersion": "R-DRE-69473.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "G2/M DNA damage checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          69473
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10532948,
+        "displayName": "G2/M DNA damage checkpoint",
+        "stId": "R-SSC-69473",
+        "stIdVersion": "R-SSC-69473.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "G2/M DNA damage checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          69473
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10420851,
+        "displayName": "G2/M DNA damage checkpoint",
+        "stId": "R-BTA-69473",
+        "stIdVersion": "R-BTA-69473.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "G2/M DNA damage checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          69473
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10307422,
+        "displayName": "G2/M DNA damage checkpoint",
+        "stId": "R-CFA-69473",
+        "stIdVersion": "R-CFA-69473.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "G2/M DNA damage checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          69473
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10201413,
+        "displayName": "G2/M DNA damage checkpoint",
+        "stId": "R-RNO-69473",
+        "stIdVersion": "R-RNO-69473.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "G2/M DNA damage checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          69473
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10085993,
+        "displayName": "G2/M DNA damage checkpoint",
+        "stId": "R-MMU-69473",
+        "stIdVersion": "R-MMU-69473.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "G2/M DNA damage checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          69473
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 69475,
+        "displayName": "Throughout the cell cycle, the genome is constantly monitore...",
+        "text": "Throughout the cell cycle, the genome is constantly monitored for damage, resulting either from errors of replication, by-products of metabolism or through extrinsic sources such as ultra-violet or ionizing radiation.  The different DNA damage checkpoints act to inhibit or maintain the inhibition of the relevant CDK that will control the next cell cycle transition.  The G2 DNA damage checkpoint prevents mitotic entry solely through T14Y15 phosphorylation of Cdc2 (Cdk1).  Failure of the G2 DNA damage checkpoint leads to catastrophic attempts to segregate unrepaired chromosomes.",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9784288,
+        "displayName": "Update Tracker - [Pathway:69473] G2/M DNA damage checkpoint - v54:[addHasEvent]",
+        "action": [
+          "addHasEvent"
+        ],
+        "updatedInstance": [
+          69473
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9775946,
+        "displayName": "Update Tracker - [Pathway:69473] G2/M DNA damage checkpoint - v78:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          69473
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9785052,
+        "displayName": "Update Tracker - [Pathway:69473] G2/M DNA damage checkpoint - v52:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          69473
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9784796,
+        "displayName": "Update Tracker - [Pathway:69473] G2/M DNA damage checkpoint - v53:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          69473
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9791667,
+        "displayName": "Update Tracker - [Pathway:69473] G2/M DNA damage checkpoint - v27:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          69473
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9783589,
+        "displayName": "Update Tracker - [Pathway:69473] G2/M DNA damage checkpoint - v56:[addHasEvent]",
+        "action": [
+          "addHasEvent"
+        ],
+        "updatedInstance": [
+          69473
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9792049,
+        "displayName": "Update Tracker - [Pathway:69473] G2/M DNA damage checkpoint - v24:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          69473
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9791156,
+        "displayName": "Update Tracker - [Pathway:69473] G2/M DNA damage checkpoint - v32:[removeHasEvent]",
+        "action": [
+          "removeHasEvent"
+        ],
+        "updatedInstance": [
+          69473
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9781305,
+        "displayName": "Update Tracker - [Pathway:69473] G2/M DNA damage checkpoint - v61:[updateContainedPathway, updateIndirectRLE]",
+        "action": [
+          "updateContainedPathway",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          69473
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9779882,
+        "displayName": "Update Tracker - [Pathway:69473] G2/M DNA damage checkpoint - v64:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          69473
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2021-09-15",
+    "hasEvent": [
+      {
+        "dbId": 176116,
+        "displayName": "Recruitment and activation of Chk1",
+        "stId": "R-HSA-176116",
+        "stIdVersion": "R-HSA-176116.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Recruitment and activation of Chk1"
+        ],
+        "releaseDate": "2005-06-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69473
+        ],
+        "literatureReference": [
+          {
+            "dbId": 75006,
+            "displayName": "Chk1 is an essential kinase that is regulated by Atr and required for the G(2)/M DNA damage checkpoint.",
+            "title": "Chk1 is an essential kinase that is regulated by Atr and required for the G(2)/M DNA damage checkpoint.",
+            "journal": "Genes Dev",
+            "pages": "1448-59",
+            "pubMedIdentifier": 10859164,
+            "volume": 14,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10859164",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 176337,
+            "displayName": "ATR, Claspin and the Rad9-Rad1-Hus1 complex regulate Chk1 and Cdc25A in the absence of DNA damage",
+            "title": "ATR, Claspin and the Rad9-Rad1-Hus1 complex regulate Chk1 and Cdc25A in the absence of DNA damage",
+            "journal": "Cell Cycle",
+            "pages": "941-5",
+            "pubMedIdentifier": 15190204,
+            "volume": 3,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15190204",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 176273,
+            "displayName": "ATR-mediated checkpoint pathways regulate phosphorylation and activation of human Chk1",
+            "title": "ATR-mediated checkpoint pathways regulate phosphorylation and activation of human Chk1",
+            "journal": "Mol Cell Biol",
+            "pages": "4129-39",
+            "pubMedIdentifier": 11390642,
+            "volume": 21,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11390642",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5683735,
+        "displayName": "CHEK2 is recruited to DNA DSBs",
+        "stId": "R-HSA-5683735",
+        "stIdVersion": "R-HSA-5683735.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "CHEK2 is recruited to DNA DSBs"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69473
+        ],
+        "literatureReference": [
+          {
+            "dbId": 110405,
+            "displayName": "53BP1, a mediator of the DNA damage checkpoint.",
+            "title": "53BP1, a mediator of the DNA damage checkpoint.",
+            "journal": "Science",
+            "pages": "1435-8",
+            "pubMedIdentifier": 12364621,
+            "volume": 298,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12364621",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5683732,
+            "displayName": "NFBD1/MDC1, 53BP1 and BRCA1 have both redundant and unique roles in the ATM pathway",
+            "title": "NFBD1/MDC1, 53BP1 and BRCA1 have both redundant and unique roles in the ATM pathway",
+            "journal": "Cell Cycle",
+            "pages": "3584-94",
+            "pubMedIdentifier": 19001859,
+            "volume": 7,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19001859",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 69891,
+        "displayName": "Phosphorylation and activation of CHEK2 by ATM",
+        "stId": "R-HSA-69891",
+        "stIdVersion": "R-HSA-69891.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Phosphorylation and activation of CHEK2 by ATM"
+        ],
+        "releaseDate": "2003-11-03",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69473
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5683739,
+            "displayName": "Threonine 68 is required for radiation-induced phosphorylation and activation of Cds1",
+            "title": "Threonine 68 is required for radiation-induced phosphorylation and activation of Cds1",
+            "journal": "Nat. Cell Biol.",
+            "pages": "762-5",
+            "pubMedIdentifier": 11025670,
+            "volume": 2,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11025670",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5683742,
+            "displayName": "DNA damage regulates Chk2 association with chromatin",
+            "title": "DNA damage regulates Chk2 association with chromatin",
+            "journal": "J. Biol. Chem.",
+            "pages": "37948-56",
+            "pubMedIdentifier": 16150728,
+            "volume": 280,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16150728",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          110405,
+          {
+            "dbId": 179441,
+            "displayName": "Ataxia telangiectasia-mutated phosphorylates Chk2 in vivo and in vitro",
+            "title": "Ataxia telangiectasia-mutated phosphorylates Chk2 in vivo and in vitro",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "10389-94",
+            "pubMedIdentifier": 10973490,
+            "volume": 97,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10973490",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 83554,
+            "displayName": "A subset of ATM- and ATR-dependent phosphorylation events requires the BRCA1 protein.",
+            "title": "A subset of ATM- and ATR-dependent phosphorylation events requires the BRCA1 protein.",
+            "journal": "EMBO J",
+            "pages": "2860-71",
+            "pubMedIdentifier": 12773400,
+            "volume": 22,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12773400",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5683774,
+        "displayName": "p-T68-CHEK2 dimerizes",
+        "stId": "R-HSA-5683774",
+        "stIdVersion": "R-HSA-5683774.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "p-T68-CHEK2 dimerizes"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69473
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5683772,
+            "displayName": "Structure and activation mechanism of the CHK2 DNA damage checkpoint kinase",
+            "title": "Structure and activation mechanism of the CHK2 DNA damage checkpoint kinase",
+            "journal": "Mol. Cell",
+            "pages": "818-29",
+            "pubMedIdentifier": 19782031,
+            "volume": 35,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19782031",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5683792,
+        "displayName": "p-T68-CHEK2 autophosphorylates",
+        "stId": "R-HSA-5683792",
+        "stIdVersion": "R-HSA-5683792.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "p-T68-CHEK2 autophosphorylates"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69473
+        ],
+        "literatureReference": [
+          5683772,
+          {
+            "dbId": 5683794,
+            "displayName": "Regulation of Chk2 ubiquitination and signaling through autophosphorylation of serine 379",
+            "title": "Regulation of Chk2 ubiquitination and signaling through autophosphorylation of serine 379",
+            "journal": "Mol. Cell. Biol.",
+            "pages": "5874-85",
+            "pubMedIdentifier": 18644861,
+            "volume": 28,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18644861",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5683783,
+            "displayName": "The hCds1 (Chk2)-FHA domain is essential for a chain of phosphorylation events on hCds1 that is induced by ionizing radiation",
+            "title": "The hCds1 (Chk2)-FHA domain is essential for a chain of phosphorylation events on hCds1 that is induced by ionizing radiation",
+            "journal": "J. Biol. Chem.",
+            "pages": "30537-41",
+            "pubMedIdentifier": 11390408,
+            "volume": 276,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11390408",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 75035,
+        "displayName": "Chk1/Chk2(Cds1) mediated inactivation of Cyclin B:Cdk1 complex",
+        "stId": "R-HSA-75035",
+        "stIdVersion": "R-HSA-75035.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Chk1/Chk2(Cds1) mediated inactivation of Cyclin B:Cdk1 complex"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12838788
+        ],
+        "eventOf": [
+          69473
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2018-03-26",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 6799332,
+        "displayName": "ATR phosphorylates TP53",
+        "stId": "R-HSA-6799332",
+        "stIdVersion": "R-HSA-6799332.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "ATR phosphorylates TP53"
+        ],
+        "releaseDate": "2016-03-23",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69473
+        ],
+        "literatureReference": [
+          {
+            "dbId": 6799329,
+            "displayName": "The ataxia-telangiectasia related protein ATR mediates DNA-dependent phosphorylation of p53",
+            "title": "The ataxia-telangiectasia related protein ATR mediates DNA-dependent phosphorylation of p53",
+            "journal": "Oncogene",
+            "pages": "3989-95",
+            "pubMedIdentifier": 10435622,
+            "volume": 18,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10435622",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 6799333,
+            "displayName": "A role for ATR in the DNA damage-induced phosphorylation of p53",
+            "title": "A role for ATR in the DNA damage-induced phosphorylation of p53",
+            "journal": "Genes Dev.",
+            "pages": "152-7",
+            "pubMedIdentifier": 9925639,
+            "volume": 13,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9925639",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 6799246,
+        "displayName": "CHEK1 phosphorylates TP53",
+        "stId": "R-HSA-6799246",
+        "stIdVersion": "R-HSA-6799246.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "CHEK1 phosphorylates TP53"
+        ],
+        "releaseDate": "2016-03-23",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69473
+        ],
+        "literatureReference": [
+          {
+            "dbId": 69548,
+            "displayName": "The human homologs of checkpoint kinases Chk1 and Cds1 (Chk2) phosphorylate p53 at multiple DNA damage-inducible sites.",
+            "title": "The human homologs of checkpoint kinases Chk1 and Cds1 (Chk2) phosphorylate p53 at multiple DNA damage-inducible sites.",
+            "journal": "Genes Dev",
+            "pages": "289-300",
+            "pubMedIdentifier": 10673501,
+            "volume": 14,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10673501",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

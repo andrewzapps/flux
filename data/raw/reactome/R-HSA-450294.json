@@ -1,0 +1,1566 @@
+{
+  "pathway_id": "R-HSA-450294",
+  "details": {
+    "dbId": 450294,
+    "displayName": "MAP kinase activation",
+    "stId": "R-HSA-450294",
+    "stIdVersion": "R-HSA-450294.5",
+    "created": {
+      "dbId": 450323,
+      "displayName": "Shamovsky, V, 2009-12-16",
+      "dateTime": "2009-12-16 23:29:19",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 11082479,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 09:17:55",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 5,
+    "name": [
+      "MAP kinase activation"
+    ],
+    "releaseDate": "2010-12-14",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 450362,
+        "displayName": "Shamovsky, V, 2009-12-16",
+        "dateTime": "2009-12-16 23:33:38",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 70101,
+        "displayName": "cytosol",
+        "accession": "0005829",
+        "databaseName": "GO",
+        "definition": "The part of the cytoplasm that does not contain organelles but which does contain other particulate matter, such as protein complexes.",
+        "name": "cytosol",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005829",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      },
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 532463,
+        "displayName": "Shamovsky, V, 2010-02-27",
+        "dateTime": "2010-02-28 00:28:39",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 448424,
+        "displayName": "Interleukin-17 signaling",
+        "stId": "R-HSA-448424",
+        "stIdVersion": "R-HSA-448424.8",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 6,
+        "name": [
+          "Interleukin-17 signaling"
+        ],
+        "releaseDate": "2016-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12838752,
+            "displayName": "BioModels Database:BIOMD0000000477",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000477",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000477",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5678570,
+            "displayName": "IL-17 family: cytokines, receptors and signaling",
+            "title": "IL-17 family: cytokines, receptors and signaling",
+            "journal": "Cytokine",
+            "pages": "477-85",
+            "pubMedIdentifier": 24011563,
+            "volume": 64,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24011563",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2022-04-07",
+        "hasEvent": [
+          450294
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 937061,
+        "displayName": "TRIF (TICAM1)-mediated TLR4 signaling ",
+        "stId": "R-HSA-937061",
+        "stIdVersion": "R-HSA-937061.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 6,
+        "name": [
+          "TRIF (TICAM1)-mediated TLR4 signaling "
+        ],
+        "releaseDate": "2010-12-14",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 2423825,
+            "displayName": "Mechanisms of the TRIF-induced interferon-stimulated response element and NF-kappaB activation and apoptosis pathways",
+            "title": "Mechanisms of the TRIF-induced interferon-stimulated response element and NF-kappaB activation and apoptosis pathways",
+            "journal": "J. Biol. Chem.",
+            "pages": "15652-61",
+            "pubMedIdentifier": 14739303,
+            "volume": 279,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14739303",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 177881,
+            "displayName": "Role of adaptor TRIF in the MyD88-independent toll-like receptor signaling pathway",
+            "title": "Role of adaptor TRIF in the MyD88-independent toll-like receptor signaling pathway",
+            "journal": "Science",
+            "pages": "640-3",
+            "pubMedIdentifier": 12855817,
+            "volume": 301,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12855817",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 936978,
+            "displayName": "Apoptosis induced by the toll-like receptor adaptor TRIF is dependent on its receptor interacting protein homotypic interaction motif",
+            "title": "Apoptosis induced by the toll-like receptor adaptor TRIF is dependent on its receptor interacting protein homotypic interaction motif",
+            "journal": "J Immunol",
+            "pages": "4942-52",
+            "pubMedIdentifier": 15814722,
+            "volume": 174,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15814722",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2023-09-13",
+        "hasEvent": [
+          450294
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 168164,
+        "displayName": "Toll Like Receptor 3 (TLR3) Cascade",
+        "stId": "R-HSA-168164",
+        "stIdVersion": "R-HSA-168164.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 6,
+        "name": [
+          "Toll Like Receptor 3 (TLR3) Cascade"
+        ],
+        "releaseDate": "2006-04-24",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12838716,
+            "displayName": "BioModels Database:BIOMD0000000883",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000883",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000883",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "literatureReference": [
+          {
+            "dbId": 177890,
+            "displayName": "Transcriptional signaling by double-stranded RNA: role of TLR3",
+            "title": "Transcriptional signaling by double-stranded RNA: role of TLR3",
+            "journal": "Cytokine Growth Factor Rev",
+            "pages": "1-14",
+            "pubMedIdentifier": 15733829,
+            "volume": 16,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15733829",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 434120,
+            "displayName": "Sensing of viral infection and activation of innate immunity by toll-like receptor 3",
+            "title": "Sensing of viral infection and activation of innate immunity by toll-like receptor 3",
+            "journal": "Clin Microbiol Rev",
+            "pages": "13-25",
+            "pubMedIdentifier": 18202435,
+            "volume": 21,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18202435",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 433817,
+            "displayName": "Recent insights into the structure of Toll-like receptors and post-translational modifications of their associated signalling proteins",
+            "title": "Recent insights into the structure of Toll-like receptors and post-translational modifications of their associated signalling proteins",
+            "journal": "Biochem J",
+            "pages": "1-10",
+            "pubMedIdentifier": 19627256,
+            "volume": 422,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19627256",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2023-09-13",
+        "hasEvent": [
+          450294
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 975871,
+        "displayName": "MyD88 cascade initiated on plasma membrane",
+        "stId": "R-HSA-975871",
+        "stIdVersion": "R-HSA-975871.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 6,
+        "name": [
+          "MyD88 cascade initiated on plasma membrane"
+        ],
+        "releaseDate": "2011-03-15",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12838752
+        ],
+        "literatureReference": [
+          {
+            "dbId": 1222273,
+            "displayName": "Human airway epithelial cells sense Pseudomonas aeruginosa infection via recognition of flagellin by Toll-like receptor 5",
+            "title": "Human airway epithelial cells sense Pseudomonas aeruginosa infection via recognition of flagellin by Toll-like receptor 5",
+            "journal": "Infect Immun",
+            "pages": "7151-60",
+            "pubMedIdentifier": 16239509,
+            "volume": 73,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16239509",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 181163,
+            "displayName": "Human TLR10 is a functional receptor, expressed by B cells and plasmacytoid dendritic cells, which activates gene transcription through MyD88",
+            "title": "Human TLR10 is a functional receptor, expressed by B cells and plasmacytoid dendritic cells, which activates gene transcription through MyD88",
+            "journal": "J Immunol",
+            "pages": "2942-50",
+            "pubMedIdentifier": 15728506,
+            "volume": 174,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15728506",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2022-06-09",
+        "hasEvent": [
+          450294
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 166058,
+        "displayName": "MyD88:MAL(TIRAP) cascade initiated on plasma membrane",
+        "stId": "R-HSA-166058",
+        "stIdVersion": "R-HSA-166058.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 6,
+        "name": [
+          "MyD88:MAL(TIRAP) cascade initiated on plasma membrane"
+        ],
+        "releaseDate": "2010-12-14",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12838752
+        ],
+        "literatureReference": [
+          {
+            "dbId": 165842,
+            "displayName": "MD-2: the Toll 'gatekeeper' in endotoxin signalling",
+            "title": "MD-2: the Toll 'gatekeeper' in endotoxin signalling",
+            "journal": "Trends Biochem Sci",
+            "pages": "294-300",
+            "pubMedIdentifier": 15276183,
+            "volume": 29,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15276183",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/REACT_6788.8",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2022-06-09",
+        "hasEvent": [
+          450294
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 172358,
+      "displayName": "stress-activated MAPK cascade",
+      "accession": "0051403",
+      "databaseName": "GO",
+      "definition": "A MAPK cascade that starts with the activation of a stress-activated MAP kinase cascade.",
+      "name": "stress-activated MAPK cascade",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0051403",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 500532,
+        "displayName": "Selectivity of docking sites in MAPK kinases",
+        "title": "Selectivity of docking sites in MAPK kinases",
+        "journal": "J Biol Chem",
+        "pages": "13165-73",
+        "pubMedIdentifier": 19196711,
+        "volume": 284,
+        "year": 2009,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/19196711",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 500541,
+        "displayName": "Coordinating TLR-activated signaling pathways in cells of the immune system",
+        "title": "Coordinating TLR-activated signaling pathways in cells of the immune system",
+        "journal": "Immunol Cell Biol",
+        "pages": "420-4",
+        "pubMedIdentifier": 17637696,
+        "volume": 85,
+        "year": 2007,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/17637696",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 500539,
+        "displayName": "MAP kinases in the immune response",
+        "title": "MAP kinases in the immune response",
+        "journal": "Annu Rev Immunol",
+        "pages": "55-72",
+        "pubMedIdentifier": 11861597,
+        "volume": 20,
+        "year": 2002,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/11861597",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 500538,
+        "displayName": "Mammalian MAP kinase signalling cascades",
+        "title": "Mammalian MAP kinase signalling cascades",
+        "journal": "Nature",
+        "pages": "37-40",
+        "pubMedIdentifier": 11242034,
+        "volume": 410,
+        "year": 2001,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/11242034",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10086839,
+        "displayName": "MAP kinase activation",
+        "stId": "R-MMU-450294",
+        "stIdVersion": "R-MMU-450294.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "MAP kinase activation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          450294
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10202251,
+        "displayName": "MAP kinase activation",
+        "stId": "R-RNO-450294",
+        "stIdVersion": "R-RNO-450294.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "MAP kinase activation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          450294
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10308212,
+        "displayName": "MAP kinase activation",
+        "stId": "R-CFA-450294",
+        "stIdVersion": "R-CFA-450294.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "MAP kinase activation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          450294
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10421687,
+        "displayName": "MAP kinase activation",
+        "stId": "R-BTA-450294",
+        "stIdVersion": "R-BTA-450294.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "MAP kinase activation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          450294
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10533784,
+        "displayName": "MAP kinase activation",
+        "stId": "R-SSC-450294",
+        "stIdVersion": "R-SSC-450294.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "MAP kinase activation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          450294
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10625057,
+        "displayName": "MAP kinase activation",
+        "stId": "R-DRE-450294",
+        "stIdVersion": "R-DRE-450294.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "MAP kinase activation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          450294
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10705429,
+        "displayName": "MAP kinase activation",
+        "stId": "R-XTR-450294",
+        "stIdVersion": "R-XTR-450294.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "MAP kinase activation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          450294
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10801510,
+        "displayName": "MAP kinase activation",
+        "stId": "R-GGA-450294",
+        "stIdVersion": "R-GGA-450294.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "MAP kinase activation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          450294
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10886179,
+        "displayName": "MAP kinase activation",
+        "stId": "R-DME-450294",
+        "stIdVersion": "R-DME-450294.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "MAP kinase activation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          450294
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10968554,
+        "displayName": "MAP kinase activation",
+        "stId": "R-CEL-450294",
+        "stIdVersion": "R-CEL-450294.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "MAP kinase activation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          450294
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11023864,
+        "displayName": "MAP kinase activation",
+        "stId": "R-DDI-450294",
+        "stIdVersion": "R-DDI-450294.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "MAP kinase activation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          450294
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11052760,
+        "displayName": "MAP kinase activation",
+        "stId": "R-SPO-450294",
+        "stIdVersion": "R-SPO-450294.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "MAP kinase activation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          450294
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11080895,
+        "displayName": "MAP kinase activation",
+        "stId": "R-SCE-450294",
+        "stIdVersion": "R-SCE-450294.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "MAP kinase activation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          450294
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11102435,
+        "displayName": "MAP kinase activation",
+        "stId": "R-PFA-450294",
+        "stIdVersion": "R-PFA-450294.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "MAP kinase activation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Plasmodium falciparum",
+        "inferredFrom": [
+          450294
+        ],
+        "species": [
+          {
+            "dbId": 170928,
+            "displayName": "Plasmodium falciparum",
+            "name": [
+              "Plasmodium falciparum",
+              "malaria parasite P. falciparum"
+            ],
+            "taxId": "5833",
+            "abbreviation": "PFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 451524,
+        "displayName": "MAPK activation in TLR cascade",
+        "stId": "R-GGA-451524",
+        "stIdVersion": "R-GGA-451524.4",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "MAPK activation in TLR cascade"
+        ],
+        "releaseDate": "2010-12-14",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          450294
+        ],
+        "literatureReference": [
+          500532,
+          {
+            "dbId": 442954,
+            "displayName": "Mitogen-activated protein kinase pathways mediated by ERK, JNK, and p38 protein kinases",
+            "title": "Mitogen-activated protein kinase pathways mediated by ERK, JNK, and p38 protein kinases",
+            "journal": "Science",
+            "pages": "1911-2",
+            "pubMedIdentifier": 12471242,
+            "volume": 298,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12471242",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 437996,
+            "displayName": "Simultaneous blockade of NFkappaB, JNK, and p38 MAPK by a kinase-inactive mutant of the protein kinase TAK1 sensitizes cells to apoptosis and affects a distinct spectrum of tumor necrosis factor [corrected] target genes",
+            "title": "Simultaneous blockade of NFkappaB, JNK, and p38 MAPK by a kinase-inactive mutant of the protein kinase TAK1 sensitizes cells to apoptosis and affects a distinct spectrum of tumor necrosis factor [corrected] target genes",
+            "journal": "J Biol Chem",
+            "pages": "27728-41",
+            "pubMedIdentifier": 15837794,
+            "volume": 280,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15837794",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 571311,
+            "displayName": "PKC beta regulates BCR-mediated IKK activation by facilitating the interaction between TAK1 and CARMA1",
+            "title": "PKC beta regulates BCR-mediated IKK activation by facilitating the interaction between TAK1 and CARMA1",
+            "journal": "J Exp Med",
+            "pages": "1423-31",
+            "pubMedIdentifier": 16301747,
+            "volume": 202,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16301747",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          49591
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2019-03-25",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 532466,
+        "displayName": "Gillespie, ME, 2010-02-27",
+        "dateTime": "2010-02-28 00:48:14",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 500534,
+        "displayName": "The mitogen activated protein kinase (MAPK) cascade, one of ...",
+        "text": "The mitogen activated protein kinase (MAPK) cascade, one of the most ancient and evolutionarily conserved signaling pathways, is involved in many processes of immune responses. The MAP kinases cascade transduces signals from the cell membrane to the nucleus in response to a wide range of stimuli (Chang and Karin, 2001; Johnson et al, 2002). <p>There are three major groups of MAP kinases<ul><li>the extracellular signal-regulated protein kinases ERK1/2, <li>the p38 MAP kinase<li> and the c-Jun NH-terminal kinases JNK.</ul><p>ERK1 and ERK2 are activated in response to growth stimuli. Both JNKs and p38-MAPK are activated in response to a variety of cellular and environmental stresses. The MAP kinases are activated by dual phosphorylation of Thr and Tyr within the  tripeptide motif Thr-Xaa-Tyr. The sequence of this tripeptide motif is different in each group of MAP kinases: ERK (Thr-Glu-Tyr); p38 (Thr-Gly-Tyr); and JNK (Thr-Pro-Tyr).<p>MAPK activation is mediated by signal transduction in the conserved three-tiered kinase cascade: MAPKKKK (MAP4K or MKKKK or MAPKKK Kinase) activates the MAPKKK. The MAPKKKs then phosphorylates a dual-specificity protein kinase MAPKK, which in turn phosphorylates the MAPK.<p>The dual specificity MAP kinase kinases (MAPKK or MKK) differ for each group of MAPK. The ERK MAP kinases are activated by the MKK1 and MKK2; the p38 MAP kinases are activated by MKK3, MKK4, and MKK6; and the JNK pathway is activated by MKK4 and MKK7. The ability of MAP kinase kinases (MKKs, or MEKs) to recognize their cognate MAPKs is facilitated by a short docking motif (the D-site) in the MKK N-terminus, which binds to a complementary region on the MAPK. MAPKs then recognize many of their targets using the same strategy, because many MAPK substrates also contain D-sites.<p>The upstream signaling events in the TLR cascade that initiate and mediate the ERK signaling pathway remain unclear.",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9790303,
+        "displayName": "Update Tracker - [Pathway:450294] MAP kinase activation - v34:[modifyText]",
+        "action": [
+          "modifyText"
+        ],
+        "updatedInstance": [
+          450294
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9774878,
+        "displayName": "Update Tracker - [Pathway:450294] MAP kinase activation - v80:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          450294
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9781783,
+        "displayName": "Update Tracker - [Pathway:450294] MAP kinase activation - v60:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          450294
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9780151,
+        "displayName": "Update Tracker - [Pathway:450294] MAP kinase activation - v64:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          450294
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9790401,
+        "displayName": "Update Tracker - [Pathway:450294] MAP kinase activation - v33:[modifyText, updateContainedPathway]",
+        "action": [
+          "modifyText",
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          450294
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9790131,
+        "displayName": "Update Tracker - [Pathway:450294] MAP kinase activation - v35:[modifyText, updateContainedPathway, updateIndirectRLE]",
+        "action": [
+          "modifyText",
+          "updateContainedPathway",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          450294
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9864280,
+        "displayName": "Update Tracker - [Pathway:450294] MAP kinase activation - v88:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          450294
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9787198,
+        "displayName": "Update Tracker - [Pathway:450294] MAP kinase activation - v46:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          450294
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9784248,
+        "displayName": "Update Tracker - [Pathway:450294] MAP kinase activation - v54:[add_removeHasEvent]",
+        "action": [
+          "add_removeHasEvent"
+        ],
+        "updatedInstance": [
+          450294
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9788147,
+        "displayName": "Update Tracker - [Pathway:450294] MAP kinase activation - v43:[modifyText, updateContainedPathway, updateIndirectRLE]",
+        "action": [
+          "modifyText",
+          "updateContainedPathway",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          450294
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9774734,
+        "displayName": "Update Tracker - [Pathway:450294] MAP kinase activation - v81:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          450294
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9775619,
+        "displayName": "Update Tracker - [Pathway:450294] MAP kinase activation - v78:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          450294
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9789076,
+        "displayName": "Update Tracker - [Pathway:450294] MAP kinase activation - v38:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          450294
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9784695,
+        "displayName": "Update Tracker - [Pathway:450294] MAP kinase activation - v53:[add_removeHasEvent]",
+        "action": [
+          "add_removeHasEvent"
+        ],
+        "updatedInstance": [
+          450294
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9782230,
+        "displayName": "Update Tracker - [Pathway:450294] MAP kinase activation - v59:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          450294
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": true,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2022-06-09",
+    "hasEvent": [
+      {
+        "dbId": 450321,
+        "displayName": "JNK (c-Jun kinases) phosphorylation and  activation mediated by activated human TAK1",
+        "stId": "R-HSA-450321",
+        "stIdVersion": "R-HSA-450321.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "JNK (c-Jun kinases) phosphorylation and  activation mediated by activated human TAK1"
+        ],
+        "releaseDate": "2010-12-14",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12838752,
+          {
+            "dbId": 12838810,
+            "displayName": "BioModels Database:BIOMD0000000468",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000468",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000468",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838748,
+            "displayName": "BioModels Database:BIOMD0000000504",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000504",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000504",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838806,
+            "displayName": "BioModels Database:BIOMD0000000466",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000466",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000466",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          450294
+        ],
+        "literatureReference": [
+          437996,
+          {
+            "dbId": 208156,
+            "displayName": "TAK1 is a ubiquitin-dependent kinase of MKK and IKK",
+            "title": "TAK1 is a ubiquitin-dependent kinase of MKK and IKK",
+            "journal": "Nature",
+            "pages": "346-51",
+            "pubMedIdentifier": 11460167,
+            "volume": 412,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11460167",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8979744,
+            "displayName": "IL-17 mediates inflammatory reactions via p38/c-Fos and JNK/c-Jun activation in an AP-1-dependent manner in human nucleus pulposus cells",
+            "title": "IL-17 mediates inflammatory reactions via p38/c-Fos and JNK/c-Jun activation in an AP-1-dependent manner in human nucleus pulposus cells",
+            "journal": "J Transl Med",
+            "pages": "77",
+            "pubMedIdentifier": 26988982,
+            "volume": 14,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/26988982",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2018-03-26",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 450302,
+        "displayName": "activated TAK1 mediates p38 MAPK activation",
+        "stId": "R-HSA-450302",
+        "stIdVersion": "R-HSA-450302.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "activated TAK1 mediates p38 MAPK activation"
+        ],
+        "releaseDate": "2010-12-14",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12838752,
+          12838748,
+          {
+            "dbId": 12838750,
+            "displayName": "BioModels Database:BIOMD0000000940",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000940",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000940",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          450294
+        ],
+        "literatureReference": [
+          437996,
+          8979744,
+          {
+            "dbId": 438028,
+            "displayName": "Identification of a member of the MAPKKK family as a potential mediator of TGF-beta signal transduction",
+            "title": "Identification of a member of the MAPKKK family as a potential mediator of TGF-beta signal transduction",
+            "journal": "Science",
+            "pages": "2008-11",
+            "pubMedIdentifier": 8533096,
+            "volume": 270,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8533096",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 170002,
+            "displayName": "p38 MAPK signalling cascades: ancient roles and new functions",
+            "title": "p38 MAPK signalling cascades: ancient roles and new functions",
+            "journal": "Bioessays",
+            "pages": "637-45",
+            "pubMedIdentifier": 10878576,
+            "volume": 22,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10878576",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2018-03-26",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 5684264,
+        "displayName": "MAP3K8 (TPL2)-dependent MAPK1/3 activation",
+        "stId": "R-HSA-5684264",
+        "stIdVersion": "R-HSA-5684264.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "MAP3K8 (TPL2)-dependent MAPK1/3 activation"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12838716,
+          {
+            "dbId": 12838760,
+            "displayName": "BioModels Database:BIOMD0000000407",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000407",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000407",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838860,
+            "displayName": "BioModels Database:BIOMD0000000243",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000243",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000243",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          450294
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5687816,
+            "displayName": "Coordinate regulation of TPL-2 and NF-?B signaling in macrophages by NF-?B1 p105",
+            "title": "Coordinate regulation of TPL-2 and NF-?B signaling in macrophages by NF-?B1 p105",
+            "journal": "Mol. Cell. Biol.",
+            "pages": "3438-51",
+            "pubMedIdentifier": 22733995,
+            "volume": 32,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22733995",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5684203,
+            "displayName": "Regulation and function of TPL-2, an I?B kinase-regulated MAP kinase kinase kinase",
+            "title": "Regulation and function of TPL-2, an I?B kinase-regulated MAP kinase kinase kinase",
+            "journal": "Cell Res.",
+            "pages": "131-45",
+            "pubMedIdentifier": 21135874,
+            "volume": 21,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21135874",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 6792513,
+            "displayName": "The Role of Tpl2 Protein Kinase in Carcinogenesis and Inflammation Da Silva Xavier, Gabriela Advances in Protein Kinases 978-953-51-0633-3",
+            "title": "Advances in Protein Kinases",
+            "chapterTitle": "The Role of Tpl2 Protein Kinase in Carcinogenesis and Inflammation",
+            "year": 2012,
+            "isbn": "978-953-51-0633-3",
+            "className": "Book",
+            "schemaClass": "Book"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/r-hsa-5684264.1",
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2022-06-09",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 450282,
+        "displayName": "MAPK targets/ Nuclear events mediated by MAP kinases",
+        "stId": "R-HSA-450282",
+        "stIdVersion": "R-HSA-450282.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "MAPK targets/ Nuclear events mediated by MAP kinases"
+        ],
+        "releaseDate": "2010-03-16",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          450294
+        ],
+        "literatureReference": [
+          442954,
+          {
+            "dbId": 500549,
+            "displayName": "The extracellular signal-regulated kinase: multiple substrates regulate diverse cellular functions",
+            "title": "The extracellular signal-regulated kinase: multiple substrates regulate diverse cellular functions",
+            "journal": "Growth Factors",
+            "pages": "21-44",
+            "pubMedIdentifier": 16393692,
+            "volume": 24,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16393692",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 500551,
+            "displayName": "Uses for JNK: the many and varied substrates of the c-Jun N-terminal kinases",
+            "title": "Uses for JNK: the many and varied substrates of the c-Jun N-terminal kinases",
+            "journal": "Microbiol Mol Biol Rev",
+            "pages": "1061-95",
+            "pubMedIdentifier": 17158707,
+            "volume": 70,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17158707",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2023-03-29",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

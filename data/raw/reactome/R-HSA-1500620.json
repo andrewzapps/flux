@@ -1,0 +1,690 @@
+{
+  "pathway_id": "R-HSA-1500620",
+  "details": {
+    "dbId": 1500620,
+    "displayName": "Meiosis",
+    "stId": "R-HSA-1500620",
+    "stIdVersion": "R-HSA-1500620.4",
+    "created": {
+      "dbId": 1500624,
+      "displayName": "May, B, 2011-08-19",
+      "dateTime": "2011-08-19 19:45:11",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 10708456,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 02:57:26",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 3,
+    "name": [
+      "Meiosis"
+    ],
+    "releaseDate": "2011-09-20",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 1500622,
+        "displayName": "May, B, 2011-08-19",
+        "dateTime": "2011-08-19 18:29:14",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 13231,
+        "displayName": "nuclear envelope",
+        "accession": "0005635",
+        "databaseName": "GO",
+        "definition": "The double lipid bilayer that encloses the nucleus, separating its contents from the cytoplasm. It consists of an inner and outer nuclear membrane, with an intermembrane space (20-40 nm wide, also called the perinuclear space) between them. The envelope is supported by the nuclear lamina and contains nuclear pore complexes, which regulate molecular transport.",
+        "name": "nuclear envelope",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005635",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      },
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      1500622
+    ],
+    "eventOf": [
+      {
+        "dbId": 1474165,
+        "displayName": "Reproduction",
+        "stId": "R-HSA-1474165",
+        "stIdVersion": "R-HSA-1474165.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "Reproduction"
+        ],
+        "releaseDate": "2013-06-11",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 1474166,
+            "displayName": " 9780120884650 Evan Jones, R Human reproductive biology",
+            "title": "Human reproductive biology",
+            "year": 2006,
+            "isbn": "9780120884650",
+            "className": "Book",
+            "schemaClass": "Book"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2023-06-07",
+        "hasEvent": [
+          1500620
+        ],
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      },
+      {
+        "dbId": 1640170,
+        "displayName": "Cell Cycle",
+        "stId": "R-HSA-1640170",
+        "stIdVersion": "R-HSA-1640170.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 9,
+        "name": [
+          "Cell Cycle"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2020-06-17",
+        "hasEvent": [
+          1500620
+        ],
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      }
+    ],
+    "figure": [
+      {
+        "dbId": 9628907,
+        "displayName": "/figures/ehld/R-HSA-1500620.svg",
+        "url": "/figures/ehld/R-HSA-1500620.svg",
+        "className": "Figure",
+        "schemaClass": "Figure"
+      }
+    ],
+    "literatureReference": [
+      {
+        "dbId": 1222250,
+        "displayName": "The Mammalian synaptonemal complex: a scaffold and beyond",
+        "title": "The Mammalian synaptonemal complex: a scaffold and beyond",
+        "journal": "Genome Dyn",
+        "pages": "69-80",
+        "pubMedIdentifier": 18948708,
+        "volume": 5,
+        "year": 2009,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/18948708",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 914121,
+        "displayName": "DNA double strand break repair, chromosome synapsis and transcriptional silencing in meiosis",
+        "title": "DNA double strand break repair, chromosome synapsis and transcriptional silencing in meiosis",
+        "journal": "Epigenetics",
+        "pubMedIdentifier": 20364103,
+        "volume": 5,
+        "year": 2010,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/20364103",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 914143,
+        "displayName": "Genetics of mammalian meiosis: regulation, dynamics and impact on fertility",
+        "title": "Genetics of mammalian meiosis: regulation, dynamics and impact on fertility",
+        "journal": "Nat Rev Genet",
+        "pages": "124-36",
+        "pubMedIdentifier": 20051984,
+        "volume": 11,
+        "year": 2010,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/20051984",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 914156,
+        "displayName": "Genetic analysis of chromosome pairing, recombination, and cell cycle control during first meiotic prophase in mammals",
+        "title": "Genetic analysis of chromosome pairing, recombination, and cell cycle control during first meiotic prophase in mammals",
+        "journal": "Endocr Rev",
+        "pages": "398-426",
+        "pubMedIdentifier": 16543383,
+        "volume": 27,
+        "year": 2006,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/16543383",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10804070,
+        "displayName": "Meiosis",
+        "stId": "R-GGA-1500620",
+        "stIdVersion": "R-GGA-1500620.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Meiosis"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          1500620
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10627471,
+        "displayName": "Meiosis",
+        "stId": "R-DRE-1500620",
+        "stIdVersion": "R-DRE-1500620.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Meiosis"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          1500620
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10536336,
+        "displayName": "Meiosis",
+        "stId": "R-SSC-1500620",
+        "stIdVersion": "R-SSC-1500620.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Meiosis"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          1500620
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10424273,
+        "displayName": "Meiosis",
+        "stId": "R-BTA-1500620",
+        "stIdVersion": "R-BTA-1500620.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Meiosis"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          1500620
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10310768,
+        "displayName": "Meiosis",
+        "stId": "R-CFA-1500620",
+        "stIdVersion": "R-CFA-1500620.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Meiosis"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          1500620
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10204851,
+        "displayName": "Meiosis",
+        "stId": "R-RNO-1500620",
+        "stIdVersion": "R-RNO-1500620.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Meiosis"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          1500620
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10089463,
+        "displayName": "Meiosis",
+        "stId": "R-MMU-1500620",
+        "stIdVersion": "R-MMU-1500620.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Meiosis"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          1500620
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 1221628,
+        "displayName": "Bolcun-Filas, E, 2011-02-25",
+        "dateTime": "2011-02-25 15:22:58",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 1221625,
+        "displayName": "Lyndaker, A, 2011-02-25",
+        "dateTime": "2011-02-25 15:23:35",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 1181371,
+        "displayName": "Holloway, JK, 2011-02-04",
+        "dateTime": "2011-02-05 01:04:39",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 1181380,
+        "displayName": "Schimenti, JC, 2011-02-04",
+        "dateTime": "2011-02-05 01:07:59",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 1221623,
+        "displayName": "Strong, E, 2011-02-25",
+        "dateTime": "2011-02-25 15:24:05",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 1181360,
+        "displayName": "Cohen, PE, 2011-02-04",
+        "dateTime": "2011-02-05 04:00:27",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 1500623,
+        "displayName": "During meiosis the replicated chromosomes of a single diploi...",
+        "text": "During meiosis the replicated chromosomes of a single diploid cell are segregated into 4 haploid daughter cells by two successive divisions, meiosis I and meiosis II. In meiosis I, the distinguishing event of meiosis, pairs (bivalents) of homologous chromosomes in the form of sister chromatids are paired by <b>synapsis</b> along their regions of homologous DNA (Yang and Wang 2009), and then segregated, resulting in haploid daughters containing sister chromatids paired at their centromeres (Cohen et al. 2006, Handel and Schimenti 2010). The sister chromatids are then separated and segregated during meiosis II.<p><b>Recombination</b> between chromosomal homologues but not between sister chromatids occurs during prophase of meiosis I (Inagaki et al. 2010). Though hundreds of recombination events are initiated, most are resolved without crossovers and only tens proceed to become crossovers. In mammals recombination events are required between homologues for normal pairing, synapsis, and segregation.",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9780365,
+        "displayName": "Update Tracker - [Pathway:1500620] Meiosis - v63:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          1500620
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9776056,
+        "displayName": "Update Tracker - [Pathway:1500620] Meiosis - v78:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          1500620
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9911093,
+        "displayName": "Update Tracker - [Pathway:1500620] Meiosis - v89:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          1500620
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9780508,
+        "displayName": "Update Tracker - [Pathway:1500620] Meiosis - v62:[modifyText]",
+        "action": [
+          "modifyText"
+        ],
+        "updatedInstance": [
+          1500620
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9863998,
+        "displayName": "Update Tracker - [Pathway:1500620] Meiosis - v88:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          1500620
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9783013,
+        "displayName": "Update Tracker - [Pathway:1500620] Meiosis - v57:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          1500620
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": true,
+    "hasEHLD": true,
+    "lastUpdatedDate": "2021-09-15",
+    "hasEvent": [
+      {
+        "dbId": 912446,
+        "displayName": "Meiotic recombination",
+        "stId": "R-HSA-912446",
+        "stIdVersion": "R-HSA-912446.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Meiotic recombination"
+        ],
+        "releaseDate": "2011-03-15",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1500620
+        ],
+        "literatureReference": [
+          914121,
+          914143,
+          914156
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/R-HSA-912446.6",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-09-15",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 1221632,
+        "displayName": "Meiotic synapsis",
+        "stId": "R-HSA-1221632",
+        "stIdVersion": "R-HSA-1221632.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Meiotic synapsis"
+        ],
+        "releaseDate": "2011-06-14",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1500620
+        ],
+        "literatureReference": [
+          1222250,
+          914121
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2016-06-27",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

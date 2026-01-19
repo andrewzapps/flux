@@ -1,0 +1,927 @@
+{
+  "pathway_id": "R-HSA-8854050",
+  "details": {
+    "dbId": 8854050,
+    "displayName": "FBXL7 down-regulates AURKA during mitotic entry and in early mitosis",
+    "stId": "R-HSA-8854050",
+    "stIdVersion": "R-HSA-8854050.4",
+    "created": {
+      "dbId": 8854049,
+      "displayName": "Orlic-Milacic, Marija, 2016-01-26",
+      "dateTime": "2016-01-27 01:37:05",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 12838712,
+      "displayName": "Weiser, Joel, 2025-10-24",
+      "dateTime": "2025-10-24 18:04:13",
+      "note": "BioModels reference database creation",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "FBXL7 down-regulates AURKA during mitotic entry and in early mitosis"
+    ],
+    "releaseDate": "2016-09-19",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      8854049
+    ],
+    "crossReference": [
+      {
+        "dbId": 12838758,
+        "displayName": "BioModels Database:BIOMD0000000220",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000220",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000220",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838756,
+        "displayName": "BioModels Database:BIOMD0000000293",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000293",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000293",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 70101,
+        "displayName": "cytosol",
+        "accession": "0005829",
+        "databaseName": "GO",
+        "definition": "The part of the cytoplasm that does not contain organelles but which does contain other particulate matter, such as protein complexes.",
+        "name": "cytosol",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005829",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      8854049
+    ],
+    "eventOf": [
+      {
+        "dbId": 69275,
+        "displayName": "G2/M Transition",
+        "stId": "R-HSA-69275",
+        "stIdVersion": "R-HSA-69275.7",
+        "definition": "Progression from G2 phase to M phase of the standard mitotic cell cycle.",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 5,
+        "name": [
+          "G2/M Transition"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 8983561,
+            "displayName": "Phosphorylation network dynamics in the control of cell cycle transitions",
+            "title": "Phosphorylation network dynamics in the control of cell cycle transitions",
+            "journal": "J. Cell. Sci.",
+            "pages": "4703-11",
+            "pubMedIdentifier": 23223895,
+            "volume": 125,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23223895",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8983553,
+            "displayName": "Cell cycle regulation by the Cdc25 phosphatase family",
+            "title": "Cell cycle regulation by the Cdc25 phosphatase family",
+            "journal": "Prog Cell Cycle Res",
+            "pages": "107-14",
+            "pubMedIdentifier": 10740819,
+            "volume": 4,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10740819",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8983552,
+            "displayName": "Cdk1, Plks, Auroras, and Neks: the mitotic bodyguards",
+            "title": "Cdk1, Plks, Auroras, and Neks: the mitotic bodyguards",
+            "journal": "Adv. Exp. Med. Biol.",
+            "pages": "41-56",
+            "pubMedIdentifier": 18497029,
+            "volume": 617,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18497029",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8983556,
+            "displayName": "Polo-like kinases: positive regulators of cell division from start to finish",
+            "title": "Polo-like kinases: positive regulators of cell division from start to finish",
+            "journal": "Curr. Opin. Cell Biol.",
+            "pages": "776-83",
+            "pubMedIdentifier": 9914175,
+            "volume": 10,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9914175",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/REACT_2203.2",
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2019-03-25",
+        "hasEvent": [
+          8854050
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 22710,
+      "displayName": "negative regulation of mitotic cell cycle",
+      "accession": "0045930",
+      "databaseName": "GO",
+      "definition": "Any process that stops, prevents or reduces the rate or extent of progression through the mitotic cell cycle.",
+      "name": "negative regulation of mitotic cell cycle",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0045930",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 8854057,
+        "displayName": "F-box protein Fbxl18 mediates polyubiquitylation and proteasomal degradation of the pro-apoptotic SCF subunit Fbxl7",
+        "title": "F-box protein Fbxl18 mediates polyubiquitylation and proteasomal degradation of the pro-apoptotic SCF subunit Fbxl7",
+        "journal": "Cell Death Dis",
+        "pages": "e1630",
+        "pubMedIdentifier": 25654763,
+        "volume": 6,
+        "year": 2015,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/25654763",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 8853499,
+        "displayName": "Novel E3 ligase component FBXL7 ubiquitinates and degrades Aurora A, causing mitotic arrest",
+        "title": "Novel E3 ligase component FBXL7 ubiquitinates and degrades Aurora A, causing mitotic arrest",
+        "journal": "Cell Cycle",
+        "pages": "721-9",
+        "pubMedIdentifier": 22306998,
+        "volume": 11,
+        "year": 2012,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/22306998",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10088987,
+        "displayName": "FBXL7 down-regulates AURKA during mitotic entry and in early mitosis",
+        "stId": "R-MMU-8854050",
+        "stIdVersion": "R-MMU-8854050.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "FBXL7 down-regulates AURKA during mitotic entry and in early mitosis"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          8854050
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11102913,
+        "displayName": "FBXL7 down-regulates AURKA during mitotic entry and in early mitosis",
+        "stId": "R-PFA-8854050",
+        "stIdVersion": "R-PFA-8854050.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "FBXL7 down-regulates AURKA during mitotic entry and in early mitosis"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Plasmodium falciparum",
+        "inferredFrom": [
+          8854050
+        ],
+        "species": [
+          {
+            "dbId": 170928,
+            "displayName": "Plasmodium falciparum",
+            "name": [
+              "Plasmodium falciparum",
+              "malaria parasite P. falciparum"
+            ],
+            "taxId": "5833",
+            "abbreviation": "PFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11081857,
+        "displayName": "FBXL7 down-regulates AURKA during mitotic entry and in early mitosis",
+        "stId": "R-SCE-8854050",
+        "stIdVersion": "R-SCE-8854050.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "FBXL7 down-regulates AURKA during mitotic entry and in early mitosis"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          8854050
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11053680,
+        "displayName": "FBXL7 down-regulates AURKA during mitotic entry and in early mitosis",
+        "stId": "R-SPO-8854050",
+        "stIdVersion": "R-SPO-8854050.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "FBXL7 down-regulates AURKA during mitotic entry and in early mitosis"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          8854050
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11024902,
+        "displayName": "FBXL7 down-regulates AURKA during mitotic entry and in early mitosis",
+        "stId": "R-DDI-8854050",
+        "stIdVersion": "R-DDI-8854050.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "FBXL7 down-regulates AURKA during mitotic entry and in early mitosis"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          8854050
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10970208,
+        "displayName": "FBXL7 down-regulates AURKA during mitotic entry and in early mitosis",
+        "stId": "R-CEL-8854050",
+        "stIdVersion": "R-CEL-8854050.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "FBXL7 down-regulates AURKA during mitotic entry and in early mitosis"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          8854050
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10887967,
+        "displayName": "FBXL7 down-regulates AURKA during mitotic entry and in early mitosis",
+        "stId": "R-DME-8854050",
+        "stIdVersion": "R-DME-8854050.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "FBXL7 down-regulates AURKA during mitotic entry and in early mitosis"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          8854050
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10803626,
+        "displayName": "FBXL7 down-regulates AURKA during mitotic entry and in early mitosis",
+        "stId": "R-GGA-8854050",
+        "stIdVersion": "R-GGA-8854050.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "FBXL7 down-regulates AURKA during mitotic entry and in early mitosis"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          8854050
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10627041,
+        "displayName": "FBXL7 down-regulates AURKA during mitotic entry and in early mitosis",
+        "stId": "R-DRE-8854050",
+        "stIdVersion": "R-DRE-8854050.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "FBXL7 down-regulates AURKA during mitotic entry and in early mitosis"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          8854050
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10535860,
+        "displayName": "FBXL7 down-regulates AURKA during mitotic entry and in early mitosis",
+        "stId": "R-SSC-8854050",
+        "stIdVersion": "R-SSC-8854050.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "FBXL7 down-regulates AURKA during mitotic entry and in early mitosis"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          8854050
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10423817,
+        "displayName": "FBXL7 down-regulates AURKA during mitotic entry and in early mitosis",
+        "stId": "R-BTA-8854050",
+        "stIdVersion": "R-BTA-8854050.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "FBXL7 down-regulates AURKA during mitotic entry and in early mitosis"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          8854050
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10310282,
+        "displayName": "FBXL7 down-regulates AURKA during mitotic entry and in early mitosis",
+        "stId": "R-CFA-8854050",
+        "stIdVersion": "R-CFA-8854050.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "FBXL7 down-regulates AURKA during mitotic entry and in early mitosis"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          8854050
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10204393,
+        "displayName": "FBXL7 down-regulates AURKA during mitotic entry and in early mitosis",
+        "stId": "R-RNO-8854050",
+        "stIdVersion": "R-RNO-8854050.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "FBXL7 down-regulates AURKA during mitotic entry and in early mitosis"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          8854050
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 8874673,
+        "displayName": "Lindon, Catherine, 2016-05-13",
+        "dateTime": "2016-05-13 04:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 8874675,
+        "displayName": "Grant, Rhys, 2016-05-13",
+        "dateTime": "2016-05-13 04:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 8854514,
+        "displayName": "The protein levels of aurora kinase A (AURKA) during mitotic...",
+        "text": "The protein levels of aurora kinase A (AURKA) during mitotic entry and in early mitosis can be reduced by the action of the SCF-FBXL7 E3 ubiquitin ligase complex consisting of SKP1, CUL1, RBX1 and FBXL7 subunits. FBXL7 is the substrate recognition subunit of the SCF-FBXL7 complex that associates with the centrosome-bound AURKA, promoting its ubiquitination and proteasome-mediated degradation. Overexpression of FBXL7 results in G2/M cell cycle arrest and apoptosis (Coon et al. 2011).<p>FBXL7 protein levels are down-regulated by the action of the SCF-FBXL18 E3 ubiquitin ligase complex, consisting of SKP1, CUL1, RBX1 and the substrate recognition subunit FBXL18. FBXL18 binds to the FQ motif of FBXL7, targeting it for ubiquitination and proteasome-mediated degradation, counteracting its pro-apoptotic activity (Liu et al. 2015). Cell cycle stage-dependency of down-regulation of FBXL7 by FBXL18 is unknown. ",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9778364,
+        "displayName": "Update Tracker - [Pathway:8854050] FBXL7 down-regulates AURKA during mitotic entry and in early mitosis - v68:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          8854050
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "doi": "10.3180/R-HSA-8854050.1",
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2019-03-25",
+    "hasEvent": [
+      {
+        "dbId": 8854052,
+        "displayName": "Formation of the SCF-FBXL7 complex",
+        "stId": "R-HSA-8854052",
+        "stIdVersion": "R-HSA-8854052.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Formation of the SCF-FBXL7 complex"
+        ],
+        "releaseDate": "2016-09-19",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          8854050
+        ],
+        "literatureReference": [
+          8853499
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 8853496,
+        "displayName": "SCF:FBXL7 binds AURKA",
+        "stId": "R-HSA-8853496",
+        "stIdVersion": "R-HSA-8853496.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SCF:FBXL7 binds AURKA"
+        ],
+        "releaseDate": "2016-09-19",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          8854050
+        ],
+        "literatureReference": [
+          8853499
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 8854041,
+        "displayName": "SCF-FBXL7 ubiquitinates AURKA",
+        "stId": "R-HSA-8854041",
+        "stIdVersion": "R-HSA-8854041.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SCF-FBXL7 ubiquitinates AURKA"
+        ],
+        "releaseDate": "2016-09-19",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          8854050
+        ],
+        "literatureReference": [
+          8853499
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 8854044,
+        "displayName": "Proteasome degrades AURKA ubiquitinated by SCF-FBXL7",
+        "stId": "R-HSA-8854044",
+        "stIdVersion": "R-HSA-8854044.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Proteasome degrades AURKA ubiquitinated by SCF-FBXL7"
+        ],
+        "releaseDate": "2016-09-19",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          8854050
+        ],
+        "literatureReference": [
+          8853499
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 8854051,
+        "displayName": "SCF-FBXL18 ubiquitinates FBXL7",
+        "stId": "R-HSA-8854051",
+        "stIdVersion": "R-HSA-8854051.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SCF-FBXL18 ubiquitinates FBXL7"
+        ],
+        "releaseDate": "2016-09-19",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          8854050
+        ],
+        "literatureReference": [
+          8854057
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 8854071,
+        "displayName": "Proteasome-mediated degradation of PolyUb-FBXL7",
+        "stId": "R-HSA-8854071",
+        "stIdVersion": "R-HSA-8854071.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Proteasome-mediated degradation of PolyUb-FBXL7"
+        ],
+        "releaseDate": "2016-09-19",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          8854050
+        ],
+        "literatureReference": [
+          8854057
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

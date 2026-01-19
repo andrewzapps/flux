@@ -1,0 +1,1177 @@
+{
+  "pathway_id": "R-HSA-5358508",
+  "details": {
+    "dbId": 5358508,
+    "displayName": "Mismatch Repair",
+    "stId": "R-HSA-5358508",
+    "stIdVersion": "R-HSA-5358508.3",
+    "created": {
+      "dbId": 5358520,
+      "displayName": "May, Bruce, 2014-03-29",
+      "dateTime": "2014-03-29 08:39:53",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 11082479,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 09:17:55",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 3,
+    "name": [
+      "Mismatch Repair",
+      "MMR"
+    ],
+    "releaseDate": "2014-06-10",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 5358529,
+        "displayName": "May, B, 2014-03-28",
+        "dateTime": "2014-03-28 10:59:07",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "edited": [
+      5358529
+    ],
+    "eventOf": [
+      {
+        "dbId": 73894,
+        "displayName": "DNA Repair",
+        "stId": "R-HSA-73894",
+        "stIdVersion": "R-HSA-73894.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 8,
+        "name": [
+          "DNA Repair"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 6783908,
+            "displayName": "DNA repair dysregulation from cancer driver to therapeutic target",
+            "title": "DNA repair dysregulation from cancer driver to therapeutic target",
+            "journal": "Nat. Rev. Cancer",
+            "pages": "801-17",
+            "pubMedIdentifier": 23175119,
+            "volume": 12,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23175119",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 110557,
+            "displayName": "Quality control by DNA repair",
+            "title": "Quality control by DNA repair",
+            "journal": "Science",
+            "pages": "1897-905",
+            "pubMedIdentifier": 10583946,
+            "volume": 286,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10583946",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2021-09-15",
+        "hasEvent": [
+          5358508
+        ],
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 17157,
+      "displayName": "mismatch repair",
+      "accession": "0006298",
+      "databaseName": "GO",
+      "definition": "A system for the correction of errors in which an incorrect base, which cannot form hydrogen bonds with the corresponding base in the parent strand, is incorporated into the daughter strand. The mismatch repair system promotes genomic fidelity by repairing base-base mismatches, insertion-deletion loops and heterologies generated during DNA replication and recombination.",
+      "name": "mismatch repair",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0006298",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 5358940,
+        "displayName": "The mechanism of mismatch repair and the functional analysis of mismatch repair defects in Lynch syndrome",
+        "title": "The mechanism of mismatch repair and the functional analysis of mismatch repair defects in Lynch syndrome",
+        "journal": "Fam. Cancer",
+        "pages": "159-68",
+        "pubMedIdentifier": 23572416,
+        "volume": 12,
+        "year": 2013,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/23572416",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5358939,
+        "displayName": "DNA mismatch repair in eukaryotes and bacteria",
+        "title": "DNA mismatch repair in eukaryotes and bacteria",
+        "journal": "J Nucleic Acids",
+        "pubMedIdentifier": 20725617,
+        "volume": 2010,
+        "year": 2010,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/20725617",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5359465,
+        "displayName": "DNA mismatch repair efficiency and fidelity are elevated during DNA synthesis in human cells",
+        "title": "DNA mismatch repair efficiency and fidelity are elevated during DNA synthesis in human cells",
+        "journal": "Mutat. Res.",
+        "pages": "59-66",
+        "pubMedIdentifier": 19138690,
+        "volume": 662,
+        "year": 2009,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/19138690",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5358948,
+        "displayName": "Eukaryotic DNA mismatch repair",
+        "title": "Eukaryotic DNA mismatch repair",
+        "journal": "Curr. Opin. Genet. Dev.",
+        "pages": "89-96",
+        "pubMedIdentifier": 10072354,
+        "volume": 9,
+        "year": 1999,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/10072354",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5358946,
+        "displayName": "Postreplicative mismatch repair",
+        "title": "Postreplicative mismatch repair",
+        "journal": "Cold Spring Harb Perspect Biol",
+        "pages": "a012633",
+        "pubMedIdentifier": 23545421,
+        "volume": 5,
+        "year": 2013,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/23545421",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5358947,
+        "displayName": "DNA mismatch repair: functions and mechanisms",
+        "title": "DNA mismatch repair: functions and mechanisms",
+        "journal": "Chem. Rev.",
+        "pages": "302-23",
+        "pubMedIdentifier": 16464007,
+        "volume": 106,
+        "year": 2006,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/16464007",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5358944,
+        "displayName": "Mechanisms and functions of DNA mismatch repair",
+        "title": "Mechanisms and functions of DNA mismatch repair",
+        "journal": "Cell Res.",
+        "pages": "85-98",
+        "pubMedIdentifier": 18157157,
+        "volume": 18,
+        "year": 2008,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/18157157",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 11081661,
+        "displayName": "Mismatch Repair",
+        "stId": "R-SCE-5358508",
+        "stIdVersion": "R-SCE-5358508.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mismatch Repair",
+          "MMR"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          5358508
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11102715,
+        "displayName": "Mismatch Repair",
+        "stId": "R-PFA-5358508",
+        "stIdVersion": "R-PFA-5358508.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mismatch Repair",
+          "MMR"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Plasmodium falciparum",
+        "inferredFrom": [
+          5358508
+        ],
+        "species": [
+          {
+            "dbId": 170928,
+            "displayName": "Plasmodium falciparum",
+            "name": [
+              "Plasmodium falciparum",
+              "malaria parasite P. falciparum"
+            ],
+            "taxId": "5833",
+            "abbreviation": "PFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11053488,
+        "displayName": "Mismatch Repair",
+        "stId": "R-SPO-5358508",
+        "stIdVersion": "R-SPO-5358508.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mismatch Repair",
+          "MMR"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          5358508
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11024664,
+        "displayName": "Mismatch Repair",
+        "stId": "R-DDI-5358508",
+        "stIdVersion": "R-DDI-5358508.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mismatch Repair",
+          "MMR"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          5358508
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10969890,
+        "displayName": "Mismatch Repair",
+        "stId": "R-CEL-5358508",
+        "stIdVersion": "R-CEL-5358508.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mismatch Repair",
+          "MMR"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          5358508
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10887677,
+        "displayName": "Mismatch Repair",
+        "stId": "R-DME-5358508",
+        "stIdVersion": "R-DME-5358508.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mismatch Repair",
+          "MMR"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          5358508
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10803280,
+        "displayName": "Mismatch Repair",
+        "stId": "R-GGA-5358508",
+        "stIdVersion": "R-GGA-5358508.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mismatch Repair",
+          "MMR"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          5358508
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10707001,
+        "displayName": "Mismatch Repair",
+        "stId": "R-XTR-5358508",
+        "stIdVersion": "R-XTR-5358508.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mismatch Repair",
+          "MMR"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          5358508
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10626685,
+        "displayName": "Mismatch Repair",
+        "stId": "R-DRE-5358508",
+        "stIdVersion": "R-DRE-5358508.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mismatch Repair",
+          "MMR"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          5358508
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10535508,
+        "displayName": "Mismatch Repair",
+        "stId": "R-SSC-5358508",
+        "stIdVersion": "R-SSC-5358508.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mismatch Repair",
+          "MMR"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          5358508
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10423467,
+        "displayName": "Mismatch Repair",
+        "stId": "R-BTA-5358508",
+        "stIdVersion": "R-BTA-5358508.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mismatch Repair",
+          "MMR"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          5358508
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10309942,
+        "displayName": "Mismatch Repair",
+        "stId": "R-CFA-5358508",
+        "stIdVersion": "R-CFA-5358508.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mismatch Repair",
+          "MMR"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          5358508
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10204047,
+        "displayName": "Mismatch Repair",
+        "stId": "R-RNO-5358508",
+        "stIdVersion": "R-RNO-5358508.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mismatch Repair",
+          "MMR"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          5358508
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10088637,
+        "displayName": "Mismatch Repair",
+        "stId": "R-MMU-5358508",
+        "stIdVersion": "R-MMU-5358508.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Mismatch Repair",
+          "MMR"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          5358508
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 5566522,
+        "displayName": "Edelbrock, Michael A, 2014-05-23",
+        "dateTime": "2014-05-23 13:53:23",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 5358963,
+        "displayName": "The mismatch repair (MMR) system corrects single base mismat...",
+        "text": "The mismatch repair (MMR) system corrects single base mismatches and small insertion and deletion loops (IDLs) of unpaired bases. MMR is primarily associated with DNA replication and is highly conserved across prokaryotes and eukaryotes. MMR consists of the following basic steps: a sensor (MutS homologue) detects a mismatch or IDL, the sensor activates a set of proteins (a MutL homologue and an exonuclease) that select the nascent DNA strand to be repaired, nick the strand, exonucleolytically remove  a region of nucleotides containing the mismatch, and finally a DNA polymerase resynthesizes the strand and a ligase seals the remaining nick (reviewed in Kolodner and Marsischkny 1999, Iyer et al. 2006, Li 2008, Fukui 2010, Jiricny 2013). <br>Humans have 2 different MutS complexes. The MSH2:MSH6 heterodimer (MutSalpha) recognizes single base mismatches and small loops of one or two unpaired bases. The MSH2:MSH3 heterodimer (MutSbeta) recognizes loops of two or more unpaired bases. Upon binding a mismatch, the MutS complex becomes activated in an ATP-dependent manner allowing for subsequent downstream interactions and movement on the DNA substrate. (There are two mechanisms proposed: a sliding clamp and a switch diffusion model.) Though the order of steps and structural details are not fully known, the activated MutS complex interacts with MLH1:PMS2 (MutLalpha) and PCNA, the sliding clamp present at replication foci. The role of PCNA is multifaceted as it may act as a processivity factor in recruiting MMR proteins to replicating DNA, interact with MLH1:PMS2 and Exonuclease 1 (EXO1) to initiate excision of the recently replicated strand and direct DNA polymerase delta to initiate replacement of bases. MLH1:PMS2 makes an incision in the strand to be repaired and EXO1 extends the incision to make a single-stranded gap of up to 1 kb that removes the mismatched base(s). (Based on assays of purified human proteins, there is also a variant of the mismatch repair pathway that does not require EXO1, however the mechanism is not clear. EXO1 is almost always required, it is possible that the exonuclease activity of DNA polymerase delta may compensate in some situations and it has been proposed that other endonucleases may perform redundant functions in the absence of EXO1.) RPA binds the single-stranded region and a new strand is synthesized across the gap by DNA polymerase delta. The remaining nick is sealed by DNA ligase I (LIG1).<br>Concentrations of MMR proteins MSH2:MSH6 and MLH1:PMS2 increase in human cells during S phase and are at their highest level and activity during this phase of the cell cycle (Edelbrock et al. 2009). Defects in MSH2, MSH6, MLH1, and PMS2 cause hereditary nonpolyposis colorectal cancer (HNPCC, also known as Lynch syndrome) (reviewed in Martin-Lopez and Fishel 2013).",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9781829,
+        "displayName": "Update Tracker - [Pathway:5358508] Mismatch Repair - v60:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          5358508
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9784823,
+        "displayName": "Update Tracker - [Pathway:5358508] Mismatch Repair - v53:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          5358508
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "doi": "10.3180/REACT_228013.1",
+    "hasDiagram": true,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2017-04-20",
+    "hasEvent": [
+      {
+        "dbId": 5358565,
+        "displayName": "Mismatch repair (MMR) directed by MSH2:MSH6 (MutSalpha)",
+        "stId": "R-HSA-5358565",
+        "stIdVersion": "R-HSA-5358565.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Mismatch repair (MMR) directed by MSH2:MSH6 (MutSalpha)"
+        ],
+        "releaseDate": "2014-06-10",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5358508
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5358962,
+            "displayName": "Mismatch repair deficiency associated with overexpression of the MSH3 gene",
+            "title": "Mismatch repair deficiency associated with overexpression of the MSH3 gene",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "8568-73",
+            "pubMedIdentifier": 9671718,
+            "volume": 95,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9671718",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5358608,
+            "displayName": "DHFR/MSH3 amplification in methotrexate-resistant cells alters the hMutSalpha/hMutSbeta ratio and reduces the efficiency of base-base mismatch repair",
+            "title": "DHFR/MSH3 amplification in methotrexate-resistant cells alters the hMutSalpha/hMutSbeta ratio and reduces the efficiency of base-base mismatch repair",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "10144-9",
+            "pubMedIdentifier": 9294177,
+            "volume": 94,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9294177",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5358855,
+            "displayName": "Structural, molecular and cellular functions of MSH2 and MSH6 during DNA mismatch repair, damage signaling and other noncanonical activities",
+            "title": "Structural, molecular and cellular functions of MSH2 and MSH6 during DNA mismatch repair, damage signaling and other noncanonical activities",
+            "journal": "Mutat. Res.",
+            "pages": "53-66",
+            "pubMedIdentifier": 23391514,
+            "volume": 743,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23391514",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2017-04-20",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 5358606,
+        "displayName": "Mismatch repair (MMR) directed by MSH2:MSH3 (MutSbeta)",
+        "stId": "R-HSA-5358606",
+        "stIdVersion": "R-HSA-5358606.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Mismatch repair (MMR) directed by MSH2:MSH3 (MutSbeta)"
+        ],
+        "releaseDate": "2014-06-10",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5358508
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5358956,
+            "displayName": "DNA mismatch repair and mutation avoidance pathways",
+            "title": "DNA mismatch repair and mutation avoidance pathways",
+            "journal": "J. Cell. Physiol.",
+            "pages": "28-41",
+            "pubMedIdentifier": 11920679,
+            "volume": 191,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11920679",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5358550,
+            "displayName": "hMutSbeta, a heterodimer of hMSH2 and hMSH3, binds to insertion/deletion loops in DNA",
+            "title": "hMutSbeta, a heterodimer of hMSH2 and hMSH3, binds to insertion/deletion loops in DNA",
+            "journal": "Curr. Biol.",
+            "pages": "1181-4",
+            "pubMedIdentifier": 8805365,
+            "volume": 6,
+            "year": 1996,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8805365",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5357511,
+            "displayName": "Isolation of MutSbeta from human cells and comparison of the mismatch repair specificities of MutSbeta and MutSalpha",
+            "title": "Isolation of MutSbeta from human cells and comparison of the mismatch repair specificities of MutSbeta and MutSalpha",
+            "journal": "J. Biol. Chem.",
+            "pages": "19895-901",
+            "pubMedIdentifier": 9677427,
+            "volume": 273,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9677427",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          5358962,
+          5358608
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2017-04-20",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "diseasePathways": [
+      {
+        "dbId": 5545483,
+        "displayName": "Defective Mismatch Repair Associated With MLH1",
+        "stId": "R-HSA-5545483",
+        "stIdVersion": "R-HSA-5545483.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Defective Mismatch Repair Associated With MLH1"
+        ],
+        "releaseDate": "2017-03-27",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12000628,
+            "displayName": "Mondo:0004992",
+            "databaseName": "Mondo",
+            "identifier": "0004992",
+            "url": "https://monarchinitiative.org/MONDO:0004992",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5575583,
+            "displayName": "Mismatch repair genes hMLH1 and hMSH2 and colorectal cancer: a HuGE review",
+            "title": "Mismatch repair genes hMLH1 and hMSH2 and colorectal cancer: a HuGE review",
+            "journal": "Am. J. Epidemiol.",
+            "pages": "885-902",
+            "pubMedIdentifier": 12419761,
+            "volume": 156,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12419761",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "normalPathway": 5358508,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 5632987,
+        "displayName": "Defective Mismatch Repair Associated With PMS2",
+        "stId": "R-HSA-5632987",
+        "stIdVersion": "R-HSA-5632987.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Defective Mismatch Repair Associated With PMS2"
+        ],
+        "releaseDate": "2017-03-27",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5632960,
+            "displayName": "The molecular basis of Turcot's syndrome",
+            "title": "The molecular basis of Turcot's syndrome",
+            "journal": "N. Engl. J. Med.",
+            "pages": "839-47",
+            "pubMedIdentifier": 7661930,
+            "volume": 332,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7661930",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5632983,
+            "displayName": "Heterozygous mutations in PMS2 cause hereditary nonpolyposis colorectal carcinoma (Lynch syndrome)",
+            "title": "Heterozygous mutations in PMS2 cause hereditary nonpolyposis colorectal carcinoma (Lynch syndrome)",
+            "journal": "Gastroenterology",
+            "pages": "312-22",
+            "pubMedIdentifier": 16472587,
+            "volume": 130,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16472587",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "normalPathway": 5358508,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 5632968,
+        "displayName": "Defective Mismatch Repair Associated With MSH6",
+        "stId": "R-HSA-5632968",
+        "stIdVersion": "R-HSA-5632968.3",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Defective Mismatch Repair Associated With MSH6"
+        ],
+        "releaseDate": "2017-03-27",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "literatureReference": [
+          5575583
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2018-12-13",
+        "normalPathway": 5358508,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 5632927,
+        "displayName": "Defective Mismatch Repair Associated With MSH3",
+        "stId": "R-HSA-5632927",
+        "stIdVersion": "R-HSA-5632927.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Defective Mismatch Repair Associated With MSH3"
+        ],
+        "releaseDate": "2017-03-27",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5578670,
+            "displayName": "Mutation of MSH3 in endometrial cancer and evidence for its functional role in heteroduplex repair",
+            "title": "Mutation of MSH3 in endometrial cancer and evidence for its functional role in heteroduplex repair",
+            "journal": "Nat. Genet.",
+            "pages": "102-5",
+            "pubMedIdentifier": 8782829,
+            "volume": 14,
+            "year": 1996,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8782829",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "normalPathway": 5358508,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 5632928,
+        "displayName": "Defective Mismatch Repair Associated With MSH2",
+        "stId": "R-HSA-5632928",
+        "stIdVersion": "R-HSA-5632928.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Defective Mismatch Repair Associated With MSH2"
+        ],
+        "releaseDate": "2017-03-27",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "literatureReference": [
+          5575583,
+          {
+            "dbId": 3642271,
+            "displayName": "The human mutator gene homolog MSH2 and its association with hereditary nonpolyposis colon cancer",
+            "title": "The human mutator gene homolog MSH2 and its association with hereditary nonpolyposis colon cancer",
+            "journal": "Cell",
+            "pages": "1027-38",
+            "pubMedIdentifier": 8252616,
+            "volume": 75,
+            "year": 1993,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8252616",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "normalPathway": 5358508,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

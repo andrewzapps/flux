@@ -1,0 +1,1121 @@
+{
+  "pathway_id": "R-HSA-5688426",
+  "details": {
+    "dbId": 5688426,
+    "displayName": "Deubiquitination",
+    "stId": "R-HSA-5688426",
+    "stIdVersion": "R-HSA-5688426.5",
+    "created": {
+      "dbId": 5688416,
+      "displayName": "Jupe, Steve, 2015-04-16",
+      "dateTime": "2015-04-16 16:35:27",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 11082479,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 09:17:55",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 3,
+    "name": [
+      "Deubiquitination"
+    ],
+    "releaseDate": "2016-06-15",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 5688433,
+        "displayName": "Jupe, Steve, 2015-04-16",
+        "dateTime": "2015-04-16 20:32:24",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 8869523,
+        "displayName": "Jupe, Steve, 2016-05-05",
+        "dateTime": "2016-05-05 19:49:59",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 597592,
+        "displayName": "Post-translational protein modification",
+        "stId": "R-HSA-597592",
+        "stIdVersion": "R-HSA-597592.12",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 6,
+        "name": [
+          "Post-translational protein modification"
+        ],
+        "releaseDate": "2010-06-15",
+        "releaseStatus": "UPDATED",
+        "speciesName": "Homo sapiens",
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/REACT_1853.1",
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2023-09-13",
+        "hasEvent": [
+          5688426
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 1042425,
+      "displayName": "protein deubiquitination",
+      "accession": "0016579",
+      "databaseName": "GO",
+      "definition": "The removal of one or more ubiquitin groups from a protein.",
+      "name": "protein deubiquitination",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0016579",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 5689914,
+        "displayName": "A genomic and functional inventory of deubiquitinating enzymes",
+        "title": "A genomic and functional inventory of deubiquitinating enzymes",
+        "journal": "Cell",
+        "pages": "773-86",
+        "pubMedIdentifier": 16325574,
+        "volume": 123,
+        "year": 2005,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/16325574",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5688415,
+        "displayName": "Regulation of cellular responses by deubiquitinating enzymes: an update",
+        "title": "Regulation of cellular responses by deubiquitinating enzymes: an update",
+        "journal": "Front Biosci (Landmark Ed)",
+        "pages": "1184-200",
+        "pubMedIdentifier": 22201797,
+        "volume": 17,
+        "year": 2012,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/22201797",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5688430,
+        "displayName": "Deubiquitinating enzymes as cellular regulators",
+        "title": "Deubiquitinating enzymes as cellular regulators",
+        "journal": "J. Biochem.",
+        "pages": "9-18",
+        "pubMedIdentifier": 12944365,
+        "volume": 134,
+        "year": 2003,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/12944365",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5689873,
+        "displayName": "Polyubiquitin binding and disassembly by deubiquitinating enzymes",
+        "title": "Polyubiquitin binding and disassembly by deubiquitinating enzymes",
+        "journal": "Chem. Rev.",
+        "pages": "1495-508",
+        "pubMedIdentifier": 19243136,
+        "volume": 109,
+        "year": 2009,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/19243136",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5688419,
+        "displayName": "Regulatory mechanisms involved in the control of ubiquitin homeostasis",
+        "title": "Regulatory mechanisms involved in the control of ubiquitin homeostasis",
+        "journal": "J. Biochem.",
+        "pages": "793-8",
+        "pubMedIdentifier": 20418328,
+        "volume": 147,
+        "year": 2010,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/20418328",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5688418,
+        "displayName": "A new map to understand deubiquitination",
+        "title": "A new map to understand deubiquitination",
+        "journal": "Biochem. Soc. Trans.",
+        "pages": "21-8",
+        "pubMedIdentifier": 20074029,
+        "volume": 38,
+        "year": 2010,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/20074029",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5688772,
+        "displayName": "Regulation of proteolysis by human deubiquitinating enzymes",
+        "title": "Regulation of proteolysis by human deubiquitinating enzymes",
+        "journal": "Biochim. Biophys. Acta",
+        "pages": "114-28",
+        "pubMedIdentifier": 23845989,
+        "volume": 1843,
+        "year": 2014,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/23845989",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5688422,
+        "displayName": "Mechanism and function of deubiquitinating enzymes",
+        "title": "Mechanism and function of deubiquitinating enzymes",
+        "journal": "Biochim. Biophys. Acta",
+        "pages": "189-207",
+        "pubMedIdentifier": 15571815,
+        "volume": 1695,
+        "year": 2004,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/15571815",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 11102753,
+        "displayName": "Deubiquitination",
+        "stId": "R-PFA-5688426",
+        "stIdVersion": "R-PFA-5688426.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Deubiquitination"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Plasmodium falciparum",
+        "inferredFrom": [
+          5688426
+        ],
+        "species": [
+          {
+            "dbId": 170928,
+            "displayName": "Plasmodium falciparum",
+            "name": [
+              "Plasmodium falciparum",
+              "malaria parasite P. falciparum"
+            ],
+            "taxId": "5833",
+            "abbreviation": "PFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11081739,
+        "displayName": "Deubiquitination",
+        "stId": "R-SCE-5688426",
+        "stIdVersion": "R-SCE-5688426.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Deubiquitination"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          5688426
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11053542,
+        "displayName": "Deubiquitination",
+        "stId": "R-SPO-5688426",
+        "stIdVersion": "R-SPO-5688426.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Deubiquitination"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          5688426
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11024318,
+        "displayName": "Deubiquitination",
+        "stId": "R-DDI-5688426",
+        "stIdVersion": "R-DDI-5688426.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Deubiquitination"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          5688426
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10969406,
+        "displayName": "Deubiquitination",
+        "stId": "R-CEL-5688426",
+        "stIdVersion": "R-CEL-5688426.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Deubiquitination"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          5688426
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10887103,
+        "displayName": "Deubiquitination",
+        "stId": "R-DME-5688426",
+        "stIdVersion": "R-DME-5688426.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Deubiquitination"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          5688426
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10802626,
+        "displayName": "Deubiquitination",
+        "stId": "R-GGA-5688426",
+        "stIdVersion": "R-GGA-5688426.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Deubiquitination"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          5688426
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10706393,
+        "displayName": "Deubiquitination",
+        "stId": "R-XTR-5688426",
+        "stIdVersion": "R-XTR-5688426.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Deubiquitination"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          5688426
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10626837,
+        "displayName": "Deubiquitination",
+        "stId": "R-DRE-5688426",
+        "stIdVersion": "R-DRE-5688426.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Deubiquitination"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          5688426
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10534846,
+        "displayName": "Deubiquitination",
+        "stId": "R-SSC-5688426",
+        "stIdVersion": "R-SSC-5688426.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Deubiquitination"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          5688426
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10422791,
+        "displayName": "Deubiquitination",
+        "stId": "R-BTA-5688426",
+        "stIdVersion": "R-BTA-5688426.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Deubiquitination"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          5688426
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10309318,
+        "displayName": "Deubiquitination",
+        "stId": "R-CFA-5688426",
+        "stIdVersion": "R-CFA-5688426.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Deubiquitination"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          5688426
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10203373,
+        "displayName": "Deubiquitination",
+        "stId": "R-RNO-5688426",
+        "stIdVersion": "R-RNO-5688426.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Deubiquitination"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          5688426
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10087967,
+        "displayName": "Deubiquitination",
+        "stId": "R-MMU-5688426",
+        "stIdVersion": "R-MMU-5688426.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Deubiquitination"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          5688426
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 8871339,
+        "displayName": "Meldal, Birgit, 2016-05-16",
+        "dateTime": "2016-05-16 11:21:31",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 5688424,
+        "displayName": "Ubiquitination, the modification of proteins by the covalent...",
+        "text": "Ubiquitination, the modification of proteins by the covalent attachment of ubiquitin (Ub), is a key regulatory mechanism for many many cellular processes, including protein degradation by the 26S proteasome. Ub conjugates linked via lysine 48 (K48) target substrates to the proteasome, whereas those linked via any of the six other Ub lysines can alter the function of the modified protein without leading to degradation. Deubiquitination, the reversal of this modification, regulates the function of ubiquitin-conjugated proteins. Deubiquitinating enzymes (DUBs) catalyze the removal of Ub and regulate Ub-mediated pathways.<br><br>Given that Ub is covalently-linked to proteins destined to be degraded, it is a surprisingly long-lived protein in vivo (Haas & Bright 1987). This is due to the removal of Ub from its conjugates by DUBs prior to proteolysis. This may represent a quality control mechanism that prevents the degradation of proteins that were inappropriately tagged for degradation (Lam et al. 1997).  DUBs are responsible for processing inactive Ub precursors and for keeping the 26S proteasome free of unanchored Ub chains that compete for Ub-binding sites. <br><br>DUBs can be grouped into five families based on their conserved catalytic domains (Amerik & Hochstrasser 2004). Four of these families are thiol proteases and comprise the bulk of DUBs, while the fifth family is a small group of Ub specific metalloproteases. <br><br>Thiol protease DUBs contain a Cys-His-Asp/Asn catalytic triad in which the Asp/Asn functions to polarize and orient the His, while the His serves as a general acid/base by both priming the catalytic Cys for nucleophilic attack on the (iso)peptide carbonyl carbon and by donating a proton to the lysine epsilon-amino leaving group. The nucleophilic attack of the catalytic Cys on the carbonyl carbon produces a negatively charged transition state that is stabilized by an oxyanion hole composed of hydrogen bond donors. A Cys-carbonyl acyl intermediate ensues and is then hydrolyzed by nucleophilic attack of a water molecule to liberate a protein C-terminal carboxylate and regenerate the enzyme. Ub binding often causes structural rearrangements necessary for catalysis. Many DUBs are inactivated by oxidation of the catalytic cysteine to sulphenic acid (single bond SOH) (Cotto-Rios et al. 2012, Lee et al. 2013). This can be reversed by reduction with DTT or glutathione. The sulphenic acid can be irreversibly oxidized to sulphinic acid (single bond SO2H) or sulphonic acid (single bond SO3H). <br> <br>Thiol proteases are reversibly inhibited by Ub C-terminal aldehyde, forming a thio-hemiacetal between the aldehyde group and the active site thiol.",
+        "literatureReference": [
+          5688422,
+          {
+            "dbId": 5689577,
+            "displayName": "Editing of ubiquitin conjugates by an isopeptidase in the 26S proteasome",
+            "title": "Editing of ubiquitin conjugates by an isopeptidase in the 26S proteasome",
+            "journal": "Nature",
+            "pages": "737-40",
+            "pubMedIdentifier": 9034192,
+            "volume": 385,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9034192",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5689570,
+            "displayName": "Reversible inactivation of deubiquitinases by reactive oxygen species in vitro and in cells",
+            "title": "Reversible inactivation of deubiquitinases by reactive oxygen species in vitro and in cells",
+            "journal": "Nat Commun",
+            "pages": "1568",
+            "pubMedIdentifier": 23463011,
+            "volume": 4,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23463011",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5689557,
+            "displayName": "Deubiquitinases as a signaling target of oxidative stress",
+            "title": "Deubiquitinases as a signaling target of oxidative stress",
+            "journal": "Cell Rep",
+            "pages": "1475-84",
+            "pubMedIdentifier": 23219552,
+            "volume": 2,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23219552",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 6782966,
+            "displayName": "The dynamics of ubiquitin pools within cultured human lung fibroblasts",
+            "title": "The dynamics of ubiquitin pools within cultured human lung fibroblasts",
+            "journal": "J. Biol. Chem.",
+            "pages": "345-51",
+            "pubMedIdentifier": 3025210,
+            "volume": 262,
+            "year": 1987,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/3025210",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9782852,
+        "displayName": "Update Tracker - [Pathway:5688426] Deubiquitination - v58:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          5688426
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9846953,
+        "displayName": "Update Tracker - [Pathway:5688426] Deubiquitination - v82:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          5688426
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9778363,
+        "displayName": "Update Tracker - [Pathway:5688426] Deubiquitination - v68:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          5688426
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9774670,
+        "displayName": "Update Tracker - [Pathway:5688426] Deubiquitination - v81:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          5688426
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9777623,
+        "displayName": "Update Tracker - [Pathway:5688426] Deubiquitination - v70:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          5688426
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9781773,
+        "displayName": "Update Tracker - [Pathway:5688426] Deubiquitination - v60:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          5688426
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "doi": "10.3180/R-HSA-5688426.1",
+    "hasDiagram": true,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2022-09-14",
+    "hasEvent": [
+      {
+        "dbId": 5689603,
+        "displayName": "UCH proteinases",
+        "stId": "R-HSA-5689603",
+        "stIdVersion": "R-HSA-5689603.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "UCH proteinases"
+        ],
+        "releaseDate": "2016-06-15",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5688426
+        ],
+        "literatureReference": [
+          5689914,
+          5689873
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2019-03-25",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 5689880,
+        "displayName": "Ub-specific processing proteases",
+        "stId": "R-HSA-5689880",
+        "stIdVersion": "R-HSA-5689880.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Ub-specific processing proteases"
+        ],
+        "releaseDate": "2016-06-15",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12838756,
+            "displayName": "BioModels Database:BIOMD0000000293",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000293",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000293",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838758,
+            "displayName": "BioModels Database:BIOMD0000000220",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000220",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000220",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838880,
+            "displayName": "BioModels Database:BIOMD0000000634",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000634",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000634",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          5688426
+        ],
+        "literatureReference": [
+          5689914
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2022-06-09",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 5689896,
+        "displayName": "Ovarian tumor domain proteases",
+        "stId": "R-HSA-5689896",
+        "stIdVersion": "R-HSA-5689896.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Ovarian tumor domain proteases"
+        ],
+        "releaseDate": "2016-06-15",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5688426
+        ],
+        "literatureReference": [
+          {
+            "dbId": 8862421,
+            "displayName": "OTU deubiquitinases reveal mechanisms of linkage specificity and enable ubiquitin chain restriction analysis",
+            "title": "OTU deubiquitinases reveal mechanisms of linkage specificity and enable ubiquitin chain restriction analysis",
+            "journal": "Cell",
+            "pages": "169-84",
+            "pubMedIdentifier": 23827681,
+            "volume": 154,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23827681",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2019-09-09",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 5689877,
+        "displayName": "Josephin domain DUBs",
+        "stId": "R-HSA-5689877",
+        "stIdVersion": "R-HSA-5689877.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Josephin domain DUBs"
+        ],
+        "releaseDate": "2016-06-15",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12838756,
+          {
+            "dbId": 12838870,
+            "displayName": "BioModels Database:BIOMD0000000575",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000575",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000575",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          5688426
+        ],
+        "literatureReference": [
+          5688772
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 5689901,
+        "displayName": "Metalloprotease DUBs",
+        "stId": "R-HSA-5689901",
+        "stIdVersion": "R-HSA-5689901.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Metalloprotease DUBs"
+        ],
+        "releaseDate": "2016-06-15",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12838756,
+          12838758
+        ],
+        "eventOf": [
+          5688426
+        ],
+        "literatureReference": [
+          {
+            "dbId": 6783341,
+            "displayName": "JAMM: a metalloprotease-like zinc site in the proteasome and signalosome",
+            "title": "JAMM: a metalloprotease-like zinc site in the proteasome and signalosome",
+            "journal": "PLoS Biol.",
+            "pages": "E2",
+            "pubMedIdentifier": 14737182,
+            "volume": 2,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14737182",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2022-09-14",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

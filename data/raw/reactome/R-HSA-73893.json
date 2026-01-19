@@ -1,0 +1,1009 @@
+{
+  "pathway_id": "R-HSA-73893",
+  "details": {
+    "dbId": 73893,
+    "displayName": "DNA Damage Bypass",
+    "stId": "R-HSA-73893",
+    "stIdVersion": "R-HSA-73893.3",
+    "created": {
+      "dbId": 77027,
+      "displayName": "Gopinathrao, G, 2003-10-15 15:18:37",
+      "dateTime": "2003-10-15 19:18:37",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 11082479,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 09:17:55",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 4,
+    "name": [
+      "DNA Damage Bypass"
+    ],
+    "releaseDate": "2004-03-06",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 5656172,
+        "displayName": "Orlic-Milacic, Marija, 2014-12-11",
+        "dateTime": "2014-12-11 19:49:30",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 110546,
+        "displayName": "Gopinathrao, G, 2004-02-02 17:30:34",
+        "dateTime": "2004-02-02 22:30:34",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      5656172
+    ],
+    "eventOf": [
+      {
+        "dbId": 73894,
+        "displayName": "DNA Repair",
+        "stId": "R-HSA-73894",
+        "stIdVersion": "R-HSA-73894.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 8,
+        "name": [
+          "DNA Repair"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 6783908,
+            "displayName": "DNA repair dysregulation from cancer driver to therapeutic target",
+            "title": "DNA repair dysregulation from cancer driver to therapeutic target",
+            "journal": "Nat. Rev. Cancer",
+            "pages": "801-17",
+            "pubMedIdentifier": 23175119,
+            "volume": 12,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23175119",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 110557,
+            "displayName": "Quality control by DNA repair",
+            "title": "Quality control by DNA repair",
+            "journal": "Science",
+            "pages": "1897-905",
+            "pubMedIdentifier": 10583946,
+            "volume": 286,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10583946",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2021-09-15",
+        "hasEvent": [
+          73893
+        ],
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 15669,
+      "displayName": "translesion synthesis",
+      "accession": "0019985",
+      "databaseName": "GO",
+      "definition": "The replication of damaged DNA by synthesis across a lesion in the template strand; a specialized DNA polymerase or replication complex inserts a defined nucleotide across from the lesion which allows DNA synthesis to continue beyond the lesion. This process can be mutagenic depending on the damaged nucleotide and the inserted nucleotide.",
+      "name": "translesion synthesis",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0019985",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 5656175,
+        "displayName": "Tolerating DNA damage during eukaryotic chromosome replication",
+        "title": "Tolerating DNA damage during eukaryotic chromosome replication",
+        "journal": "Exp. Cell Res.",
+        "pages": "170-177",
+        "pubMedIdentifier": 25038291,
+        "volume": 329,
+        "year": 2014,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/25038291",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5656177,
+        "displayName": "Timing and spacing of ubiquitin-dependent DNA damage bypass",
+        "title": "Timing and spacing of ubiquitin-dependent DNA damage bypass",
+        "journal": "FEBS Lett.",
+        "pages": "2861-7",
+        "pubMedIdentifier": 21605556,
+        "volume": 585,
+        "year": 2011,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/21605556",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 110566,
+        "displayName": "Replication of UV-damaged DNA: new insights into links between DNA polymerases, mutagenesis and human disease.",
+        "title": "Replication of UV-damaged DNA: new insights into links between DNA polymerases, mutagenesis and human disease.",
+        "journal": "Gene",
+        "pages": "1-12",
+        "pubMedIdentifier": 10925197,
+        "volume": 253,
+        "year": 2000,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/10925197",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 110567,
+        "displayName": "Error-prone DNA polymerases: novel structures and the benefits of infidelity.",
+        "title": "Error-prone DNA polymerases: novel structures and the benefits of infidelity.",
+        "journal": "Cell",
+        "pages": "9-12",
+        "pubMedIdentifier": 11595180,
+        "volume": 107,
+        "year": 2001,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/11595180",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5656178,
+        "displayName": "Bypass specialists operate together",
+        "title": "Bypass specialists operate together",
+        "journal": "EMBO J.",
+        "pages": "313-4",
+        "pubMedIdentifier": 19225445,
+        "volume": 28,
+        "year": 2009,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/19225445",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 110565,
+        "displayName": "DNA polymerase zeta: new insight into eukaryotic mutagenesis and mammalian embryonic development.",
+        "title": "DNA polymerase zeta: new insight into eukaryotic mutagenesis and mammalian embryonic development.",
+        "journal": "World J Gastroenterol",
+        "pages": "1165-9",
+        "pubMedIdentifier": 12800216,
+        "volume": 9,
+        "year": 2003,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/12800216",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 11102041,
+        "displayName": "DNA Damage Bypass",
+        "stId": "R-PFA-73893",
+        "stIdVersion": "R-PFA-73893.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "DNA Damage Bypass"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Plasmodium falciparum",
+        "inferredFrom": [
+          73893
+        ],
+        "species": [
+          {
+            "dbId": 170928,
+            "displayName": "Plasmodium falciparum",
+            "name": [
+              "Plasmodium falciparum",
+              "malaria parasite P. falciparum"
+            ],
+            "taxId": "5833",
+            "abbreviation": "PFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11080749,
+        "displayName": "DNA Damage Bypass",
+        "stId": "R-SCE-73893",
+        "stIdVersion": "R-SCE-73893.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "DNA Damage Bypass"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          73893
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11052586,
+        "displayName": "DNA Damage Bypass",
+        "stId": "R-SPO-73893",
+        "stIdVersion": "R-SPO-73893.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "DNA Damage Bypass"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          73893
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11023482,
+        "displayName": "DNA Damage Bypass",
+        "stId": "R-DDI-73893",
+        "stIdVersion": "R-DDI-73893.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "DNA Damage Bypass"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          73893
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10968318,
+        "displayName": "DNA Damage Bypass",
+        "stId": "R-CEL-73893",
+        "stIdVersion": "R-CEL-73893.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "DNA Damage Bypass"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          73893
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10885927,
+        "displayName": "DNA Damage Bypass",
+        "stId": "R-DME-73893",
+        "stIdVersion": "R-DME-73893.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "DNA Damage Bypass"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          73893
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10801168,
+        "displayName": "DNA Damage Bypass",
+        "stId": "R-GGA-73893",
+        "stIdVersion": "R-GGA-73893.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "DNA Damage Bypass"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          73893
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10705089,
+        "displayName": "DNA Damage Bypass",
+        "stId": "R-XTR-73893",
+        "stIdVersion": "R-XTR-73893.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "DNA Damage Bypass"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          73893
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10624715,
+        "displayName": "DNA Damage Bypass",
+        "stId": "R-DRE-73893",
+        "stIdVersion": "R-DRE-73893.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "DNA Damage Bypass"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          73893
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10533388,
+        "displayName": "DNA Damage Bypass",
+        "stId": "R-SSC-73893",
+        "stIdVersion": "R-SSC-73893.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "DNA Damage Bypass"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          73893
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10421293,
+        "displayName": "DNA Damage Bypass",
+        "stId": "R-BTA-73893",
+        "stIdVersion": "R-BTA-73893.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "DNA Damage Bypass"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          73893
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10307858,
+        "displayName": "DNA Damage Bypass",
+        "stId": "R-CFA-73893",
+        "stIdVersion": "R-CFA-73893.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "DNA Damage Bypass"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          73893
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10201849,
+        "displayName": "DNA Damage Bypass",
+        "stId": "R-RNO-73893",
+        "stIdVersion": "R-RNO-73893.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "DNA Damage Bypass"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          73893
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10086437,
+        "displayName": "DNA Damage Bypass",
+        "stId": "R-MMU-73893",
+        "stIdVersion": "R-MMU-73893.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "DNA Damage Bypass"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          73893
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 5663080,
+        "displayName": "Borowiec, James, 2015-01-07",
+        "dateTime": "2015-01-07 05:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "revised": [
+      5656172
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 110560,
+        "displayName": "In addition to various processes for removing lesions from t...",
+        "text": "In addition to various processes for removing lesions from the DNA, cells have developed specific mechanisms for tolerating unrepaired damage during the replication of the genome. These mechanisms are collectively called DNA damage bypass pathways. The Y family of DNA polymerases plays a key role in DNA damage bypass. <p>Y family DNA polymerases, REV1, POLH (DNA polymerase eta), POLK (DNA polymerase kappa) and POLI (DNA polymerase iota), as well as the DNA polymerase zeta (POLZ) complex composed of REV3L and MAD2L2, are able to carry out translesion DNA synthesis (TLS) or replicative bypass of damaged bases opposite to template lesions that arrest high fidelity, highly processive replicative DNA polymerase complexes delta (POLD) and epsilon (POLE). REV1, POLH, POLK, POLI and POLZ lack 3'->5' exonuclease activity and exhibit low fidelity and weak processivity. The best established TLS mechanisms are annotated here. TLS details that require substantial experimental clarification have been omitted. For recent and past reviews of this topic, please refer to Lehmann 2000, Friedberg et al. 2001, Zhu and Zhang 2003, Takata and Wood 2009, Ulrich 2011, Saugar et al. 2014.",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9786542,
+        "displayName": "Update Tracker - [Pathway:73893] DNA Damage Bypass - v49:[modifyText, updateContainedPathway]",
+        "action": [
+          "modifyText",
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          73893
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9789858,
+        "displayName": "Update Tracker - [Pathway:73893] DNA Damage Bypass - v37:[modifyText, updateContainedPathway]",
+        "action": [
+          "modifyText",
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          73893
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9777718,
+        "displayName": "Update Tracker - [Pathway:73893] DNA Damage Bypass - v69:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          73893
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9791966,
+        "displayName": "Update Tracker - [Pathway:73893] DNA Damage Bypass - v24:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          73893
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9792160,
+        "displayName": "Update Tracker - [Pathway:73893] DNA Damage Bypass - v23:[removeHasEvent]",
+        "action": [
+          "removeHasEvent"
+        ],
+        "updatedInstance": [
+          73893
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9780418,
+        "displayName": "Update Tracker - [Pathway:73893] DNA Damage Bypass - v63:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          73893
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9785058,
+        "displayName": "Update Tracker - [Pathway:73893] DNA Damage Bypass - v52:[addHasEvent, addLiteratureReference, modifyText, updateContainedPathway]",
+        "action": [
+          "addHasEvent",
+          "addLiteratureReference",
+          "modifyText",
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          73893
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "doi": "10.3180/REACT_2174.4",
+    "hasDiagram": true,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2019-06-12",
+    "hasEvent": [
+      {
+        "dbId": 110314,
+        "displayName": "Recognition of DNA damage by PCNA-containing replication complex",
+        "stId": "R-HSA-110314",
+        "stIdVersion": "R-HSA-110314.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Recognition of DNA damage by PCNA-containing replication complex"
+        ],
+        "releaseDate": "2015-03-19",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12838842,
+            "displayName": "BioModels Database:BIOMD0000000660",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000660",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000660",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          73893
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5653644,
+            "displayName": "Trading places: how do DNA polymerases switch during translesion DNA synthesis?",
+            "title": "Trading places: how do DNA polymerases switch during translesion DNA synthesis?",
+            "journal": "Mol. Cell",
+            "pages": "499-505",
+            "pubMedIdentifier": 15916957,
+            "volume": 18,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15916957",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5651998,
+            "displayName": "RAD6-dependent DNA repair is linked to modification of PCNA by ubiquitin and SUMO",
+            "title": "RAD6-dependent DNA repair is linked to modification of PCNA by ubiquitin and SUMO",
+            "journal": "Nature",
+            "pages": "135-41",
+            "pubMedIdentifier": 12226657,
+            "volume": 419,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12226657",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2019-06-12",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 110313,
+        "displayName": "Translesion synthesis by Y family DNA polymerases bypasses lesions on DNA template",
+        "stId": "R-HSA-110313",
+        "stIdVersion": "R-HSA-110313.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "Translesion synthesis by Y family DNA polymerases bypasses lesions on DNA template"
+        ],
+        "releaseDate": "2004-03-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          73893
+        ],
+        "literatureReference": [
+          110557,
+          {
+            "dbId": 5656188,
+            "displayName": "An overview of Y-Family DNA polymerases and a case study of human DNA polymerase ?",
+            "title": "An overview of Y-Family DNA polymerases and a case study of human DNA polymerase ?",
+            "journal": "Biochemistry",
+            "pages": "2793-803",
+            "pubMedIdentifier": 24716551,
+            "volume": 53,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24716551",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 111302,
+            "displayName": "Mechanisms of accurate translesion synthesis by human DNA polymerase eta.",
+            "title": "Mechanisms of accurate translesion synthesis by human DNA polymerase eta.",
+            "journal": "EMBO J",
+            "pages": "3100-9",
+            "pubMedIdentifier": 10856253,
+            "volume": 19,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10856253",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2017-06-22",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

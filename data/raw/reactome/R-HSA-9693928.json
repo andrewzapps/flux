@@ -1,0 +1,460 @@
+{
+  "pathway_id": "R-HSA-9693928",
+  "details": {
+    "dbId": 9693928,
+    "displayName": "Defective RIPK1-mediated regulated necrosis",
+    "stId": "R-HSA-9693928",
+    "stIdVersion": "R-HSA-9693928.5",
+    "created": {
+      "dbId": 9693932,
+      "displayName": "Shamovsky, Veronica, 2020-07-08",
+      "dateTime": "2020-07-08 05:31:31",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 12838712,
+      "displayName": "Weiser, Joel, 2025-10-24",
+      "dateTime": "2025-10-24 18:04:13",
+      "note": "BioModels reference database creation",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": true,
+    "isInferred": false,
+    "maxDepth": 3,
+    "name": [
+      "Defective RIPK1-mediated regulated necrosis"
+    ],
+    "releaseDate": "2020-09-15",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 9694043,
+        "displayName": "Shamovsky, Veronica, 2020-07-08",
+        "dateTime": "2020-07-08 18:13:57",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "crossReference": [
+      {
+        "dbId": 12838760,
+        "displayName": "BioModels Database:BIOMD0000000407",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000407",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000407",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12000840,
+        "displayName": "Mondo:0003847",
+        "databaseName": "Mondo",
+        "identifier": "0003847",
+        "url": "https://monarchinitiative.org/MONDO:0003847",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "disease": [
+      {
+        "dbId": 9663832,
+        "displayName": "genetic disease",
+        "databaseName": "DOID",
+        "definition": "A disease that has_material_basis_in genetic variations in the human genome.",
+        "identifier": "630",
+        "name": [
+          "genetic disease"
+        ],
+        "url": "https://www.ebi.ac.uk/ols/ontologies/doid/terms?obo_id=DOID:630",
+        "className": "Disease",
+        "schemaClass": "Disease"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 9697457,
+        "displayName": "Shamovsky, Veronica, 2020-08-17",
+        "dateTime": "2020-08-17 13:26:15",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 9645723,
+        "displayName": "Diseases of programmed cell death",
+        "stId": "R-HSA-9645723",
+        "stIdVersion": "R-HSA-9645723.8",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 5,
+        "name": [
+          "Diseases of programmed cell death"
+        ],
+        "releaseDate": "2019-09-10",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12000843,
+            "displayName": "Mondo:0005559",
+            "databaseName": "Mondo",
+            "identifier": "0005559",
+            "url": "https://monarchinitiative.org/MONDO:0005559",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9645801,
+            "displayName": "Apoptosis and cancer: mutations within caspase genes",
+            "title": "Apoptosis and cancer: mutations within caspase genes",
+            "journal": "J. Med. Genet.",
+            "pages": "497-510",
+            "pubMedIdentifier": 19505876,
+            "volume": 46,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19505876",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9645787,
+            "displayName": "Apoptosis in cancer: from pathogenesis to treatment",
+            "title": "Apoptosis in cancer: from pathogenesis to treatment",
+            "journal": "J. Exp. Clin. Cancer Res.",
+            "pages": "87",
+            "pubMedIdentifier": 21943236,
+            "volume": 30,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21943236",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9645798,
+            "displayName": "Programmed cell removal: a new obstacle in the road to developing cancer",
+            "title": "Programmed cell removal: a new obstacle in the road to developing cancer",
+            "journal": "Nat. Rev. Cancer",
+            "pages": "58-67",
+            "pubMedIdentifier": 22158022,
+            "volume": 12,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22158022",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9645793,
+            "displayName": "Evading apoptosis in cancer",
+            "title": "Evading apoptosis in cancer",
+            "journal": "Trends Cell Biol.",
+            "pages": "620-33",
+            "pubMedIdentifier": 23958396,
+            "volume": 23,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23958396",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9645794,
+            "displayName": "A fate worse than death: apoptosis as an oncogenic process",
+            "title": "A fate worse than death: apoptosis as an oncogenic process",
+            "journal": "Nat. Rev. Cancer",
+            "pages": "539-48",
+            "pubMedIdentifier": 27364482,
+            "volume": 16,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27364482",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2022-09-14",
+        "hasEvent": [
+          9693928
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "literatureReference": [
+      {
+        "dbId": 9693924,
+        "displayName": "Necroptosis in development and diseases",
+        "title": "Necroptosis in development and diseases",
+        "journal": "Genes Dev.",
+        "pages": "327-340",
+        "pubMedIdentifier": 29593066,
+        "volume": 32,
+        "year": 2018,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/29593066",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 9697732,
+        "displayName": "Lalaoui, Najoua, 2020-08-20",
+        "dateTime": "2020-08-20 02:19:03",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 9692900,
+        "displayName": "D'Eustachio, Peter, 2020-06-26",
+        "dateTime": "2020-06-26 14:29:52",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 9693923,
+        "displayName": "Receptor Interacting Serine/Threonine Kinase 1 (RIPK1)-media...",
+        "text": "Receptor Interacting Serine/Threonine Kinase 1 (RIPK1)-mediated regulated necrosis also called necroptosis is an important type of programmed cell death in addition to apoptosis. Necroptosis eventually leads to cell lysis and release of cytoplasmic content into the extracellular region. Necroptosis must be tightly controlled. Disregulated or defective necroptotic cell death is often associated with a tissue damage resulting in an intense inflammatory response. Defects of necroptosis may contribute to various pathological processes, including autoimmune disease, neurodegeneration, multiple cancers, and kidney injury.",
+        "literatureReference": [
+          9693924
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9847043,
+        "displayName": "Update Tracker - [Pathway:9693928] Defective RIPK1-mediated regulated necrosis - v82:[addHasEvent]",
+        "action": [
+          "addHasEvent"
+        ],
+        "updatedInstance": [
+          9693928
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "doi": "10.3180/R-HSA-9693928.1",
+    "hasDiagram": true,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2022-09-14",
+    "hasEvent": [
+      {
+        "dbId": 9693929,
+        "displayName": "RIPK1 variant is not cleaved by CASP8",
+        "stId": "R-HSA-9693929",
+        "stIdVersion": "R-HSA-9693929.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "RIPK1 variant is not cleaved by CASP8"
+        ],
+        "releaseDate": "2020-09-15",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000840
+        ],
+        "eventOf": [
+          9693928
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5357775,
+            "displayName": "Cleavage of the death domain kinase RIP by caspase-8 prompts TNF-induced apoptosis",
+            "title": "Cleavage of the death domain kinase RIP by caspase-8 prompts TNF-induced apoptosis",
+            "journal": "Genes Dev.",
+            "pages": "2514-26",
+            "pubMedIdentifier": 10521396,
+            "volume": 13,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10521396",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "FailedReaction"
+      },
+      {
+        "dbId": 9686347,
+        "displayName": "Microbial modulation of RIPK1-mediated regulated necrosis",
+        "stId": "R-HSA-9686347",
+        "stIdVersion": "R-HSA-9686347.3",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Microbial modulation of RIPK1-mediated regulated necrosis"
+        ],
+        "releaseDate": "2020-09-15",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12838760,
+          {
+            "dbId": 12000645,
+            "displayName": "Mondo:0005108",
+            "databaseName": "Mondo",
+            "identifier": "0005108",
+            "url": "https://monarchinitiative.org/MONDO:0005108",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          9693928
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-03-24",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "normalPathway": {
+      "dbId": 5213460,
+      "displayName": "RIPK1-mediated regulated necrosis",
+      "stId": "R-HSA-5213460",
+      "stIdVersion": "R-HSA-5213460.6",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 4,
+      "name": [
+        "RIPK1-mediated regulated necrosis"
+      ],
+      "releaseDate": "2015-03-19",
+      "speciesName": "Homo sapiens",
+      "crossReference": [
+        12838760,
+        {
+          "dbId": 12838716,
+          "displayName": "BioModels Database:BIOMD0000000883",
+          "databaseName": "BioModels Database",
+          "identifier": "BIOMD0000000883",
+          "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000883",
+          "className": "DatabaseIdentifier",
+          "schemaClass": "DatabaseIdentifier"
+        },
+        {
+          "dbId": 12838752,
+          "displayName": "BioModels Database:BIOMD0000000477",
+          "databaseName": "BioModels Database",
+          "identifier": "BIOMD0000000477",
+          "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000477",
+          "className": "DatabaseIdentifier",
+          "schemaClass": "DatabaseIdentifier"
+        }
+      ],
+      "literatureReference": [
+        {
+          "dbId": 5620972,
+          "displayName": "Characterization of TNF-induced caspase-independent necroptosis",
+          "title": "Characterization of TNF-induced caspase-independent necroptosis",
+          "journal": "Leuk. Res.",
+          "pages": "706-13",
+          "pubMedIdentifier": 24773756,
+          "volume": 38,
+          "year": 2014,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/24773756",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 9698655,
+          "displayName": "The Killer Pseudokinase Mixed Lineage Kinase Domain-Like Protein (MLKL)",
+          "title": "The Killer Pseudokinase Mixed Lineage Kinase Domain-Like Protein (MLKL)",
+          "journal": "Cold Spring Harb Perspect Biol",
+          "pubMedIdentifier": 31712266,
+          "volume": 12,
+          "year": 2020,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/31712266",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 5620970,
+          "displayName": "Regulated necrosis: the expanding network of non-apoptotic cell death pathways",
+          "title": "Regulated necrosis: the expanding network of non-apoptotic cell death pathways",
+          "journal": "Nat. Rev. Mol. Cell Biol.",
+          "pages": "135-47",
+          "pubMedIdentifier": 24452471,
+          "volume": 15,
+          "year": 2014,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/24452471",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        }
+      ],
+      "species": [
+        48887
+      ],
+      "doi": "10.3180/R-HSA-5213460.2",
+      "hasDiagram": true,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2022-12-07",
+      "diseasePathways": [
+        9693928
+      ],
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

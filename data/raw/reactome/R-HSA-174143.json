@@ -1,0 +1,1244 @@
+{
+  "pathway_id": "R-HSA-174143",
+  "details": {
+    "dbId": 174143,
+    "displayName": "APC/C-mediated degradation of cell cycle proteins",
+    "stId": "R-HSA-174143",
+    "stIdVersion": "R-HSA-174143.3",
+    "created": {
+      "dbId": 174149,
+      "displayName": "Matthews, L, 2006-02-17 00:41:48",
+      "dateTime": "2006-02-17 05:41:48",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 11082479,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 09:17:55",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 6,
+    "name": [
+      "APC/C-mediated degradation of cell cycle proteins"
+    ],
+    "releaseDate": "2006-04-24",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 174241,
+        "displayName": "Lorca, T, Castro, A, 2006-01-26 00:00:00",
+        "dateTime": "2006-01-26 05:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 174183,
+        "displayName": "Matthews, L, 2006-01-30 00:00:00",
+        "dateTime": "2006-01-30 05:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 453276,
+        "displayName": "Regulation of mitotic cell cycle",
+        "stId": "R-HSA-453276",
+        "stIdVersion": "R-HSA-453276.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 7,
+        "name": [
+          "Regulation of mitotic cell cycle"
+        ],
+        "releaseDate": "2001-03-16",
+        "speciesName": "Homo sapiens",
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2020-06-17",
+        "hasEvent": [
+          174143
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "figure": [
+      {
+        "dbId": 177045,
+        "displayName": "/figures/Regulation_APC_activators.jpg",
+        "url": "/figures/Regulation_APC_activators.jpg",
+        "className": "Figure",
+        "schemaClass": "Figure"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 161960,
+      "displayName": "anaphase-promoting complex-dependent catabolic process",
+      "accession": "0031145",
+      "databaseName": "GO",
+      "definition": "The chemical reactions and pathways resulting in the breakdown of a protein or peptide by hydrolysis of its peptide bonds, initiated by the covalent attachment of ubiquitin, with ubiquitin-protein ligation catalyzed by the anaphase-promoting complex, and mediated by the proteasome.",
+      "name": "anaphase-promoting complex-dependent catabolic process",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0031145",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 174165,
+        "displayName": "The anaphase-promoting complex: proteolysis in mitosis and beyond",
+        "title": "The anaphase-promoting complex: proteolysis in mitosis and beyond",
+        "journal": "Mol Cell",
+        "pages": "931-43",
+        "pubMedIdentifier": 12049731,
+        "volume": 9,
+        "year": 2002,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/12049731",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 174118,
+        "displayName": "The anaphase-promoting complex: a key factor in the regulation of cell cycle",
+        "title": "The anaphase-promoting complex: a key factor in the regulation of cell cycle",
+        "journal": "Oncogene",
+        "pages": "314-25",
+        "pubMedIdentifier": 15678131,
+        "volume": 24,
+        "year": 2005,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/15678131",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 11102171,
+        "displayName": "APC/C-mediated degradation of cell cycle proteins",
+        "stId": "R-PFA-174143",
+        "stIdVersion": "R-PFA-174143.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "APC/C-mediated degradation of cell cycle proteins"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Plasmodium falciparum",
+        "inferredFrom": [
+          174143
+        ],
+        "species": [
+          {
+            "dbId": 170928,
+            "displayName": "Plasmodium falciparum",
+            "name": [
+              "Plasmodium falciparum",
+              "malaria parasite P. falciparum"
+            ],
+            "taxId": "5833",
+            "abbreviation": "PFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11080849,
+        "displayName": "APC/C-mediated degradation of cell cycle proteins",
+        "stId": "R-SCE-174143",
+        "stIdVersion": "R-SCE-174143.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "APC/C-mediated degradation of cell cycle proteins"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          174143
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11052696,
+        "displayName": "APC/C-mediated degradation of cell cycle proteins",
+        "stId": "R-SPO-174143",
+        "stIdVersion": "R-SPO-174143.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "APC/C-mediated degradation of cell cycle proteins"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          174143
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11023622,
+        "displayName": "APC/C-mediated degradation of cell cycle proteins",
+        "stId": "R-DDI-174143",
+        "stIdVersion": "R-DDI-174143.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "APC/C-mediated degradation of cell cycle proteins"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          174143
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10968460,
+        "displayName": "APC/C-mediated degradation of cell cycle proteins",
+        "stId": "R-CEL-174143",
+        "stIdVersion": "R-CEL-174143.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "APC/C-mediated degradation of cell cycle proteins"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          174143
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10886087,
+        "displayName": "APC/C-mediated degradation of cell cycle proteins",
+        "stId": "R-DME-174143",
+        "stIdVersion": "R-DME-174143.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "APC/C-mediated degradation of cell cycle proteins"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          174143
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10801360,
+        "displayName": "APC/C-mediated degradation of cell cycle proteins",
+        "stId": "R-GGA-174143",
+        "stIdVersion": "R-GGA-174143.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "APC/C-mediated degradation of cell cycle proteins"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          174143
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10705259,
+        "displayName": "APC/C-mediated degradation of cell cycle proteins",
+        "stId": "R-XTR-174143",
+        "stIdVersion": "R-XTR-174143.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "APC/C-mediated degradation of cell cycle proteins"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          174143
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10624889,
+        "displayName": "APC/C-mediated degradation of cell cycle proteins",
+        "stId": "R-DRE-174143",
+        "stIdVersion": "R-DRE-174143.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "APC/C-mediated degradation of cell cycle proteins"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          174143
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10533588,
+        "displayName": "APC/C-mediated degradation of cell cycle proteins",
+        "stId": "R-SSC-174143",
+        "stIdVersion": "R-SSC-174143.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "APC/C-mediated degradation of cell cycle proteins"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          174143
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10421495,
+        "displayName": "APC/C-mediated degradation of cell cycle proteins",
+        "stId": "R-BTA-174143",
+        "stIdVersion": "R-BTA-174143.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "APC/C-mediated degradation of cell cycle proteins"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          174143
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10308028,
+        "displayName": "APC/C-mediated degradation of cell cycle proteins",
+        "stId": "R-CFA-174143",
+        "stIdVersion": "R-CFA-174143.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "APC/C-mediated degradation of cell cycle proteins"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          174143
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10202051,
+        "displayName": "APC/C-mediated degradation of cell cycle proteins",
+        "stId": "R-RNO-174143",
+        "stIdVersion": "R-RNO-174143.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "APC/C-mediated degradation of cell cycle proteins"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          174143
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10086643,
+        "displayName": "APC/C-mediated degradation of cell cycle proteins",
+        "stId": "R-MMU-174143",
+        "stIdVersion": "R-MMU-174143.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "APC/C-mediated degradation of cell cycle proteins"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          174143
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 177300,
+        "displayName": "Peters, JM, 2006-03-27 22:55:09",
+        "dateTime": "2006-03-28 03:55:09",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 176413,
+        "displayName": "The Anaphase Promoting Complex or Cyclosome (APC/C) function...",
+        "text": "The Anaphase Promoting Complex or Cyclosome (APC/C) functions during mitosis to promote sister chromatid separation and mitotic exit through the degradation of mitotic cyclins and securin. This complex is also active in interphase insuring the appropriate length of the G1 phase (reviewed in Peters, 2002). The APC/C contains at least 12 subunits and functions as an ubiquitin-protein ligase (E3) promoting the multiubiquitination of its target proteins (see Gieffers et al., 2001). <br>In the ubiquitination reaction, ubiquitin is activated by the formation of a thioester bond with the (E1) ubiquitin activating enzyme  then transferred to a cysteine residue within the ubiquitin conjugating enzyme (E2) and ultimately to a lysine residue within the target protein, with the aid of ubiquitin-protein ligase activity of the APC/C.  The ubiquitin chains generated are believed to target proteins for destruction by the 26S proteasome (Reviewed in Peters, 1994 ) <br>The activity of the APC/C is highly periodic during the cell cycle and is controlled by a combination of regulatory events.  The APC/C is activated by phosphorylation and the regulated recruitment of activating subunits and is negatively regulated by sequestration by kinetochore-associated checkpoint proteins.   The Emi1 protein associates with Cdh1 and Cdc20,  inhibiting the APC/C between G1/S and prophase. RSSA1 may play a similar role in ihibiting the APC during early mitosis.<br>Following phosphorylation of the APC/C core subunits by mitotic kinases, the activating subunit, Cdc20 is recruited to  the APC/C and is responsible for mitotic activities, including the initiation of sister chromatid separation and the timing of exit from mitosis (See Zachariae and Nasmyth, 1999).  Substrates of the Cdc20:APC/C complex, which are recognized by a  motif known as the destruction box (D box)  include Cyclin A, Nek2, Securin and Cyclin B. Degradation of Securin and Cyclin B does not occur until the mitotic spindle checkpoint has been satisfied (see Castro et al. 2005).<br>Cdc20 is degraded  late in mitosis (Reviewed in Owens and Hoyt, 2005).  At this time the activating subunit, Cdh1, previously maintained in an inactive phosphorylated state by mitotic kinases, is dephosphorylated and associates with and activates the APC/C.  The APC/C:Cdh1 complex recognizes substrates containing  a D box, a KEN box  (Pfleger and Kirschner, 2000) or a D box activated  (DAD) domain (Castro et al., 2002) sequence and promotes the ordered  degration of mitotic cyclins and other mitotic proteins culminating with its own  ubiquitin-conjugating enzyme (E2) subunit UbcH10 (Rape et al., 2006). This ordered degradation promotes the stability of Cyclin A at the end of G1. This stabilization, in turn, promotes the phosphorylation of Cdh1 and its abrupt dissociation from the APC/C, allowing accumulation of cyclins for the next G1/S transition (Sorensen et al., 2001).  <br><br>",
+        "literatureReference": [
+          174165,
+          {
+            "dbId": 177004,
+            "displayName": "Three-dimensional structure of the anaphase-promoting complex",
+            "title": "Three-dimensional structure of the anaphase-promoting complex",
+            "journal": "Mol Cell",
+            "pages": "907-13",
+            "pubMedIdentifier": 11336713,
+            "volume": 7,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11336713",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 177006,
+            "displayName": "A conserved cyclin-binding domain determines functional interplay between anaphase-promoting complex-Cdh1 and cyclin A-Cdk2 during cell cycle progression",
+            "title": "A conserved cyclin-binding domain determines functional interplay between anaphase-promoting complex-Cdh1 and cyclin A-Cdk2 during cell cycle progression",
+            "journal": "Mol Cell Biol",
+            "pages": "3692-703",
+            "pubMedIdentifier": 11340163,
+            "volume": 21,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11340163",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 177001,
+            "displayName": "Proteasomes: protein degradation machines of the cell",
+            "title": "Proteasomes: protein degradation machines of the cell",
+            "journal": "Trends Biochem Sci",
+            "pages": "377-82",
+            "pubMedIdentifier": 7985232,
+            "volume": 19,
+            "year": 1994,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7985232",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 177003,
+            "displayName": "The KEN box: an APC recognition signal distinct from the D box targeted by Cdh1",
+            "title": "The KEN box: an APC recognition signal distinct from the D box targeted by Cdh1",
+            "journal": "Genes Dev",
+            "pages": "655-65",
+            "pubMedIdentifier": 10733526,
+            "volume": 14,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10733526",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 177002,
+            "displayName": "The D box asserts itself",
+            "title": "The D box asserts itself",
+            "journal": "Mol Cell",
+            "pages": "611-2",
+            "pubMedIdentifier": 15949434,
+            "volume": 18,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15949434",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 177093,
+            "displayName": "The D-Box-activating domain (DAD) is a new proteolysis signal that stimulates the silent D-Box sequence of Aurora-A",
+            "title": "The D-Box-activating domain (DAD) is a new proteolysis signal that stimulates the silent D-Box sequence of Aurora-A",
+            "journal": "EMBO Rep",
+            "pages": "1209-14",
+            "pubMedIdentifier": 12446569,
+            "volume": 3,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12446569",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 176996,
+            "displayName": "A roller coaster ride with the mitotic cyclins",
+            "title": "A roller coaster ride with the mitotic cyclins",
+            "journal": "Semin Cell Dev Biol",
+            "pages": "335-42",
+            "pubMedIdentifier": 15840442,
+            "volume": 16,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15840442",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 69012,
+            "displayName": "Whose end is destruction: cell division and the anaphase-promoting complex",
+            "title": "Whose end is destruction: cell division and the anaphase-promoting complex.",
+            "journal": "Genes Dev",
+            "pages": "2039-58",
+            "pubMedIdentifier": 10465783,
+            "volume": 13,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10465783",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 176915,
+            "displayName": "The processivity of multiubiquitination by the APC determines the order of substrate degradation",
+            "title": "The processivity of multiubiquitination by the APC determines the order of substrate degradation",
+            "journal": "Cell",
+            "pages": "89-103",
+            "pubMedIdentifier": 16413484,
+            "volume": 124,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16413484",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 176995,
+            "displayName": "D box and KEN box motifs in budding yeast Hsl1p are required for APC-mediated degradation and direct binding to Cdc20p and Cdh1p",
+            "title": "D box and KEN box motifs in budding yeast Hsl1p are required for APC-mediated degradation and direct binding to Cdc20p and Cdh1p",
+            "journal": "Genes Dev",
+            "pages": "2381-95",
+            "pubMedIdentifier": 11562348,
+            "volume": 15,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11562348",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9781013,
+        "displayName": "Update Tracker - [Pathway:174143] APC/C-mediated degradation of cell cycle proteins - v61:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          174143
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9790717,
+        "displayName": "Update Tracker - [Pathway:174143] APC/C-mediated degradation of cell cycle proteins - v33:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          174143
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9790951,
+        "displayName": "Update Tracker - [Pathway:174143] APC/C-mediated degradation of cell cycle proteins - v32:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          174143
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9786678,
+        "displayName": "Update Tracker - [Pathway:174143] APC/C-mediated degradation of cell cycle proteins - v49:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          174143
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9789669,
+        "displayName": "Update Tracker - [Pathway:174143] APC/C-mediated degradation of cell cycle proteins - v37:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          174143
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9789526,
+        "displayName": "Update Tracker - [Pathway:174143] APC/C-mediated degradation of cell cycle proteins - v38:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          174143
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9785828,
+        "displayName": "Update Tracker - [Pathway:174143] APC/C-mediated degradation of cell cycle proteins - v51:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          174143
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9782418,
+        "displayName": "Update Tracker - [Pathway:174143] APC/C-mediated degradation of cell cycle proteins - v59:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          174143
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9777022,
+        "displayName": "Update Tracker - [Pathway:174143] APC/C-mediated degradation of cell cycle proteins - v73:[updateContainedPathway, updateIndirectRLE]",
+        "action": [
+          "updateContainedPathway",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          174143
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "doi": "10.3180/REACT_6828.1",
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2020-06-17",
+    "hasEvent": [
+      {
+        "dbId": 176408,
+        "displayName": "Regulation of APC/C activators between G1/S and early anaphase",
+        "stId": "R-HSA-176408",
+        "stIdVersion": "R-HSA-176408.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "Regulation of APC/C activators between G1/S and early anaphase"
+        ],
+        "releaseDate": "2006-04-24",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12838836,
+            "displayName": "BioModels Database:BIOMD0000000700",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000700",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000700",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838792,
+            "displayName": "BioModels Database:BIOMD0000000187",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000187",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000187",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838876,
+            "displayName": "BioModels Database:BIOMD0000000954",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000954",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000954",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838926,
+            "displayName": "BioModels Database:BIOMD0000000194",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000194",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000194",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838788,
+            "displayName": "BioModels Database:BIOMD0000000939",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000939",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000939",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838790,
+            "displayName": "BioModels Database:BIOMD0000000186",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000186",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000186",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838928,
+            "displayName": "BioModels Database:BIOMD0000000193",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000193",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000193",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838874,
+            "displayName": "BioModels Database:BIOMD0000000723",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000723",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000723",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          174143
+        ],
+        "literatureReference": [
+          174165,
+          174118,
+          {
+            "dbId": 176424,
+            "displayName": "How APC/C orders destruction",
+            "title": "How APC/C orders destruction",
+            "journal": "Nat Cell Biol",
+            "pages": "209-11",
+            "pubMedIdentifier": 16508672,
+            "volume": 8,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16508672",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 69008,
+            "displayName": "The anaphase-promoting complex: it's not just for mitosis any more",
+            "title": "The anaphase-promoting complex: it's not just for mitosis any more.",
+            "journal": "Genes Dev",
+            "pages": "2179-206",
+            "pubMedIdentifier": 12208841,
+            "volume": 16,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12208841",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2022-04-07",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 176814,
+        "displayName": "Activation of APC/C and APC/C:Cdc20 mediated degradation of mitotic proteins",
+        "stId": "R-HSA-176814",
+        "stIdVersion": "R-HSA-176814.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 5,
+        "name": [
+          "Activation of APC/C and APC/C:Cdc20 mediated degradation of mitotic proteins"
+        ],
+        "releaseDate": "2005-04-11",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          174143
+        ],
+        "literatureReference": [
+          174118
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2014-12-08",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 176407,
+        "displayName": "Conversion from APC/C:Cdc20 to APC/C:Cdh1 in late anaphase",
+        "stId": "R-HSA-176407",
+        "stIdVersion": "R-HSA-176407.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Conversion from APC/C:Cdc20 to APC/C:Cdh1 in late anaphase"
+        ],
+        "releaseDate": "2006-04-24",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12838792,
+          12838790
+        ],
+        "eventOf": [
+          174143
+        ],
+        "literatureReference": [
+          174118
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2017-06-22",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 174178,
+        "displayName": "APC/C:Cdh1 mediated degradation of Cdc20 and other APC/C:Cdh1 targeted proteins in late mitosis/early G1",
+        "stId": "R-HSA-174178",
+        "stIdVersion": "R-HSA-174178.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "APC/C:Cdh1 mediated degradation of Cdc20 and other APC/C:Cdh1 targeted proteins in late mitosis/early G1"
+        ],
+        "releaseDate": "2006-04-24",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12838792,
+          12838876,
+          12838790,
+          12838874,
+          {
+            "dbId": 12838756,
+            "displayName": "BioModels Database:BIOMD0000000293",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000293",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000293",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838758,
+            "displayName": "BioModels Database:BIOMD0000000220",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000220",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000220",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          174143
+        ],
+        "literatureReference": [
+          174118,
+          176915
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2020-06-17",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 174084,
+        "displayName": "Autodegradation of Cdh1 by Cdh1:APC/C",
+        "stId": "R-HSA-174084",
+        "stIdVersion": "R-HSA-174084.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Autodegradation of Cdh1 by Cdh1:APC/C"
+        ],
+        "releaseDate": "2005-04-11",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12838792,
+          12838790,
+          12838756,
+          12838758
+        ],
+        "eventOf": [
+          174143
+        ],
+        "literatureReference": [
+          {
+            "dbId": 176906,
+            "displayName": "Mammalian Cdh1/Fzr mediates its own degradation",
+            "title": "Mammalian Cdh1/Fzr mediates its own degradation",
+            "journal": "EMBO J",
+            "pages": "1619-26",
+            "pubMedIdentifier": 15029244,
+            "volume": 23,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15029244",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2016-12-21",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

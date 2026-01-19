@@ -1,0 +1,1045 @@
+{
+  "pathway_id": "R-HSA-450321",
+  "details": {
+    "dbId": 450321,
+    "displayName": "JNK (c-Jun kinases) phosphorylation and  activation mediated by activated human TAK1",
+    "stId": "R-HSA-450321",
+    "stIdVersion": "R-HSA-450321.4",
+    "created": {
+      "dbId": 450323,
+      "displayName": "Shamovsky, V, 2009-12-16",
+      "dateTime": "2009-12-16 23:29:19",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 12838712,
+      "displayName": "Weiser, Joel, 2025-10-24",
+      "dateTime": "2025-10-24 18:04:13",
+      "note": "BioModels reference database creation",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "JNK (c-Jun kinases) phosphorylation and  activation mediated by activated human TAK1"
+    ],
+    "releaseDate": "2010-12-14",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      450323
+    ],
+    "crossReference": [
+      {
+        "dbId": 12838810,
+        "displayName": "BioModels Database:BIOMD0000000468",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000468",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000468",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838752,
+        "displayName": "BioModels Database:BIOMD0000000477",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000477",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000477",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838748,
+        "displayName": "BioModels Database:BIOMD0000000504",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000504",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000504",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838806,
+        "displayName": "BioModels Database:BIOMD0000000466",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000466",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000466",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 70101,
+        "displayName": "cytosol",
+        "accession": "0005829",
+        "databaseName": "GO",
+        "definition": "The part of the cytoplasm that does not contain organelles but which does contain other particulate matter, such as protein complexes.",
+        "name": "cytosol",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005829",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      },
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 532463,
+        "displayName": "Shamovsky, V, 2010-02-27",
+        "dateTime": "2010-02-28 00:28:39",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 450294,
+        "displayName": "MAP kinase activation",
+        "stId": "R-HSA-450294",
+        "stIdVersion": "R-HSA-450294.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 5,
+        "name": [
+          "MAP kinase activation"
+        ],
+        "releaseDate": "2010-12-14",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 500532,
+            "displayName": "Selectivity of docking sites in MAPK kinases",
+            "title": "Selectivity of docking sites in MAPK kinases",
+            "journal": "J Biol Chem",
+            "pages": "13165-73",
+            "pubMedIdentifier": 19196711,
+            "volume": 284,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19196711",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 500541,
+            "displayName": "Coordinating TLR-activated signaling pathways in cells of the immune system",
+            "title": "Coordinating TLR-activated signaling pathways in cells of the immune system",
+            "journal": "Immunol Cell Biol",
+            "pages": "420-4",
+            "pubMedIdentifier": 17637696,
+            "volume": 85,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17637696",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 500539,
+            "displayName": "MAP kinases in the immune response",
+            "title": "MAP kinases in the immune response",
+            "journal": "Annu Rev Immunol",
+            "pages": "55-72",
+            "pubMedIdentifier": 11861597,
+            "volume": 20,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11861597",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 500538,
+            "displayName": "Mammalian MAP kinase signalling cascades",
+            "title": "Mammalian MAP kinase signalling cascades",
+            "journal": "Nature",
+            "pages": "37-40",
+            "pubMedIdentifier": 11242034,
+            "volume": 410,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11242034",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2022-06-09",
+        "hasEvent": [
+          450321
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 20271,
+      "displayName": "JNK cascade",
+      "accession": "0007254",
+      "databaseName": "GO",
+      "definition": "A MAPK cascade containing at least the JNK (MAPK8) MAP kinase. It starts with the activation of JUN3K (a MAPK3K), which activates JNKK a MAP2K), which in turn activates JNK. The cascade can also contain an additional tier: the upstream MAP4K. The kinases in each tier phosphorylate and activate the kinases in the downstream tier. The JNK cascade is activated by stress signals, as well as by G protein-coupled receptors, growth factors, and cytokines, and results in cellular responses such as cell proliferation, cell differentiation, apoptosis and inflammation.",
+      "name": "JNK cascade",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0007254",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 208156,
+        "displayName": "TAK1 is a ubiquitin-dependent kinase of MKK and IKK",
+        "title": "TAK1 is a ubiquitin-dependent kinase of MKK and IKK",
+        "journal": "Nature",
+        "pages": "346-51",
+        "pubMedIdentifier": 11460167,
+        "volume": 412,
+        "year": 2001,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/11460167",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 437996,
+        "displayName": "Simultaneous blockade of NFkappaB, JNK, and p38 MAPK by a kinase-inactive mutant of the protein kinase TAK1 sensitizes cells to apoptosis and affects a distinct spectrum of tumor necrosis factor [corrected] target genes",
+        "title": "Simultaneous blockade of NFkappaB, JNK, and p38 MAPK by a kinase-inactive mutant of the protein kinase TAK1 sensitizes cells to apoptosis and affects a distinct spectrum of tumor necrosis factor [corrected] target genes",
+        "journal": "J Biol Chem",
+        "pages": "27728-41",
+        "pubMedIdentifier": 15837794,
+        "volume": 280,
+        "year": 2005,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/15837794",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 8979744,
+        "displayName": "IL-17 mediates inflammatory reactions via p38/c-Fos and JNK/c-Jun activation in an AP-1-dependent manner in human nucleus pulposus cells",
+        "title": "IL-17 mediates inflammatory reactions via p38/c-Fos and JNK/c-Jun activation in an AP-1-dependent manner in human nucleus pulposus cells",
+        "journal": "J Transl Med",
+        "pages": "77",
+        "pubMedIdentifier": 26988982,
+        "volume": 14,
+        "year": 2016,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/26988982",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 437986,
+        "displayName": "Activated TAK1 mediates Jun kinases (JNK) phosphorylation and  activation",
+        "stId": "R-GGA-437986",
+        "stIdVersion": "R-GGA-437986.3",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activated TAK1 mediates Jun kinases (JNK) phosphorylation and  activation"
+        ],
+        "releaseDate": "2010-12-14",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          450321
+        ],
+        "literatureReference": [
+          208156,
+          437996,
+          {
+            "dbId": 208252,
+            "displayName": "Signal transduction by the JNK group of MAP kinases",
+            "title": "Signal transduction by the JNK group of MAP kinases",
+            "journal": "Cell",
+            "pages": "239-52",
+            "pubMedIdentifier": 11057897,
+            "volume": 103,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11057897",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 442954,
+            "displayName": "Mitogen-activated protein kinase pathways mediated by ERK, JNK, and p38 protein kinases",
+            "title": "Mitogen-activated protein kinase pathways mediated by ERK, JNK, and p38 protein kinases",
+            "journal": "Science",
+            "pages": "1911-2",
+            "pubMedIdentifier": 12471242,
+            "volume": 298,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12471242",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 438028,
+            "displayName": "Identification of a member of the MAPKKK family as a potential mediator of TGF-beta signal transduction",
+            "title": "Identification of a member of the MAPKKK family as a potential mediator of TGF-beta signal transduction",
+            "journal": "Science",
+            "pages": "2008-11",
+            "pubMedIdentifier": 8533096,
+            "volume": 270,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8533096",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 438014,
+            "displayName": "Essential function for the kinase TAK1 in innate and adaptive immune responses",
+            "title": "Essential function for the kinase TAK1 in innate and adaptive immune responses",
+            "journal": "Nat Immunol",
+            "pages": "1087-95",
+            "pubMedIdentifier": 16186825,
+            "volume": 6,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16186825",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 169962,
+            "displayName": "Characterization of the mitogen-activated protein kinase kinase 4 (MKK4)/c-Jun NH2-terminal kinase 1 and MKK3/p38 pathways regulated by MEK kinases 2 and 3. MEK kinase 3 activates MKK3 but does not cause activation of p38 kinase in vivo.",
+            "title": "Characterization of the mitogen-activated protein kinase kinase 4 (MKK4)/c-Jun NH2-terminal kinase 1 and MKK3/p38 pathways regulated by MEK kinases 2 and 3. MEK kinase 3 activates MKK3 but does not cause activation of p38 kinase in vivo.",
+            "journal": "J Biol Chem",
+            "pages": "14489-96",
+            "pubMedIdentifier": 9162092,
+            "volume": 272,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9162092",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 437954,
+            "displayName": "Independent human MAP-kinase signal transduction pathways defined by MEK and MKK isoforms",
+            "title": "Independent human MAP-kinase signal transduction pathways defined by MEK and MKK isoforms",
+            "journal": "Science",
+            "pages": "682-5",
+            "pubMedIdentifier": 7839144,
+            "volume": 267,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7839144",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11024250,
+        "displayName": "JNK (c-Jun kinases) phosphorylation and  activation mediated by activated human TAK1",
+        "stId": "R-DDI-450321",
+        "stIdVersion": "R-DDI-450321.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "JNK (c-Jun kinases) phosphorylation and  activation mediated by activated human TAK1"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          450321
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10968596,
+        "displayName": "JNK (c-Jun kinases) phosphorylation and  activation mediated by activated human TAK1",
+        "stId": "R-CEL-450321",
+        "stIdVersion": "R-CEL-450321.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "JNK (c-Jun kinases) phosphorylation and  activation mediated by activated human TAK1"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          450321
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10886235,
+        "displayName": "JNK (c-Jun kinases) phosphorylation and  activation mediated by activated human TAK1",
+        "stId": "R-DME-450321",
+        "stIdVersion": "R-DME-450321.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "JNK (c-Jun kinases) phosphorylation and  activation mediated by activated human TAK1"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          450321
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10801558,
+        "displayName": "JNK (c-Jun kinases) phosphorylation and  activation mediated by activated human TAK1",
+        "stId": "R-GGA-450321",
+        "stIdVersion": "R-GGA-450321.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "JNK (c-Jun kinases) phosphorylation and  activation mediated by activated human TAK1"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          450321
+        ],
+        "species": [
+          49591
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10705445,
+        "displayName": "JNK (c-Jun kinases) phosphorylation and  activation mediated by activated human TAK1",
+        "stId": "R-XTR-450321",
+        "stIdVersion": "R-XTR-450321.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "JNK (c-Jun kinases) phosphorylation and  activation mediated by activated human TAK1"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          450321
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10625095,
+        "displayName": "JNK (c-Jun kinases) phosphorylation and  activation mediated by activated human TAK1",
+        "stId": "R-DRE-450321",
+        "stIdVersion": "R-DRE-450321.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "JNK (c-Jun kinases) phosphorylation and  activation mediated by activated human TAK1"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          450321
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10533810,
+        "displayName": "JNK (c-Jun kinases) phosphorylation and  activation mediated by activated human TAK1",
+        "stId": "R-SSC-450321",
+        "stIdVersion": "R-SSC-450321.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "JNK (c-Jun kinases) phosphorylation and  activation mediated by activated human TAK1"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          450321
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10421713,
+        "displayName": "JNK (c-Jun kinases) phosphorylation and  activation mediated by activated human TAK1",
+        "stId": "R-BTA-450321",
+        "stIdVersion": "R-BTA-450321.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "JNK (c-Jun kinases) phosphorylation and  activation mediated by activated human TAK1"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          450321
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10308238,
+        "displayName": "JNK (c-Jun kinases) phosphorylation and  activation mediated by activated human TAK1",
+        "stId": "R-CFA-450321",
+        "stIdVersion": "R-CFA-450321.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "JNK (c-Jun kinases) phosphorylation and  activation mediated by activated human TAK1"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          450321
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10202277,
+        "displayName": "JNK (c-Jun kinases) phosphorylation and  activation mediated by activated human TAK1",
+        "stId": "R-RNO-450321",
+        "stIdVersion": "R-RNO-450321.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "JNK (c-Jun kinases) phosphorylation and  activation mediated by activated human TAK1"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          450321
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10086865,
+        "displayName": "JNK (c-Jun kinases) phosphorylation and  activation mediated by activated human TAK1",
+        "stId": "R-MMU-450321",
+        "stIdVersion": "R-MMU-450321.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "JNK (c-Jun kinases) phosphorylation and  activation mediated by activated human TAK1"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          450321
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 532466,
+        "displayName": "Gillespie, ME, 2010-02-27",
+        "dateTime": "2010-02-28 00:48:14",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 500525,
+        "displayName": "C-Jun NH2 terminal kinases (JNKs) are an evolutionarily cons...",
+        "text": "C-Jun NH2 terminal kinases (JNKs) are an evolutionarily conserved family of serine/threonine protein kinases, that belong to mitogen activated protein kinase family (MAPKs - also known as stress-activated protein kinases, SAPKs). The JNK pathway is activated by heat shock, or inflammatory cytokines, or UV radiation. <p>The JNKs are encoded by at least three genes: JNK1/SAPK-gamma, JNK2/SAPK-alpha and JNK3/ SAPK-beta. The first two are ubiquitously expressed, whereas the JNK3 protein is found mainly in brain and to a lesser extent in heart and testes. As a result of alternative gene splicing all cells express distinct active forms of JNK from 46 to 55 kDa in size. Sequence alignment of these different products shows homologies of >80%. In spite of this similarity, the multiple JNK isoforms differ in their ability to bind and phosphorylate different target proteins, thus leading to the distinctive cellular processes: induction of apoptosis, or enhancment of cell survival, or proliferation.<p>Activation of JNKs is mediated by activated TAK1 which phosphorylates two dual specificity enzymes MKK4 (MAPK kinase 4) and MKK7(MAPK kinase 7).",
+        "literatureReference": [
+          {
+            "dbId": 500520,
+            "displayName": "The stress-activated protein kinase subfamily of c-Jun kinases",
+            "title": "The stress-activated protein kinase subfamily of c-Jun kinases",
+            "journal": "Nature",
+            "pages": "156-60",
+            "pubMedIdentifier": 8177321,
+            "volume": 369,
+            "year": 1994,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8177321",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 500523,
+            "displayName": "The isoform-specific functions of the c-Jun N-terminal Kinases (JNKs): differences revealed by gene targeting",
+            "title": "The isoform-specific functions of the c-Jun N-terminal Kinases (JNKs): differences revealed by gene targeting",
+            "journal": "Bioessays",
+            "pages": "923-34",
+            "pubMedIdentifier": 16937364,
+            "volume": 28,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16937364",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 500529,
+            "displayName": "Defective T cell differentiation in the absence of Jnk1",
+            "title": "Defective T cell differentiation in the absence of Jnk1",
+            "journal": "Science",
+            "pages": "2092-5",
+            "pubMedIdentifier": 9851932,
+            "volume": 282,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9851932",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 500486,
+            "displayName": "Expression of the MAPK kinases MKK-4 and MKK-7 in rheumatoid arthritis and their role as key regulators of JNK",
+            "title": "Expression of the MAPK kinases MKK-4 and MKK-7 in rheumatoid arthritis and their role as key regulators of JNK",
+            "journal": "Arthritis Rheum",
+            "pages": "2450-60",
+            "pubMedIdentifier": 13130464,
+            "volume": 48,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/13130464",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9779725,
+        "displayName": "Update Tracker - [Pathway:450321] JNK (c-Jun kinases) phosphorylation and  activation mediated by activated human TAK1 - v64:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          450321
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9790165,
+        "displayName": "Update Tracker - [Pathway:450321] JNK (c-Jun kinases) phosphorylation and  activation mediated by activated human TAK1 - v35:[modifyText, updateContainedRLE]",
+        "action": [
+          "modifyText",
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          450321
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9788291,
+        "displayName": "Update Tracker - [Pathway:450321] JNK (c-Jun kinases) phosphorylation and  activation mediated by activated human TAK1 - v43:[modifyText, updateContainedRLE]",
+        "action": [
+          "modifyText",
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          450321
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9781872,
+        "displayName": "Update Tracker - [Pathway:450321] JNK (c-Jun kinases) phosphorylation and  activation mediated by activated human TAK1 - v60:[addLiteratureReference]",
+        "action": [
+          "addLiteratureReference"
+        ],
+        "updatedInstance": [
+          450321
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2018-03-26",
+    "hasEvent": [
+      {
+        "dbId": 450337,
+        "displayName": "Activated TAK1 phosphorylates MKK4/MKK7",
+        "stId": "R-HSA-450337",
+        "stIdVersion": "R-HSA-450337.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Activated TAK1 phosphorylates MKK4/MKK7"
+        ],
+        "releaseDate": "2010-12-14",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          450321
+        ],
+        "literatureReference": [
+          437996,
+          438028,
+          438014
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 168162,
+        "displayName": "Phosphorylation of human JNKs by activated MKK4/MKK7",
+        "stId": "R-HSA-168162",
+        "stIdVersion": "R-HSA-168162.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Phosphorylation of human JNKs by activated MKK4/MKK7"
+        ],
+        "releaseDate": "2010-12-14",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          450321
+        ],
+        "literatureReference": [
+          438014,
+          169962,
+          {
+            "dbId": 444056,
+            "displayName": "Targeted deletion of the mitogen-activated protein kinase kinase 4 gene in the nervous system causes severe brain developmental defects and premature death",
+            "title": "Targeted deletion of the mitogen-activated protein kinase kinase 4 gene in the nervous system causes severe brain developmental defects and premature death",
+            "journal": "Mol Cell Biol",
+            "pages": "7935-46",
+            "pubMedIdentifier": 17875933,
+            "volume": 27,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17875933",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 450348,
+        "displayName": "Activated human JNKs migrate to nucleoplasm",
+        "stId": "R-HSA-450348",
+        "stIdVersion": "R-HSA-450348.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Activated human JNKs migrate to nucleoplasm"
+        ],
+        "releaseDate": "2010-12-14",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          450321
+        ],
+        "literatureReference": [
+          500486,
+          {
+            "dbId": 500491,
+            "displayName": "Evidence of functional modulation of the MEKK/JNK/cJun signaling cascade by the low density lipoprotein receptor-related protein (LRP)",
+            "title": "Evidence of functional modulation of the MEKK/JNK/cJun signaling cascade by the low density lipoprotein receptor-related protein (LRP)",
+            "journal": "J Biol Chem",
+            "pages": "43143-51",
+            "pubMedIdentifier": 12193592,
+            "volume": 277,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12193592",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 208214,
+            "displayName": "A novel mechanism of JNK1 activation. Nuclear translocation and activation of JNK1 during ischemia and reperfusion.",
+            "title": "A novel mechanism of JNK1 activation. Nuclear translocation and activation of JNK1 during ischemia and reperfusion.",
+            "journal": "J Biol Chem",
+            "pages": "16657-62",
+            "pubMedIdentifier": 9195981,
+            "volume": 272,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9195981",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

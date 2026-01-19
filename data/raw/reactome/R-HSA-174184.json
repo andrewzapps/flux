@@ -1,0 +1,837 @@
+{
+  "pathway_id": "R-HSA-174184",
+  "details": {
+    "dbId": 174184,
+    "displayName": "Cdc20:Phospho-APC/C mediated degradation of Cyclin A",
+    "stId": "R-HSA-174184",
+    "stIdVersion": "R-HSA-174184.3",
+    "created": {
+      "dbId": 174149,
+      "displayName": "Matthews, L, 2006-02-17 00:41:48",
+      "dateTime": "2006-02-17 05:41:48",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 12838712,
+      "displayName": "Weiser, Joel, 2025-10-24",
+      "dateTime": "2025-10-24 18:04:13",
+      "note": "BioModels reference database creation",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "Cdc20:Phospho-APC/C mediated degradation of Cyclin A"
+    ],
+    "releaseDate": "2005-04-11",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 174241,
+        "displayName": "Lorca, T, Castro, A, 2006-01-26 00:00:00",
+        "dateTime": "2006-01-26 05:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "crossReference": [
+      {
+        "dbId": 12838928,
+        "displayName": "BioModels Database:BIOMD0000000193",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000193",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000193",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838756,
+        "displayName": "BioModels Database:BIOMD0000000293",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000293",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000293",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838926,
+        "displayName": "BioModels Database:BIOMD0000000194",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000194",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000194",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838792,
+        "displayName": "BioModels Database:BIOMD0000000187",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000187",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000187",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838874,
+        "displayName": "BioModels Database:BIOMD0000000723",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000723",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000723",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838790,
+        "displayName": "BioModels Database:BIOMD0000000186",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000186",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000186",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838788,
+        "displayName": "BioModels Database:BIOMD0000000939",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000939",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000939",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838758,
+        "displayName": "BioModels Database:BIOMD0000000220",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000220",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000220",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 70101,
+        "displayName": "cytosol",
+        "accession": "0005829",
+        "databaseName": "GO",
+        "definition": "The part of the cytoplasm that does not contain organelles but which does contain other particulate matter, such as protein complexes.",
+        "name": "cytosol",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005829",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 174183,
+        "displayName": "Matthews, L, 2006-01-30 00:00:00",
+        "dateTime": "2006-01-30 05:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 179419,
+        "displayName": "APC:Cdc20 mediated degradation of cell cycle proteins prior to satisfation of the cell cycle checkpoint",
+        "stId": "R-HSA-179419",
+        "stIdVersion": "R-HSA-179419.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "APC:Cdc20 mediated degradation of cell cycle proteins prior to satisfation of the cell cycle checkpoint"
+        ],
+        "releaseDate": "2014-12-11",
+        "speciesName": "Homo sapiens",
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2016-12-21",
+        "hasEvent": [
+          174184
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "followingEvent": [
+      {
+        "dbId": 174154,
+        "displayName": "APC/C:Cdc20 mediated degradation of Securin",
+        "stId": "R-HSA-174154",
+        "stIdVersion": "R-HSA-174154.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "APC/C:Cdc20 mediated degradation of Securin"
+        ],
+        "releaseDate": "2005-09-26",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12838756,
+          12838792,
+          12838790,
+          12838758
+        ],
+        "precedingEvent": [
+          174184
+        ],
+        "literatureReference": [
+          {
+            "dbId": 176919,
+            "displayName": "Splitting the chromosome: cutting the ties that bind sister chromatids",
+            "title": "Splitting the chromosome: cutting the ties that bind sister chromatids",
+            "journal": "Science",
+            "pages": "1379-85",
+            "pubMedIdentifier": 10827941,
+            "volume": 288,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10827941",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 174096,
+            "displayName": "Human securin proteolysis is controlled by the spindle checkpoint and reveals when the APC/C switches from activation by Cdc20 to Cdh1",
+            "title": "Human securin proteolysis is controlled by the spindle checkpoint and reveals when the APC/C switches from activation by Cdc20 to Cdh1",
+            "journal": "J Cell Biol",
+            "pages": "1125-37",
+            "pubMedIdentifier": 12070128,
+            "volume": 157,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12070128",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2022-04-07",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 174048,
+        "displayName": "APC/C:Cdc20 mediated degradation of Cyclin B",
+        "stId": "R-HSA-174048",
+        "stIdVersion": "R-HSA-174048.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "APC/C:Cdc20 mediated degradation of Cyclin B"
+        ],
+        "releaseDate": "2005-04-11",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12838756,
+          12838792,
+          12838874,
+          12838790,
+          12838788,
+          12838758,
+          {
+            "dbId": 12838724,
+            "displayName": "BioModels Database:BIOMD0000000657",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000657",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000657",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "precedingEvent": [
+          174184
+        ],
+        "literatureReference": [
+          {
+            "dbId": 174075,
+            "displayName": "Anaphase-promoting complex/cyclosome-dependent proteolysis of human cyclin A starts at the beginning of mitosis and is not subject to the spindle assembly checkpoint",
+            "title": "Anaphase-promoting complex/cyclosome-dependent proteolysis of human cyclin A starts at the beginning of mitosis and is not subject to the spindle assembly checkpoint",
+            "journal": "J Cell Biol",
+            "pages": "137-48",
+            "pubMedIdentifier": 11285280,
+            "volume": 153,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11285280",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2022-04-07",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 161960,
+      "displayName": "anaphase-promoting complex-dependent catabolic process",
+      "accession": "0031145",
+      "databaseName": "GO",
+      "definition": "The chemical reactions and pathways resulting in the breakdown of a protein or peptide by hydrolysis of its peptide bonds, initiated by the covalent attachment of ubiquitin, with ubiquitin-protein ligation catalyzed by the anaphase-promoting complex, and mediated by the proteasome.",
+      "name": "anaphase-promoting complex-dependent catabolic process",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0031145",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      174075
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 11023728,
+        "displayName": "Cdc20:Phospho-APC/C mediated degradation of Cyclin A",
+        "stId": "R-DDI-174184",
+        "stIdVersion": "R-DDI-174184.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Cdc20:Phospho-APC/C mediated degradation of Cyclin A"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          174184
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10886305,
+        "displayName": "Cdc20:Phospho-APC/C mediated degradation of Cyclin A",
+        "stId": "R-DME-174184",
+        "stIdVersion": "R-DME-174184.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Cdc20:Phospho-APC/C mediated degradation of Cyclin A"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          174184
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10801632,
+        "displayName": "Cdc20:Phospho-APC/C mediated degradation of Cyclin A",
+        "stId": "R-GGA-174184",
+        "stIdVersion": "R-GGA-174184.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Cdc20:Phospho-APC/C mediated degradation of Cyclin A"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          174184
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10705525,
+        "displayName": "Cdc20:Phospho-APC/C mediated degradation of Cyclin A",
+        "stId": "R-XTR-174184",
+        "stIdVersion": "R-XTR-174184.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Cdc20:Phospho-APC/C mediated degradation of Cyclin A"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          174184
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10625157,
+        "displayName": "Cdc20:Phospho-APC/C mediated degradation of Cyclin A",
+        "stId": "R-DRE-174184",
+        "stIdVersion": "R-DRE-174184.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Cdc20:Phospho-APC/C mediated degradation of Cyclin A"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          174184
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10533886,
+        "displayName": "Cdc20:Phospho-APC/C mediated degradation of Cyclin A",
+        "stId": "R-SSC-174184",
+        "stIdVersion": "R-SSC-174184.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Cdc20:Phospho-APC/C mediated degradation of Cyclin A"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          174184
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10421795,
+        "displayName": "Cdc20:Phospho-APC/C mediated degradation of Cyclin A",
+        "stId": "R-BTA-174184",
+        "stIdVersion": "R-BTA-174184.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Cdc20:Phospho-APC/C mediated degradation of Cyclin A"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          174184
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10308324,
+        "displayName": "Cdc20:Phospho-APC/C mediated degradation of Cyclin A",
+        "stId": "R-CFA-174184",
+        "stIdVersion": "R-CFA-174184.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Cdc20:Phospho-APC/C mediated degradation of Cyclin A"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          174184
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10202359,
+        "displayName": "Cdc20:Phospho-APC/C mediated degradation of Cyclin A",
+        "stId": "R-RNO-174184",
+        "stIdVersion": "R-RNO-174184.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Cdc20:Phospho-APC/C mediated degradation of Cyclin A"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          174184
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10086947,
+        "displayName": "Cdc20:Phospho-APC/C mediated degradation of Cyclin A",
+        "stId": "R-MMU-174184",
+        "stIdVersion": "R-MMU-174184.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Cdc20:Phospho-APC/C mediated degradation of Cyclin A"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          174184
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 177300,
+        "displayName": "Peters, JM, 2006-03-27 22:55:09",
+        "dateTime": "2006-03-28 03:55:09",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 176440,
+        "displayName": "Cyclin A,  functions in mitosis as well as DNA replication a...",
+        "text": "Cyclin A,  functions in mitosis as well as DNA replication and is degraded in the interim by the APC/C  to permit normal chromosome segregation, cell division, and the onset of S phase (see  Lukas and Bartek, 2004). Cyclin A is initially degraded early in mitosis by APC/C:Cdc20 when the spindle checkpoint is still active and degradation of securin and cyclin B is inhibited.",
+        "literatureReference": [
+          174075,
+          {
+            "dbId": 176433,
+            "displayName": "Cell division: the heart of the cycle",
+            "title": "Cell division: the heart of the cycle",
+            "journal": "Nature",
+            "pages": "564-7",
+            "pubMedIdentifier": 15577895,
+            "volume": 432,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15577895",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "hasEvent": [
+      {
+        "dbId": 174171,
+        "displayName": "Association of Cyclin A with the APC/C",
+        "stId": "R-HSA-174171",
+        "stIdVersion": "R-HSA-174171.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Association of Cyclin A with the APC/C"
+        ],
+        "releaseDate": "2005-04-11",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          174184
+        ],
+        "literatureReference": [
+          174075,
+          {
+            "dbId": 174080,
+            "displayName": "Human p55(CDC)/Cdc20 associates with cyclin A and is phosphorylated by the cyclin A-Cdk2 complex",
+            "title": "Human p55(CDC)/Cdc20 associates with cyclin A and is phosphorylated by the cyclin A-Cdk2 complex",
+            "journal": "Biochem Biophys Res Commun",
+            "pages": "530-4",
+            "pubMedIdentifier": 10679238,
+            "volume": 268,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10679238",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 174104,
+        "displayName": "Ubiquitination of Cyclin A by APC/C:Cdc20 complex",
+        "stId": "R-HSA-174104",
+        "stIdVersion": "R-HSA-174104.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Ubiquitination of Cyclin A by APC/C:Cdc20 complex"
+        ],
+        "releaseDate": "2005-09-26",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          174184
+        ],
+        "literatureReference": [
+          174075
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 174255,
+        "displayName": "Degradation multiubiquitinated Cyclin A",
+        "stId": "R-HSA-174255",
+        "stIdVersion": "R-HSA-174255.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Degradation multiubiquitinated Cyclin A"
+        ],
+        "releaseDate": "2005-06-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          174184
+        ],
+        "literatureReference": [
+          174075
+        ],
+        "species": [
+          48887
+        ],
+        "category": "omitted",
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

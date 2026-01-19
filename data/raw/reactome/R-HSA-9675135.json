@@ -1,0 +1,582 @@
+{
+  "pathway_id": "R-HSA-9675135",
+  "details": {
+    "dbId": 9675135,
+    "displayName": "Diseases of DNA repair",
+    "stId": "R-HSA-9675135",
+    "stIdVersion": "R-HSA-9675135.6",
+    "created": {
+      "dbId": 9675138,
+      "displayName": "Orlic-Milacic, Marija, 2020-01-31",
+      "dateTime": "2020-01-31 19:03:51",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 9847082,
+      "displayName": "Weiser, Joel, 2023-10-12",
+      "dateTime": "2023-10-12 00:40:25",
+      "note": "Pathway updated date",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": true,
+    "isInferred": false,
+    "maxDepth": 5,
+    "name": [
+      "Diseases of DNA repair"
+    ],
+    "releaseDate": "2020-03-17",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 9676828,
+        "displayName": "Orlic-Milacic, Marija, 2020-02-21",
+        "dateTime": "2020-02-21 15:29:26",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "crossReference": [
+      {
+        "dbId": 12000840,
+        "displayName": "Mondo:0003847",
+        "databaseName": "Mondo",
+        "identifier": "0003847",
+        "url": "https://monarchinitiative.org/MONDO:0003847",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "disease": [
+      {
+        "dbId": 9663832,
+        "displayName": "genetic disease",
+        "databaseName": "DOID",
+        "definition": "A disease that has_material_basis_in genetic variations in the human genome.",
+        "identifier": "630",
+        "name": [
+          "genetic disease"
+        ],
+        "url": "https://www.ebi.ac.uk/ols/ontologies/doid/terms?obo_id=DOID:630",
+        "className": "Disease",
+        "schemaClass": "Disease"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 9707279,
+        "displayName": "Orlic-Milacic, Marija, 2020-11-12",
+        "dateTime": "2020-11-12 13:04:18",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 9676935,
+        "displayName": "Orlic-Milacic, Marija, 2020-02-24",
+        "dateTime": "2020-02-24 15:02:17",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 1643685,
+        "displayName": "Disease",
+        "stId": "R-HSA-1643685",
+        "stIdVersion": "R-HSA-1643685.19",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 11,
+        "name": [
+          "Disease"
+        ],
+        "releaseDate": "2011-12-06",
+        "releaseStatus": "UPDATED",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12000659,
+            "displayName": "Mondo:0000001",
+            "databaseName": "Mondo",
+            "identifier": "0000001",
+            "url": "https://monarchinitiative.org/MONDO:0000001",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2023-06-07",
+        "hasEvent": [
+          9675135
+        ],
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      }
+    ],
+    "figure": [
+      {
+        "dbId": 9698293,
+        "displayName": "/figures/ehld/R-HSA-9675135.svg",
+        "url": "/figures/ehld/R-HSA-9675135.svg",
+        "className": "Figure",
+        "schemaClass": "Figure"
+      }
+    ],
+    "literatureReference": [
+      {
+        "dbId": 9616004,
+        "displayName": "Architecture of inherited susceptibility to common cancer",
+        "title": "Architecture of inherited susceptibility to common cancer",
+        "journal": "Nat. Rev. Cancer",
+        "pages": "353-61",
+        "pubMedIdentifier": 20414203,
+        "volume": 10,
+        "year": 2010,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/20414203",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9676741,
+        "displayName": "DNA Damage and Associated DNA Repair Defects in Disease and Premature Aging",
+        "title": "DNA Damage and Associated DNA Repair Defects in Disease and Premature Aging",
+        "journal": "Am. J. Hum. Genet.",
+        "pages": "237-257",
+        "pubMedIdentifier": 31374202,
+        "volume": 105,
+        "year": 2019,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/31374202",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9616000,
+        "displayName": "Balancing repair and tolerance of DNA damage caused by alkylating agents",
+        "title": "Balancing repair and tolerance of DNA damage caused by alkylating agents",
+        "journal": "Nat. Rev. Cancer",
+        "pages": "104-20",
+        "pubMedIdentifier": 22237395,
+        "volume": 12,
+        "year": 2012,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/22237395",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9616030,
+        "displayName": "Base excision repair capacity in informing healthspan",
+        "title": "Base excision repair capacity in informing healthspan",
+        "journal": "Carcinogenesis",
+        "pages": "2643-52",
+        "pubMedIdentifier": 25355293,
+        "volume": 35,
+        "year": 2014,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/25355293",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9676760,
+        "displayName": "Approaches to diagnose DNA mismatch repair gene defects in cancer",
+        "title": "Approaches to diagnose DNA mismatch repair gene defects in cancer",
+        "journal": "DNA Repair (Amst.)",
+        "pages": "147-154",
+        "pubMedIdentifier": 26708048,
+        "volume": 38,
+        "year": 2016,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/26708048",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9707262,
+        "displayName": "Genetic diversity of tumors with mismatch repair deficiency influences anti-PD-1 immunotherapy response",
+        "title": "Genetic diversity of tumors with mismatch repair deficiency influences anti-PD-1 immunotherapy response",
+        "journal": "Science",
+        "pages": "485-491",
+        "pubMedIdentifier": 31048490,
+        "volume": 364,
+        "year": 2019,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/31048490",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9616021,
+        "displayName": "Polymorphisms in base excision repair genes: Breast cancer risk and individual radiosensitivity",
+        "title": "Polymorphisms in base excision repair genes: Breast cancer risk and individual radiosensitivity",
+        "journal": "World J Clin Oncol",
+        "pages": "874-82",
+        "pubMedIdentifier": 25493225,
+        "volume": 5,
+        "year": 2014,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/25493225",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9676756,
+        "displayName": "Clinical Management and Tumor Surveillance Recommendations of Inherited Mismatch Repair Deficiency in Childhood",
+        "title": "Clinical Management and Tumor Surveillance Recommendations of Inherited Mismatch Repair Deficiency in Childhood",
+        "journal": "Clin. Cancer Res.",
+        "pages": "e32-e37",
+        "pubMedIdentifier": 28572265,
+        "volume": 23,
+        "year": 2017,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/28572265",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9707154,
+        "displayName": "DNA strand break repair and human genetic disease",
+        "title": "DNA strand break repair and human genetic disease",
+        "journal": "Annu Rev Genomics Hum Genet",
+        "pages": "37-55",
+        "pubMedIdentifier": 17887919,
+        "volume": 8,
+        "year": 2007,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/17887919",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9676757,
+        "displayName": "Review: Clinical aspects of hereditary DNA Mismatch repair gene mutations",
+        "title": "Review: Clinical aspects of hereditary DNA Mismatch repair gene mutations",
+        "journal": "DNA Repair (Amst.)",
+        "pages": "155-162",
+        "pubMedIdentifier": 26746812,
+        "volume": 38,
+        "year": 2016,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/26746812",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9616017,
+        "displayName": "Single nucleotide polymorphisms in DNA glycosylases: From function to disease",
+        "title": "Single nucleotide polymorphisms in DNA glycosylases: From function to disease",
+        "journal": "Free Radic. Biol. Med.",
+        "pages": "278-291",
+        "pubMedIdentifier": 27932076,
+        "volume": 107,
+        "year": 2017,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/27932076",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9707158,
+        "displayName": "DNA double-strand break repair pathway choice - from basic biology to clinical exploitation",
+        "title": "DNA double-strand break repair pathway choice - from basic biology to clinical exploitation",
+        "journal": "Cell Cycle",
+        "pages": "1423-1434",
+        "pubMedIdentifier": 31116084,
+        "volume": 18,
+        "year": 2019,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/31116084",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9707157,
+        "displayName": "Monogenic Diseases of DNA Repair",
+        "title": "Monogenic Diseases of DNA Repair",
+        "journal": "N Engl J Med",
+        "pages": "1868-1876",
+        "pubMedIdentifier": 29117491,
+        "volume": 377,
+        "year": 2017,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/29117491",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9676755,
+        "displayName": "DNA mismatch repair in cancer",
+        "title": "DNA mismatch repair in cancer",
+        "journal": "Pharmacol. Ther.",
+        "pages": "45-62",
+        "pubMedIdentifier": 29669262,
+        "volume": 189,
+        "year": 2018,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/29669262",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 9707277,
+        "displayName": "D'Eustachio, Peter, 2020-11-11",
+        "dateTime": "2020-11-11 00:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 9676934,
+        "displayName": "D'Eustachio, Peter, 2020-02-24",
+        "dateTime": "2020-02-24 14:45:31",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 9676742,
+        "displayName": "Germline and somatic defects in genes that encode proteins t...",
+        "text": "Germline and somatic defects in genes that encode proteins that participate in DNA repair give rise to genetic instability that can lead to malignant transformation or trigger cellular senescence or apoptosis. Germline defects in DNA repair genes are an underlying cause of familial cancer syndromes and premature ageing syndromes. Somatic defects in DNA repair genes are frequently found in tumors. For review, please refer to Tiwari and Wilson 2019.<br><br>We have so far annotated diseases of mismatch repair, diseases of base excision repair and diseases of DNA double-strand break repair.<br><br>Defects in mammalian DNA mismatch repair (MMR) genes (MLH1, PMS2, MSH2, and MSH6) result in microsatellite instability (MSI) and reduced fidelity during replication and repair steps. Defective variants of MMR genes are associated with sporadic cancers with hypermutation phenotypes as well as hereditary cancer syndromes such as Lynch syndrome (hereditary non-polyposis colorectal cancer) and constitutional mismatch repair deficiency syndrome (CMMRD). MSI is an important predictor of sensitivity to cancer immunotherapy as the high mutational burden renders MSI tumors immunogenic and sensitive to programmed cell death-1 (PD-1) immune checkpoint inhibitors (Mandal et al. 2019). For review, please refer to Pena-Diaz and Rasmussen 2016, Sijmons and Hofstra 2016, Tabori et al. 2017, Baretti and Le 2018.<br><br>Germline mutations, single nucleotide polymorphisms (SNPs) and somatic mutations in several genes involved in base excision repair (BER), a DNA repair pathway where a damaged DNA base is excised and replaced with a correct base, are involved in the development of cancer and several oxidative stress-related diseases. For review, please refer to Fu et al. 2012, Fletcher and Houlston 2010, Brenerman et al. 2014, Patrono et al. 2014, and D'Errico et al. 2017.<br><br>Germline mutations in genes involved in repair of DNA double-strand breaks (DSBs) are the underlying cause of several cancer predisposition syndromes, some of which also encompass developmental disorders associated with immune dysfunction, radiosensitivity and neurodegeneration. Somatic mutations in genes involved in DSB repair also occur in sporadic cancers. For review, please refer to McKinnon and Caldecott 2007, Keijzers et al. 2017, and Jachimowicz et al. 2019.",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9846827,
+        "displayName": "Update Tracker - [Pathway:9675135] Diseases of DNA repair - v83:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          9675135
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9775806,
+        "displayName": "Update Tracker - [Pathway:9675135] Diseases of DNA repair - v78:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          9675135
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9776122,
+        "displayName": "Update Tracker - [Pathway:9675135] Diseases of DNA repair - v77:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          9675135
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9774982,
+        "displayName": "Update Tracker - [Pathway:9675135] Diseases of DNA repair - v80:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          9675135
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9776507,
+        "displayName": "Update Tracker - [Pathway:9675135] Diseases of DNA repair - v75:[addHasEvent, addLiteratureReference, modifyText]",
+        "action": [
+          "addHasEvent",
+          "addLiteratureReference",
+          "modifyText"
+        ],
+        "updatedInstance": [
+          9675135
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9776731,
+        "displayName": "Update Tracker - [Pathway:9675135] Diseases of DNA repair - v74:[modifyText]",
+        "action": [
+          "modifyText"
+        ],
+        "updatedInstance": [
+          9675135
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": true,
+    "hasEHLD": true,
+    "lastUpdatedDate": "2022-12-07",
+    "hasEvent": [
+      {
+        "dbId": 5423599,
+        "displayName": "Diseases of Mismatch Repair (MMR)",
+        "stId": "R-HSA-5423599",
+        "stIdVersion": "R-HSA-5423599.5",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "Diseases of Mismatch Repair (MMR)"
+        ],
+        "releaseDate": "2017-03-27",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12000628,
+            "displayName": "Mondo:0004992",
+            "databaseName": "Mondo",
+            "identifier": "0004992",
+            "url": "https://monarchinitiative.org/MONDO:0004992",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          9675135
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5633013,
+            "displayName": "Molecular models for the tissue specificity of DNA mismatch repair-deficient carcinogenesis",
+            "title": "Molecular models for the tissue specificity of DNA mismatch repair-deficient carcinogenesis",
+            "journal": "Nucleic Acids Res.",
+            "pages": "840-52",
+            "pubMedIdentifier": 16464822,
+            "volume": 34,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16464822",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/R-HSA-5423599.1",
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2022-04-07",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 9605308,
+        "displayName": "Diseases of Base Excision Repair",
+        "stId": "R-HSA-9605308",
+        "stIdVersion": "R-HSA-9605308.6",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "Diseases of Base Excision Repair"
+        ],
+        "releaseDate": "2018-09-12",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "eventOf": [
+          9675135
+        ],
+        "literatureReference": [
+          9616004,
+          9616000,
+          9616030,
+          9616021,
+          9616017
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2023-06-07",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 9675136,
+        "displayName": "Diseases of DNA Double-Strand Break Repair",
+        "stId": "R-HSA-9675136",
+        "stIdVersion": "R-HSA-9675136.4",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "Diseases of DNA Double-Strand Break Repair"
+        ],
+        "releaseDate": "2020-12-08",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "eventOf": [
+          9675135
+        ],
+        "literatureReference": [
+          9707154,
+          9707158,
+          9707157
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2022-12-07",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

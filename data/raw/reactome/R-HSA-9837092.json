@@ -1,0 +1,710 @@
+{
+  "pathway_id": "R-HSA-9837092",
+  "details": {
+    "dbId": 9837092,
+    "displayName": "FASTK family proteins regulate processing and stability of mitochondrial RNAs",
+    "stId": "R-HSA-9837092",
+    "stIdVersion": "R-HSA-9837092.1",
+    "created": {
+      "dbId": 9837086,
+      "displayName": "May, Bruce, 2023-06-08",
+      "dateTime": "2023-06-08 19:23:39",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 9841153,
+      "displayName": "May, Bruce, 2023-08-09",
+      "dateTime": "2023-08-09 14:53:39",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "FASTK family proteins regulate processing and stability of mitochondrial RNAs"
+    ],
+    "releaseDate": "2023-09-13",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 9837077,
+        "displayName": "May, Bruce, 2023-06-08",
+        "dateTime": "2023-06-08 15:39:43",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 5460,
+        "displayName": "mitochondrial matrix",
+        "accession": "0005759",
+        "databaseName": "GO",
+        "definition": "The gel-like material, with considerable fine structure, that lies in the matrix space, or lumen, of a mitochondrion. It contains the enzymes of the tricarboxylic acid cycle and, in some organisms, the enzymes concerned with fatty acid oxidation.",
+        "name": "mitochondrial matrix",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005759",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      9837077
+    ],
+    "eventOf": [
+      {
+        "dbId": 9836573,
+        "displayName": "Mitochondrial RNA degradation",
+        "stId": "R-HSA-9836573",
+        "stIdVersion": "R-HSA-9836573.1",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "Mitochondrial RNA degradation"
+        ],
+        "releaseDate": "2023-09-13",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 9837088,
+            "displayName": "The FASTK family of proteins: emerging regulators of mitochondrial RNA biology",
+            "title": "The FASTK family of proteins: emerging regulators of mitochondrial RNA biology",
+            "journal": "Nucleic Acids Res",
+            "pages": "10941-10947",
+            "pubMedIdentifier": 29036396,
+            "volume": 45,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29036396",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 6798648,
+            "displayName": "The post-transcriptional life of mammalian mitochondrial RNA",
+            "title": "The post-transcriptional life of mammalian mitochondrial RNA",
+            "journal": "Biochem. J.",
+            "pages": "357-73",
+            "pubMedIdentifier": 22642575,
+            "volume": 444,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22642575",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9836939,
+            "displayName": "Controlling the mitochondrial antisense - role of the SUV3-PNPase complex and its co-factor GRSF1 in mitochondrial RNA surveillance",
+            "title": "Controlling the mitochondrial antisense - role of the SUV3-PNPase complex and its co-factor GRSF1 in mitochondrial RNA surveillance",
+            "journal": "Mol Cell Oncol",
+            "pages": "e1516452",
+            "pubMedIdentifier": 30525095,
+            "volume": 5,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/30525095",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9837322,
+            "displayName": "Human Mitochondrial RNA Processing and Modifications: Overview",
+            "title": "Human Mitochondrial RNA Processing and Modifications: Overview",
+            "journal": "Int J Mol Sci",
+            "pubMedIdentifier": 34360765,
+            "volume": 22,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/34360765",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9837325,
+            "displayName": "RNA turnover in human mitochondria: more questions than answers?",
+            "title": "RNA turnover in human mitochondria: more questions than answers?",
+            "journal": "Biochim Biophys Acta",
+            "pages": "1066-70",
+            "pubMedIdentifier": 20117077,
+            "volume": 1797,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20117077",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9837036,
+            "displayName": "LRPPRC-mediated folding of the mitochondrial transcriptome",
+            "title": "LRPPRC-mediated folding of the mitochondrial transcriptome",
+            "journal": "Nat Commun",
+            "pages": "1532",
+            "pubMedIdentifier": 29146908,
+            "volume": 8,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29146908",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9836940,
+            "displayName": "Purified human SUV3p exhibits multiple-substrate unwinding activity upon conformational change",
+            "title": "Purified human SUV3p exhibits multiple-substrate unwinding activity upon conformational change",
+            "journal": "Biochemistry",
+            "pages": "4781-90",
+            "pubMedIdentifier": 15096047,
+            "volume": 43,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15096047",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 6792957,
+            "displayName": "Mitochondrial transcript maturation and its disorders",
+            "title": "Mitochondrial transcript maturation and its disorders",
+            "journal": "J. Inherit. Metab. Dis.",
+            "pages": "655-80",
+            "pubMedIdentifier": 26016801,
+            "volume": 38,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/26016801",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9840865,
+            "displayName": "LRPPRC is necessary for polyadenylation and coordination of translation of mitochondrial mRNAs",
+            "title": "LRPPRC is necessary for polyadenylation and coordination of translation of mitochondrial mRNAs",
+            "journal": "EMBO J",
+            "pages": "443-56",
+            "pubMedIdentifier": 22045337,
+            "volume": 31,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22045337",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9836579,
+            "displayName": "Human mitochondrial SUV3 and polynucleotide phosphorylase form a 330-kDa heteropentamer to cooperatively degrade double-stranded RNA with a 3'-to-5' directionality",
+            "title": "Human mitochondrial SUV3 and polynucleotide phosphorylase form a 330-kDa heteropentamer to cooperatively degrade double-stranded RNA with a 3'-to-5' directionality",
+            "journal": "J Biol Chem",
+            "pages": "20812-21",
+            "pubMedIdentifier": 19509288,
+            "volume": 284,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19509288",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9840866,
+            "displayName": "Long noncoding RNAs are generated from the mitochondrial genome and regulated by nuclear-encoded proteins",
+            "title": "Long noncoding RNAs are generated from the mitochondrial genome and regulated by nuclear-encoded proteins",
+            "journal": "RNA",
+            "pages": "2085-93",
+            "pubMedIdentifier": 22028365,
+            "volume": 17,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22028365",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9837284,
+            "displayName": "Transcription, Processing, and Decay of Mitochondrial RNA in Health and Disease",
+            "title": "Transcription, Processing, and Decay of Mitochondrial RNA in Health and Disease",
+            "journal": "Int J Mol Sci",
+            "pubMedIdentifier": 31064115,
+            "volume": 20,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/31064115",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9836838,
+            "displayName": "Human REXO2 controls short mitochondrial RNAs generated by mtRNA processing and decay machinery to prevent accumulation of double-stranded RNA",
+            "title": "Human REXO2 controls short mitochondrial RNAs generated by mtRNA processing and decay machinery to prevent accumulation of double-stranded RNA",
+            "journal": "Nucleic Acids Res",
+            "pages": "5572-5590",
+            "pubMedIdentifier": 32365187,
+            "volume": 48,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/32365187",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9836985,
+            "displayName": "Dedicated surveillance mechanism controls G-quadruplex forming non-coding RNAs in human mitochondria",
+            "title": "Dedicated surveillance mechanism controls G-quadruplex forming non-coding RNAs in human mitochondria",
+            "journal": "Nat Commun",
+            "pages": "2558",
+            "pubMedIdentifier": 29967381,
+            "volume": 9,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29967381",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9837048,
+            "displayName": "LRPPRC and SLIRP interact in a ribonucleoprotein complex that regulates posttranscriptional gene expression in mitochondria",
+            "title": "LRPPRC and SLIRP interact in a ribonucleoprotein complex that regulates posttranscriptional gene expression in mitochondria",
+            "journal": "Mol Biol Cell",
+            "pages": "1315-23",
+            "pubMedIdentifier": 20200222,
+            "volume": 21,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20200222",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9837373,
+            "displayName": "Mitochondrial Gene Expression and Beyond-Novel Aspects of Cellular Physiology",
+            "title": "Mitochondrial Gene Expression and Beyond-Novel Aspects of Cellular Physiology",
+            "journal": "Cells",
+            "pubMedIdentifier": 31861673,
+            "volume": 9,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/31861673",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9840863,
+            "displayName": "Organization and expression of the mammalian mitochondrial genome",
+            "title": "Organization and expression of the mammalian mitochondrial genome",
+            "journal": "Nat Rev Genet",
+            "pages": "606-623",
+            "pubMedIdentifier": 35459860,
+            "volume": 23,
+            "year": 2022,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/35459860",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9836831,
+            "displayName": "REXO2 is an oligoribonuclease active in human mitochondria",
+            "title": "REXO2 is an oligoribonuclease active in human mitochondria",
+            "journal": "PLoS One",
+            "pages": "e64670",
+            "pubMedIdentifier": 23741365,
+            "volume": 8,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23741365",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 6787374,
+            "displayName": "The human mitochondrial transcriptome",
+            "title": "The human mitochondrial transcriptome",
+            "journal": "Cell",
+            "pages": "645-58",
+            "pubMedIdentifier": 21854988,
+            "volume": 146,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21854988",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9837246,
+            "displayName": "Crystal structure of human polynucleotide phosphorylase: insights into its domain function in RNA binding and degradation",
+            "title": "Crystal structure of human polynucleotide phosphorylase: insights into its domain function in RNA binding and degradation",
+            "journal": "Nucleic Acids Res",
+            "pages": "4146-57",
+            "pubMedIdentifier": 22210891,
+            "volume": 40,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22210891",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9837009,
+            "displayName": "The mitochondrial RNA-binding protein GRSF1 localizes to RNA granules and is required for posttranscriptional mitochondrial gene expression",
+            "title": "The mitochondrial RNA-binding protein GRSF1 localizes to RNA granules and is required for posttranscriptional mitochondrial gene expression",
+            "journal": "Cell Metab",
+            "pages": "386-98",
+            "pubMedIdentifier": 23473033,
+            "volume": 17,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23473033",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9837047,
+            "displayName": "LRPPRC/SLIRP suppresses PNPase-mediated mRNA decay and promotes polyadenylation in human mitochondria",
+            "title": "LRPPRC/SLIRP suppresses PNPase-mediated mRNA decay and promotes polyadenylation in human mitochondria",
+            "journal": "Nucleic Acids Res",
+            "pages": "8033-47",
+            "pubMedIdentifier": 22661577,
+            "volume": 40,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22661577",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "hasEvent": [
+          9837092
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 2266375,
+      "displayName": "regulation of mitochondrial mRNA stability",
+      "accession": "0044528",
+      "databaseName": "GO",
+      "definition": "Any process that modulates the propensity of mitochondrial mRNA molecules to degradation. Includes processes that both stabilize and destabilize mitochondrial mRNAs.",
+      "name": "regulation of mitochondrial mRNA stability",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0044528",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 9837181,
+        "displayName": "Functional genomic analysis of human mitochondrial RNA processing",
+        "title": "Functional genomic analysis of human mitochondrial RNA processing",
+        "journal": "Cell Rep",
+        "pages": "918-31",
+        "pubMedIdentifier": 24746820,
+        "volume": 7,
+        "year": 2014,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/24746820",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9837199,
+        "displayName": "FASTKD1 and FASTKD4 have opposite effects on expression of specific mitochondrial RNAs, depending upon their endonuclease-like RAP domain",
+        "title": "FASTKD1 and FASTKD4 have opposite effects on expression of specific mitochondrial RNAs, depending upon their endonuclease-like RAP domain",
+        "journal": "Nucleic Acids Res",
+        "pages": "6135-6146",
+        "pubMedIdentifier": 28335001,
+        "volume": 45,
+        "year": 2017,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/28335001",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9837183,
+        "displayName": "Role of FAST Kinase Domains 3 (FASTKD3) in Post-transcriptional Regulation of Mitochondrial Gene Expression",
+        "title": "Role of FAST Kinase Domains 3 (FASTKD3) in Post-transcriptional Regulation of Mitochondrial Gene Expression",
+        "journal": "J Biol Chem",
+        "pages": "25877-25887",
+        "pubMedIdentifier": 27789713,
+        "volume": 291,
+        "year": 2016,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/27789713",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9837150,
+        "displayName": "Insights into RNA biology from an atlas of mammalian mRNA-binding proteins",
+        "title": "Insights into RNA biology from an atlas of mammalian mRNA-binding proteins",
+        "journal": "Cell",
+        "pages": "1393-406",
+        "pubMedIdentifier": 22658674,
+        "volume": 149,
+        "year": 2012,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/22658674",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9837169,
+        "displayName": "The mRNA-bound proteome and its global occupancy profile on protein-coding transcripts",
+        "title": "The mRNA-bound proteome and its global occupancy profile on protein-coding transcripts",
+        "journal": "Mol Cell",
+        "pages": "674-90",
+        "pubMedIdentifier": 22681889,
+        "volume": 46,
+        "year": 2012,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/22681889",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      9837088,
+      {
+        "dbId": 9837155,
+        "displayName": "FASTKD2 is an RNA-binding protein required for mitochondrial RNA processing and translation",
+        "title": "FASTKD2 is an RNA-binding protein required for mitochondrial RNA processing and translation",
+        "journal": "RNA",
+        "pages": "1873-84",
+        "pubMedIdentifier": 26370583,
+        "volume": 21,
+        "year": 2015,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/26370583",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9837093,
+        "displayName": "A mitochondria-specific isoform of FASTK is present in mitochondrial RNA granules and regulates gene expression and function",
+        "title": "A mitochondria-specific isoform of FASTK is present in mitochondrial RNA granules and regulates gene expression and function",
+        "journal": "Cell Rep",
+        "pages": "1110-21",
+        "pubMedIdentifier": 25704814,
+        "volume": 10,
+        "year": 2015,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/25704814",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9837204,
+        "displayName": "The FASTK family proteins fine-tune mitochondrial RNA processing",
+        "title": "The FASTK family proteins fine-tune mitochondrial RNA processing",
+        "journal": "PLoS Genet",
+        "pages": "e1009873",
+        "pubMedIdentifier": 34748562,
+        "volume": 17,
+        "year": 2021,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/34748562",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9837188,
+        "displayName": "A pseudouridine synthase module is essential for mitochondrial protein synthesis and cell viability",
+        "title": "A pseudouridine synthase module is essential for mitochondrial protein synthesis and cell viability",
+        "journal": "EMBO Rep",
+        "pages": "28-38",
+        "pubMedIdentifier": 27974379,
+        "volume": 18,
+        "year": 2017,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/27974379",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9837159,
+        "displayName": "Mitochondrial RNA Granules Are Centers for Posttranscriptional RNA Processing and Ribosome Biogenesis",
+        "title": "Mitochondrial RNA Granules Are Centers for Posttranscriptional RNA Processing and Ribosome Biogenesis",
+        "journal": "Cell Rep",
+        "pages": "920-932",
+        "pubMedIdentifier": 25683715,
+        "volume": 10,
+        "year": 2015,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/25683715",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9837174,
+        "displayName": "Fast kinase domain-containing protein 3 is a mitochondrial protein essential for cellular respiration",
+        "title": "Fast kinase domain-containing protein 3 is a mitochondrial protein essential for cellular respiration",
+        "journal": "Biochem Biophys Res Commun",
+        "pages": "440-6",
+        "pubMedIdentifier": 20869947,
+        "volume": 401,
+        "year": 2010,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/20869947",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 9841151,
+        "displayName": "Anonymous, Reviewer, 2023-08-09",
+        "dateTime": "2023-08-09 14:41:59",
+        "note": "The reviewer asked to remain anonymous.",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 9837141,
+        "displayName": "Fas-activated serine/threonine kinase (FASTK) and its homolo...",
+        "text": "Fas-activated serine/threonine kinase (FASTK) and its homologs FASTKD1-5 each contain three conserved domains (FAST_1, FAST_2, and RAP) that bind RNA (Castello et al. 2012, Baltz et al. 2012). FASTKD1-5 and the short isoform of FASTK localize to mitochondria where they participate in regulating the processing and stability of RNA (Simarro et al. 2010, reviewed in Jourdain et al. 2017).<br>FASTK interacts with the 3' end of the MT-ND6 mRNA and protects the mRNA from degradation by the degradosome, SUPV3L1:PNPT1 (Jourdain et al. 2015). The MT-ND6 mRNA is unusual in being processed from the large L-strand precursor without flanking tRNA genes and thus without canonical processing by RNAse P and RNase Z. FASTK may, therefore, participate in an uncharacterized non-canonical mechanism of RNA processing or protect 3' ends produced by such a mechanism.<br>FASTKD1 acts to reduce the abundance of the MT-ND3 mRNA by an uncharacterized mechanism (Boehm et al. 2017).<br>FASTKD2 binds the 16S rRNA and the MT-ND6 mRNA and participates in their processing and expression (Antonicka and Shoubridge 2015, Popow et al. 2015). FASTKD2 interacts with several mitochondrial proteins including MTERFD1, TRUB2, WBSCR16, and NGRN (Antonicka et al. 2017). <br>FASTKD3 increases levels of five mitochondrial mRNAs (MT-ND2, MT-ND3, MT-CYB, MT-CO2, and the MT-ATP8/6 bicistronic mRNA) and increases translation of MT-CO1 mRNA through uncharacterized mechanisms (Boehm et al. 2016, Ohkubo et al. 2021).<br>TBRG4 (FASTKD4) binds most RNAs transcribed from the H-strand and enhances the expression levels of MT-ATP8/6, MT-CO1, MT-CO2, MT-CO3, MT-ND3, MT-CYB, and MT-ND5 mRNAs (Wolf and Mootha 2014, Boehm et al. 2017, Ohkubo et al. 2021). TBRG4 stabilizes MT-CO1, MT-ND3, and MT-CO2 mRNAs and assists the processing of MT-ND5 and MT-CYB mRNAs (Boehm et al. 2017, Ohkubo et al. 2021).<br>FASTKD5 binds 12S rRNA and all mRNAs except MT-ND3 and reduces levels of MT-ATP8/6, MT-CO1, MT-CO3, MT-ND5, and MT-CYB mRNAs (Antonicka and Shoubridge 2015, Ohkubo et al. 2021). .",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "previousReviewStatus": {
+      "dbId": 9821383,
+      "displayName": "three stars",
+      "definition": "internally reviewed",
+      "name": [
+        "three stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "hasEvent": [
+      {
+        "dbId": 9837087,
+        "displayName": "FASTK binds MT-ND6 mRNA",
+        "stId": "R-HSA-9837087",
+        "stIdVersion": "R-HSA-9837087.1",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "FASTK binds MT-ND6 mRNA"
+        ],
+        "releaseDate": "2023-09-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9837092
+        ],
+        "literatureReference": [
+          9837093
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9837212,
+        "displayName": "FASTKD2 binds 16S rRNA and MT-ND6 mRNA",
+        "stId": "R-HSA-9837212",
+        "stIdVersion": "R-HSA-9837212.1",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "FASTKD2 binds 16S rRNA and MT-ND6 mRNA"
+        ],
+        "releaseDate": "2023-09-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9837092
+        ],
+        "literatureReference": [
+          9837155,
+          9837159
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9837149,
+        "displayName": "TBRG4 (FASTKD4) binds mitochondrial rRNAs and mRNAs",
+        "stId": "R-HSA-9837149",
+        "stIdVersion": "R-HSA-9837149.1",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "TBRG4 (FASTKD4) binds mitochondrial rRNAs and mRNAs",
+          "TBRG4 (FASTKD4) binds 12S rRNA,16S rRNA, MT-ATP6 mRNA, MTCO1,2,3 mRNA,MT-CYB mRNA,MT-ND1,2,3,4,5,6 mRNA"
+        ],
+        "releaseDate": "2023-09-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9837092
+        ],
+        "literatureReference": [
+          9837181,
+          9837199,
+          9837204
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9837179,
+        "displayName": "FASTKD5 binds 12S rRNA and mitochondrial mRNAs",
+        "stId": "R-HSA-9837179",
+        "stIdVersion": "R-HSA-9837179.1",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "FASTKD5 binds 12S rRNA and mitochondrial mRNAs"
+        ],
+        "releaseDate": "2023-09-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9837092
+        ],
+        "literatureReference": [
+          9837159
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

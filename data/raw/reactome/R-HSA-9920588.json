@@ -1,0 +1,1515 @@
+{
+  "pathway_id": "R-HSA-9920588",
+  "details": {
+    "dbId": 9920588,
+    "displayName": "Dengue virus activates/modulates innate and adaptive immune responses",
+    "stId": "R-HSA-9920588",
+    "stIdVersion": "R-HSA-9920588.1",
+    "created": {
+      "dbId": 9920605,
+      "displayName": "Stephan, Ralf, 2024-09-02",
+      "dateTime": "2024-09-02 10:50:46",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 9970472,
+      "displayName": "Stephan, Ralf, 2025-10-30",
+      "dateTime": "2025-10-30 11:30:05",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": true,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "Dengue virus activates/modulates innate and adaptive immune responses"
+    ],
+    "releaseDate": "2025-12-08",
+    "releaseStatus": "NEW",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 9920565,
+        "displayName": "Stephan, Ralf, 2024-09-01",
+        "dateTime": "2024-09-01 10:25:38",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "crossReference": [
+      {
+        "dbId": 12000706,
+        "displayName": "Mondo:0005502",
+        "databaseName": "Mondo",
+        "identifier": "0005502",
+        "url": "https://monarchinitiative.org/MONDO:0005502",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "disease": [
+      {
+        "dbId": 3244610,
+        "displayName": "dengue disease",
+        "databaseName": "DOID",
+        "definition": "A viral infectious disease that results_in infection, has_material_basis_in Dengue virus [NCBITaxon:12637] with four serotypes (Dengue virus 1, 2, 3 and 4), which are transmitted_by Aedes mosquito bite. The infection has_symptom fever, has_symptom severe headache, has_symptom severe pain behind the eyes, has_symptom joint pain, has_symptom muscle and bone pain, has_symptom rash, and has_symptom mild bleeding.",
+        "identifier": "12205",
+        "name": [
+          "dengue disease"
+        ],
+        "synonym": [
+          "breakbone fever",
+          "Dengue Fever",
+          "classic dengue"
+        ],
+        "url": "https://www.ebi.ac.uk/ols/ontologies/doid/terms?obo_id=DOID:12205",
+        "className": "Disease",
+        "schemaClass": "Disease"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 9970471,
+        "displayName": "Stephan, Ralf, 2025-10-30",
+        "dateTime": "2025-10-30 11:24:47",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 9918481,
+        "displayName": "Dengue Virus-Host Interactions",
+        "stId": "R-HSA-9918481",
+        "stIdVersion": "R-HSA-9918481.1",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "Dengue Virus-Host Interactions"
+        ],
+        "releaseDate": "2025-12-08",
+        "releaseStatus": "NEW",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000706
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9922148,
+            "displayName": "Genome-wide approaches to unravelling host-virus interactions in Dengue and Zika infections",
+            "title": "Genome-wide approaches to unravelling host-virus interactions in Dengue and Zika infections",
+            "journal": "Curr Opin Virol",
+            "pages": "29-38",
+            "pubMedIdentifier": 30576956,
+            "volume": 34,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/30576956",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9921870,
+            "displayName": "Comparative Flavivirus-Host Protein Interaction Mapping Reveals Mechanisms of Dengue and Zika Virus Pathogenesis",
+            "title": "Comparative Flavivirus-Host Protein Interaction Mapping Reveals Mechanisms of Dengue and Zika Virus Pathogenesis",
+            "journal": "Cell",
+            "pages": "1931-1945.e18",
+            "pubMedIdentifier": 30550790,
+            "volume": 175,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/30550790",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9922141,
+            "displayName": "Non-Canonical Roles of Dengue Virus Non-Structural Proteins",
+            "title": "Non-Canonical Roles of Dengue Virus Non-Structural Proteins",
+            "journal": "Viruses",
+            "pubMedIdentifier": 28335410,
+            "volume": 9,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28335410",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9922156,
+            "displayName": "DenvInt: A database of protein-protein interactions between dengue virus and its hosts",
+            "title": "DenvInt: A database of protein-protein interactions between dengue virus and its hosts",
+            "journal": "PLoS Negl Trop Dis",
+            "pages": "e0005879",
+            "pubMedIdentifier": 29049286,
+            "volume": 11,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29049286",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9922170,
+            "displayName": "DenHunt - A Comprehensive Database of the Intricate Network of Dengue-Human Interactions",
+            "title": "DenHunt - A Comprehensive Database of the Intricate Network of Dengue-Human Interactions",
+            "journal": "PLoS Negl Trop Dis",
+            "pages": "e0004965",
+            "pubMedIdentifier": 27618709,
+            "volume": 10,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27618709",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "hasEvent": [
+          9920588
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 258475,
+      "displayName": "symbiont-mediated perturbation of host immune response",
+      "accession": "0052553",
+      "databaseName": "GO",
+      "definition": "A process in which a symbiont alters or subverts the immune response of the host organism; the immune response is any immune system process that functions in the calibrated response of an organism to a potential internal or invasive threat. The host is defined as the larger of the organisms involved in a symbiotic interaction.",
+      "name": "symbiont-mediated perturbation of host immune response",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0052553",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 9920594,
+        "displayName": "Dengue and the Lectin Pathway of the Complement System",
+        "title": "Dengue and the Lectin Pathway of the Complement System",
+        "journal": "Viruses",
+        "pubMedIdentifier": 34202570,
+        "volume": 13,
+        "year": 2021,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/34202570",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9920607,
+        "displayName": "Inhibition of type I interferon induction and signalling by mosquito-borne flaviviruses",
+        "title": "Inhibition of type I interferon induction and signalling by mosquito-borne flaviviruses",
+        "journal": "Cell Microbiol",
+        "pubMedIdentifier": 28273394,
+        "volume": 19,
+        "year": 2017,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/28273394",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9920590,
+        "displayName": "Dengue Virus Control of Type I IFN Responses: A History of Manipulation and Control",
+        "title": "Dengue Virus Control of Type I IFN Responses: A History of Manipulation and Control",
+        "journal": "J Interferon Cytokine Res",
+        "pages": "421-30",
+        "pubMedIdentifier": 25629430,
+        "volume": 35,
+        "year": 2015,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/25629430",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9920589,
+        "displayName": "Dengue virus and the complement alternative pathway",
+        "title": "Dengue virus and the complement alternative pathway",
+        "journal": "FEBS Lett",
+        "pages": "2543-2555",
+        "pubMedIdentifier": 31943152,
+        "volume": 594,
+        "year": 2020,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/31943152",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9920620,
+        "displayName": "How Dengue Virus Circumvents Innate Immunity",
+        "title": "How Dengue Virus Circumvents Innate Immunity",
+        "journal": "Front Immunol",
+        "pages": "2860",
+        "pubMedIdentifier": 30564245,
+        "volume": 9,
+        "year": 2018,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/30564245",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9920619,
+        "displayName": "The Interplay between Dengue Virus and the Human Innate Immune System: A Game of Hide and Seek",
+        "title": "The Interplay between Dengue Virus and the Human Innate Immune System: A Game of Hide and Seek",
+        "journal": "Vaccines (Basel)",
+        "pubMedIdentifier": 31658677,
+        "volume": 7,
+        "year": 2019,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/31658677",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9920586,
+        "displayName": "Flaviviruses: Innate Immunity, Inflammasome Activation, Inflammatory Cell Death, and Cytokines",
+        "title": "Flaviviruses: Innate Immunity, Inflammasome Activation, Inflammatory Cell Death, and Cytokines",
+        "journal": "Front Immunol",
+        "pages": "829433",
+        "pubMedIdentifier": 35154151,
+        "volume": 13,
+        "year": 2022,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/35154151",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9920585,
+        "displayName": "Innate and adaptive immune evasion by dengue virus",
+        "title": "Innate and adaptive immune evasion by dengue virus",
+        "journal": "Front Cell Infect Microbiol",
+        "pages": "1004608",
+        "pubMedIdentifier": 36189361,
+        "volume": 12,
+        "year": 2022,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/36189361",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "relatedSpecies": [
+      {
+        "dbId": 3244621,
+        "displayName": "Dengue virus type 2",
+        "name": [
+          "Dengue virus type 2"
+        ],
+        "taxId": "11060",
+        "crossReference": [
+          {
+            "dbId": 5617201,
+            "displayName": "NCBI Taxonomy:11060",
+            "databaseName": "NCBI Taxonomy",
+            "identifier": "11060",
+            "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=11060",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "abbreviation": "DVI",
+        "className": "Species",
+        "schemaClass": "Species"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 9970204,
+        "displayName": "Mansur, Daniel Santos, 2025-10-29",
+        "dateTime": "2025-10-29 09:19:06",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 9970439,
+        "displayName": "Roque Ascenção, Fernando, 2025-10-29",
+        "dateTime": "2025-10-29 14:37:08",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 9920611,
+        "displayName": "Dengue virus nonstructural protein NS1 interacts with severa...",
+        "text": "Dengue virus nonstructural protein NS1 interacts with several parts of the complement system. In addition, nonstructural proteins, as well as prM and C, bind factors of the host's type I interferon antiviral response (reviewed in Ramirez & Urcuqui-Inchima, 2015; Cumberworth et al. 2017). The overall picture is known from many expression studies. For general reviews about DENV subversion of innate immunity see Kao et al., 2018; Tremblay et al., 2019; Carr et al., 2020; Kraivong et al., 2021; Pan et al., 2022. DENV also employs various strategies to evade the adaptive immune system, including antigenic variation and inhibition of antigen presentation (reviewed in Lee et al., 2022).",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "previousReviewStatus": {
+      "dbId": 9821383,
+      "displayName": "three stars",
+      "definition": "internally reviewed",
+      "name": [
+        "three stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "hasDiagram": true,
+    "hasEHLD": false,
+    "hasEvent": [
+      {
+        "dbId": 9947771,
+        "displayName": "Dengue virion binds CLEC5A",
+        "stId": "R-HSA-9947771",
+        "stIdVersion": "R-HSA-9947771.1",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Dengue virion binds CLEC5A"
+        ],
+        "releaseDate": "2025-12-08",
+        "releaseStatus": "NEW",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000706
+        ],
+        "eventOf": [
+          9920588
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9947784,
+            "displayName": "Structural flexibility of the macrophage dengue virus receptor CLEC5A: implications for ligand binding and signaling",
+            "title": "Structural flexibility of the macrophage dengue virus receptor CLEC5A: implications for ligand binding and signaling",
+            "journal": "J Biol Chem",
+            "pages": "24208-18",
+            "pubMedIdentifier": 21566123,
+            "volume": 286,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21566123",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2426398,
+            "displayName": "CLEC5A is critical for dengue-virus-induced lethal disease",
+            "title": "CLEC5A is critical for dengue-virus-induced lethal disease",
+            "journal": "Nature",
+            "pages": "672-6",
+            "pubMedIdentifier": 18496526,
+            "volume": 453,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18496526",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9948205,
+            "displayName": "CLEC2 and CLEC5A: Pathogenic Host Factors in Acute Viral Infections",
+            "title": "CLEC2 and CLEC5A: Pathogenic Host Factors in Acute Viral Infections",
+            "journal": "Front Immunol",
+            "pages": "2867",
+            "pubMedIdentifier": 31867016,
+            "volume": 10,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/31867016",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9947791,
+            "displayName": "Association of rs1285933 single nucleotide polymorphism in CLEC5A gene with dengue severity and its functional effects",
+            "title": "Association of rs1285933 single nucleotide polymorphism in CLEC5A gene with dengue severity and its functional effects",
+            "journal": "Hum Immunol",
+            "pages": "649-656",
+            "pubMedIdentifier": 28764923,
+            "volume": 78,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28764923",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9947778,
+            "displayName": "CLEC5A: A Promiscuous Pattern Recognition Receptor to Microbes and Beyond",
+            "title": "CLEC5A: A Promiscuous Pattern Recognition Receptor to Microbes and Beyond",
+            "journal": "Adv Exp Med Biol",
+            "pages": "57-73",
+            "pubMedIdentifier": 32152943,
+            "volume": 1204,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/32152943",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9945988,
+            "displayName": "Dengue Virus Infection Is through a Cooperative Interaction between a Mannose Receptor and CLEC5A on Macrophage as a Multivalent Hetero-Complex",
+            "title": "Dengue Virus Infection Is through a Cooperative Interaction between a Mannose Receptor and CLEC5A on Macrophage as a Multivalent Hetero-Complex",
+            "journal": "PLoS One",
+            "pages": "e0166474",
+            "pubMedIdentifier": 27832191,
+            "volume": 11,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27832191",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9920638,
+        "displayName": "NS1 binds C1QA",
+        "stId": "R-HSA-9920638",
+        "stIdVersion": "R-HSA-9920638.1",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "NS1 binds C1QA"
+        ],
+        "releaseDate": "2025-12-08",
+        "releaseStatus": "NEW",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000706
+        ],
+        "eventOf": [
+          9920588
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9920625,
+            "displayName": "Mapping the interactions of dengue virus NS1 protein with human liver proteins using a yeast two-hybrid system: identification of C1q as an interacting partner",
+            "title": "Mapping the interactions of dengue virus NS1 protein with human liver proteins using a yeast two-hybrid system: identification of C1q as an interacting partner",
+            "journal": "PLoS One",
+            "pages": "e57514",
+            "pubMedIdentifier": 23516407,
+            "volume": 8,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23516407",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9920628,
+        "displayName": "NS1 binds C4A/B and C1S",
+        "stId": "R-HSA-9920628",
+        "stIdVersion": "R-HSA-9920628.1",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "NS1 binds C4A/B and C1S"
+        ],
+        "releaseDate": "2025-12-08",
+        "releaseStatus": "NEW",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000706
+        ],
+        "eventOf": [
+          9920588
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9920627,
+            "displayName": "Antagonism of the complement component C4 by flavivirus nonstructural protein NS1",
+            "title": "Antagonism of the complement component C4 by flavivirus nonstructural protein NS1",
+            "journal": "J Exp Med",
+            "pages": "793-806",
+            "pubMedIdentifier": 20308361,
+            "volume": 207,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20308361",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9920623,
+        "displayName": "NS1 binds C4BP",
+        "stId": "R-HSA-9920623",
+        "stIdVersion": "R-HSA-9920623.1",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "NS1 binds C4BP"
+        ],
+        "releaseDate": "2025-12-08",
+        "releaseStatus": "NEW",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000706
+        ],
+        "eventOf": [
+          9920588
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9920631,
+            "displayName": "Binding of flavivirus nonstructural protein NS1 to C4b binding protein modulates complement activation",
+            "title": "Binding of flavivirus nonstructural protein NS1 to C4b binding protein modulates complement activation",
+            "journal": "J Immunol",
+            "pages": "424-33",
+            "pubMedIdentifier": 21642539,
+            "volume": 187,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21642539",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9920796,
+        "displayName": "NS1 binds VTN",
+        "stId": "R-HSA-9920796",
+        "stIdVersion": "R-HSA-9920796.1",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "NS1 binds VTN"
+        ],
+        "releaseDate": "2025-12-08",
+        "releaseStatus": "NEW",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000706
+        ],
+        "eventOf": [
+          9920588
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9920790,
+            "displayName": "Inhibition of the Membrane Attack Complex by Dengue Virus NS1 through Interaction with Vitronectin and Terminal Complement Proteins",
+            "title": "Inhibition of the Membrane Attack Complex by Dengue Virus NS1 through Interaction with Vitronectin and Terminal Complement Proteins",
+            "journal": "J Virol",
+            "pages": "9570-9581",
+            "pubMedIdentifier": 27512066,
+            "volume": 90,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27512066",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9920793,
+        "displayName": "NS4A binds MAVS",
+        "stId": "R-HSA-9920793",
+        "stIdVersion": "R-HSA-9920793.1",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "NS4A binds MAVS"
+        ],
+        "releaseDate": "2025-12-08",
+        "releaseStatus": "NEW",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000706
+        ],
+        "eventOf": [
+          9920588
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9920767,
+            "displayName": "Dengue Virus Subverts Host Innate Immunity by Targeting Adaptor Protein MAVS",
+            "title": "Dengue Virus Subverts Host Innate Immunity by Targeting Adaptor Protein MAVS",
+            "journal": "J Virol",
+            "pages": "7219-7230",
+            "pubMedIdentifier": 27252539,
+            "volume": 90,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27252539",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9920772,
+        "displayName": "prM binds IFIH1",
+        "stId": "R-HSA-9920772",
+        "stIdVersion": "R-HSA-9920772.1",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "prM binds IFIH1"
+        ],
+        "releaseDate": "2025-12-08",
+        "releaseStatus": "NEW",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000706
+        ],
+        "eventOf": [
+          9920588
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9920795,
+            "displayName": "Flavivirus prM interacts with MDA5 and MAVS to inhibit RLR antiviral signaling",
+            "title": "Flavivirus prM interacts with MDA5 and MAVS to inhibit RLR antiviral signaling",
+            "journal": "Cell Biosci",
+            "pages": "9",
+            "pubMedIdentifier": 36639652,
+            "volume": 13,
+            "year": 2023,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/36639652",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9920882,
+        "displayName": "NS2B binds CGAS",
+        "stId": "R-HSA-9920882",
+        "stIdVersion": "R-HSA-9920882.1",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "NS2B binds CGAS"
+        ],
+        "releaseDate": "2025-12-08",
+        "releaseStatus": "NEW",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000706
+        ],
+        "eventOf": [
+          9920588
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9920859,
+            "displayName": "Dengue virus NS2B protein targets cGAS for degradation and prevents mitochondrial DNA sensing during infection",
+            "title": "Dengue virus NS2B protein targets cGAS for degradation and prevents mitochondrial DNA sensing during infection",
+            "journal": "Nat Microbiol",
+            "pages": "17037",
+            "pubMedIdentifier": 28346446,
+            "volume": 2,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28346446",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9946935,
+        "displayName": "DENV sfRNA binds TRIM25",
+        "stId": "R-HSA-9946935",
+        "stIdVersion": "R-HSA-9946935.1",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "DENV sfRNA binds TRIM25"
+        ],
+        "releaseDate": "2025-12-08",
+        "releaseStatus": "NEW",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000706
+        ],
+        "eventOf": [
+          9920588
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9946905,
+            "displayName": "Subgenomic Flaviviral RNAs of Dengue Viruses",
+            "title": "Subgenomic Flaviviral RNAs of Dengue Viruses",
+            "journal": "Viruses",
+            "pubMedIdentifier": 38140548,
+            "volume": 15,
+            "year": 2023,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/38140548",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9946932,
+            "displayName": "Dengue subgenomic RNA binds TRIM25 to inhibit interferon expression for epidemiological fitness",
+            "title": "Dengue subgenomic RNA binds TRIM25 to inhibit interferon expression for epidemiological fitness",
+            "journal": "Science",
+            "pages": "217-21",
+            "pubMedIdentifier": 26138103,
+            "volume": 350,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/26138103",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9920843,
+        "displayName": "C binds TRIM25",
+        "stId": "R-HSA-9920843",
+        "stIdVersion": "R-HSA-9920843.1",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "C binds TRIM25"
+        ],
+        "releaseDate": "2025-12-08",
+        "releaseStatus": "NEW",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000706
+        ],
+        "eventOf": [
+          9920588
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9920830,
+            "displayName": "Flavivirus Capsid Proteins Inhibit the Interferon Response",
+            "title": "Flavivirus Capsid Proteins Inhibit the Interferon Response",
+            "journal": "Viruses",
+            "pubMedIdentifier": 35632712,
+            "volume": 14,
+            "year": 2022,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/35632712",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 9921319,
+        "displayName": "C binds EXOC1",
+        "stId": "R-HSA-9921319",
+        "stIdVersion": "R-HSA-9921319.1",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "C binds EXOC1"
+        ],
+        "releaseDate": "2025-12-08",
+        "releaseStatus": "NEW",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000706
+        ],
+        "eventOf": [
+          9920588
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9921286,
+            "displayName": "West Nile virus and dengue virus capsid protein negates the antiviral activity of human Sec3 protein through the proteasome pathway",
+            "title": "West Nile virus and dengue virus capsid protein negates the antiviral activity of human Sec3 protein through the proteasome pathway",
+            "journal": "Cell Microbiol",
+            "pages": "1688-706",
+            "pubMedIdentifier": 23522008,
+            "volume": 15,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23522008",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9921600,
+        "displayName": "C binds DDX3X",
+        "stId": "R-HSA-9921600",
+        "stIdVersion": "R-HSA-9921600.1",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "C binds DDX3X"
+        ],
+        "releaseDate": "2025-12-08",
+        "releaseStatus": "NEW",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000706
+        ],
+        "eventOf": [
+          9920588
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9921616,
+            "displayName": "Dengue Virus Capsid Interacts with DDX3X-A Potential Mechanism for Suppression of Antiviral Functions in Dengue Infection",
+            "title": "Dengue Virus Capsid Interacts with DDX3X-A Potential Mechanism for Suppression of Antiviral Functions in Dengue Infection",
+            "journal": "Front Cell Infect Microbiol",
+            "pages": "542",
+            "pubMedIdentifier": 29387631,
+            "volume": 7,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29387631",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9920829,
+        "displayName": "NS5 binds HSP90",
+        "stId": "R-HSA-9920829",
+        "stIdVersion": "R-HSA-9920829.1",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "NS5 binds HSP90"
+        ],
+        "releaseDate": "2025-12-08",
+        "releaseStatus": "NEW",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000706
+        ],
+        "eventOf": [
+          9920588
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9947738,
+            "displayName": "Quantitative proteomic analysis of host-virus interactions reveals a role for Golgi brefeldin A resistance factor 1 (GBF1) in dengue infection",
+            "title": "Quantitative proteomic analysis of host-virus interactions reveals a role for Golgi brefeldin A resistance factor 1 (GBF1) in dengue infection",
+            "journal": "Mol Cell Proteomics",
+            "pages": "2836-54",
+            "pubMedIdentifier": 24855065,
+            "volume": 13,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24855065",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9920813,
+            "displayName": "Flavivirus Nonstructural Protein NS5 Dysregulates HSP90 to Broadly Inhibit JAK/STAT Signaling",
+            "title": "Flavivirus Nonstructural Protein NS5 Dysregulates HSP90 to Broadly Inhibit JAK/STAT Signaling",
+            "journal": "Cells",
+            "pubMedIdentifier": 32272626,
+            "volume": 9,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/32272626",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9920878,
+        "displayName": "NS5 binds STAT2",
+        "stId": "R-HSA-9920878",
+        "stIdVersion": "R-HSA-9920878.1",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "NS5 binds STAT2"
+        ],
+        "releaseDate": "2025-12-08",
+        "releaseStatus": "NEW",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000706
+        ],
+        "eventOf": [
+          9920588
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9920863,
+            "displayName": "Dengue virus NS5 inhibits interferon-alpha signaling by blocking signal transducer and activator of transcription 2 phosphorylation",
+            "title": "Dengue virus NS5 inhibits interferon-alpha signaling by blocking signal transducer and activator of transcription 2 phosphorylation",
+            "journal": "J Infect Dis",
+            "pages": "1261-70",
+            "pubMedIdentifier": 19754307,
+            "volume": 200,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19754307",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9920823,
+            "displayName": "Structural basis for STAT2 suppression by flavivirus NS5",
+            "title": "Structural basis for STAT2 suppression by flavivirus NS5",
+            "journal": "Nat Struct Mol Biol",
+            "pages": "875-885",
+            "pubMedIdentifier": 32778820,
+            "volume": 27,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/32778820",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9921693,
+        "displayName": "NS5 binds PML-3/4",
+        "stId": "R-HSA-9921693",
+        "stIdVersion": "R-HSA-9921693.1",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "NS5 binds PML-3/4"
+        ],
+        "releaseDate": "2025-12-08",
+        "releaseStatus": "NEW",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000706
+        ],
+        "eventOf": [
+          9920588
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9921723,
+            "displayName": "Dengue Non-structural Protein 5 Polymerase Complexes With Promyelocytic Leukemia Protein (PML) Isoforms III and IV to Disrupt PML-Nuclear Bodies in Infected Cells",
+            "title": "Dengue Non-structural Protein 5 Polymerase Complexes With Promyelocytic Leukemia Protein (PML) Isoforms III and IV to Disrupt PML-Nuclear Bodies in Infected Cells",
+            "journal": "Front Cell Infect Microbiol",
+            "pages": "284",
+            "pubMedIdentifier": 31456950,
+            "volume": 9,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/31456950",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9921721,
+        "displayName": "NS5 binds RBM10",
+        "stId": "R-HSA-9921721",
+        "stIdVersion": "R-HSA-9921721.1",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "NS5 binds RBM10"
+        ],
+        "releaseDate": "2025-12-08",
+        "releaseStatus": "NEW",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000706
+        ],
+        "eventOf": [
+          9920588
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9921712,
+            "displayName": "Dengue virus targets RBM10 deregulating host cell splicing and innate immune response",
+            "title": "Dengue virus targets RBM10 deregulating host cell splicing and innate immune response",
+            "journal": "Nucleic Acids Res",
+            "pages": "6824-6838",
+            "pubMedIdentifier": 32432721,
+            "volume": 48,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/32432721",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9921879,
+        "displayName": "NS5 binds PAF1C",
+        "stId": "R-HSA-9921879",
+        "stIdVersion": "R-HSA-9921879.1",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "NS5 binds PAF1C"
+        ],
+        "releaseDate": "2025-12-08",
+        "releaseStatus": "NEW",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000706
+        ],
+        "eventOf": [
+          9920588
+        ],
+        "literatureReference": [
+          9921870,
+          {
+            "dbId": 9921898,
+            "displayName": "Nuclear dengue virus NS5 antagonizes expression of PAF1-dependent immune response genes",
+            "title": "Nuclear dengue virus NS5 antagonizes expression of PAF1-dependent immune response genes",
+            "journal": "PLoS Pathog",
+            "pages": "e1010100",
+            "pubMedIdentifier": 34797876,
+            "volume": 17,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/34797876",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 3244618,
+        "displayName": "DENV protease NS2B3 binds STING",
+        "stId": "R-HSA-3244618",
+        "stIdVersion": "R-HSA-3244618.1",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "DENV protease NS2B3 binds STING"
+        ],
+        "releaseDate": "2025-12-08",
+        "releaseStatus": "NEW",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000706
+        ],
+        "eventOf": [
+          9920588
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9920877,
+            "displayName": "DNA-induced 2'3'-cGAMP enhances haplotype-specific human STING cleavage by dengue protease",
+            "title": "DNA-induced 2'3'-cGAMP enhances haplotype-specific human STING cleavage by dengue protease",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "15947-15954",
+            "pubMedIdentifier": 32576686,
+            "volume": 117,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/32576686",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9920879,
+            "displayName": "Dengue viruses cleave STING in humans but not in nonhuman primates, their presumed natural reservoir",
+            "title": "Dengue viruses cleave STING in humans but not in nonhuman primates, their presumed natural reservoir",
+            "journal": "Elife",
+            "pubMedIdentifier": 29557779,
+            "volume": 7,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29557779",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 3244663,
+            "displayName": "Dengue virus targets the adaptor protein MITA to subvert host innate immunity",
+            "title": "Dengue virus targets the adaptor protein MITA to subvert host innate immunity",
+            "journal": "PLoS Pathog.",
+            "pages": "e1002780",
+            "pubMedIdentifier": 22761576,
+            "volume": 8,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22761576",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 3244657,
+            "displayName": "DENV inhibits type I IFN production in infected cells by cleaving human STING",
+            "title": "DENV inhibits type I IFN production in infected cells by cleaving human STING",
+            "journal": "PLoS Pathog.",
+            "pages": "e1002934",
+            "pubMedIdentifier": 23055924,
+            "volume": 8,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23055924",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 3244626,
+        "displayName": "DENV protease NS2B3 cleaves STING",
+        "stId": "R-HSA-3244626",
+        "stIdVersion": "R-HSA-3244626.1",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "DENV protease NS2B3 cleaves STING"
+        ],
+        "releaseDate": "2025-12-08",
+        "releaseStatus": "NEW",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000706
+        ],
+        "eventOf": [
+          9920588
+        ],
+        "literatureReference": [
+          9920877,
+          9920879,
+          3244663,
+          3244657
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "uncertain",
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 9920957,
+        "displayName": "NS5 binds UBR4",
+        "stId": "R-HSA-9920957",
+        "stIdVersion": "R-HSA-9920957.1",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "NS5 binds UBR4"
+        ],
+        "releaseDate": "2025-12-08",
+        "releaseStatus": "NEW",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000706
+        ],
+        "eventOf": [
+          9920588
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9920950,
+            "displayName": "Dengue virus co-opts UBR4 to degrade STAT2 and antagonize type I interferon signaling",
+            "title": "Dengue virus co-opts UBR4 to degrade STAT2 and antagonize type I interferon signaling",
+            "journal": "PLoS Pathog",
+            "pages": "e1003265",
+            "pubMedIdentifier": 23555265,
+            "volume": 9,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23555265",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9920952,
+        "displayName": "NS2B3 binds IKBKE",
+        "stId": "R-HSA-9920952",
+        "stIdVersion": "R-HSA-9920952.1",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "NS2B3 binds IKBKE"
+        ],
+        "releaseDate": "2025-12-08",
+        "releaseStatus": "NEW",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000706
+        ],
+        "eventOf": [
+          9920588
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9920948,
+            "displayName": "Dengue virus subverts the interferon induction pathway via NS2B/3 protease-IκB kinase epsilon interaction",
+            "title": "Dengue virus subverts the interferon induction pathway via NS2B/3 protease-IκB kinase epsilon interaction",
+            "journal": "Clin Vaccine Immunol",
+            "pages": "29-38",
+            "pubMedIdentifier": 24173023,
+            "volume": 21,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24173023",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9921217,
+        "displayName": "NS1 binds CLU",
+        "stId": "R-HSA-9921217",
+        "stIdVersion": "R-HSA-9921217.1",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "NS1 binds CLU"
+        ],
+        "releaseDate": "2025-12-08",
+        "releaseStatus": "NEW",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000706
+        ],
+        "eventOf": [
+          9920588
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9921207,
+            "displayName": "Secreted complement regulatory protein clusterin interacts with dengue virus nonstructural protein 1",
+            "title": "Secreted complement regulatory protein clusterin interacts with dengue virus nonstructural protein 1",
+            "journal": "Biochem Biophys Res Commun",
+            "pages": "1051-6",
+            "pubMedIdentifier": 17825259,
+            "volume": 362,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17825259",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9921544,
+        "displayName": "NS1 binds MBL",
+        "stId": "R-HSA-9921544",
+        "stIdVersion": "R-HSA-9921544.1",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "NS1 binds MBL"
+        ],
+        "releaseDate": "2025-12-08",
+        "releaseStatus": "NEW",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000706
+        ],
+        "eventOf": [
+          9920588
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9921545,
+            "displayName": "Secreted NS1 Protects Dengue Virus from Mannose-Binding Lectin-Mediated Neutralization",
+            "title": "Secreted NS1 Protects Dengue Virus from Mannose-Binding Lectin-Mediated Neutralization",
+            "journal": "J Immunol",
+            "pages": "4053-4065",
+            "pubMedIdentifier": 27798151,
+            "volume": 197,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27798151",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

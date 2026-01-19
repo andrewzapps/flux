@@ -1,0 +1,1319 @@
+{
+  "pathway_id": "R-HSA-1234174",
+  "details": {
+    "dbId": 1234174,
+    "displayName": "Cellular response to hypoxia",
+    "stId": "R-HSA-1234174",
+    "stIdVersion": "R-HSA-1234174.5",
+    "created": {
+      "dbId": 1234178,
+      "displayName": "May, B, 2011-03-18",
+      "dateTime": "2011-03-18 07:55:31",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 12838712,
+      "displayName": "Weiser, Joel, 2025-10-24",
+      "dateTime": "2025-10-24 18:04:13",
+      "note": "BioModels reference database creation",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 3,
+    "name": [
+      "Cellular response to hypoxia",
+      "Regulation of Hypoxia-inducible Factor (HIF) by oxygen"
+    ],
+    "releaseDate": "2012-06-12",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 1234160,
+        "displayName": "May, B, 2011-03-09",
+        "dateTime": "2011-03-09 09:50:42",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "crossReference": [
+      {
+        "dbId": 12838884,
+        "displayName": "BioModels Database:BIOMD0000000300",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000300",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000300",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 70101,
+        "displayName": "cytosol",
+        "accession": "0005829",
+        "databaseName": "GO",
+        "definition": "The part of the cytoplasm that does not contain organelles but which does contain other particulate matter, such as protein complexes.",
+        "name": "cytosol",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005829",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      },
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      1234160
+    ],
+    "eventOf": [
+      {
+        "dbId": 2262752,
+        "displayName": "Cellular responses to stress",
+        "stId": "R-HSA-2262752",
+        "stIdVersion": "R-HSA-2262752.13",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 6,
+        "name": [
+          "Cellular responses to stress"
+        ],
+        "releaseDate": "2012-06-12",
+        "releaseStatus": "UPDATED",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 2265563,
+            "displayName": "Molecular and evolutionary basis of the cellular stress response",
+            "title": "Molecular and evolutionary basis of the cellular stress response",
+            "journal": "Annu. Rev. Physiol.",
+            "pages": "225-57",
+            "pubMedIdentifier": 15709958,
+            "volume": 67,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15709958",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2023-09-13",
+        "hasEvent": [
+          1234174
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 528641,
+      "displayName": "cellular response to hypoxia",
+      "accession": "0071456",
+      "databaseName": "GO",
+      "definition": "Any process that results in a change in state or activity of a cell (in terms of movement, secretion, enzyme production, gene expression, etc.) as a result of a stimulus indicating lowered oxygen tension. Hypoxia, defined as a decline in O2 levels below normoxic levels of 20.8 - 20.95%, results in metabolic adaptation at both the cellular and organismal level.",
+      "name": "cellular response to hypoxia",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0071456",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 2265565,
+        "displayName": "Hydroxylation of HIF-1: oxygen sensing at the molecular level",
+        "title": "Hydroxylation of HIF-1: oxygen sensing at the molecular level",
+        "journal": "Physiology (Bethesda)",
+        "pages": "176-82",
+        "pubMedIdentifier": 15304631,
+        "volume": 19,
+        "year": 2004,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/15304631",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 1233964,
+        "displayName": "HIF at a glance",
+        "title": "HIF at a glance",
+        "journal": "J Cell Sci",
+        "pages": "1055-7",
+        "pubMedIdentifier": 19339544,
+        "volume": 122,
+        "year": 2009,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/19339544",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 1234009,
+        "displayName": "Hypoxia signalling in cancer and approaches to enforce tumour regression",
+        "title": "Hypoxia signalling in cancer and approaches to enforce tumour regression",
+        "journal": "Nature",
+        "pages": "437-43",
+        "pubMedIdentifier": 16724055,
+        "volume": 441,
+        "year": 2006,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/16724055",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 1234075,
+        "displayName": "Interdependence of hypoxic and innate immune responses",
+        "title": "Interdependence of hypoxic and innate immune responses",
+        "journal": "Nat Rev Immunol",
+        "pages": "609-17",
+        "pubMedIdentifier": 19704417,
+        "volume": 9,
+        "year": 2009,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/19704417",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 1234026,
+        "displayName": "Physiological and biochemical aspects of hydroxylations and demethylations catalyzed by human 2-oxoglutarate oxygenases",
+        "title": "Physiological and biochemical aspects of hydroxylations and demethylations catalyzed by human 2-oxoglutarate oxygenases",
+        "journal": "Trends Biochem Sci",
+        "pages": "7-18",
+        "pubMedIdentifier": 20728359,
+        "volume": 36,
+        "year": 2011,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/20728359",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 1234053,
+        "displayName": "Life with oxygen",
+        "title": "Life with oxygen",
+        "journal": "Science",
+        "pages": "62-4",
+        "pubMedIdentifier": 17916722,
+        "volume": 318,
+        "year": 2007,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/17916722",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 1233991,
+        "displayName": "Hypoxia-inducible factors and the response to hypoxic stress",
+        "title": "Hypoxia-inducible factors and the response to hypoxic stress",
+        "journal": "Mol Cell",
+        "pages": "294-309",
+        "pubMedIdentifier": 20965423,
+        "volume": 40,
+        "year": 2010,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/20965423",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 1234067,
+        "displayName": "Differential sensitivity of HIF hydroxylation sites to hypoxia and hydroxylase inhibitors",
+        "title": "Differential sensitivity of HIF hydroxylation sites to hypoxia and hydroxylase inhibitors",
+        "journal": "J Biol Chem",
+        "pubMedIdentifier": 21335549,
+        "year": 2011,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/21335549",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 1233971,
+        "displayName": "Oxygen sensing by metazoans: the central role of the HIF hydroxylase pathway",
+        "title": "Oxygen sensing by metazoans: the central role of the HIF hydroxylase pathway",
+        "journal": "Mol Cell",
+        "pages": "393-402",
+        "pubMedIdentifier": 18498744,
+        "volume": 30,
+        "year": 2008,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/18498744",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10309464,
+        "displayName": "Cellular response to hypoxia",
+        "stId": "R-CFA-1234174",
+        "stIdVersion": "R-CFA-1234174.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cellular response to hypoxia",
+          "Regulation of Hypoxia-inducible Factor (HIF) by oxygen"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          1234174
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10969472,
+        "displayName": "Cellular response to hypoxia",
+        "stId": "R-CEL-1234174",
+        "stIdVersion": "R-CEL-1234174.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cellular response to hypoxia",
+          "Regulation of Hypoxia-inducible Factor (HIF) by oxygen"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          1234174
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10887221,
+        "displayName": "Cellular response to hypoxia",
+        "stId": "R-DME-1234174",
+        "stIdVersion": "R-DME-1234174.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cellular response to hypoxia",
+          "Regulation of Hypoxia-inducible Factor (HIF) by oxygen"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          1234174
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10802758,
+        "displayName": "Cellular response to hypoxia",
+        "stId": "R-GGA-1234174",
+        "stIdVersion": "R-GGA-1234174.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cellular response to hypoxia",
+          "Regulation of Hypoxia-inducible Factor (HIF) by oxygen"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          1234174
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10706533,
+        "displayName": "Cellular response to hypoxia",
+        "stId": "R-XTR-1234174",
+        "stIdVersion": "R-XTR-1234174.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cellular response to hypoxia",
+          "Regulation of Hypoxia-inducible Factor (HIF) by oxygen"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          1234174
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10626171,
+        "displayName": "Cellular response to hypoxia",
+        "stId": "R-DRE-1234174",
+        "stIdVersion": "R-DRE-1234174.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cellular response to hypoxia",
+          "Regulation of Hypoxia-inducible Factor (HIF) by oxygen"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          1234174
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10534988,
+        "displayName": "Cellular response to hypoxia",
+        "stId": "R-SSC-1234174",
+        "stIdVersion": "R-SSC-1234174.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cellular response to hypoxia",
+          "Regulation of Hypoxia-inducible Factor (HIF) by oxygen"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          1234174
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10422949,
+        "displayName": "Cellular response to hypoxia",
+        "stId": "R-BTA-1234174",
+        "stIdVersion": "R-BTA-1234174.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cellular response to hypoxia",
+          "Regulation of Hypoxia-inducible Factor (HIF) by oxygen"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          1234174
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10203531,
+        "displayName": "Cellular response to hypoxia",
+        "stId": "R-RNO-1234174",
+        "stIdVersion": "R-RNO-1234174.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cellular response to hypoxia",
+          "Regulation of Hypoxia-inducible Factor (HIF) by oxygen"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          1234174
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10088125,
+        "displayName": "Cellular response to hypoxia",
+        "stId": "R-MMU-1234174",
+        "stIdVersion": "R-MMU-1234174.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cellular response to hypoxia",
+          "Regulation of Hypoxia-inducible Factor (HIF) by oxygen"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          1234174
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 2255300,
+        "displayName": "Rantanen, Krista, 2012-05-19",
+        "dateTime": "2012-05-19 08:29:54",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 1235015,
+        "displayName": "Oxygen plays a central role in the functioning of human cell...",
+        "text": "Oxygen plays a central role in the functioning of human cells: it is both essential for normal metabolism and toxic. Here we have annotated one aspect of cellular responses to oxygen, the role of hypoxia-inducible factor in regulating cellular transcriptional responses to changes in oxygen availability.<p>In the presence of oxygen members of the transcription factor family HIF-alpha, comprising HIF1A, HIF2A (EPAS1), and HIF3A, are hydroxylated on proline residues by PHD1 (EGLN2), PHD2 (EGLN1), and PHD3 (EGLN3) and on asparagine residues by HIF1AN (FIH) (reviewed in Pouyssegur et al. 2006, Semenza 2007, Kaelin and Ratcliffe 2008, Nizet and Johnson 2009, Brahimi-Horn and Pouyssegur 2009, Majmundar et al. 2010, Loenarz and Schofield 2011). Both types of reaction require molecular oxygen as a substrate and it is probable that at least some HIF-alpha molecules carry both hydroxylated asparagine and hydroxylated proline (Tian et al. 2011).<br>Hydroxylated asparagine interferes with the ability of HIF-alpha to interact with p300 and CBP while hydroxylated proline facilitates the interaction of HIF-alpha with the E3 ubiquitin ligase VHL, causing ubiquitination and proteolysis of HIF-alpha. Hypoxia inhibits both types of hydroxylation, resulting in the stabilization of HIF-alpha, which then enters the nucleus, binds HIF-beta, and recruits p300 and CBP to activate target genes such as EPO and VEGF.",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "deleted": [
+      {
+        "dbId": 9632996,
+        "displayName": "Deletion of instance: 2262749",
+        "replacementInstances": [
+          1234174
+        ],
+        "deletedInstanceDbId": [
+          2262749
+        ],
+        "className": "Deleted",
+        "schemaClass": "Deleted"
+      }
+    ],
+    "updateTrackers": [
+      {
+        "dbId": 9775949,
+        "displayName": "Update Tracker - [Pathway:1234174] Cellular response to hypoxia - v78:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          1234174
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9776131,
+        "displayName": "Update Tracker - [Pathway:1234174] Cellular response to hypoxia - v77:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          1234174
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9774896,
+        "displayName": "Update Tracker - [Pathway:1234174] Cellular response to hypoxia - v80:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          1234174
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9782918,
+        "displayName": "Update Tracker - [Pathway:1234174] Cellular response to hypoxia - v58:[updateContainedPathway, updateIndirectRLE]",
+        "action": [
+          "updateContainedPathway",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          1234174
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9787631,
+        "displayName": "Update Tracker - [Pathway:1234174] Cellular response to hypoxia - v44:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          1234174
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9777738,
+        "displayName": "Update Tracker - [Pathway:1234174] Cellular response to hypoxia - v69:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          1234174
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9785297,
+        "displayName": "Update Tracker - [Pathway:1234174] Cellular response to hypoxia - v52:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          1234174
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9778629,
+        "displayName": "Update Tracker - [Pathway:1234174] Cellular response to hypoxia - v68:[addLiteratureReference, add_removeHasEvent, modifyText, updateContainedRLE]",
+        "action": [
+          "addLiteratureReference",
+          "add_removeHasEvent",
+          "modifyText",
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          1234174
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9783770,
+        "displayName": "Update Tracker - [Pathway:1234174] Cellular response to hypoxia - v55:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          1234174
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "doi": "10.3180/REACT_120815.1",
+    "hasDiagram": true,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2022-04-07",
+    "hasEvent": [
+      {
+        "dbId": 1234164,
+        "displayName": "Cytosolic HIF1AN (FIH1) hydroxylates asparagine residues of Hypoxia-inducible Factor Alpha (HIF1A,HIF2A)",
+        "stId": "R-HSA-1234164",
+        "stIdVersion": "R-HSA-1234164.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Cytosolic HIF1AN (FIH1) hydroxylates asparagine residues of Hypoxia-inducible Factor Alpha (HIF1A,HIF2A)"
+        ],
+        "releaseDate": "2012-06-12",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1234174
+        ],
+        "literatureReference": [
+          {
+            "dbId": 1235023,
+            "displayName": "Asparagine hydroxylation of the HIF transactivation domain a hypoxic switch",
+            "title": "Asparagine hydroxylation of the HIF transactivation domain a hypoxic switch",
+            "journal": "Science",
+            "pages": "858-61",
+            "pubMedIdentifier": 11823643,
+            "volume": 295,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11823643",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1234094,
+            "displayName": "Disruption of dimerization and substrate phosphorylation inhibit factor inhibiting hypoxia-inducible factor (FIH) activity",
+            "title": "Disruption of dimerization and substrate phosphorylation inhibit factor inhibiting hypoxia-inducible factor (FIH) activity",
+            "journal": "Biochem J",
+            "pages": "429-37",
+            "pubMedIdentifier": 15239670,
+            "volume": 383,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15239670",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1234088,
+            "displayName": "FIH-1 is an asparaginyl hydroxylase enzyme that regulates the transcriptional activity of hypoxia-inducible factor",
+            "title": "FIH-1 is an asparaginyl hydroxylase enzyme that regulates the transcriptional activity of hypoxia-inducible factor",
+            "journal": "Genes Dev",
+            "pages": "1466-71",
+            "pubMedIdentifier": 12080085,
+            "volume": 16,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12080085",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1234043,
+            "displayName": "Hypoxia-inducible factor (HIF) asparagine hydroxylase is identical to factor inhibiting HIF (FIH) and is related to the cupin structural family",
+            "title": "Hypoxia-inducible factor (HIF) asparagine hydroxylase is identical to factor inhibiting HIF (FIH) and is related to the cupin structural family",
+            "journal": "J Biol Chem",
+            "pages": "26351-5",
+            "pubMedIdentifier": 12042299,
+            "volume": 277,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12042299",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1234006,
+            "displayName": "Intracellular localisation of human HIF-1 alpha hydroxylases: implications for oxygen sensing",
+            "title": "Intracellular localisation of human HIF-1 alpha hydroxylases: implications for oxygen sensing",
+            "journal": "J Cell Sci",
+            "pages": "1319-26",
+            "pubMedIdentifier": 12615973,
+            "volume": 116,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12615973",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1234019,
+            "displayName": "Catalytic properties of the asparaginyl hydroxylase (FIH) in the oxygen sensing pathway are distinct from those of its prolyl 4-hydroxylases",
+            "title": "Catalytic properties of the asparaginyl hydroxylase (FIH) in the oxygen sensing pathway are distinct from those of its prolyl 4-hydroxylases",
+            "journal": "J Biol Chem",
+            "pages": "9899-904",
+            "pubMedIdentifier": 14701857,
+            "volume": 279,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14701857",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 1234176,
+        "displayName": "Oxygen-dependent proline hydroxylation of Hypoxia-inducible Factor Alpha",
+        "stId": "R-HSA-1234176",
+        "stIdVersion": "R-HSA-1234176.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Oxygen-dependent proline hydroxylation of Hypoxia-inducible Factor Alpha"
+        ],
+        "releaseDate": "2012-06-12",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12838884
+        ],
+        "eventOf": [
+          1234174
+        ],
+        "literatureReference": [
+          1234067,
+          1234006,
+          {
+            "dbId": 1234003,
+            "displayName": "A conserved family of prolyl-4-hydroxylases that modify HIF",
+            "title": "A conserved family of prolyl-4-hydroxylases that modify HIF",
+            "journal": "Science",
+            "pages": "1337-40",
+            "pubMedIdentifier": 11598268,
+            "volume": 294,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11598268",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1233936,
+            "displayName": "HIF prolyl-hydroxylase 2 is the key oxygen sensor setting low steady-state levels of HIF-1alpha in normoxia",
+            "title": "HIF prolyl-hydroxylase 2 is the key oxygen sensor setting low steady-state levels of HIF-1alpha in normoxia",
+            "journal": "EMBO J",
+            "pages": "4082-90",
+            "pubMedIdentifier": 12912907,
+            "volume": 22,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12912907",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1234007,
+            "displayName": "A gain-of-function mutation in the HIF2A gene in familial erythrocytosis",
+            "title": "A gain-of-function mutation in the HIF2A gene in familial erythrocytosis",
+            "journal": "N Engl J Med",
+            "pages": "162-8",
+            "pubMedIdentifier": 18184961,
+            "volume": 358,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18184961",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1233947,
+            "displayName": "HIFalpha targeted for VHL-mediated destruction by proline hydroxylation: implications for O2 sensing",
+            "title": "HIFalpha targeted for VHL-mediated destruction by proline hydroxylation: implications for O2 sensing",
+            "journal": "Science",
+            "pages": "464-8",
+            "pubMedIdentifier": 11292862,
+            "volume": 292,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11292862",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1233945,
+            "displayName": "Erythrocytosis-associated HIF-2alpha mutations demonstrate a critical role for residues C-terminal to the hydroxylacceptor proline",
+            "title": "Erythrocytosis-associated HIF-2alpha mutations demonstrate a critical role for residues C-terminal to the hydroxylacceptor proline",
+            "journal": "J Biol Chem",
+            "pages": "9050-8",
+            "pubMedIdentifier": 19208626,
+            "volume": 284,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19208626",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1233982,
+            "displayName": "Differential function of the prolyl hydroxylases PHD1, PHD2, and PHD3 in the regulation of hypoxia-inducible factor",
+            "title": "Differential function of the prolyl hydroxylases PHD1, PHD2, and PHD3 in the regulation of hypoxia-inducible factor",
+            "journal": "J Biol Chem",
+            "pages": "38458-65",
+            "pubMedIdentifier": 15247232,
+            "volume": 279,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15247232",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1233948,
+            "displayName": "Biochemical purification and pharmacological inhibition of a mammalian prolyl hydroxylase acting on hypoxia-inducible factor",
+            "title": "Biochemical purification and pharmacological inhibition of a mammalian prolyl hydroxylase acting on hypoxia-inducible factor",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "13459-64",
+            "pubMedIdentifier": 12351678,
+            "volume": 99,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12351678",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1233984,
+            "displayName": "Characterization of the human prolyl 4-hydroxylases that modify the hypoxia-inducible factor",
+            "title": "Characterization of the human prolyl 4-hydroxylases that modify the hypoxia-inducible factor",
+            "journal": "J Biol Chem",
+            "pages": "30772-80",
+            "pubMedIdentifier": 12788921,
+            "volume": 278,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12788921",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1234017,
+            "displayName": "Determination and comparison of specific activity of the HIF-prolyl hydroxylases",
+            "title": "Determination and comparison of specific activity of the HIF-prolyl hydroxylases",
+            "journal": "FEBS Lett",
+            "pages": "145-50",
+            "pubMedIdentifier": 15474027,
+            "volume": 576,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15474027",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 392092,
+            "displayName": "Targeting of HIF-alpha to the von Hippel-Lindau ubiquitylation complex by O2-regulated prolyl hydroxylation",
+            "title": "Targeting of HIF-alpha to the von Hippel-Lindau ubiquitylation complex by O2-regulated prolyl hydroxylation",
+            "journal": "Science",
+            "pages": "468-72",
+            "pubMedIdentifier": 11292861,
+            "volume": 292,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11292861",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1234031,
+            "displayName": "Multiple splice variants of the human HIF-3 alpha locus are targets of the von Hippel-Lindau E3 ubiquitin ligase complex",
+            "title": "Multiple splice variants of the human HIF-3 alpha locus are targets of the von Hippel-Lindau E3 ubiquitin ligase complex",
+            "journal": "J Biol Chem",
+            "pages": "11032-40",
+            "pubMedIdentifier": 12538644,
+            "volume": 278,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12538644",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1233997,
+            "displayName": "Expression and purification of catalytically active human PHD3 in Escherichia coli",
+            "title": "Expression and purification of catalytically active human PHD3 in Escherichia coli",
+            "journal": "Protein Expr Purif",
+            "pages": "1-10",
+            "pubMedIdentifier": 17434750,
+            "volume": 54,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17434750",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2022-04-07",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 1234158,
+        "displayName": "Regulation of gene expression by Hypoxia-inducible Factor",
+        "stId": "R-HSA-1234158",
+        "stIdVersion": "R-HSA-1234158.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Regulation of gene expression by Hypoxia-inducible Factor"
+        ],
+        "releaseDate": "2012-06-12",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12838884
+        ],
+        "eventOf": [
+          1234174
+        ],
+        "literatureReference": [
+          {
+            "dbId": 1233998,
+            "displayName": "Hypoxia-inducible factor 1 is a basic-helix-loop-helix-PAS heterodimer regulated by cellular O2 tension",
+            "title": "Hypoxia-inducible factor 1 is a basic-helix-loop-helix-PAS heterodimer regulated by cellular O2 tension",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "5510-4",
+            "pubMedIdentifier": 7539918,
+            "volume": 92,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7539918",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1101833,
+            "displayName": "Endothelial PAS domain protein 1 (EPAS1), a transcription factor selectively expressed in endothelial cells",
+            "title": "Endothelial PAS domain protein 1 (EPAS1), a transcription factor selectively expressed in endothelial cells",
+            "journal": "Genes Dev",
+            "pages": "72-82",
+            "pubMedIdentifier": 9000051,
+            "volume": 11,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9000051",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1233962,
+            "displayName": "Molecular mechanisms of transcription activation by HLF and HIF1alpha in response to hypoxia: their stabilization and redox signal-induced interaction with CBP/p300",
+            "title": "Molecular mechanisms of transcription activation by HLF and HIF1alpha in response to hypoxia: their stabilization and redox signal-induced interaction with CBP/p300",
+            "journal": "EMBO J",
+            "pages": "1905-14",
+            "pubMedIdentifier": 10202154,
+            "volume": 18,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10202154",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1234087,
+            "displayName": "Transport of hypoxia-inducible factor HIF-1alpha into the nucleus involves importins 4 and 7",
+            "title": "Transport of hypoxia-inducible factor HIF-1alpha into the nucleus involves importins 4 and 7",
+            "journal": "Biochem Biophys Res Commun",
+            "pages": "235-40",
+            "pubMedIdentifier": 19788888,
+            "volume": 390,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19788888",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1233990,
+            "displayName": "Molecular characterization and chromosomal localization of a third alpha-class hypoxia inducible factor subunit, HIF3alpha",
+            "title": "Molecular characterization and chromosomal localization of a third alpha-class hypoxia inducible factor subunit, HIF3alpha",
+            "journal": "Gene Expr",
+            "pages": "205-13",
+            "pubMedIdentifier": 9840812,
+            "volume": 7,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9840812",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1234022,
+            "displayName": "Signal transduction in hypoxic cells: inducible nuclear translocation and recruitment of the CBP/p300 coactivator by the hypoxia-inducible factor-1alpha",
+            "title": "Signal transduction in hypoxic cells: inducible nuclear translocation and recruitment of the CBP/p300 coactivator by the hypoxia-inducible factor-1alpha",
+            "journal": "EMBO J",
+            "pages": "6573-86",
+            "pubMedIdentifier": 9822602,
+            "volume": 17,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9822602",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1234051,
+            "displayName": "Regulation of transcription by hypoxia requires a multiprotein complex that includes hypoxia-inducible factor 1, an adjacent transcription factor, and p300/CREB binding protein",
+            "title": "Regulation of transcription by hypoxia requires a multiprotein complex that includes hypoxia-inducible factor 1, an adjacent transcription factor, and p300/CREB binding protein",
+            "journal": "Mol Cell Biol",
+            "pages": "4089-96",
+            "pubMedIdentifier": 9632793,
+            "volume": 18,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9632793",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1234012,
+            "displayName": "Nuclear translocation of hypoxia-inducible factors (HIFs): involvement of the classical importin alpha/beta pathway",
+            "title": "Nuclear translocation of hypoxia-inducible factors (HIFs): involvement of the classical importin alpha/beta pathway",
+            "journal": "Biochim Biophys Acta",
+            "pages": "394-404",
+            "pubMedIdentifier": 18187047,
+            "volume": 1783,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18187047",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1233944,
+            "displayName": "Structural basis for PAS domain heterodimerization in the basic helix--loop--helix-PAS transcription factor hypoxia-inducible factor",
+            "title": "Structural basis for PAS domain heterodimerization in the basic helix--loop--helix-PAS transcription factor hypoxia-inducible factor",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "15504-9",
+            "pubMedIdentifier": 14668441,
+            "volume": 100,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14668441",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1233941,
+            "displayName": "Structural basis for recruitment of CBP/p300 by hypoxia-inducible factor-1 alpha",
+            "title": "Structural basis for recruitment of CBP/p300 by hypoxia-inducible factor-1 alpha",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "5367-72",
+            "pubMedIdentifier": 11959990,
+            "volume": 99,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11959990",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1234069,
+            "displayName": "Dimerization, DNA binding, and transactivation properties of hypoxia-inducible factor 1",
+            "title": "Dimerization, DNA binding, and transactivation properties of hypoxia-inducible factor 1",
+            "journal": "J Biol Chem",
+            "pages": "17771-8",
+            "pubMedIdentifier": 8663540,
+            "volume": 271,
+            "year": 1996,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8663540",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1233972,
+            "displayName": "Structural basis for Hif-1 alpha /CBP recognition in the cellular hypoxic response",
+            "title": "Structural basis for Hif-1 alpha /CBP recognition in the cellular hypoxic response",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "5271-6",
+            "pubMedIdentifier": 11959977,
+            "volume": 99,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11959977",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1233943,
+            "displayName": "Molecular mechanism of hypoxia-inducible factor 1alpha -p300 interaction. A leucine-rich interface regulated by a single cysteine",
+            "title": "Molecular mechanism of hypoxia-inducible factor 1alpha -p300 interaction. A leucine-rich interface regulated by a single cysteine",
+            "journal": "J Biol Chem",
+            "pages": "3550-4",
+            "pubMedIdentifier": 11063749,
+            "volume": 276,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11063749",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-09-15",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

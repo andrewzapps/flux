@@ -1,0 +1,874 @@
+{
+  "pathway_id": "R-HSA-111459",
+  "details": {
+    "dbId": 111459,
+    "displayName": "Activation of caspases through apoptosome-mediated cleavage",
+    "stId": "R-HSA-111459",
+    "stIdVersion": "R-HSA-111459.6",
+    "created": {
+      "dbId": 111451,
+      "displayName": "Alnemri, E, 2004-02-17 00:23:30",
+      "dateTime": "2004-02-17 05:23:30",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 12838712,
+      "displayName": "Weiser, Joel, 2025-10-24",
+      "dateTime": "2025-10-24 18:04:13",
+      "note": "BioModels reference database creation",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "Activation of caspases through apoptosome-mediated cleavage"
+    ],
+    "releaseDate": "2004-10-27",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      111451
+    ],
+    "crossReference": [
+      {
+        "dbId": 12838864,
+        "displayName": "BioModels Database:BIOMD0000000256",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000256",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000256",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838760,
+        "displayName": "BioModels Database:BIOMD0000000407",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000407",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000407",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838758,
+        "displayName": "BioModels Database:BIOMD0000000220",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000220",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000220",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 70101,
+        "displayName": "cytosol",
+        "accession": "0005829",
+        "databaseName": "GO",
+        "definition": "The part of the cytoplasm that does not contain organelles but which does contain other particulate matter, such as protein complexes.",
+        "name": "cytosol",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005829",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 111461,
+        "displayName": "Cytochrome c-mediated apoptotic response",
+        "stId": "R-HSA-111461",
+        "stIdVersion": "R-HSA-111461.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "Cytochrome c-mediated apoptotic response"
+        ],
+        "releaseDate": "2004-10-27",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 141212,
+            "displayName": "Apo cytochrome c inhibits caspases by preventing apoptosome formation",
+            "title": "Apo cytochrome c inhibits caspases by preventing apoptosome formation",
+            "journal": "Biochem Biophys Res Commun",
+            "pages": "944-50",
+            "pubMedIdentifier": 15184073,
+            "volume": 319,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15184073",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2018-12-13",
+        "hasEvent": [
+          111459
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "precedingEvent": [
+      {
+        "dbId": 111458,
+        "displayName": "Formation of apoptosome",
+        "stId": "R-HSA-111458",
+        "stIdVersion": "R-HSA-111458.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "Formation of apoptosome"
+        ],
+        "releaseDate": "2004-10-27",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12838864,
+          12838758
+        ],
+        "followingEvent": [
+          111459
+        ],
+        "literatureReference": [
+          {
+            "dbId": 6804572,
+            "displayName": "Apoptosome structure, assembly, and procaspase activation",
+            "title": "Apoptosome structure, assembly, and procaspase activation",
+            "journal": "Structure",
+            "pages": "501-15",
+            "pubMedIdentifier": 23561633,
+            "volume": 21,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23561633",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9627385,
+            "displayName": "A near atomic structure of the active human apoptosome",
+            "title": "A near atomic structure of the active human apoptosome",
+            "journal": "Elife",
+            "pubMedIdentifier": 27697150,
+            "volume": 5,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27697150",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9627349,
+            "displayName": "Atomic structure of the apoptosome: mechanism of cytochrome c- and dATP-mediated activation of Apaf-1",
+            "title": "Atomic structure of the apoptosome: mechanism of cytochrome c- and dATP-mediated activation of Apaf-1",
+            "journal": "Genes Dev.",
+            "pages": "2349-61",
+            "pubMedIdentifier": 26543158,
+            "volume": 29,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/26543158",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9627431,
+            "displayName": "Molecular determinants of caspase-9 activation by the Apaf-1 apoptosome",
+            "title": "Molecular determinants of caspase-9 activation by the Apaf-1 apoptosome",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "16254-61",
+            "pubMedIdentifier": 25313070,
+            "volume": 111,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25313070",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9627410,
+            "displayName": "New insights into apoptosome structure and function",
+            "title": "New insights into apoptosome structure and function",
+            "journal": "Cell Death Differ.",
+            "pages": "1194-1208",
+            "pubMedIdentifier": 29765111,
+            "volume": 25,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29765111",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2023-03-29",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 2133497,
+      "displayName": "apoptotic signaling pathway",
+      "accession": "0097190",
+      "databaseName": "GO",
+      "definition": "The series of molecular signals which triggers the apoptotic death of a cell. The pathway starts with reception of a signal, and ends when the execution phase of apoptosis is triggered.",
+      "name": "apoptotic signaling pathway",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0097190",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 141214,
+        "displayName": "Cytochrome c and dATP-dependent formation of Apaf-1/caspase-9 complex initiates an apoptotic protease cascade.",
+        "title": "Cytochrome c and dATP-dependent formation of Apaf-1/caspase-9 complex initiates an apoptotic protease cascade.",
+        "journal": "Cell",
+        "pages": "479-89",
+        "pubMedIdentifier": 9390557,
+        "volume": 91,
+        "year": 1997,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/9390557",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 141216,
+        "displayName": "Ordering the cytochrome c-initiated caspase cascade: hierarchical activation of caspases-2, -3, -6, -7, -8, and -10 in a caspase-9-dependent manner",
+        "title": "Ordering the cytochrome c-initiated caspase cascade: hierarchical activation of caspases-2, -3, -6, -7, -8, and -10 in a caspase-9-dependent manner",
+        "journal": "J Cell Biol",
+        "pages": "281-92",
+        "pubMedIdentifier": 9922454,
+        "volume": 144,
+        "year": 1999,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/9922454",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10886015,
+        "displayName": "Activation of caspases through apoptosome-mediated cleavage",
+        "stId": "R-DME-111459",
+        "stIdVersion": "R-DME-111459.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of caspases through apoptosome-mediated cleavage"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          111459
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10801252,
+        "displayName": "Activation of caspases through apoptosome-mediated cleavage",
+        "stId": "R-GGA-111459",
+        "stIdVersion": "R-GGA-111459.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of caspases through apoptosome-mediated cleavage"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          111459
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10705165,
+        "displayName": "Activation of caspases through apoptosome-mediated cleavage",
+        "stId": "R-XTR-111459",
+        "stIdVersion": "R-XTR-111459.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of caspases through apoptosome-mediated cleavage"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          111459
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10624795,
+        "displayName": "Activation of caspases through apoptosome-mediated cleavage",
+        "stId": "R-DRE-111459",
+        "stIdVersion": "R-DRE-111459.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of caspases through apoptosome-mediated cleavage"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          111459
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10533474,
+        "displayName": "Activation of caspases through apoptosome-mediated cleavage",
+        "stId": "R-SSC-111459",
+        "stIdVersion": "R-SSC-111459.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of caspases through apoptosome-mediated cleavage"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          111459
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10421385,
+        "displayName": "Activation of caspases through apoptosome-mediated cleavage",
+        "stId": "R-BTA-111459",
+        "stIdVersion": "R-BTA-111459.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of caspases through apoptosome-mediated cleavage"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          111459
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10307918,
+        "displayName": "Activation of caspases through apoptosome-mediated cleavage",
+        "stId": "R-CFA-111459",
+        "stIdVersion": "R-CFA-111459.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of caspases through apoptosome-mediated cleavage"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          111459
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10201939,
+        "displayName": "Activation of caspases through apoptosome-mediated cleavage",
+        "stId": "R-RNO-111459",
+        "stIdVersion": "R-RNO-111459.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of caspases through apoptosome-mediated cleavage"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          111459
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10086529,
+        "displayName": "Activation of caspases through apoptosome-mediated cleavage",
+        "stId": "R-MMU-111459",
+        "stIdVersion": "R-MMU-111459.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of caspases through apoptosome-mediated cleavage"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          111459
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 9620504,
+        "displayName": "Matthews, Lisa, 2018-09-25",
+        "dateTime": "2018-09-25 05:24:58",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 212494,
+        "displayName": "Procaspase-3 and 7 are cleaved by the apoptosome.",
+        "text": "Procaspase-3 and 7 are cleaved by the apoptosome.",
+        "literatureReference": [
+          141216
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9791817,
+        "displayName": "Update Tracker - [Pathway:111459] Activation of caspases through apoptosome-mediated cleavage - v25:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          111459
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9792173,
+        "displayName": "Update Tracker - [Pathway:111459] Activation of caspases through apoptosome-mediated cleavage - v23:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          111459
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9778960,
+        "displayName": "Update Tracker - [Pathway:111459] Activation of caspases through apoptosome-mediated cleavage - v67:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          111459
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9783931,
+        "displayName": "Update Tracker - [Pathway:111459] Activation of caspases through apoptosome-mediated cleavage - v55:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          111459
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9792112,
+        "displayName": "Update Tracker - [Pathway:111459] Activation of caspases through apoptosome-mediated cleavage - v24:[addSummation, updateContainedRLE]",
+        "action": [
+          "addSummation",
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          111459
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2018-12-13",
+    "hasEvent": [
+      {
+        "dbId": 114252,
+        "displayName": "Cleavage of Procaspase-3 by the apoptosome",
+        "stId": "R-HSA-114252",
+        "stIdVersion": "R-HSA-114252.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Cleavage of Procaspase-3 by the apoptosome"
+        ],
+        "releaseDate": "2004-10-27",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          111459
+        ],
+        "literatureReference": [
+          141214,
+          {
+            "dbId": 6804302,
+            "displayName": "Structural snapshots reveal distinct mechanisms of procaspase-3 and -7 activation",
+            "title": "Structural snapshots reveal distinct mechanisms of procaspase-3 and -7 activation",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "8477-82",
+            "pubMedIdentifier": 23650375,
+            "volume": 110,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23650375",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 141215,
+            "displayName": "An APAF-1.cytochrome c multimeric complex is a functional apoptosome that activates procaspase-9.",
+            "title": "An APAF-1.cytochrome c multimeric complex is a functional apoptosome that activates procaspase-9.",
+            "journal": "J Biol Chem",
+            "pages": "11549-56",
+            "pubMedIdentifier": 10206961,
+            "volume": 274,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10206961",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "regulatedBy": [
+          {
+            "dbId": 9627060,
+            "displayName": "Negative regulation by 'XIAP [cytosol]'",
+            "regulatedEntity": [
+              114252
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 114261,
+        "displayName": "Cleavage of Procaspase-7 by the apoptosome",
+        "stId": "R-HSA-114261",
+        "stIdVersion": "R-HSA-114261.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Cleavage of Procaspase-7 by the apoptosome"
+        ],
+        "releaseDate": "2004-10-27",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          111459
+        ],
+        "literatureReference": [
+          141216,
+          {
+            "dbId": 6804328,
+            "displayName": "Crystal structure of a procaspase-7 zymogen: mechanisms of activation and substrate binding",
+            "title": "Crystal structure of a procaspase-7 zymogen: mechanisms of activation and substrate binding",
+            "journal": "Cell",
+            "pages": "399-407",
+            "pubMedIdentifier": 11701129,
+            "volume": 107,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11701129",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 6804314,
+            "displayName": "Human caspase-7 activity and regulation by its N-terminal peptide",
+            "title": "Human caspase-7 activity and regulation by its N-terminal peptide",
+            "journal": "J. Biol. Chem.",
+            "pages": "34042-50",
+            "pubMedIdentifier": 12824163,
+            "volume": 278,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12824163",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 6804315,
+            "displayName": "Structural basis for the activation of human procaspase-7",
+            "title": "Structural basis for the activation of human procaspase-7",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "14790-5",
+            "pubMedIdentifier": 11752425,
+            "volume": 98,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11752425",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 6804320,
+            "displayName": "Engineered hybrid dimers: tracking the activation pathway of caspase-7",
+            "title": "Engineered hybrid dimers: tracking the activation pathway of caspase-7",
+            "journal": "Mol. Cell",
+            "pages": "523-33",
+            "pubMedIdentifier": 16916640,
+            "volume": 23,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16916640",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "regulatedBy": [
+          {
+            "dbId": 9627052,
+            "displayName": "Negative regulation by 'XIAP [cytosol]'",
+            "regulatedEntity": [
+              114261
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

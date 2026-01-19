@@ -1,0 +1,926 @@
+{
+  "pathway_id": "R-HSA-9683439",
+  "details": {
+    "dbId": 9683439,
+    "displayName": "Assembly of the SARS-CoV-1 Replication-Transcription Complex (RTC)",
+    "stId": "R-HSA-9683439",
+    "stIdVersion": "R-HSA-9683439.4",
+    "created": {
+      "dbId": 9683440,
+      "displayName": "Orlic-Milacic, Marija, 2020-04-15",
+      "dateTime": "2020-04-15 13:51:18",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 9847082,
+      "displayName": "Weiser, Joel, 2023-10-12",
+      "dateTime": "2023-10-12 00:40:25",
+      "note": "Pathway updated date",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": true,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "Assembly of the SARS-CoV-1 Replication-Transcription Complex (RTC)"
+    ],
+    "releaseDate": "2020-06-10",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 9686443,
+        "displayName": "Orlic-Milacic, Marija, 2020-04-30",
+        "dateTime": "2020-04-30 20:52:34",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "crossReference": [
+      {
+        "dbId": 12000647,
+        "displayName": "Mondo:0005091",
+        "databaseName": "Mondo",
+        "identifier": "0005091",
+        "url": "https://monarchinitiative.org/MONDO:0005091",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "disease": [
+      {
+        "dbId": 9678120,
+        "displayName": "severe acute respiratory syndrome",
+        "databaseName": "DOID",
+        "definition": "A Coronavirus infection that results_in infection located_in respiratory tract, has_material_basis_in SARS coronavirus (SARS-CoV), which is transmitted_by droplet spread of respiratory secretions, transmitted_by ingestion of contaminated food, or transmitted_by fomites. The infection has_symptom fever, has_symptom headache, has_symptom body aches, has_symptom dry cough, and has_symptom hypoxia.",
+        "identifier": "2945",
+        "name": [
+          "severe acute respiratory syndrome"
+        ],
+        "synonym": [
+          "SARS-CoV infection",
+          "SARS"
+        ],
+        "url": "https://www.ebi.ac.uk/ols/ontologies/doid/terms?obo_id=DOID:2945",
+        "className": "Disease",
+        "schemaClass": "Disease"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 9687600,
+        "displayName": "Orlic-Milacic, Marija, 2020-05-11",
+        "dateTime": "2020-05-11 16:55:14",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 9679504,
+        "displayName": "Translation of Replicase and Assembly of the Replication Transcription Complex",
+        "stId": "R-HSA-9679504",
+        "stIdVersion": "R-HSA-9679504.6",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "Translation of Replicase and Assembly of the Replication Transcription Complex"
+        ],
+        "releaseDate": "2020-06-10",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9679510,
+            "displayName": "Human Coronavirus: Host-Pathogen Interaction",
+            "title": "Human Coronavirus: Host-Pathogen Interaction",
+            "journal": "Annu. Rev. Microbiol.",
+            "pages": "529-557",
+            "pubMedIdentifier": 31226023,
+            "volume": 73,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/31226023",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-12-08",
+        "hasEvent": [
+          9683439
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "precedingEvent": [
+      {
+        "dbId": 9684325,
+        "displayName": "Maturation of replicase proteins",
+        "stId": "R-HSA-9684325",
+        "stIdVersion": "R-HSA-9684325.5",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Maturation of replicase proteins"
+        ],
+        "releaseDate": "2020-06-10",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647
+        ],
+        "followingEvent": [
+          9683439
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9684300,
+            "displayName": "Localization and membrane topology of coronavirus nonstructural protein 4: involvement of the early secretory pathway in replication",
+            "title": "Localization and membrane topology of coronavirus nonstructural protein 4: involvement of the early secretory pathway in replication",
+            "journal": "J. Virol.",
+            "pages": "12323-36",
+            "pubMedIdentifier": 17855519,
+            "volume": 81,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17855519",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9684331,
+            "displayName": "SARS-CoV 3CL protease cleaves its C-terminal autoprocessing site by novel subsite cooperativity",
+            "title": "SARS-CoV 3CL protease cleaves its C-terminal autoprocessing site by novel subsite cooperativity",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "12997-13002",
+            "pubMedIdentifier": 27799534,
+            "volume": 113,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27799534",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9684306,
+            "displayName": "Identification of severe acute respiratory syndrome coronavirus replicase products and characterization of papain-like protease activity",
+            "title": "Identification of severe acute respiratory syndrome coronavirus replicase products and characterization of papain-like protease activity",
+            "journal": "J. Virol.",
+            "pages": "13600-12",
+            "pubMedIdentifier": 15564471,
+            "volume": 78,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15564471",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-09-15",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "literatureReference": [
+      {
+        "dbId": 9680809,
+        "displayName": "Structure of the SARS-CoV nsp12 polymerase bound to nsp7 and nsp8 co-factors",
+        "title": "Structure of the SARS-CoV nsp12 polymerase bound to nsp7 and nsp8 co-factors",
+        "journal": "Nat Commun",
+        "pages": "2342",
+        "pubMedIdentifier": 31138817,
+        "volume": 10,
+        "year": 2019,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/31138817",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      9679510
+    ],
+    "relatedSpecies": [
+      {
+        "dbId": 9678119,
+        "displayName": "Human SARS coronavirus",
+        "name": [
+          "Human SARS coronavirus",
+          "Severe acute respiratory syndrome-related coronavirus",
+          "SARSr-CoV",
+          "SARS-CoV-1",
+          "HCoV-SARS",
+          "Severe acute respiratory syndrome coronavirus"
+        ],
+        "taxId": "694009",
+        "crossReference": [
+          {
+            "dbId": 9678112,
+            "displayName": "NCBI Taxonomy:694009",
+            "databaseName": "NCBI Taxonomy",
+            "identifier": "694009",
+            "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=694009",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "abbreviation": "COV",
+        "className": "Species",
+        "schemaClass": "Species"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 9690206,
+        "displayName": "Acencio, Marcio Luis, Mazein, Alexander, 2020-05-27",
+        "dateTime": "2020-05-27 15:06:10",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 9689352,
+        "displayName": "In a sequence of ten reactions, mature non-structural protei...",
+        "text": "In a sequence of ten reactions, mature non-structural proteins (nsp) generated by cleavage of the SARS-CoV-1 pp1a / pp1ab polyproteins are assembled to form a replication – transcription complex (Fung & Liu 2019; Kirchdoerfer & Ward 2019).",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9775440,
+        "displayName": "Update Tracker - [Pathway:9683439] Assembly of the SARS-CoV-1 Replication-Transcription Complex (RTC) - v79:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          9683439
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9776708,
+        "displayName": "Update Tracker - [Pathway:9683439] Assembly of the SARS-CoV-1 Replication-Transcription Complex (RTC) - v74:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          9683439
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2021-12-08",
+    "hasEvent": [
+      {
+        "dbId": 9680812,
+        "displayName": "nsp7 binds nsp8",
+        "stId": "R-HSA-9680812",
+        "stIdVersion": "R-HSA-9680812.3",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "nsp7 binds nsp8"
+        ],
+        "releaseDate": "2020-06-10",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647
+        ],
+        "eventOf": [
+          9683439
+        ],
+        "literatureReference": [
+          9680809,
+          {
+            "dbId": 9681142,
+            "displayName": "Insights into SARS-CoV transcription and replication from the structure of the nsp7-nsp8 hexadecamer",
+            "title": "Insights into SARS-CoV transcription and replication from the structure of the nsp7-nsp8 hexadecamer",
+            "journal": "Nat. Struct. Mol. Biol.",
+            "pages": "980-6",
+            "pubMedIdentifier": 16228002,
+            "volume": 12,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16228002",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9680811,
+        "displayName": "nsp12 binds nsp7 and nsp8",
+        "stId": "R-HSA-9680811",
+        "stIdVersion": "R-HSA-9680811.3",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "nsp12 binds nsp7 and nsp8"
+        ],
+        "releaseDate": "2020-06-10",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647
+        ],
+        "eventOf": [
+          9683439
+        ],
+        "literatureReference": [
+          9680809
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9682544,
+        "displayName": "nsp14 binds nsp10",
+        "stId": "R-HSA-9682544",
+        "stIdVersion": "R-HSA-9682544.3",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "nsp14 binds nsp10"
+        ],
+        "releaseDate": "2020-06-10",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647
+        ],
+        "eventOf": [
+          9683439
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9682548,
+            "displayName": "RNA 3'-end mismatch excision by the severe acute respiratory syndrome coronavirus nonstructural protein nsp10/nsp14 exoribonuclease complex",
+            "title": "RNA 3'-end mismatch excision by the severe acute respiratory syndrome coronavirus nonstructural protein nsp10/nsp14 exoribonuclease complex",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "9372-7",
+            "pubMedIdentifier": 22635272,
+            "volume": 109,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22635272",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9683506,
+            "displayName": "Coronavirus Nsp10, a critical co-factor for activation of multiple replicative enzymes",
+            "title": "Coronavirus Nsp10, a critical co-factor for activation of multiple replicative enzymes",
+            "journal": "J. Biol. Chem.",
+            "pages": "25783-96",
+            "pubMedIdentifier": 25074927,
+            "volume": 289,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25074927",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9682259,
+            "displayName": "One severe acute respiratory syndrome coronavirus protein complex integrates processive RNA polymerase and exonuclease activities",
+            "title": "One severe acute respiratory syndrome coronavirus protein complex integrates processive RNA polymerase and exonuclease activities",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "E3900-9",
+            "pubMedIdentifier": 25197083,
+            "volume": 111,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25197083",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9682258,
+        "displayName": "nsp14 binds nsp12",
+        "stId": "R-HSA-9682258",
+        "stIdVersion": "R-HSA-9682258.4",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "nsp14 binds nsp12"
+        ],
+        "releaseDate": "2020-06-10",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647
+        ],
+        "eventOf": [
+          9683439
+        ],
+        "literatureReference": [
+          9682259,
+          {
+            "dbId": 9682560,
+            "displayName": "Discovery of an RNA virus 3'-&gt;5' exoribonuclease that is critically involved in coronavirus RNA synthesis",
+            "title": "Discovery of an RNA virus 3'-&gt;5' exoribonuclease that is critically involved in coronavirus RNA synthesis",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "5108-13",
+            "pubMedIdentifier": 16549795,
+            "volume": 103,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16549795",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9682626,
+        "displayName": "nsp13 binds nsp12",
+        "stId": "R-HSA-9682626",
+        "stIdVersion": "R-HSA-9682626.3",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "nsp13 binds nsp12"
+        ],
+        "releaseDate": "2020-06-10",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647
+        ],
+        "eventOf": [
+          9683439
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9682622,
+            "displayName": "Delicate structural coordination of the Severe Acute Respiratory Syndrome coronavirus Nsp13 upon ATP hydrolysis",
+            "title": "Delicate structural coordination of the Severe Acute Respiratory Syndrome coronavirus Nsp13 upon ATP hydrolysis",
+            "journal": "Nucleic Acids Res.",
+            "pages": "6538-6550",
+            "pubMedIdentifier": 31131400,
+            "volume": 47,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/31131400",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9682655,
+            "displayName": "Analysis of intraviral protein-protein interactions of the SARS coronavirus ORFeome",
+            "title": "Analysis of intraviral protein-protein interactions of the SARS coronavirus ORFeome",
+            "journal": "PLoS ONE",
+            "pages": "e459",
+            "pubMedIdentifier": 17520018,
+            "volume": 2,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17520018",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9682644,
+            "displayName": "Mechanism of nucleic acid unwinding by SARS-CoV helicase",
+            "title": "Mechanism of nucleic acid unwinding by SARS-CoV helicase",
+            "journal": "PLoS ONE",
+            "pages": "e36521",
+            "pubMedIdentifier": 22615777,
+            "volume": 7,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22615777",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9682718,
+        "displayName": "nsp15 forms a hexamer",
+        "stId": "R-HSA-9682718",
+        "stIdVersion": "R-HSA-9682718.3",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "nsp15 forms a hexamer"
+        ],
+        "releaseDate": "2020-06-10",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647
+        ],
+        "eventOf": [
+          9683439
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9683389,
+            "displayName": "Mutational analysis of the SARS virus Nsp15 endoribonuclease: identification of residues affecting hexamer formation",
+            "title": "Mutational analysis of the SARS virus Nsp15 endoribonuclease: identification of residues affecting hexamer formation",
+            "journal": "J. Mol. Biol.",
+            "pages": "1106-17",
+            "pubMedIdentifier": 16216269,
+            "volume": 353,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16216269",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9683208,
+            "displayName": "Crystal structure of a monomeric form of severe acute respiratory syndrome coronavirus endonuclease nsp15 suggests a role for hexamerization as an allosteric switch",
+            "title": "Crystal structure of a monomeric form of severe acute respiratory syndrome coronavirus endonuclease nsp15 suggests a role for hexamerization as an allosteric switch",
+            "journal": "J. Virol.",
+            "pages": "6700-8",
+            "pubMedIdentifier": 17409150,
+            "volume": 81,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17409150",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9683386,
+            "displayName": "RNA recognition and cleavage by the SARS coronavirus endoribonuclease",
+            "title": "RNA recognition and cleavage by the SARS coronavirus endoribonuclease",
+            "journal": "J. Mol. Biol.",
+            "pages": "243-56",
+            "pubMedIdentifier": 16828802,
+            "volume": 361,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16828802",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9682714,
+            "displayName": "The coronavirus endoribonuclease Nsp15 interacts with retinoblastoma tumor suppressor protein",
+            "title": "The coronavirus endoribonuclease Nsp15 interacts with retinoblastoma tumor suppressor protein",
+            "journal": "J. Virol.",
+            "pages": "4294-304",
+            "pubMedIdentifier": 22301153,
+            "volume": 86,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22301153",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9683220,
+            "displayName": "Crystal structure and mechanistic determinants of SARS coronavirus nonstructural protein 15 define an endoribonuclease family",
+            "title": "Crystal structure and mechanistic determinants of SARS coronavirus nonstructural protein 15 define an endoribonuclease family",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "11892-7",
+            "pubMedIdentifier": 16882730,
+            "volume": 103,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16882730",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9683204,
+            "displayName": "Structural and functional analyses of the severe acute respiratory syndrome coronavirus endoribonuclease Nsp15",
+            "title": "Structural and functional analyses of the severe acute respiratory syndrome coronavirus endoribonuclease Nsp15",
+            "journal": "J. Biol. Chem.",
+            "pages": "3655-64",
+            "pubMedIdentifier": 18045871,
+            "volume": 283,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18045871",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9683393,
+        "displayName": "nsp15 binds nsp8",
+        "stId": "R-HSA-9683393",
+        "stIdVersion": "R-HSA-9683393.4",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "nsp15 binds nsp8"
+        ],
+        "releaseDate": "2020-06-10",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647
+        ],
+        "eventOf": [
+          9683439
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9683401,
+            "displayName": "The SARS-Coronavirus PLnc domain of nsp3 as a replication/transcription scaffolding protein",
+            "title": "The SARS-Coronavirus PLnc domain of nsp3 as a replication/transcription scaffolding protein",
+            "journal": "Virus Res.",
+            "pages": "136-48",
+            "pubMedIdentifier": 18255185,
+            "volume": 133,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18255185",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9683429,
+        "displayName": "nsp16 binds nsp10",
+        "stId": "R-HSA-9683429",
+        "stIdVersion": "R-HSA-9683429.3",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "nsp16 binds nsp10"
+        ],
+        "releaseDate": "2020-06-10",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647
+        ],
+        "eventOf": [
+          9683439
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9684045,
+            "displayName": "Crystal structure and functional analysis of the SARS-coronavirus RNA cap 2'-O-methyltransferase nsp10/nsp16 complex",
+            "title": "Crystal structure and functional analysis of the SARS-coronavirus RNA cap 2'-O-methyltransferase nsp10/nsp16 complex",
+            "journal": "PLoS Pathog.",
+            "pages": "e1002059",
+            "pubMedIdentifier": 21637813,
+            "volume": 7,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21637813",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9683422,
+            "displayName": "In vitro reconstitution of SARS-coronavirus mRNA cap methylation",
+            "title": "In vitro reconstitution of SARS-coronavirus mRNA cap methylation",
+            "journal": "PLoS Pathog.",
+            "pages": "e1000863",
+            "pubMedIdentifier": 20421945,
+            "volume": 6,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20421945",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9683448,
+            "displayName": "Coronavirus nsp10/nsp16 Methyltransferase Can Be Targeted by nsp10-Derived Peptide In Vitro and In Vivo To Reduce Replication and Pathogenesis",
+            "title": "Coronavirus nsp10/nsp16 Methyltransferase Can Be Targeted by nsp10-Derived Peptide In Vitro and In Vivo To Reduce Replication and Pathogenesis",
+            "journal": "J. Virol.",
+            "pages": "8416-27",
+            "pubMedIdentifier": 26041293,
+            "volume": 89,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/26041293",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9684873,
+            "displayName": "Crystallization and diffraction analysis of the SARS coronavirus nsp10-nsp16 complex",
+            "title": "Crystallization and diffraction analysis of the SARS coronavirus nsp10-nsp16 complex",
+            "journal": "Acta Crystallogr. Sect. F Struct. Biol. Cryst. Commun.",
+            "pages": "404-8",
+            "pubMedIdentifier": 21393853,
+            "volume": 67,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21393853",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9683513,
+            "displayName": "Molecular mapping of the RNA Cap 2'-O-methyltransferase activation interface between severe acute respiratory syndrome coronavirus nsp10 and nsp16",
+            "title": "Molecular mapping of the RNA Cap 2'-O-methyltransferase activation interface between severe acute respiratory syndrome coronavirus nsp10 and nsp16",
+            "journal": "J. Biol. Chem.",
+            "pages": "33230-41",
+            "pubMedIdentifier": 20699222,
+            "volume": 285,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20699222",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          9682548,
+          {
+            "dbId": 9683430,
+            "displayName": "Biochemical and structural insights into the mechanisms of SARS coronavirus RNA ribose 2'-O-methylation by nsp16/nsp10 protein complex",
+            "title": "Biochemical and structural insights into the mechanisms of SARS coronavirus RNA ribose 2'-O-methylation by nsp16/nsp10 protein complex",
+            "journal": "PLoS Pathog.",
+            "pages": "e1002294",
+            "pubMedIdentifier": 22022266,
+            "volume": 7,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22022266",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          9683506
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9686013,
+        "displayName": "Nsp3:nsp4 binds to nsp6",
+        "stId": "R-HSA-9686013",
+        "stIdVersion": "R-HSA-9686013.4",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Nsp3:nsp4 binds to nsp6"
+        ],
+        "releaseDate": "2020-06-10",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647
+        ],
+        "eventOf": [
+          9683439
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9685987,
+            "displayName": "Proteomics analysis unravels the functional repertoire of coronavirus nonstructural protein 3",
+            "title": "Proteomics analysis unravels the functional repertoire of coronavirus nonstructural protein 3",
+            "journal": "J. Virol.",
+            "pages": "5279-94",
+            "pubMedIdentifier": 18367524,
+            "volume": 82,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18367524",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "uncertain",
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 9686005,
+        "displayName": "nsp3 binds to nsp7-8 and nsp12-16",
+        "stId": "R-HSA-9686005",
+        "stIdVersion": "R-HSA-9686005.4",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "nsp3 binds to nsp7-8 and nsp12-16"
+        ],
+        "releaseDate": "2020-06-10",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647
+        ],
+        "eventOf": [
+          9683439
+        ],
+        "literatureReference": [
+          9683401,
+          {
+            "dbId": 9685991,
+            "displayName": "Genome-wide analysis of protein-protein interactions and involvement of viral proteins in SARS-CoV replication",
+            "title": "Genome-wide analysis of protein-protein interactions and involvement of viral proteins in SARS-CoV replication",
+            "journal": "PLoS ONE",
+            "pages": "e3299",
+            "pubMedIdentifier": 18827877,
+            "volume": 3,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18827877",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "uncertain",
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

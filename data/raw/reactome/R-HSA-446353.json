@@ -1,0 +1,820 @@
+{
+  "pathway_id": "R-HSA-446353",
+  "details": {
+    "dbId": 446353,
+    "displayName": "Cell-extracellular matrix interactions",
+    "stId": "R-HSA-446353",
+    "stIdVersion": "R-HSA-446353.3",
+    "created": {
+      "dbId": 446385,
+      "displayName": "Matthews, L, 2009-11-12",
+      "dateTime": "2009-11-12 23:51:39",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 10971231,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 06:54:57",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 3,
+    "name": [
+      "Cell-extracellular matrix interactions"
+    ],
+    "releaseDate": "2009-12-15",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 446002,
+        "displayName": "Matthews, L, 2009-10-12",
+        "dateTime": "2009-10-12 19:36:57",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 446333,
+        "displayName": "Matthews, L, 2009-11-10",
+        "dateTime": "2009-11-10 08:56:02",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 446728,
+        "displayName": "Cell junction organization",
+        "stId": "R-HSA-446728",
+        "stIdVersion": "R-HSA-446728.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 9,
+        "name": [
+          "Cell junction organization"
+        ],
+        "releaseDate": "2009-12-15",
+        "speciesName": "Homo sapiens",
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/REACT_20676.1",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2023-06-07",
+        "hasEvent": [
+          446353
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "literatureReference": [
+      {
+        "dbId": 446387,
+        "displayName": "The PINCH-ILK-parvin complexes: assembly, functions and regulation",
+        "title": "The PINCH-ILK-parvin complexes: assembly, functions and regulation",
+        "journal": "Biochim Biophys Acta",
+        "pages": "55-62",
+        "pubMedIdentifier": 15246679,
+        "volume": 1692,
+        "year": 2004,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/15246679",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10886987,
+        "displayName": "Cell-extracellular matrix interactions",
+        "stId": "R-DME-446353",
+        "stIdVersion": "R-DME-446353.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cell-extracellular matrix interactions"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          446353
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11024202,
+        "displayName": "Cell-extracellular matrix interactions",
+        "stId": "R-DDI-446353",
+        "stIdVersion": "R-DDI-446353.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cell-extracellular matrix interactions"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          446353
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10969250,
+        "displayName": "Cell-extracellular matrix interactions",
+        "stId": "R-CEL-446353",
+        "stIdVersion": "R-CEL-446353.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cell-extracellular matrix interactions"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          446353
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10802482,
+        "displayName": "Cell-extracellular matrix interactions",
+        "stId": "R-GGA-446353",
+        "stIdVersion": "R-GGA-446353.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cell-extracellular matrix interactions"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          446353
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10706263,
+        "displayName": "Cell-extracellular matrix interactions",
+        "stId": "R-XTR-446353",
+        "stIdVersion": "R-XTR-446353.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cell-extracellular matrix interactions"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          446353
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10625931,
+        "displayName": "Cell-extracellular matrix interactions",
+        "stId": "R-DRE-446353",
+        "stIdVersion": "R-DRE-446353.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cell-extracellular matrix interactions"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          446353
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10534688,
+        "displayName": "Cell-extracellular matrix interactions",
+        "stId": "R-SSC-446353",
+        "stIdVersion": "R-SSC-446353.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cell-extracellular matrix interactions"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          446353
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10422641,
+        "displayName": "Cell-extracellular matrix interactions",
+        "stId": "R-BTA-446353",
+        "stIdVersion": "R-BTA-446353.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cell-extracellular matrix interactions"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          446353
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10309168,
+        "displayName": "Cell-extracellular matrix interactions",
+        "stId": "R-CFA-446353",
+        "stIdVersion": "R-CFA-446353.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cell-extracellular matrix interactions"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          446353
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10203223,
+        "displayName": "Cell-extracellular matrix interactions",
+        "stId": "R-RNO-446353",
+        "stIdVersion": "R-RNO-446353.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cell-extracellular matrix interactions"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          446353
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10087817,
+        "displayName": "Cell-extracellular matrix interactions",
+        "stId": "R-MMU-446353",
+        "stIdVersion": "R-MMU-446353.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Cell-extracellular matrix interactions"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          446353
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 446332,
+        "displayName": "Wu, C, 2009-11-12",
+        "dateTime": "2009-11-12 05:35:22",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 446360,
+        "displayName": "Cell-extracellular matrix (ECM) interactions play a critical...",
+        "text": "Cell-extracellular matrix (ECM) interactions play a critical role in regulating a variety of cellular processes in multicellular organisms including motility, shape change, survival, proliferation and differentiation. Cell-ECM contact is mediated by transmembrane cell adhesion receptors, such as integrins, that interact with extracellular matrix proteins as well as a number of cytoplasmic adaptor proteins. Many of  these adaptor proteins physically interact with the actin cytoskeleton or function in signal transduction. <br>Several protein complexes interact with the cytoplasmic tail of integrins and function in transducing  bi-directional signals between the ECM and intracellular signaling pathways (reviewed in Sepulveda et al., 2005).<br>Early events that are triggered by interactions with ECM, such as formation/turnover of Focal Adhesions, regulation of actin dynamics and protrusion of lamellipodia to promote cellular spreading and motility are modulated by PINCH- ILK- parvin complexes (see Sepulveda et al., 2005).  A number of partners of the PINCH-ILK-parvin complex components have been identified that regulate and/or mediate the functions of these complexes (reviewed in Wu,  2004). Interactions with some of these partners modulate cytoskeletal remodeling and cell spreading.",
+        "literatureReference": [
+          446387,
+          {
+            "dbId": 446338,
+            "displayName": "The parvins",
+            "title": "The parvins",
+            "journal": "Cell Mol Life Sci",
+            "pages": "25-35",
+            "pubMedIdentifier": 16314921,
+            "volume": 63,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16314921",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9782095,
+        "displayName": "Update Tracker - [Pathway:446353] Cell-extracellular matrix interactions - v59:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          446353
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9786415,
+        "displayName": "Update Tracker - [Pathway:446353] Cell-extracellular matrix interactions - v49:[modifyText, updateContainedPathway]",
+        "action": [
+          "modifyText",
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          446353
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9789556,
+        "displayName": "Update Tracker - [Pathway:446353] Cell-extracellular matrix interactions - v37:[modifyText, updateContainedPathway, updateContainedRLE]",
+        "action": [
+          "modifyText",
+          "updateContainedPathway",
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          446353
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2016-12-21",
+    "hasEvent": [
+      {
+        "dbId": 446391,
+        "displayName": "Formation of the PINCH-ILK-parvin complex",
+        "stId": "R-HSA-446391",
+        "stIdVersion": "R-HSA-446391.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Formation of the PINCH-ILK-parvin complex"
+        ],
+        "releaseDate": "2009-12-15",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          446353
+        ],
+        "literatureReference": [
+          {
+            "dbId": 446358,
+            "displayName": "A new focal adhesion protein that interacts with integrin-linked kinase and regulates cell adhesion and spreading",
+            "title": "A new focal adhesion protein that interacts with integrin-linked kinase and regulates cell adhesion and spreading",
+            "journal": "J Cell Biol",
+            "pages": "585-98",
+            "pubMedIdentifier": 11331308,
+            "volume": 153,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11331308",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 446343,
+        "displayName": "Localization of the PINCH-ILK-PARVIN complex to focal adhesions",
+        "stId": "R-HSA-446343",
+        "stIdVersion": "R-HSA-446343.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Localization of the PINCH-ILK-PARVIN complex to focal adhesions"
+        ],
+        "releaseDate": "2009-12-15",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          446353
+        ],
+        "literatureReference": [
+          446387
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2014-07-15",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 446388,
+        "displayName": "Regulation of cytoskeletal remodeling and cell spreading by IPP complex components",
+        "stId": "R-HSA-446388",
+        "stIdVersion": "R-HSA-446388.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Regulation of cytoskeletal remodeling and cell spreading by IPP complex components"
+        ],
+        "releaseDate": "2009-12-15",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          446353
+        ],
+        "literatureReference": [
+          446387
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2014-07-15",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 430341,
+        "displayName": "Mig-2 recruits Migfilin to the cell-ECM adhesions",
+        "stId": "R-HSA-430341",
+        "stIdVersion": "R-HSA-430341.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Mig-2 recruits Migfilin to the cell-ECM adhesions"
+        ],
+        "releaseDate": "2009-12-15",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          446353
+        ],
+        "literatureReference": [
+          {
+            "dbId": 430277,
+            "displayName": "Migfilin and Mig-2 link focal adhesions to filamin and the actin cytoskeleton and function in cell shape modulation",
+            "title": "Migfilin and Mig-2 link focal adhesions to filamin and the actin cytoskeleton and function in cell shape modulation",
+            "journal": "Cell",
+            "pages": "37-47",
+            "pubMedIdentifier": 12679033,
+            "volume": 113,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12679033",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 430347,
+        "displayName": "MigFilin associates with Filamin and F-actin",
+        "stId": "R-HSA-430347",
+        "stIdVersion": "R-HSA-430347.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "MigFilin associates with Filamin and F-actin"
+        ],
+        "releaseDate": "2009-12-15",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          446353
+        ],
+        "literatureReference": [
+          430277
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 446364,
+        "displayName": "Migfilin interacts with VASP",
+        "stId": "R-HSA-446364",
+        "stIdVersion": "R-HSA-446364.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Migfilin interacts with VASP"
+        ],
+        "releaseDate": "2009-12-15",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          446353
+        ],
+        "literatureReference": [
+          {
+            "dbId": 446321,
+            "displayName": "Migfilin interacts with vasodilator-stimulated phosphoprotein (VASP) and regulates VASP localization to cell-matrix adhesions and migration",
+            "title": "Migfilin interacts with vasodilator-stimulated phosphoprotein (VASP) and regulates VASP localization to cell-matrix adhesions and migration",
+            "journal": "J Biol Chem",
+            "pages": "12397-407",
+            "pubMedIdentifier": 16531412,
+            "volume": 281,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16531412",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

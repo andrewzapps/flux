@@ -1,0 +1,925 @@
+{
+  "pathway_id": "R-HSA-9646304",
+  "details": {
+    "dbId": 9646304,
+    "displayName": "Evasion of Oxidative Stress Induced Senescence Due to p14ARF Defects",
+    "stId": "R-HSA-9646304",
+    "stIdVersion": "R-HSA-9646304.4",
+    "created": {
+      "dbId": 9646305,
+      "displayName": "Orlic-Milacic, Marija, 2019-05-22",
+      "dateTime": "2019-05-22 15:05:35",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 12838712,
+      "displayName": "Weiser, Joel, 2025-10-24",
+      "dateTime": "2025-10-24 18:04:13",
+      "note": "BioModels reference database creation",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": true,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "Evasion of Oxidative Stress Induced Senescence Due to p14ARF Defects"
+    ],
+    "releaseDate": "2019-09-10",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 9654178,
+        "displayName": "Orlic-Milacic, Marija, 2019-06-28",
+        "dateTime": "2019-06-28 00:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "crossReference": [
+      {
+        "dbId": 12838946,
+        "displayName": "BioModels Database:BIOMD0000000189",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000189",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000189",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12000628,
+        "displayName": "Mondo:0004992",
+        "databaseName": "Mondo",
+        "identifier": "0004992",
+        "url": "https://monarchinitiative.org/MONDO:0004992",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "disease": [
+      {
+        "dbId": 1500689,
+        "displayName": "cancer",
+        "databaseName": "DOID",
+        "definition": "A disease of cellular proliferation that is malignant and primary, characterized by uncontrolled cellular proliferation, local cell invasion and metastasis.",
+        "identifier": "162",
+        "name": [
+          "cancer"
+        ],
+        "synonym": [
+          "malignant tumor",
+          "malignant neoplasm",
+          "primary cancer"
+        ],
+        "url": "https://www.ebi.ac.uk/ols/ontologies/doid/terms?obo_id=DOID:162",
+        "className": "Disease",
+        "schemaClass": "Disease"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 9654176,
+        "displayName": "Orlic-Milacic, Marija, 2019-07-16",
+        "dateTime": "2019-07-16 19:06:20",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 9658465,
+        "displayName": "Orlic-Milacic, Marija, 2019-08-14",
+        "dateTime": "2019-08-14 14:42:40",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 9630747,
+        "displayName": "Diseases of Cellular Senescence",
+        "stId": "R-HSA-9630747",
+        "stIdVersion": "R-HSA-9630747.5",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "Diseases of Cellular Senescence"
+        ],
+        "releaseDate": "2019-06-12",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9633902,
+            "displayName": "Forging a signature of in vivo senescence",
+            "title": "Forging a signature of in vivo senescence",
+            "journal": "Nat. Rev. Cancer",
+            "pages": "397-408",
+            "pubMedIdentifier": 26105537,
+            "volume": 15,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/26105537",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9633975,
+            "displayName": "Senescence in Health and Disease",
+            "title": "Senescence in Health and Disease",
+            "journal": "Cell",
+            "pages": "1000-1011",
+            "pubMedIdentifier": 28575665,
+            "volume": 169,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28575665",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9633970,
+            "displayName": "Cellular senescence in aging and age-related disease: from mechanisms to therapy",
+            "title": "Cellular senescence in aging and age-related disease: from mechanisms to therapy",
+            "journal": "Nat. Med.",
+            "pages": "1424-35",
+            "pubMedIdentifier": 26646499,
+            "volume": 21,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/26646499",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/R-HSA-9630747.1",
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2023-06-07",
+        "hasEvent": [
+          9646304
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "literatureReference": [
+      {
+        "dbId": 9654141,
+        "displayName": "Contribution of two independent MDM2-binding domains in p14(ARF) to p53 stabilization",
+        "title": "Contribution of two independent MDM2-binding domains in p14(ARF) to p53 stabilization",
+        "journal": "Curr. Biol.",
+        "pages": "539-42",
+        "pubMedIdentifier": 10801444,
+        "volume": 10,
+        "year": 2000,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/10801444",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9654152,
+        "displayName": "Frequent p16-independent inactivation of p14ARF in human melanoma",
+        "title": "Frequent p16-independent inactivation of p14ARF in human melanoma",
+        "journal": "J. Natl. Cancer Inst.",
+        "pages": "784-95",
+        "pubMedIdentifier": 18505964,
+        "volume": 100,
+        "year": 2008,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/18505964",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9654137,
+        "displayName": "Mutations in the INK4a/ARF melanoma susceptibility locus functionally impair p14ARF",
+        "title": "Mutations in the INK4a/ARF melanoma susceptibility locus functionally impair p14ARF",
+        "journal": "J. Biol. Chem.",
+        "pages": "41424-34",
+        "pubMedIdentifier": 11518711,
+        "volume": 276,
+        "year": 2001,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/11518711",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9646315,
+        "displayName": "Dual Role of the Alternative Reading Frame ARF Protein in Cancer",
+        "title": "Dual Role of the Alternative Reading Frame ARF Protein in Cancer",
+        "journal": "Biomolecules",
+        "pubMedIdentifier": 30836703,
+        "volume": 9,
+        "year": 2019,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/30836703",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9654160,
+        "displayName": "A mutation hotspot at the p14ARF splice site",
+        "title": "A mutation hotspot at the p14ARF splice site",
+        "journal": "Oncogene",
+        "pages": "4604-8",
+        "pubMedIdentifier": 15856016,
+        "volume": 24,
+        "year": 2005,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/15856016",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9646288,
+        "displayName": "A melanoma-associated germline mutation in exon 1beta inactivates p14ARF",
+        "title": "A melanoma-associated germline mutation in exon 1beta inactivates p14ARF",
+        "journal": "Oncogene",
+        "pages": "5543-7",
+        "pubMedIdentifier": 11571653,
+        "volume": 20,
+        "year": 2001,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/11571653",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9646322,
+        "displayName": "The status of CDKN2A alpha (p16INK4A) and beta (p14ARF) transcripts in thyroid tumour progression",
+        "title": "The status of CDKN2A alpha (p16INK4A) and beta (p14ARF) transcripts in thyroid tumour progression",
+        "journal": "Br. J. Cancer",
+        "pages": "1670-7",
+        "pubMedIdentifier": 17117177,
+        "volume": 95,
+        "year": 2006,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/17117177",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9634098,
+        "displayName": "Mutations in human ARF exon 2 disrupt its nucleolar localization and impair its ability to block nuclear export of MDM2 and p53",
+        "title": "Mutations in human ARF exon 2 disrupt its nucleolar localization and impair its ability to block nuclear export of MDM2 and p53",
+        "journal": "Mol. Cell",
+        "pages": "579-91",
+        "pubMedIdentifier": 10360174,
+        "volume": 3,
+        "year": 1999,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/10360174",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 9654174,
+        "displayName": "Rizos, Helen, 2019-07-08",
+        "dateTime": "2019-07-08 00:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 9658468,
+        "displayName": "Bennett, Dorothy C, 2019-08-12",
+        "dateTime": "2019-08-12 00:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 9646311,
+        "displayName": "One of the two main protein products of the CDKN2A gene, p14...",
+        "text": "One of the two main protein products of the CDKN2A gene, p14ARF (CDKN2A transcript 4, CDKN2A-4, ARF), contributes to oxidative stress induced cellular senescence by stabilizing TP53 (p53). The function of p14ARF in p53 stabilization through sequestration of MDM2, a p53 ubiquitin ligase, depends on the nuclear localization of p14ARF and its ability to interact with MDM2. The nuclear localization signal and the MDM2 interaction domain map to the first 15 amino acids of the N-terminus of p14ARF. This region is encoded by the p14ARF-specific exon 1beta of CDKN2A. An independent MDM2-binding domain is localized at the C-terminus of p14ARF (Lohrum et al. 2000). Insertion of 16 nucleotides in exon 1beta results in a frameshift truncation of p14ARF, responsible for a familial melanoma syndrome in which the p16INK4A product of the CDKN2A gene is unaffected. This mutation is rare and has so far been reported in one family only. The mutant protein, p14ARF V22Pfs*46 has the nucleotide localization signal and the N-terminal MDM2 interaction region preserved, but is unable to translocate from the cytosol to the nucleus, possibly due to aberrant conformation (Rizos, Puig et al. 2001), and also lacks the C-terminal MDM2 interaction region. Relocation of wild type p14ARF to the cytosol has been observed in melanoma (Rizos, Darmanian et al. 2001) and aggressive thyroid papillary carcinoma (Ferru et al. 2006). Genomic deletion of exon 1beta, with exons 1alpha, 2 and 3 intact, has been reported in about 30% of melanoma cases with genomic deletions involving the CDKN2A locus (Freedberg et al. 2008). Several different familial melanoma germline mutations map to the exon 1beta splice donor site (Harland et al. 2005).<br>The ability of p14ARF to localize to the nucleolus also plays a role in p14ARF-mediated stabilization of p53. Mutations in exon 2 of the CDKN2A gene can lead to missense mutations in p14ARF that affect its nucleolar localization and p53 stabilization, but the exact mechanism has not been fully elucidated (Zhang and Xiong 1999, reviewed by Fontana et al. 2019).",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9835784,
+        "displayName": "Update Tracker - [Pathway:9646304] Evasion of Oxidative Stress Induced Senescence Due to p14ARF Defects - v85:[modifyText, updateContainedRLE]",
+        "action": [
+          "modifyText",
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          9646304
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "doi": "10.3180/R-HSA-9646304.1",
+    "hasDiagram": true,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2023-06-07",
+    "hasEvent": [
+      {
+        "dbId": 9646295,
+        "displayName": "p14ARF mutant does not translocate to the nucleus",
+        "stId": "R-HSA-9646295",
+        "stIdVersion": "R-HSA-9646295.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "p14ARF mutant does not translocate to the nucleus"
+        ],
+        "releaseDate": "2019-09-10",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "eventOf": [
+          9646304
+        ],
+        "literatureReference": [
+          9646288
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "FailedReaction"
+      }
+    ],
+    "normalPathway": {
+      "dbId": 2559580,
+      "displayName": "Oxidative Stress Induced Senescence",
+      "stId": "R-HSA-2559580",
+      "stIdVersion": "R-HSA-2559580.7",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "Oxidative Stress Induced Senescence"
+      ],
+      "releaseDate": "2013-09-18",
+      "speciesName": "Homo sapiens",
+      "literatureReference": [
+        {
+          "dbId": 3222540,
+          "displayName": "Loss of the candidate tumor suppressor BTG3 triggers acute cellular senescence via the ERK-JMJD3-p16(INK4a) signaling axis",
+          "title": "Loss of the candidate tumor suppressor BTG3 triggers acute cellular senescence via the ERK-JMJD3-p16(INK4a) signaling axis",
+          "journal": "Oncogene",
+          "pages": "3287-97",
+          "pubMedIdentifier": 22020331,
+          "volume": 31,
+          "year": 2012,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/22020331",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 3222541,
+          "displayName": "The H3K27me3 demethylase JMJD3 contributes to the activation of the INK4A-ARF locus in response to oncogene- and stress-induced senescence",
+          "title": "The H3K27me3 demethylase JMJD3 contributes to the activation of the INK4A-ARF locus in response to oncogene- and stress-induced senescence",
+          "journal": "Genes Dev.",
+          "pages": "1171-6",
+          "pubMedIdentifier": 19451217,
+          "volume": 23,
+          "year": 2009,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/19451217",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 3238986,
+          "displayName": "PRAK is essential for ras-induced senescence and tumor suppression",
+          "title": "PRAK is essential for ras-induced senescence and tumor suppression",
+          "journal": "Cell",
+          "pages": "295-308",
+          "pubMedIdentifier": 17254968,
+          "volume": 128,
+          "year": 2007,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/17254968",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 3240776,
+          "displayName": "EZH2 is downstream of the pRB-E2F pathway, essential for proliferation and amplified in cancer",
+          "title": "EZH2 is downstream of the pRB-E2F pathway, essential for proliferation and amplified in cancer",
+          "journal": "EMBO J.",
+          "pages": "5323-35",
+          "pubMedIdentifier": 14532106,
+          "volume": 22,
+          "year": 2003,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/14532106",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 3240774,
+          "displayName": "Use of chromatin immunoprecipitation to clone novel E2F target promoters",
+          "title": "Use of chromatin immunoprecipitation to clone novel E2F target promoters",
+          "journal": "Mol. Cell. Biol.",
+          "pages": "6820-32",
+          "pubMedIdentifier": 11564866,
+          "volume": 21,
+          "year": 2001,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/11564866",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 3225860,
+          "displayName": "Involvement of MINK, a Ste20 family kinase, in Ras oncogene-induced growth arrest in human ovarian surface epithelial cells",
+          "title": "Involvement of MINK, a Ste20 family kinase, in Ras oncogene-induced growth arrest in human ovarian surface epithelial cells",
+          "journal": "Mol. Cell",
+          "pages": "673-85",
+          "pubMedIdentifier": 16337592,
+          "volume": 20,
+          "year": 2005,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/16337592",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 442930,
+          "displayName": "Catalysis and function of the p38 alpha.MK2a signaling complex",
+          "title": "Catalysis and function of the p38 alpha.MK2a signaling complex",
+          "journal": "Biochemistry",
+          "pages": "9950-60",
+          "pubMedIdentifier": 15287722,
+          "volume": 43,
+          "year": 2004,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/15287722",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 3239007,
+          "displayName": "Regulation of PRAK subcellular location by p38 MAP kinases",
+          "title": "Regulation of PRAK subcellular location by p38 MAP kinases",
+          "journal": "Mol. Biol. Cell",
+          "pages": "2603-16",
+          "pubMedIdentifier": 12808055,
+          "volume": 14,
+          "year": 2003,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/12808055",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 3240285,
+          "displayName": "pRB family proteins are required for H3K27 trimethylation and Polycomb repression complexes binding to and silencing p16INK4alpha tumor suppressor gene",
+          "title": "pRB family proteins are required for H3K27 trimethylation and Polycomb repression complexes binding to and silencing p16INK4alpha tumor suppressor gene",
+          "journal": "Genes Dev.",
+          "pages": "49-54",
+          "pubMedIdentifier": 17210787,
+          "volume": 21,
+          "year": 2007,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/17210787",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 3229146,
+          "displayName": "Phosphorylation-dependent scaffolding role of JSAP1/JIP3 in the ASK1-JNK signaling pathway. A new mode of regulation of the MAP kinase cascade",
+          "title": "Phosphorylation-dependent scaffolding role of JSAP1/JIP3 in the ASK1-JNK signaling pathway. A new mode of regulation of the MAP kinase cascade",
+          "journal": "J. Biol. Chem.",
+          "pages": "40703-9",
+          "pubMedIdentifier": 12189133,
+          "volume": 277,
+          "year": 2002,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/12189133",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 208105,
+          "displayName": "Crystal structure of the heterodimeric bZIP transcription factor c-Fos-c-Jun bound to DNA",
+          "title": "Crystal structure of the heterodimeric bZIP transcription factor c-Fos-c-Jun bound to DNA",
+          "journal": "Nature",
+          "pages": "257-61",
+          "pubMedIdentifier": 7816143,
+          "volume": 373,
+          "year": 1995,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/7816143",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 3239000,
+          "displayName": "PRAK, a novel protein kinase regulated by the p38 MAP kinase",
+          "title": "PRAK, a novel protein kinase regulated by the p38 MAP kinase",
+          "journal": "EMBO J.",
+          "pages": "3372-84",
+          "pubMedIdentifier": 9628874,
+          "volume": 17,
+          "year": 1998,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/9628874",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 169962,
+          "displayName": "Characterization of the mitogen-activated protein kinase kinase 4 (MKK4)/c-Jun NH2-terminal kinase 1 and MKK3/p38 pathways regulated by MEK kinases 2 and 3. MEK kinase 3 activates MKK3 but does not cause activation of p38 kinase in vivo.",
+          "title": "Characterization of the mitogen-activated protein kinase kinase 4 (MKK4)/c-Jun NH2-terminal kinase 1 and MKK3/p38 pathways regulated by MEK kinases 2 and 3. MEK kinase 3 activates MKK3 but does not cause activation of p38 kinase in vivo.",
+          "journal": "J Biol Chem",
+          "pages": "14489-96",
+          "pubMedIdentifier": 9162092,
+          "volume": 272,
+          "year": 1997,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/9162092",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 3223252,
+          "displayName": "Mitochondrial dysfunction contributes to oncogene-induced senescence",
+          "title": "Mitochondrial dysfunction contributes to oncogene-induced senescence",
+          "journal": "Mol. Cell. Biol.",
+          "pages": "4495-507",
+          "pubMedIdentifier": 19528227,
+          "volume": 29,
+          "year": 2009,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/19528227",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 4610789,
+          "displayName": "DNA damage signaling and p53-dependent senescence after prolonged beta-interferon stimulation",
+          "title": "DNA damage signaling and p53-dependent senescence after prolonged beta-interferon stimulation",
+          "journal": "Mol. Biol. Cell",
+          "pages": "1583-92",
+          "pubMedIdentifier": 16436515,
+          "volume": 17,
+          "year": 2006,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/16436515",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 3229074,
+          "displayName": "PCGF homologs, CBX proteins, and RYBP define functionally distinct PRC1 family complexes",
+          "title": "PCGF homologs, CBX proteins, and RYBP define functionally distinct PRC1 family complexes",
+          "journal": "Mol. Cell",
+          "pages": "344-56",
+          "pubMedIdentifier": 22325352,
+          "volume": 45,
+          "year": 2012,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/22325352",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 450340,
+          "displayName": "Molecular interpretation of ERK signal duration by immediate early gene products",
+          "title": "Molecular interpretation of ERK signal duration by immediate early gene products",
+          "journal": "Nat Cell Biol",
+          "pages": "556-64",
+          "pubMedIdentifier": 12134156,
+          "volume": 4,
+          "year": 2002,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/12134156",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 450266,
+          "displayName": "The Mos/MAP kinase pathway stabilizes c-Fos by phosphorylation and augments its transforming activity in NIH 3T3 cells",
+          "title": "The Mos/MAP kinase pathway stabilizes c-Fos by phosphorylation and augments its transforming activity in NIH 3T3 cells",
+          "journal": "EMBO J",
+          "pages": "5048-59",
+          "pubMedIdentifier": 7588633,
+          "volume": 14,
+          "year": 1995,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/7588633",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 187736,
+          "displayName": "Identification of novel phosphorylation sites required for activation of MAPKAP kinase-2",
+          "title": "Identification of novel phosphorylation sites required for activation of MAPKAP kinase-2",
+          "journal": "EMBO J",
+          "pages": "5920-30",
+          "pubMedIdentifier": 8846784,
+          "volume": 14,
+          "year": 1995,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/8846784",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 3240296,
+          "displayName": "The Polycomb group proteins bind throughout the INK4A-ARF locus and are disassociated in senescent cells",
+          "title": "The Polycomb group proteins bind throughout the INK4A-ARF locus and are disassociated in senescent cells",
+          "journal": "Genes Dev.",
+          "pages": "525-30",
+          "pubMedIdentifier": 17344414,
+          "volume": 21,
+          "year": 2007,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/17344414",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 169947,
+          "displayName": "Regulatory mechanisms involved in activator-protein-1 (AP-1)-mediated activation of glutathione-S-transferase gene expression by chemical agents",
+          "title": "Regulatory mechanisms involved in activator-protein-1 (AP-1)-mediated activation of glutathione-S-transferase gene expression by chemical agents",
+          "journal": "Eur J Biochem",
+          "pages": "49-57",
+          "pubMedIdentifier": 9030721,
+          "volume": 243,
+          "year": 1997,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/9030721",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 3779424,
+          "displayName": "A comparison of the substrate specificity of MAPKAP kinase-2 and MAPKAP kinase-3 and their activation by cytokines and cellular stress",
+          "title": "A comparison of the substrate specificity of MAPKAP kinase-2 and MAPKAP kinase-3 and their activation by cytokines and cellular stress",
+          "journal": "FEBS Lett.",
+          "pages": "209-14",
+          "pubMedIdentifier": 8774846,
+          "volume": 392,
+          "year": 1996,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/8774846",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 3779425,
+          "displayName": "Identification of mitogen-activated protein (MAP) kinase-activated protein kinase-3, a novel substrate of CSBP p38 MAP kinase",
+          "title": "Identification of mitogen-activated protein (MAP) kinase-activated protein kinase-3, a novel substrate of CSBP p38 MAP kinase",
+          "journal": "J. Biol. Chem.",
+          "pages": "8488-92",
+          "pubMedIdentifier": 8626550,
+          "volume": 271,
+          "year": 1996,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/8626550",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 3209191,
+          "displayName": "ARF promotes MDM2 degradation and stabilizes p53: ARF-INK4a locus deletion impairs both the Rb and p53 tumor suppression pathways",
+          "title": "ARF promotes MDM2 degradation and stabilizes p53: ARF-INK4a locus deletion impairs both the Rb and p53 tumor suppression pathways",
+          "journal": "Cell",
+          "pages": "725-34",
+          "pubMedIdentifier": 9529249,
+          "volume": 92,
+          "year": 1998,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/9529249",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 212244,
+          "displayName": "Histone methyltransferase activity associated with a human multiprotein complex containing the Enhancer of Zeste protein",
+          "title": "Histone methyltransferase activity associated with a human multiprotein complex containing the Enhancer of Zeste protein",
+          "journal": "Genes Dev",
+          "pages": "2893-905",
+          "pubMedIdentifier": 12435631,
+          "volume": 16,
+          "year": 2002,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/12435631",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 442896,
+          "displayName": "Structure of mitogen-activated protein kinase-activated protein (MAPKAP) kinase 2 suggests a bifunctional switch that couples kinase activation with nuclear export",
+          "title": "Structure of mitogen-activated protein kinase-activated protein (MAPKAP) kinase 2 suggests a bifunctional switch that couples kinase activation with nuclear export",
+          "journal": "J Biol Chem",
+          "pages": "37401-5",
+          "pubMedIdentifier": 12171911,
+          "volume": 277,
+          "year": 2002,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/12171911",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 208214,
+          "displayName": "A novel mechanism of JNK1 activation. Nuclear translocation and activation of JNK1 during ischemia and reperfusion.",
+          "title": "A novel mechanism of JNK1 activation. Nuclear translocation and activation of JNK1 during ischemia and reperfusion.",
+          "journal": "J Biol Chem",
+          "pages": "16657-62",
+          "pubMedIdentifier": 9195981,
+          "volume": 272,
+          "year": 1997,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/9195981",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 3229093,
+          "displayName": "Bypass of senescence by the polycomb group protein CBX8 through direct binding to the INK4A-ARF locus",
+          "title": "Bypass of senescence by the polycomb group protein CBX8 through direct binding to the INK4A-ARF locus",
+          "journal": "EMBO J.",
+          "pages": "1637-48",
+          "pubMedIdentifier": 17332741,
+          "volume": 26,
+          "year": 2007,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/17332741",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 3779435,
+          "displayName": "3pK, a new mitogen-activated protein kinase-activated protein kinase located in the small cell lung cancer tumor suppressor gene region",
+          "title": "3pK, a new mitogen-activated protein kinase-activated protein kinase located in the small cell lung cancer tumor suppressor gene region",
+          "journal": "Mol. Cell. Biol.",
+          "pages": "868-76",
+          "pubMedIdentifier": 8622688,
+          "volume": 16,
+          "year": 1996,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/8622688",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 442952,
+          "displayName": "Molecular basis of MAPK-activated protein kinase 2:p38 assembly",
+          "title": "Molecular basis of MAPK-activated protein kinase 2:p38 assembly",
+          "journal": "Proc Natl Acad Sci U S A",
+          "pages": "6353-8",
+          "pubMedIdentifier": 17395714,
+          "volume": 104,
+          "year": 2007,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/17395714",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 3225853,
+          "displayName": "Mammalian thioredoxin is a direct inhibitor of apoptosis signal-regulating kinase (ASK) 1",
+          "title": "Mammalian thioredoxin is a direct inhibitor of apoptosis signal-regulating kinase (ASK) 1",
+          "journal": "EMBO J.",
+          "pages": "2596-606",
+          "pubMedIdentifier": 9564042,
+          "volume": 17,
+          "year": 1998,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/9564042",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 182601,
+          "displayName": "A new regulatory motif in cell-cycle control causing specific inhibition of cyclin D/CDK4",
+          "title": "A new regulatory motif in cell-cycle control causing specific inhibition of cyclin D/CDK4",
+          "journal": "Nature",
+          "pages": "704-7",
+          "pubMedIdentifier": 8259215,
+          "volume": 366,
+          "year": 1993,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/8259215",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 442893,
+          "displayName": "MKK3- and MKK6-regulated gene expression is mediated by the p38 mitogen-activated protein kinase signal transduction pathway",
+          "title": "MKK3- and MKK6-regulated gene expression is mediated by the p38 mitogen-activated protein kinase signal transduction pathway",
+          "journal": "Mol Cell Biol",
+          "pages": "1247-55",
+          "pubMedIdentifier": 8622669,
+          "volume": 16,
+          "year": 1996,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/8622669",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 3228471,
+          "displayName": "Conserved docking site is essential for activation of mammalian MAP kinase kinases by specific MAP kinase kinase kinases",
+          "title": "Conserved docking site is essential for activation of mammalian MAP kinase kinases by specific MAP kinase kinase kinases",
+          "journal": "Mol. Cell",
+          "pages": "295-306",
+          "pubMedIdentifier": 15866172,
+          "volume": 18,
+          "year": 2005,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/15866172",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 500482,
+          "displayName": "Synergistic activation of stress-activated protein kinase 1/c-Jun N-terminal kinase (SAPK1/JNK) isoforms by mitogen-activated protein kinase kinase 4 (MKK4) and MKK7",
+          "title": "Synergistic activation of stress-activated protein kinase 1/c-Jun N-terminal kinase (SAPK1/JNK) isoforms by mitogen-activated protein kinase kinase 4 (MKK4) and MKK7",
+          "journal": "Biochem J",
+          "pages": "145-54",
+          "pubMedIdentifier": 11062067,
+          "volume": 352,
+          "year": 2000,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/11062067",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 3229107,
+          "displayName": "Polycomb mediated epigenetic silencing and replication timing at the INK4a/ARF locus during senescence",
+          "title": "Polycomb mediated epigenetic silencing and replication timing at the INK4a/ARF locus during senescence",
+          "journal": "PLoS ONE",
+          "pages": "e5622",
+          "pubMedIdentifier": 19462008,
+          "volume": 4,
+          "year": 2009,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/19462008",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 3229104,
+          "displayName": "MAPKAP kinase 3pK phosphorylates and regulates chromatin association of the polycomb group protein Bmi1",
+          "title": "MAPKAP kinase 3pK phosphorylates and regulates chromatin association of the polycomb group protein Bmi1",
+          "journal": "J. Biol. Chem.",
+          "pages": "5178-87",
+          "pubMedIdentifier": 15563468,
+          "volume": 280,
+          "year": 2005,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/15563468",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 3228464,
+          "displayName": "Induction of apoptosis by ASK1, a mammalian MAPKKK that activates SAPK/JNK and p38 signaling pathways",
+          "title": "Induction of apoptosis by ASK1, a mammalian MAPKKK that activates SAPK/JNK and p38 signaling pathways",
+          "journal": "Science",
+          "pages": "90-4",
+          "pubMedIdentifier": 8974401,
+          "volume": 275,
+          "year": 1997,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/8974401",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 3222577,
+          "displayName": "Histone demethylase JMJD3 contributes to epigenetic control of INK4a/ARF by oncogenic RAS",
+          "title": "Histone demethylase JMJD3 contributes to epigenetic control of INK4a/ARF by oncogenic RAS",
+          "journal": "Genes Dev.",
+          "pages": "1177-82",
+          "pubMedIdentifier": 19451218,
+          "volume": 23,
+          "year": 2009,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/19451218",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        }
+      ],
+      "species": [
+        48887
+      ],
+      "hasDiagram": true,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2019-12-10",
+      "diseasePathways": [
+        9646304
+      ],
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}

@@ -1,0 +1,973 @@
+{
+  "pathway_id": "R-HSA-450341",
+  "details": {
+    "dbId": 450341,
+    "displayName": "Activation of the AP-1 family of transcription factors",
+    "stId": "R-HSA-450341",
+    "stIdVersion": "R-HSA-450341.3",
+    "created": {
+      "dbId": 450323,
+      "displayName": "Shamovsky, V, 2009-12-16",
+      "dateTime": "2009-12-16 23:29:19",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 12838712,
+      "displayName": "Weiser, Joel, 2025-10-24",
+      "dateTime": "2025-10-24 18:04:13",
+      "note": "BioModels reference database creation",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "Activation of the AP-1 family of transcription factors"
+    ],
+    "releaseDate": "2010-03-16",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      450323
+    ],
+    "crossReference": [
+      {
+        "dbId": 12838812,
+        "displayName": "BioModels Database:BIOMD0000000251",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000251",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000251",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838752,
+        "displayName": "BioModels Database:BIOMD0000000477",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000477",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000477",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838748,
+        "displayName": "BioModels Database:BIOMD0000000504",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000504",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000504",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 532463,
+        "displayName": "Shamovsky, V, 2010-02-27",
+        "dateTime": "2010-02-28 00:28:39",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 450282,
+        "displayName": "MAPK targets/ Nuclear events mediated by MAP kinases",
+        "stId": "R-HSA-450282",
+        "stIdVersion": "R-HSA-450282.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "MAPK targets/ Nuclear events mediated by MAP kinases"
+        ],
+        "releaseDate": "2010-03-16",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 442954,
+            "displayName": "Mitogen-activated protein kinase pathways mediated by ERK, JNK, and p38 protein kinases",
+            "title": "Mitogen-activated protein kinase pathways mediated by ERK, JNK, and p38 protein kinases",
+            "journal": "Science",
+            "pages": "1911-2",
+            "pubMedIdentifier": 12471242,
+            "volume": 298,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12471242",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 500549,
+            "displayName": "The extracellular signal-regulated kinase: multiple substrates regulate diverse cellular functions",
+            "title": "The extracellular signal-regulated kinase: multiple substrates regulate diverse cellular functions",
+            "journal": "Growth Factors",
+            "pages": "21-44",
+            "pubMedIdentifier": 16393692,
+            "volume": 24,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16393692",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 500551,
+            "displayName": "Uses for JNK: the many and varied substrates of the c-Jun N-terminal kinases",
+            "title": "Uses for JNK: the many and varied substrates of the c-Jun N-terminal kinases",
+            "journal": "Microbiol Mol Biol Rev",
+            "pages": "1061-95",
+            "pubMedIdentifier": 17158707,
+            "volume": 70,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17158707",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2023-03-29",
+        "hasEvent": [
+          450341
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "literatureReference": [
+      {
+        "dbId": 500505,
+        "displayName": "AP-1 subunits: quarrel and harmony among siblings",
+        "title": "AP-1 subunits: quarrel and harmony among siblings",
+        "journal": "J Cell Sci",
+        "pages": "5965-73",
+        "pubMedIdentifier": 15564374,
+        "volume": 117,
+        "year": 2004,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/15564374",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 500499,
+        "displayName": "AP-1 function and regulation",
+        "title": "AP-1 function and regulation",
+        "journal": "Curr Opin Cell Biol",
+        "pages": "240-6",
+        "pubMedIdentifier": 9069263,
+        "volume": 9,
+        "year": 1997,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/9069263",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 500501,
+        "displayName": "The regulation of AP-1 activity by mitogen-activated protein kinases",
+        "title": "The regulation of AP-1 activity by mitogen-activated protein kinases",
+        "journal": "J Biol Chem",
+        "pages": "16483-6",
+        "pubMedIdentifier": 7622446,
+        "volume": 270,
+        "year": 1995,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/7622446",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 11080891,
+        "displayName": "Activation of the AP-1 family of transcription factors",
+        "stId": "R-SCE-450341",
+        "stIdVersion": "R-SCE-450341.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of the AP-1 family of transcription factors"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          450341
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11052756,
+        "displayName": "Activation of the AP-1 family of transcription factors",
+        "stId": "R-SPO-450341",
+        "stIdVersion": "R-SPO-450341.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of the AP-1 family of transcription factors"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          450341
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10968550,
+        "displayName": "Activation of the AP-1 family of transcription factors",
+        "stId": "R-CEL-450341",
+        "stIdVersion": "R-CEL-450341.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of the AP-1 family of transcription factors"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          450341
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10886175,
+        "displayName": "Activation of the AP-1 family of transcription factors",
+        "stId": "R-DME-450341",
+        "stIdVersion": "R-DME-450341.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of the AP-1 family of transcription factors"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          450341
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10801506,
+        "displayName": "Activation of the AP-1 family of transcription factors",
+        "stId": "R-GGA-450341",
+        "stIdVersion": "R-GGA-450341.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of the AP-1 family of transcription factors"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          450341
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10705425,
+        "displayName": "Activation of the AP-1 family of transcription factors",
+        "stId": "R-XTR-450341",
+        "stIdVersion": "R-XTR-450341.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of the AP-1 family of transcription factors"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          450341
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10625053,
+        "displayName": "Activation of the AP-1 family of transcription factors",
+        "stId": "R-DRE-450341",
+        "stIdVersion": "R-DRE-450341.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of the AP-1 family of transcription factors"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          450341
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10533780,
+        "displayName": "Activation of the AP-1 family of transcription factors",
+        "stId": "R-SSC-450341",
+        "stIdVersion": "R-SSC-450341.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of the AP-1 family of transcription factors"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          450341
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10421683,
+        "displayName": "Activation of the AP-1 family of transcription factors",
+        "stId": "R-BTA-450341",
+        "stIdVersion": "R-BTA-450341.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of the AP-1 family of transcription factors"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          450341
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10308208,
+        "displayName": "Activation of the AP-1 family of transcription factors",
+        "stId": "R-CFA-450341",
+        "stIdVersion": "R-CFA-450341.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of the AP-1 family of transcription factors"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          450341
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10202247,
+        "displayName": "Activation of the AP-1 family of transcription factors",
+        "stId": "R-RNO-450341",
+        "stIdVersion": "R-RNO-450341.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of the AP-1 family of transcription factors"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          450341
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10086835,
+        "displayName": "Activation of the AP-1 family of transcription factors",
+        "stId": "R-MMU-450341",
+        "stIdVersion": "R-MMU-450341.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Activation of the AP-1 family of transcription factors"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          450341
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 532466,
+        "displayName": "Gillespie, ME, 2010-02-27",
+        "dateTime": "2010-02-28 00:48:14",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 500504,
+        "displayName": "Activator protein-1 (AP-1) is a collective term referring to...",
+        "text": "Activator protein-1 (AP-1) is a collective term referring to a group of transcription factors that bind to promoters of target genes in a sequence-specific manner. AP-1 family consists of hetero- and homodimers of bZIP (basic region leucine zipper) proteins, mainly of Jun-Jun, Jun-Fos or Jun-ATF. <p>AP-1 members are involved in the regulation of a number of cellular processes including cell growth, proliferation, survival, apoptosis, differentiation, cell migration. The ability of a single transcription factor to determine a cell fate critically depends on the relative abundance of AP-1 subunits, the composition of AP-1 dimers, the quality of stimulus, the cell type, the co-factor assembly. </p><p>AP-1 activity is regulated on multiple levels; transcriptional, translational and post-translational control mechanisms contribute to the balanced production of AP-1 proteins and their functions. Briefly, regulation occurs through:<ol><li>effects on jun, fos, atf gene transcription and mRNA turnover.<li> AP-1 protein members turnover. <li>post-translational modifications of AP-1 proteins that modulate their transactivation potential (effect of protein kinases or phosphatases).<li>interactions with other transcription factors that can either induce or interfere with AP-1 activity.</ol>",
+        "literatureReference": [
+          500499,
+          500501,
+          {
+            "dbId": 500506,
+            "displayName": "Translational regulation mechanisms of AP-1 proteins",
+            "title": "Translational regulation mechanisms of AP-1 proteins",
+            "journal": "Mutat Res",
+            "pages": "7-12",
+            "pubMedIdentifier": 19167516,
+            "volume": 682,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19167516",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9789745,
+        "displayName": "Update Tracker - [Pathway:450341] Activation of the AP-1 family of transcription factors - v37:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          450341
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9782085,
+        "displayName": "Update Tracker - [Pathway:450341] Activation of the AP-1 family of transcription factors - v59:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          450341
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2016-12-21",
+    "hasEvent": [
+      {
+        "dbId": 168053,
+        "displayName": "Phosphorylated MAPKs phosphorylate ATF-2",
+        "stId": "R-HSA-168053",
+        "stIdVersion": "R-HSA-168053.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Phosphorylated MAPKs phosphorylate ATF-2"
+        ],
+        "releaseDate": "2010-03-16",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          450341
+        ],
+        "literatureReference": [
+          {
+            "dbId": 170002,
+            "displayName": "p38 MAPK signalling cascades: ancient roles and new functions",
+            "title": "p38 MAPK signalling cascades: ancient roles and new functions",
+            "journal": "Bioessays",
+            "pages": "637-45",
+            "pubMedIdentifier": 10878576,
+            "volume": 22,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10878576",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 168136,
+        "displayName": "Activated JNKs phosphorylate c-JUN",
+        "stId": "R-HSA-168136",
+        "stIdVersion": "R-HSA-168136.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Activated JNKs phosphorylate c-JUN"
+        ],
+        "releaseDate": "2010-12-14",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          450341
+        ],
+        "literatureReference": [
+          {
+            "dbId": 437979,
+            "displayName": "c-Jun expression, activation and function in neural cell death, inflammation and repair",
+            "title": "c-Jun expression, activation and function in neural cell death, inflammation and repair",
+            "journal": "J Neurochem",
+            "pages": "898-906",
+            "pubMedIdentifier": 18793328,
+            "volume": 107,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18793328",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 169974,
+            "displayName": "c-Jun inhibits transforming growth factor beta-mediated transcription by repressing Smad3 transcriptional activity",
+            "title": "c-Jun inhibits transforming growth factor beta-mediated transcription by repressing Smad3 transcriptional activity",
+            "journal": "J Biol Chem",
+            "pages": "28858-65",
+            "pubMedIdentifier": 10871633,
+            "volume": 275,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10871633",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 450325,
+        "displayName": "c-FOS activation by phospho ERK1/2",
+        "stId": "R-HSA-450325",
+        "stIdVersion": "R-HSA-450325.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "c-FOS activation by phospho ERK1/2"
+        ],
+        "releaseDate": "2010-03-16",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          450341
+        ],
+        "literatureReference": [
+          {
+            "dbId": 450266,
+            "displayName": "The Mos/MAP kinase pathway stabilizes c-Fos by phosphorylation and augments its transforming activity in NIH 3T3 cells",
+            "title": "The Mos/MAP kinase pathway stabilizes c-Fos by phosphorylation and augments its transforming activity in NIH 3T3 cells",
+            "journal": "EMBO J",
+            "pages": "5048-59",
+            "pubMedIdentifier": 7588633,
+            "volume": 14,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7588633",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 450340,
+            "displayName": "Molecular interpretation of ERK signal duration by immediate early gene products",
+            "title": "Molecular interpretation of ERK signal duration by immediate early gene products",
+            "journal": "Nat Cell Biol",
+            "pages": "556-64",
+            "pubMedIdentifier": 12134156,
+            "volume": 4,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12134156",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 168440,
+        "displayName": "Formation of Activated Protein 1 (AP-1) complex. ATF2/c-JUN heterodimer. ",
+        "stId": "R-HSA-168440",
+        "stIdVersion": "R-HSA-168440.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Formation of Activated Protein 1 (AP-1) complex. ATF2/c-JUN heterodimer. "
+        ],
+        "releaseDate": "2010-03-16",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          450341
+        ],
+        "literatureReference": [
+          {
+            "dbId": 169947,
+            "displayName": "Regulatory mechanisms involved in activator-protein-1 (AP-1)-mediated activation of glutathione-S-transferase gene expression by chemical agents",
+            "title": "Regulatory mechanisms involved in activator-protein-1 (AP-1)-mediated activation of glutathione-S-transferase gene expression by chemical agents",
+            "journal": "Eur J Biochem",
+            "pages": "49-57",
+            "pubMedIdentifier": 9030721,
+            "volume": 243,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9030721",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 450292,
+        "displayName": "Formation of Activated Protein 1 (AP-1) complex. cFOS/c-JUN heterodimer. ",
+        "stId": "R-HSA-450292",
+        "stIdVersion": "R-HSA-450292.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Formation of Activated Protein 1 (AP-1) complex. cFOS/c-JUN heterodimer. "
+        ],
+        "releaseDate": "2010-03-16",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          450341
+        ],
+        "literatureReference": [
+          169947,
+          {
+            "dbId": 208105,
+            "displayName": "Crystal structure of the heterodimeric bZIP transcription factor c-Fos-c-Jun bound to DNA",
+            "title": "Crystal structure of the heterodimeric bZIP transcription factor c-Fos-c-Jun bound to DNA",
+            "journal": "Nature",
+            "pages": "257-61",
+            "pubMedIdentifier": 7816143,
+            "volume": 373,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7816143",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": null
+}
