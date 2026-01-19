@@ -1,5 +1,6 @@
 import json
 import os
+import time
 from pathlib import Path
 from typing import List, Dict
 import psycopg2
@@ -36,12 +37,16 @@ def generate_embeddings(texts: List[str]) -> List[List[float]]:
 
 
 def load_chunks(chunks_file: Path, batch_size: int = 100, generate_embeddings_flag: bool = True) -> tuple:
+    start_time = time.time()
     conn = get_db_connection()
     cur = conn.cursor()
     
     inserted = 0
     skipped = 0
     batch = []
+    total_chunks = 0
+    embedding_time = 0
+    db_time = 0
     
     with open(chunks_file, 'r', encoding='utf-8') as f:
         for line in f:
@@ -52,28 +57,57 @@ def load_chunks(chunks_file: Path, batch_size: int = 100, generate_embeddings_fl
             try:
                 chunk = json.loads(line)
                 batch.append(chunk)
+                total_chunks += 1
                 
                 if len(batch) >= batch_size:
-                    count, skip_count = _insert_chunk_batch(cur, conn, batch, generate_embeddings_flag)
+                    batch_start = time.time()
+                    count, skip_count, emb_time, insert_time = _insert_chunk_batch(cur, conn, batch, generate_embeddings_flag)
+                    batch_end = time.time()
                     inserted += count
                     skipped += skip_count
+                    embedding_time += emb_time
+                    db_time += insert_time
                     batch = []
             except json.JSONDecodeError:
                 continue
     
     if batch:
-        count, skip_count = _insert_chunk_batch(cur, conn, batch, generate_embeddings_flag)
+        count, skip_count, emb_time, insert_time = _insert_chunk_batch(cur, conn, batch, generate_embeddings_flag)
         inserted += count
         skipped += skip_count
+        embedding_time += emb_time
+        db_time += insert_time
     
+    total_time = time.time() - start_time
     cur.close()
     conn.close()
+    
+    if generate_embeddings_flag:
+        print(f"\n{'='*60}")
+        print("Benchmark Results:")
+        print(f"{'='*60}")
+        print(f"Total chunks processed: {total_chunks}")
+        print(f"Chunks inserted: {inserted}")
+        print(f"Chunks skipped: {skipped}")
+        print(f"\nTiming:")
+        print(f"  Total time: {total_time:.2f}s")
+        print(f"  Embedding generation: {embedding_time:.2f}s ({embedding_time/total_time*100:.1f}%)")
+        print(f"  Database operations: {db_time:.2f}s ({db_time/total_time*100:.1f}%)")
+        print(f"  Other overhead: {total_time - embedding_time - db_time:.2f}s")
+        print(f"\nPerformance:")
+        if embedding_time > 0:
+            print(f"  Embeddings per second: {total_chunks/embedding_time:.2f}")
+        if total_time > 0:
+            print(f"  Overall chunks per second: {total_chunks/total_time:.2f}")
+        print(f"{'='*60}")
     
     return inserted, skipped
 
 
-def _insert_chunk_batch(cur, conn, batch: List[Dict], generate_embeddings: bool) -> tuple:
+def _insert_chunk_batch(cur, conn, batch: List[Dict], should_generate_embeddings: bool) -> tuple:
     values = []
+    embedding_time = 0
+    db_time = 0
     
     for chunk in batch:
         source = chunk.get("metadata", {}).get("source", "reactome")
@@ -88,8 +122,10 @@ def _insert_chunk_batch(cur, conn, batch: List[Dict], generate_embeddings: bool)
         metadata = json.dumps(chunk.get("metadata", {}))
         
         embedding = None
-        if generate_embeddings:
+        if should_generate_embeddings:
+            emb_start = time.time()
             embeddings = generate_embeddings([content])
+            embedding_time += time.time() - emb_start
             if embeddings:
                 embedding = embeddings[0]
         
@@ -102,7 +138,7 @@ def _insert_chunk_batch(cur, conn, batch: List[Dict], generate_embeddings: bool)
         ))
     
     if not values:
-        return 0, len(batch)
+        return 0, len(batch), embedding_time, db_time
     
     insert_query = """
         INSERT INTO chunks (document_id, chunk_index, content, embedding, metadata)
@@ -115,20 +151,23 @@ def _insert_chunk_batch(cur, conn, batch: List[Dict], generate_embeddings: bool)
     """
     
     try:
+        db_start = time.time()
         result = execute_values(cur, insert_query, values, fetch=True)
-        inserted = len(result)
         conn.commit()
+        db_time = time.time() - db_start
+        inserted = len(result)
         skipped = len(batch) - inserted
     except Exception:
         conn.rollback()
         skipped = len(batch)
         inserted = 0
     
-    return inserted, skipped
+    return inserted, skipped, embedding_time, db_time
 
 
 if __name__ == "__main__":
-    chunks_file = Path("data/processed/chunks.jsonl")
+    base_dir = Path(__file__).parent.parent.parent
+    chunks_file = base_dir / "data/processed/chunks.jsonl"
     
     if not chunks_file.exists():
         print(f"Chunks file not found: {chunks_file}")
