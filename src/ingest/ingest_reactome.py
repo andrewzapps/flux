@@ -1,19 +1,16 @@
 
+import sys
 from pathlib import Path
 
-try:
-    from .reactome_parser import parse_reactome_pathways
-    from .pathway_selector import select_pathways
-    from .reactome_api import ReactomeAPIClient, save_pathway_data
-    from .document_normalizer import normalize_pathways_from_files
-    from .db_loader import load_documents
-    from .chunk_loader import load_chunks
-except (ImportError, SystemError):
-    from reactome_parser import parse_reactome_pathways
-    from pathway_selector import select_pathways
-    from reactome_api import ReactomeAPIClient, save_pathway_data
-    from document_normalizer import normalize_pathways_from_files
-    from db_loader import load_documents
+sys.path.insert(0, str(Path(__file__).parent))
+
+from reactome_parser import parse_reactome_pathways
+from pathway_selector import select_pathways
+from reactome_api import ReactomeAPIClient, save_pathway_data
+from document_normalizer import normalize_pathways_from_files
+from db_loader import load_documents
+from chunk_loader import load_chunks
+import langchain_community
 
 
 def main(
