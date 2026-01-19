@@ -4,6 +4,9 @@ from pathlib import Path
 from typing import List, Dict
 import psycopg2
 from psycopg2.extras import execute_values
+from dotenv import load_dotenv
+
+load_dotenv()
 
 
 def get_db_connection():
@@ -12,7 +15,7 @@ def get_db_connection():
         port=os.getenv("POSTGRES_PORT", "5432"),
         database=os.getenv("POSTGRES_DB", "misky"),
         user=os.getenv("POSTGRES_USER", "misky"),
-        password=os.getenv("POSTGRES_PASSWORD", "misky")
+        password=os.getenv("POSTGRES_PASSWORD", "")
     )
 
 
@@ -39,8 +42,7 @@ def load_documents(documents_file: Path, batch_size: int = 100) -> tuple:
                     inserted += count
                     skipped += skip_count
                     batch = []
-            except Exception as e:
-                print(f"Error parsing document: {e}")
+            except json.JSONDecodeError:
                 continue
     
     if batch:
@@ -84,9 +86,8 @@ def _insert_batch(cur, conn, batch: List[Dict]) -> tuple:
         result = execute_values(cur, insert_query, values, fetch=True)
         inserted = len(result)
         conn.commit()
-    except Exception as e:
+    except Exception:
         conn.rollback()
-        print(f"Error inserting batch: {e}")
         skipped = len(batch)
     
     return inserted, skipped

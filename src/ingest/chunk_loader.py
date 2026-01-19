@@ -4,6 +4,9 @@ from pathlib import Path
 from typing import List, Dict
 import psycopg2
 from psycopg2.extras import execute_values
+from dotenv import load_dotenv
+
+load_dotenv()
 
 
 def get_db_connection():
@@ -12,7 +15,7 @@ def get_db_connection():
         port=os.getenv("POSTGRES_PORT", "5432"),
         database=os.getenv("POSTGRES_DB", "misky"),
         user=os.getenv("POSTGRES_USER", "misky"),
-        password=os.getenv("POSTGRES_PASSWORD", "misky")
+        password=os.getenv("POSTGRES_PASSWORD", "")
     )
 
 
@@ -26,14 +29,10 @@ def get_document_id_by_external_id(cur, source: str, external_id: str) -> int:
 
 
 def generate_embeddings(texts: List[str]) -> List[List[float]]:
-    try:
-        from langchain_ollama import OllamaEmbeddings
-        
-        embeddings_model = OllamaEmbeddings(model="mistral:7b")
-        embeddings = embeddings_model.embed_documents(texts)
-        return embeddings
-    except Exception as e:
-        raise ValueError(f"Error generating embeddings with Ollama: {e}. Make sure Ollama is running and mistral:7b is available.")
+    from langchain_ollama import OllamaEmbeddings
+    
+    embeddings_model = OllamaEmbeddings(model="mistral:7b")
+    return embeddings_model.embed_documents(texts)
 
 
 def load_chunks(chunks_file: Path, batch_size: int = 100, generate_embeddings_flag: bool = True) -> tuple:
@@ -59,8 +58,7 @@ def load_chunks(chunks_file: Path, batch_size: int = 100, generate_embeddings_fl
                     inserted += count
                     skipped += skip_count
                     batch = []
-            except Exception as e:
-                print(f"Error parsing chunk: {e}")
+            except json.JSONDecodeError:
                 continue
     
     if batch:
@@ -83,7 +81,6 @@ def _insert_chunk_batch(cur, conn, batch: List[Dict], generate_embeddings: bool)
         
         document_id = get_document_id_by_external_id(cur, source, external_id)
         if document_id is None:
-            print(f"Warning: Document not found for {source}:{external_id}, skipping chunk")
             continue
         
         chunk_index = chunk.get("chunk_index")
@@ -92,13 +89,9 @@ def _insert_chunk_batch(cur, conn, batch: List[Dict], generate_embeddings: bool)
         
         embedding = None
         if generate_embeddings:
-            try:
-                embeddings = generate_embeddings([content])
-                if embeddings:
-                    embedding = embeddings[0]
-            except Exception as e:
-                print(f"Error generating embedding for chunk {chunk_index}: {e}")
-                continue
+            embeddings = generate_embeddings([content])
+            if embeddings:
+                embedding = embeddings[0]
         
         values.append((
             document_id,
@@ -126,9 +119,8 @@ def _insert_chunk_batch(cur, conn, batch: List[Dict], generate_embeddings: bool)
         inserted = len(result)
         conn.commit()
         skipped = len(batch) - inserted
-    except Exception as e:
+    except Exception:
         conn.rollback()
-        print(f"Error inserting chunk batch: {e}")
         skipped = len(batch)
         inserted = 0
     

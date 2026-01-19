@@ -8,7 +8,7 @@ try:
     from .document_normalizer import normalize_pathways_from_files
     from .db_loader import load_documents
     from .chunk_loader import load_chunks
-except ImportError:
+except (ImportError, SystemError):
     from reactome_parser import parse_reactome_pathways
     from pathway_selector import select_pathways
     from reactome_api import ReactomeAPIClient, save_pathway_data

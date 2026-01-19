@@ -1,11 +1,11 @@
 import json
 from pathlib import Path
 from typing import Dict, List, Optional
-from langchain_text_splitters import SemanticChunker
+from langchain_experimental.text_splitter import SemanticChunker
 from langchain_ollama import OllamaEmbeddings
 
 
-def normalize_reactome_pathway(raw_data: Dict, chunker: Optional[SemanticChunker] = None) -> Optional[Dict]:
+def normalize_reactome_pathway(raw_data: Dict, chunker=None) -> Optional[Dict]:
     pathway_id = raw_data.get("pathway_id")
     details = raw_data.get("details", {})
     contained_events = raw_data.get("contained_events", [])
@@ -46,33 +46,29 @@ def normalize_reactome_pathway(raw_data: Dict, chunker: Optional[SemanticChunker
     return document
 
 
-def create_chunks_from_document(document: Dict, chunker: SemanticChunker) -> List[Dict]:
+def create_chunks_from_document(document: Dict, chunker) -> List[Dict]:
     content = document.get("content", "")
     if not content:
         return []
     
-    try:
-        text_chunks = chunker.create_documents([content])
-        
-        chunks = []
-        for idx, chunk in enumerate(text_chunks):
-            chunk_dict = {
-                "document_id": None,
-                "chunk_index": idx,
-                "content": chunk.page_content,
-                "embedding": None,
-                "metadata": {
-                    "source": document.get("source"),
-                    "external_id": document.get("external_id"),
-                    "pathway_name": document.get("title")
-                }
+    text_chunks = chunker.create_documents([content])
+    
+    chunks = []
+    for idx, chunk in enumerate(text_chunks):
+        chunk_dict = {
+            "document_id": None,
+            "chunk_index": idx,
+            "content": chunk.page_content,
+            "embedding": None,
+            "metadata": {
+                "source": document.get("source"),
+                "external_id": document.get("external_id"),
+                "pathway_name": document.get("title")
             }
-            chunks.append(chunk_dict)
-        
-        return chunks
-    except Exception as e:
-        print(f"Error chunking document {document.get('external_id')}: {e}")
-        return []
+        }
+        chunks.append(chunk_dict)
+    
+    return chunks
 
 
 def normalize_pathways_from_files(
@@ -96,17 +92,12 @@ def normalize_pathways_from_files(
     
     chunker = None
     if use_semantic_chunking:
-        try:
-            embeddings = OllamaEmbeddings(model="mistral:7b")
-            chunker = SemanticChunker(
-                embeddings=embeddings,
-                breakpoint_threshold_type="percentile",
-                breakpoint_threshold_amount=75
-            )
-        except Exception as e:
-            print(f"Warning: Could not initialize semantic chunker: {e}")
-            print("Falling back to simple chunking")
-            use_semantic_chunking = False
+        embeddings = OllamaEmbeddings(model="mistral:7b")
+        chunker = SemanticChunker(
+            embeddings=embeddings,
+            breakpoint_threshold_type="percentile",
+            breakpoint_threshold_amount=75
+        )
     
     json_files = sorted(raw_dir.glob("*.json"))
     
@@ -131,8 +122,8 @@ def normalize_pathways_from_files(
                             with open(chunks_output_file, 'a', encoding='utf-8') as out:
                                 for chunk in chunks:
                                     out.write(json.dumps(chunk) + '\n')
-        except Exception as e:
-            print(f"Error processing {json_file}: {e}")
+        except (json.JSONDecodeError, IOError):
+            continue
     
     return documents, all_chunks
 
