@@ -1,13 +1,19 @@
 import hashlib
+import os
 from dataclasses import dataclass, field
 from typing import List, Dict, Optional
 from collections import defaultdict
+import psycopg2
+from psycopg2.extras import RealDictCursor
+import numpy as np
+from dotenv import load_dotenv
 
 from langchain_community.retrievers import BM25Retriever
-from langchain_community.vectorstores import FAISS
-from langchain_community.embeddings import HuggingFaceEmbeddings
 from langchain_core.documents import Document
 from langchain_community.cross_encoders import HuggingFaceCrossEncoder
+from langchain_ollama import OllamaEmbeddings
+
+load_dotenv()
 
 
 @dataclass
@@ -31,7 +37,7 @@ class HybridRetrieverReranker:
     def __init__(
         self,
         documents: List[Dict],
-        embedding_model: str = "sentence-transformers/all-MiniLM-L6-v2",
+        embedding_model: str = "nomic-embed-text",
         cross_encoder_model: str = "cross-encoder/ms-marco-MiniLM-L-6-v2",
         top_k_dense: int = 20,
         top_k_bm25: int = 20,
@@ -40,6 +46,9 @@ class HybridRetrieverReranker:
         self.top_k_dense = top_k_dense
         self.top_k_bm25 = top_k_bm25
         self.top_k_final = top_k_final
+        
+        self.embedding_model = embedding_model
+        self.query_embeddings = OllamaEmbeddings(model=embedding_model)
         
         self.documents = documents
         self.chunks: List[RetrievedChunk] = []
@@ -53,47 +62,80 @@ class HybridRetrieverReranker:
             langchain_docs.append(Document(page_content=text, metadata=metadata))
         
         self.langchain_docs = langchain_docs
-        texts = [doc.page_content for doc in langchain_docs]
-        
-        embeddings = HuggingFaceEmbeddings(model_name=embedding_model)
-        self.vectorstore = FAISS.from_documents(langchain_docs, embeddings)
-        self.dense_retriever = self.vectorstore.as_retriever(
-            search_kwargs={"k": top_k_dense}
-        )
         
         self.bm25_retriever = BM25Retriever.from_documents(langchain_docs)
         self.bm25_retriever.k = top_k_bm25
         
         self.cross_encoder = HuggingFaceCrossEncoder(model_name=cross_encoder_model)
         
-        doc_id_to_chunk = {}
-        for doc in langchain_docs:
-            chunk = RetrievedChunk(
-                text=doc.page_content,
-                metadata=doc.metadata,
-                doc_id=doc.metadata.get("doc_id", "")
-            )
-            doc_id_to_chunk[chunk.doc_id] = chunk
+        self.db_conn_params = {
+            "host": os.getenv("POSTGRES_HOST", "localhost"),
+            "port": os.getenv("POSTGRES_PORT", "5432"),
+            "database": os.getenv("POSTGRES_DB", "misky"),
+            "user": os.getenv("POSTGRES_USER", "misky"),
+            "password": os.getenv("POSTGRES_PASSWORD", "")
+        }
+    
+    def _query_pgvector(self, query_embedding: np.ndarray, top_k: int) -> List[RetrievedChunk]:
+        conn = psycopg2.connect(**self.db_conn_params)
+        cur = conn.cursor(cursor_factory=RealDictCursor)
         
-        self.doc_id_to_chunk = doc_id_to_chunk
+        embedding_list = query_embedding.tolist()
+        
+        cur.execute("""
+            SELECT 
+                c.id,
+                c.chunk_index,
+                c.content,
+                c.metadata,
+                d.source,
+                d.external_id,
+                d.title as pathway_name,
+                1 - (c.embedding <=> %s::vector) as similarity
+            FROM chunks c
+            JOIN documents d ON c.document_id = d.id
+            WHERE c.embedding IS NOT NULL
+            ORDER BY c.embedding <=> %s::vector
+            LIMIT %s
+        """, (embedding_list, embedding_list, top_k))
+        
+        results = cur.fetchall()
+        cur.close()
+        conn.close()
+        
+        dense_results = []
+        for i, row in enumerate(results):
+            metadata = row.get("metadata", {}) if isinstance(row.get("metadata"), dict) else {}
+            metadata.update({
+                "source": row.get("source", "unknown"),
+                "doc_id": f"{row.get('source')}_{row.get('external_id')}_{row.get('chunk_index')}",
+                "pathway_name": row.get("pathway_name", ""),
+                "external_id": row.get("external_id", "")
+            })
+            
+            similarity = float(row.get("similarity", 0.0))
+            dense_results.append(RetrievedChunk(
+                text=row.get("content", ""),
+                metadata=metadata,
+                dense_score=similarity,
+                doc_id=metadata.get("doc_id", "")
+            ))
+        
+        return dense_results
     
     def retrieve(self, query: str) -> List[RetrievedChunk]:
-        dense_results = self.dense_retriever.invoke(query)
+        query_embedding_array = np.array(self.query_embeddings.embed_query(query))
+        dense_results = self._query_pgvector(query_embedding_array, self.top_k_dense)
         bm25_results = self.bm25_retriever.invoke(query)
         
-        merged = defaultdict(lambda: RetrievedChunk(text="", metadata={}))
+        merged = {}
         
-        for i, doc in enumerate(dense_results):
-            doc_id = doc.metadata.get("doc_id", hashlib.md5(doc.page_content.encode()).hexdigest()[:12])
+        for chunk in dense_results:
+            doc_id = chunk.doc_id
             if doc_id not in merged:
-                merged[doc_id] = RetrievedChunk(
-                    text=doc.page_content,
-                    metadata=doc.metadata,
-                    doc_id=doc_id
-                )
-            
-            rank_score = 1.0 / (i + 1)
-            merged[doc_id].dense_score = rank_score
+                merged[doc_id] = chunk
+            else:
+                merged[doc_id].dense_score = chunk.dense_score
         
         for i, doc in enumerate(bm25_results):
             doc_id = doc.metadata.get("doc_id", hashlib.md5(doc.page_content.encode()).hexdigest()[:12])
