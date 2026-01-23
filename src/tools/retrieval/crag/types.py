@@ -1,4 +1,4 @@
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from typing import List, Dict, Optional, Literal
 
 
@@ -30,30 +30,4 @@ class JudgeResult:
             "missing_aspects": self.missing_aspects,
             "unsupported_claims": self.unsupported_claims,
             "confidence": self.confidence
-        }
-
-
-@dataclass
-class Citation:
-    doc_id: str
-    quote: str
-    used_for: str
-    
-    def to_dict(self) -> Dict:
-        return {
-            "doc_id": self.doc_id,
-            "quote": self.quote,
-            "used_for": self.used_for
-        }
-
-
-@dataclass
-class GeneratedAnswer:
-    answer: str
-    citations: List[Citation]
-    
-    def to_dict(self) -> Dict:
-        return {
-            "answer": self.answer,
-            "citations": [c.to_dict() for c in self.citations]
         }
