@@ -1,4 +1,4 @@
-FROM swift:5.9-focal
+FROM swift:6.1-focal
 
 WORKDIR /app
 
