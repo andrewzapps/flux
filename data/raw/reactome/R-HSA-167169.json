@@ -731,5 +731,370 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 167158,
+      "displayName": "Formation of the HIV-1 Early Elongation Complex",
+      "stId": "R-HSA-167158",
+      "stIdVersion": "R-HSA-167158.4",
+      "isInDisease": true,
+      "isInferred": true,
+      "maxDepth": 2,
+      "name": [
+        "Formation of the HIV-1 Early Elongation Complex"
+      ],
+      "releaseDate": "2005-04-11",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 167169,
+          "displayName": "HIV Transcription Elongation",
+          "stId": "R-HSA-167169",
+          "stIdVersion": "R-HSA-167169.4",
+          "isInDisease": true,
+          "isInferred": true,
+          "maxDepth": 4,
+          "name": [
+            "HIV Transcription Elongation"
+          ],
+          "releaseDate": "2005-06-13",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2021-12-08",
+          "hasEvent": [
+            167158,
+            {
+              "dbId": 167246,
+              "displayName": "Tat-mediated elongation of the HIV-1 transcript",
+              "stId": "R-HSA-167246",
+              "stIdVersion": "R-HSA-167246.4",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 3,
+              "name": [
+                "Tat-mediated elongation of the HIV-1 transcript"
+              ],
+              "releaseDate": "2006-01-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                167169
+              ],
+              "hasDiagram": false,
+              "hasEHLD": false,
+              "lastUpdatedDate": "2022-04-07",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            },
+            {
+              "dbId": 167242,
+              "displayName": "Abortive elongation of HIV-1 transcript in the absence of Tat",
+              "stId": "R-HSA-167242",
+              "stIdVersion": "R-HSA-167242.4",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "Abortive elongation of HIV-1 transcript in the absence of Tat"
+              ],
+              "releaseDate": "2005-06-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                167169
+              ],
+              "hasDiagram": false,
+              "hasEHLD": false,
+              "lastUpdatedDate": "2021-12-08",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2021-12-08",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 167072,
+      "displayName": "Hypophosphorylation of RNA Pol II CTD by FCP1P protein",
+      "stId": "R-HSA-167072",
+      "stIdVersion": "R-HSA-167072.4",
+      "isInDisease": true,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Hypophosphorylation of RNA Pol II CTD by FCP1P protein"
+      ],
+      "releaseDate": "2005-06-13",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 167089,
+      "displayName": "Recognition and binding of the HIV-1 mRNA cap by the cap-binding complex",
+      "stId": "R-HSA-167089",
+      "stIdVersion": "R-HSA-167089.4",
+      "isInDisease": true,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Recognition and binding of the HIV-1 mRNA cap by the cap-binding complex"
+      ],
+      "releaseDate": "2006-01-23",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 167478,
+      "displayName": "Abortive termination of HIV-1 early transcription elongation by DSIF:NELF",
+      "stId": "R-HSA-167478",
+      "stIdVersion": "R-HSA-167478.4",
+      "isInDisease": true,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Abortive termination of HIV-1 early transcription elongation by DSIF:NELF"
+      ],
+      "releaseDate": "2006-01-23",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 167083,
+      "displayName": "DSIF complex binds to RNA Pol II (hypophosphorylated)",
+      "stId": "R-HSA-167083",
+      "stIdVersion": "R-HSA-167083.4",
+      "isInDisease": true,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "DSIF complex binds to RNA Pol II (hypophosphorylated)"
+      ],
+      "releaseDate": "2005-04-11",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 167085,
+      "displayName": "Formation of DSIF:NELF:HIV-1 early elongation complex",
+      "stId": "R-HSA-167085",
+      "stIdVersion": "R-HSA-167085.5",
+      "isInDisease": true,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Formation of DSIF:NELF:HIV-1 early elongation complex"
+      ],
+      "releaseDate": "2005-06-13",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    167242,
+    {
+      "dbId": 167147,
+      "displayName": "Separation of abortive HIV-1 transcript from template",
+      "stId": "R-HSA-167147",
+      "stIdVersion": "R-HSA-167147.4",
+      "isInDisease": true,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Separation of abortive HIV-1 transcript from template"
+      ],
+      "releaseDate": "2006-01-23",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 167087,
+      "displayName": "Limited elongation of the HIV-1 transcript",
+      "stId": "R-HSA-167087",
+      "stIdVersion": "R-HSA-167087.5",
+      "isInDisease": true,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Limited elongation of the HIV-1 transcript"
+      ],
+      "releaseDate": "2006-01-23",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    167246,
+    {
+      "dbId": 167200,
+      "displayName": "Formation of HIV-1 elongation complex containing HIV-1 Tat",
+      "stId": "R-HSA-167200",
+      "stIdVersion": "R-HSA-167200.5",
+      "isInDisease": true,
+      "isInferred": true,
+      "maxDepth": 2,
+      "name": [
+        "Formation of HIV-1 elongation complex containing HIV-1 Tat"
+      ],
+      "releaseDate": "2006-01-23",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2022-04-07",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 167234,
+      "displayName": "Association of Tat with P-TEFb(Cyclin T1:Cdk9)",
+      "stId": "R-HSA-167234",
+      "stIdVersion": "R-HSA-167234.4",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Association of Tat with P-TEFb(Cyclin T1:Cdk9)"
+      ],
+      "releaseDate": "2005-06-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 170706,
+      "displayName": "Phosphorylation of  NEFL by the P-TEFb(Cyclin T1:Cdk9) complex",
+      "stId": "R-HSA-170706",
+      "stIdVersion": "R-HSA-170706.4",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Phosphorylation of  NEFL by the P-TEFb(Cyclin T1:Cdk9) complex"
+      ],
+      "releaseDate": "2006-01-23",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 170704,
+      "displayName": "Phosphorylation of DSIF by the P-TEFb(Cyclin T1:Cdk9) complex",
+      "stId": "R-HSA-170704",
+      "stIdVersion": "R-HSA-170704.4",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Phosphorylation of DSIF by the P-TEFb(Cyclin T1:Cdk9) complex"
+      ],
+      "releaseDate": "2005-09-26",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 167191,
+      "displayName": "Hyperphosphorylation (Ser2) of RNA Pol II CTD by the P-TEFb(Cyclin T1:Cdk9) complex",
+      "stId": "R-HSA-167191",
+      "stIdVersion": "R-HSA-167191.6",
+      "isInDisease": true,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Hyperphosphorylation (Ser2) of RNA Pol II CTD by the P-TEFb(Cyclin T1:Cdk9) complex"
+      ],
+      "releaseDate": "2005-06-13",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 167196,
+      "displayName": "Recruitment of elongation factors to form HIV-1 elongation complex",
+      "stId": "R-HSA-167196",
+      "stIdVersion": "R-HSA-167196.4",
+      "isInDisease": true,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Recruitment of elongation factors to form HIV-1 elongation complex"
+      ],
+      "releaseDate": "2006-01-23",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 167192,
+      "displayName": "Pol II elongation complex moves on the HIV-1 template as transcript elongates",
+      "stId": "R-HSA-167192",
+      "stIdVersion": "R-HSA-167192.5",
+      "isInDisease": true,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Pol II elongation complex moves on the HIV-1 template as transcript elongates"
+      ],
+      "releaseDate": "2005-04-11",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 167181,
+      "displayName": "Addition of nucleotides leads to HIV-1 transcript elongation",
+      "stId": "R-HSA-167181",
+      "stIdVersion": "R-HSA-167181.5",
+      "isInDisease": true,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Addition of nucleotides leads to HIV-1 transcript elongation"
+      ],
+      "releaseDate": "2005-04-11",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 167197,
+      "displayName": "Separation of elongating HIV-1 transcript from template",
+      "stId": "R-HSA-167197",
+      "stIdVersion": "R-HSA-167197.4",
+      "isInDisease": true,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Separation of elongating HIV-1 transcript from template"
+      ],
+      "releaseDate": "2005-06-13",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    }
+  ]
 }

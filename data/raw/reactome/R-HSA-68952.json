@@ -1119,5 +1119,69 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 68913,
+      "displayName": "The primase component of DNA polymerase:primase synthesizes a 6-10 nucleotide RNA primer at the origin",
+      "stId": "R-HSA-68913",
+      "stIdVersion": "R-HSA-68913.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "The primase component of DNA polymerase:primase synthesizes a 6-10 nucleotide RNA primer at the origin"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 68952,
+          "displayName": "DNA replication initiation",
+          "stId": "R-HSA-68952",
+          "stIdVersion": "R-HSA-68952.4",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "DNA replication initiation"
+          ],
+          "releaseDate": "2004-07-06",
+          "speciesName": "Homo sapiens",
+          "doi": "10.3180/REACT_2244.1",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2021-12-08",
+          "hasEvent": [
+            68913,
+            {
+              "dbId": 68950,
+              "displayName": "The polymerase component of DNA polymerase alpha:primase synthesizes a 20-nucleotide primer at the origin",
+              "stId": "R-HSA-68950",
+              "stIdVersion": "R-HSA-68950.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "The polymerase component of DNA polymerase alpha:primase synthesizes a 20-nucleotide primer at the origin"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                68952
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    68950
+  ]
 }

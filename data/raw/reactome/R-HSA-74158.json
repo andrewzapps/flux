@@ -1,0 +1,1553 @@
+{
+  "pathway_id": "R-HSA-74158",
+  "details": {
+    "dbId": 74158,
+    "displayName": "RNA Polymerase III Transcription",
+    "stId": "R-HSA-74158",
+    "stIdVersion": "R-HSA-74158.4",
+    "created": {
+      "dbId": 158015,
+      "displayName": "Hu, P, Hernandez, N, 2005-01-12 15:49:27",
+      "dateTime": "2005-01-12 20:49:27",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 11054342,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 08:41:05",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 4,
+    "name": [
+      "RNA Polymerase III Transcription"
+    ],
+    "releaseDate": "2004-07-06",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 75942,
+        "displayName": "Hernandez, N, 2003-09-11 07:42:29",
+        "dateTime": "2003-09-11 11:42:29",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 165073,
+        "displayName": "Joshi-Tope, G, 0000-00-00 00:00:00",
+        "dateTime": "2025-11-12 02:04:42",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 74160,
+        "displayName": "Gene expression (Transcription)",
+        "stId": "R-HSA-74160",
+        "stIdVersion": "R-HSA-74160.9",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 8,
+        "name": [
+          "Gene expression (Transcription)"
+        ],
+        "releaseDate": "2004-07-06",
+        "releaseStatus": "UPDATED",
+        "speciesName": "Homo sapiens",
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2023-03-29",
+        "hasEvent": [
+          74158
+        ],
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 17826,
+      "displayName": "transcription by RNA polymerase III",
+      "accession": "0006383",
+      "databaseName": "GO",
+      "definition": "The synthesis of RNA from a DNA template by RNA polymerase III, originating at an RNAP III promoter.",
+      "name": "transcription by RNA polymerase III",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0006383",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 83806,
+        "displayName": "Transcriptional Regulation McKnight, SL 9780879694258 RNA polymerase III Transcription Complexes",
+        "title": "Transcriptional Regulation",
+        "chapterTitle": "RNA polymerase III Transcription Complexes",
+        "pages": "247-280",
+        "year": 1992,
+        "isbn": "9780879694258",
+        "className": "Book",
+        "schemaClass": "Book"
+      },
+      {
+        "dbId": 83801,
+        "displayName": "Identification of an autonomously initiating RNA polymerase III holoenzyme containing a novel factor that is selectively inactivated during protein synthesis inhibition",
+        "title": "Identification of an autonomously initiating RNA polymerase III holoenzyme containing a novel factor that is selectively inactivated during protein synthesis inhibition",
+        "journal": "Genes Dev",
+        "pages": "2371-82",
+        "pubMedIdentifier": 9308965,
+        "volume": 11,
+        "year": 1997,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/9308965",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 83799,
+        "displayName": "A stable complex of a novel transcription factor IIB- related factor, human TFIIIB50, and associated proteins mediate selective transcription by RNA polymerase III of genes with upstream promoter elements",
+        "title": "A stable complex of a novel transcription factor IIB- related factor, human TFIIIB50, and associated proteins mediate selective transcription by RNA polymerase III of genes with upstream promoter elements",
+        "journal": "Proc Natl Acad Sci U S A",
+        "pages": "14200-5",
+        "pubMedIdentifier": 11121026,
+        "volume": 97,
+        "year": 2000,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/11121026",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 83797,
+        "displayName": "Different human TFIIIB activities direct RNA polymerase III transcription from TATA-containing and TATA-less promoters",
+        "title": "Different human TFIIIB activities direct RNA polymerase III transcription from TATA-containing and TATA-less promoters",
+        "journal": "Genes Dev",
+        "pages": "2650-63",
+        "pubMedIdentifier": 11040218,
+        "volume": 14,
+        "year": 2000,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/11040218",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 11080703,
+        "displayName": "RNA Polymerase III Transcription",
+        "stId": "R-SCE-74158",
+        "stIdVersion": "R-SCE-74158.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "RNA Polymerase III Transcription"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          74158
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11052534,
+        "displayName": "RNA Polymerase III Transcription",
+        "stId": "R-SPO-74158",
+        "stIdVersion": "R-SPO-74158.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "RNA Polymerase III Transcription"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          74158
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11023386,
+        "displayName": "RNA Polymerase III Transcription",
+        "stId": "R-DDI-74158",
+        "stIdVersion": "R-DDI-74158.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "RNA Polymerase III Transcription"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          74158
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10885819,
+        "displayName": "RNA Polymerase III Transcription",
+        "stId": "R-DME-74158",
+        "stIdVersion": "R-DME-74158.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "RNA Polymerase III Transcription"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          74158
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10801080,
+        "displayName": "RNA Polymerase III Transcription",
+        "stId": "R-GGA-74158",
+        "stIdVersion": "R-GGA-74158.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "RNA Polymerase III Transcription"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          74158
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10705001,
+        "displayName": "RNA Polymerase III Transcription",
+        "stId": "R-XTR-74158",
+        "stIdVersion": "R-XTR-74158.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "RNA Polymerase III Transcription"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          74158
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10624603,
+        "displayName": "RNA Polymerase III Transcription",
+        "stId": "R-DRE-74158",
+        "stIdVersion": "R-DRE-74158.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "RNA Polymerase III Transcription"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          74158
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10533268,
+        "displayName": "RNA Polymerase III Transcription",
+        "stId": "R-SSC-74158",
+        "stIdVersion": "R-SSC-74158.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "RNA Polymerase III Transcription"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          74158
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10421173,
+        "displayName": "RNA Polymerase III Transcription",
+        "stId": "R-BTA-74158",
+        "stIdVersion": "R-BTA-74158.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "RNA Polymerase III Transcription"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          74158
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10307742,
+        "displayName": "RNA Polymerase III Transcription",
+        "stId": "R-CFA-74158",
+        "stIdVersion": "R-CFA-74158.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "RNA Polymerase III Transcription"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          74158
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10201727,
+        "displayName": "RNA Polymerase III Transcription",
+        "stId": "R-RNO-74158",
+        "stIdVersion": "R-RNO-74158.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "RNA Polymerase III Transcription"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          74158
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10086315,
+        "displayName": "RNA Polymerase III Transcription",
+        "stId": "R-MMU-74158",
+        "stIdVersion": "R-MMU-74158.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "RNA Polymerase III Transcription"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          74158
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 75941,
+        "displayName": "RNA polymerase III is one of three types of nuclear RNA poly...",
+        "text": "RNA polymerase III is one of three types of nuclear RNA polymerases present in eucaryotic cells.  About 10% of the total transcription in dividing cells can be attributed to its activity.  It synthesizes an eclectic collection of catalytic or structural RNA molecules, some of which are involved in protein synthesis, pre-mRNA splicing, tRNA processing, and the control of RNA polymerase II elongation, whereas some others have still unknown functions.  Like other RNA polymerases, RNA polymerase III cannot recognize its target promoters directly.  Instead it is recruited to specific promoter sequences through the help of transcription factors.  There are three basic types of RNA polymerase III promoters, called types 1, 2, and 3(Geiduschek and Kassavetis, 1992).  Although in vivo, RNA polymerase III may be recruited to these promoters as part of a large complex (holo RNA polymerase III) containing the polymerase and its initiation factors (Wang et al., 1997), in vitro the reaction can be divided into several steps.  First, the promoter elements are recognized by DNA binding factors, which then recruit a factor known as TFIIIB.  TFIIIB itself then directly contacts RNA polymerase III.  In human cells but not in <i>S. cerevisiae</i>, there are at least two versions of TFIIIB.  One contains TBP, Bdp1, and Brf1 (Brf1-TFIIIB), and the other TBP, Bdp1, and Brf2 (Brf2-TFIIIB) (Schramm et al., 2000; Teichmann et al., 2000).",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "deleted": [
+      {
+        "dbId": 8953808,
+        "displayName": "Deletion of instance: 504046",
+        "replacementInstances": [
+          74158
+        ],
+        "deletedInstanceDbId": [
+          504046
+        ],
+        "className": "Deleted",
+        "schemaClass": "Deleted"
+      }
+    ],
+    "updateTrackers": [
+      {
+        "dbId": 9780476,
+        "displayName": "Update Tracker - [Pathway:74158] RNA Polymerase III Transcription - v63:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          74158
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9775950,
+        "displayName": "Update Tracker - [Pathway:74158] RNA Polymerase III Transcription - v78:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          74158
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9789469,
+        "displayName": "Update Tracker - [Pathway:74158] RNA Polymerase III Transcription - v38:[addLiteratureReference, updateContainedPathway]",
+        "action": [
+          "addLiteratureReference",
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          74158
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9789549,
+        "displayName": "Update Tracker - [Pathway:74158] RNA Polymerase III Transcription - v37:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          74158
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9786528,
+        "displayName": "Update Tracker - [Pathway:74158] RNA Polymerase III Transcription - v49:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          74158
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9775343,
+        "displayName": "Update Tracker - [Pathway:74158] RNA Polymerase III Transcription - v79:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          74158
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9790571,
+        "displayName": "Update Tracker - [Pathway:74158] RNA Polymerase III Transcription - v33:[addHasEvent, updateContainedPathway]",
+        "action": [
+          "addHasEvent",
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          74158
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "doi": "10.3180/REACT_1371.1",
+    "hasDiagram": true,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2021-12-08",
+    "hasEvent": [
+      {
+        "dbId": 749476,
+        "displayName": "RNA Polymerase III Abortive And Retractive Initiation",
+        "stId": "R-HSA-749476",
+        "stIdVersion": "R-HSA-749476.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase III Abortive And Retractive Initiation"
+        ],
+        "releaseDate": "2010-06-15",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          74158
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-12-08",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 76046,
+        "displayName": "RNA Polymerase III Transcription Initiation",
+        "stId": "R-HSA-76046",
+        "stIdVersion": "R-HSA-76046.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "RNA Polymerase III Transcription Initiation"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          74158
+        ],
+        "literatureReference": [
+          {
+            "dbId": 83786,
+            "displayName": "A 7 bp mutation converts a human RNA polymerase II snRNA promoter into an RNA polymerase III promoter",
+            "title": "A 7 bp mutation converts a human RNA polymerase II snRNA promoter into an RNA polymerase III promoter",
+            "journal": "Cell",
+            "pages": "55-67",
+            "pubMedIdentifier": 2752422,
+            "volume": 58,
+            "year": 1989,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/2752422",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 83784,
+            "displayName": "Structure and transcription of a human gene for H1 RNA, the RNA component of human RNase P",
+            "title": "Structure and transcription of a human gene for H1 RNA, the RNA component of human RNase P",
+            "journal": "Nucleic Acids Res",
+            "pages": "97-103",
+            "pubMedIdentifier": 2308839,
+            "volume": 18,
+            "year": 1990,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/2308839",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 83782,
+            "displayName": "Internal control regions for transcription of eukaryotic tRNA genes",
+            "title": "Internal control regions for transcription of eukaryotic tRNA genes",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "6657-61",
+            "pubMedIdentifier": 6947245,
+            "volume": 78,
+            "year": 1981,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/6947245",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 83780,
+            "displayName": "Two conserved sequence blocks within eukaryotic tRNA genes are major promoter elements",
+            "title": "Two conserved sequence blocks within eukaryotic tRNA genes are major promoter elements",
+            "journal": "Nature",
+            "pages": "626-31",
+            "pubMedIdentifier": 7312050,
+            "volume": 294,
+            "year": 1981,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7312050",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 83779,
+            "displayName": "A control region in the center of the 5S RNA gene directs specific initiation of transcription: I. The 5' border of the region.",
+            "title": "A control region in the center of the 5S RNA gene directs specific initiation of transcription: I. The 5' border of the region.",
+            "journal": "Cell",
+            "pages": "13-25",
+            "pubMedIdentifier": 7357599,
+            "volume": 19,
+            "year": 1980,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7357599",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 83777,
+            "displayName": "A control region in the center of the 5S RNA gene directs specific initiation of transcription: II. The 3' border of the region.",
+            "title": "A control region in the center of the 5S RNA gene directs specific initiation of transcription: II. The 3' border of the region.",
+            "journal": "Cell",
+            "pages": "27-35",
+            "pubMedIdentifier": 7357604,
+            "volume": 19,
+            "year": 1980,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7357604",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2017-06-22",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 73780,
+        "displayName": "RNA Polymerase III Chain Elongation",
+        "stId": "R-HSA-73780",
+        "stIdVersion": "R-HSA-73780.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase III Chain Elongation"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          74158
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-12-08",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 73980,
+        "displayName": "RNA Polymerase III Transcription Termination",
+        "stId": "R-HSA-73980",
+        "stIdVersion": "R-HSA-73980.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase III Transcription Termination"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          74158
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9027344,
+            "displayName": "Mechanism of Transcription Termination by RNA Polymerase III Utilizes a Non-template Strand Sequence-Specific Signal Element",
+            "title": "Mechanism of Transcription Termination by RNA Polymerase III Utilizes a Non-template Strand Sequence-Specific Signal Element",
+            "journal": "Mol. Cell",
+            "pages": "1124-32",
+            "pubMedIdentifier": 25959395,
+            "volume": 58,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25959395",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-09-15",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": [
+    {
+      "dbId": 73780,
+      "displayName": "RNA Polymerase III Chain Elongation",
+      "stId": "R-HSA-73780",
+      "stIdVersion": "R-HSA-73780.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "RNA Polymerase III Chain Elongation"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 74158,
+          "displayName": "RNA Polymerase III Transcription",
+          "stId": "R-HSA-74158",
+          "stIdVersion": "R-HSA-74158.4",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 4,
+          "name": [
+            "RNA Polymerase III Transcription"
+          ],
+          "releaseDate": "2004-07-06",
+          "speciesName": "Homo sapiens",
+          "doi": "10.3180/REACT_1371.1",
+          "hasDiagram": true,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2021-12-08",
+          "hasEvent": [
+            {
+              "dbId": 749476,
+              "displayName": "RNA Polymerase III Abortive And Retractive Initiation",
+              "stId": "R-HSA-749476",
+              "stIdVersion": "R-HSA-749476.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "RNA Polymerase III Abortive And Retractive Initiation"
+              ],
+              "releaseDate": "2010-06-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                74158
+              ],
+              "hasDiagram": false,
+              "hasEHLD": false,
+              "lastUpdatedDate": "2021-12-08",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            },
+            {
+              "dbId": 76046,
+              "displayName": "RNA Polymerase III Transcription Initiation",
+              "stId": "R-HSA-76046",
+              "stIdVersion": "R-HSA-76046.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 3,
+              "name": [
+                "RNA Polymerase III Transcription Initiation"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                74158
+              ],
+              "hasDiagram": false,
+              "hasEHLD": false,
+              "lastUpdatedDate": "2017-06-22",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            },
+            73780,
+            {
+              "dbId": 73980,
+              "displayName": "RNA Polymerase III Transcription Termination",
+              "stId": "R-HSA-73980",
+              "stIdVersion": "R-HSA-73980.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "RNA Polymerase III Transcription Termination"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                74158
+              ],
+              "hasDiagram": false,
+              "hasEHLD": false,
+              "lastUpdatedDate": "2021-09-15",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2021-12-08",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 113446,
+      "displayName": "Initiation of RNA Polymerase III Productive Transcription",
+      "stId": "R-HSA-113446",
+      "stIdVersion": "R-HSA-113446.4",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Initiation of RNA Polymerase III Productive Transcription"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 113705,
+      "displayName": "RNA Polymerase III Productive Transcription",
+      "stId": "R-HSA-113705",
+      "stIdVersion": "R-HSA-113705.4",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "RNA Polymerase III Productive Transcription"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 113451,
+      "displayName": "Resumption of RNA Polymerase III Productive Transcription",
+      "stId": "R-HSA-113451",
+      "stIdVersion": "R-HSA-113451.4",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Resumption of RNA Polymerase III Productive Transcription"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    73980,
+    {
+      "dbId": 113449,
+      "displayName": "RNA Polymerase III Transcriptional Pause at Terminator Sequence",
+      "stId": "R-HSA-113449",
+      "stIdVersion": "R-HSA-113449.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "RNA Polymerase III Transcriptional Pause at Terminator Sequence"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 113454,
+      "displayName": "RNA Polymerase III Termination and release of transcribed RNA",
+      "stId": "R-HSA-113454",
+      "stIdVersion": "R-HSA-113454.7",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "RNA Polymerase III Termination and release of transcribed RNA"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "dissociation",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    749476,
+    {
+      "dbId": 113442,
+      "displayName": "RNA Polymerase III Retractive RNase Activity at U-tract Pause Sites",
+      "stId": "R-HSA-113442",
+      "stIdVersion": "R-HSA-113442.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "RNA Polymerase III Retractive RNase Activity at U-tract Pause Sites"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "dissociation",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 112149,
+      "displayName": "RNA Polymerase III Abortive Initiation At Type 2 Open Promoters",
+      "stId": "R-HSA-112149",
+      "stIdVersion": "R-HSA-112149.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "RNA Polymerase III Abortive Initiation At Type 2 Open Promoters"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 112055,
+      "displayName": "RNA Polymerase III Abortive Initiation At Type 1 Open Promoters",
+      "stId": "R-HSA-112055",
+      "stIdVersion": "R-HSA-112055.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "RNA Polymerase III Abortive Initiation At Type 1 Open Promoters"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 112054,
+      "displayName": "RNA Polymerase III Abortive Initiation At Type 3 Open Promoters",
+      "stId": "R-HSA-112054",
+      "stIdVersion": "R-HSA-112054.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "RNA Polymerase III Abortive Initiation At Type 3 Open Promoters"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 112150,
+      "displayName": "RNA Polymerase III Promoter Opening at Type 2 Promoters",
+      "stId": "R-HSA-112150",
+      "stIdVersion": "R-HSA-112150.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "RNA Polymerase III Promoter Opening at Type 2 Promoters"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 112153,
+      "displayName": "RNA Polymerase III Simple Start Sequence Initiation At Type 1 Promoters",
+      "stId": "R-HSA-112153",
+      "stIdVersion": "R-HSA-112153.4",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "RNA Polymerase III Simple Start Sequence Initiation At Type 1 Promoters"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 112152,
+      "displayName": "RNA Polymerase III Promoter Opening at Type 3 Promoters",
+      "stId": "R-HSA-112152",
+      "stIdVersion": "R-HSA-112152.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "RNA Polymerase III Promoter Opening at Type 3 Promoters"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 112155,
+      "displayName": "RNA Polymerase III Simple Start Sequence Initiation At Type 2 Promoters",
+      "stId": "R-HSA-112155",
+      "stIdVersion": "R-HSA-112155.4",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "RNA Polymerase III Simple Start Sequence Initiation At Type 2 Promoters"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 76060,
+      "displayName": "RNA Polymerase III Promoter Opening at Type 1 Promoters",
+      "stId": "R-HSA-76060",
+      "stIdVersion": "R-HSA-76060.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "RNA Polymerase III Promoter Opening at Type 1 Promoters"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 112156,
+      "displayName": "RNA Polymerase III Simple Start Sequence Initiation At Type 3 Promoters",
+      "stId": "R-HSA-112156",
+      "stIdVersion": "R-HSA-112156.4",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "RNA Polymerase III Simple Start Sequence Initiation At Type 3 Promoters"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    76046,
+    {
+      "dbId": 76066,
+      "displayName": "RNA Polymerase III Transcription Initiation From Type 2 Promoter",
+      "stId": "R-HSA-76066",
+      "stIdVersion": "R-HSA-76066.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "RNA Polymerase III Transcription Initiation From Type 2 Promoter"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2017-06-22",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 83805,
+      "displayName": "Recruitment of RNA Polymerase III to the TFIIIB:TFIIIC: Type 2 Promoter Complex",
+      "stId": "R-HSA-83805",
+      "stIdVersion": "R-HSA-83805.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Recruitment of RNA Polymerase III to the TFIIIB:TFIIIC: Type 2 Promoter Complex"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 83788,
+      "displayName": "Binding of TFIIIC to Type 2 promoter",
+      "stId": "R-HSA-83788",
+      "stIdVersion": "R-HSA-83788.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Binding of TFIIIC to Type 2 promoter"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 83790,
+      "displayName": "Binding of TFIIIB to TFIIC: Type 2 Promoter Complex",
+      "stId": "R-HSA-83790",
+      "stIdVersion": "R-HSA-83790.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Binding of TFIIIB to TFIIC: Type 2 Promoter Complex"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 76071,
+      "displayName": "RNA Polymerase III Transcription Initiation From Type 3 Promoter",
+      "stId": "R-HSA-76071",
+      "stIdVersion": "R-HSA-76071.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "RNA Polymerase III Transcription Initiation From Type 3 Promoter"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2017-06-22",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 83793,
+      "displayName": "Binding of TFIIIB to SNAPc:Oct-1:Staf:Type 3 Promoter Complex",
+      "stId": "R-HSA-83793",
+      "stIdVersion": "R-HSA-83793.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Binding of TFIIIB to SNAPc:Oct-1:Staf:Type 3 Promoter Complex"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 83803,
+      "displayName": "Recruitment of RNA Polymerase III to TFIIIB:SNAPc:Type 3 Promoter Complex",
+      "stId": "R-HSA-83803",
+      "stIdVersion": "R-HSA-83803.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Recruitment of RNA Polymerase III to TFIIIB:SNAPc:Type 3 Promoter Complex"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 83791,
+      "displayName": "Binding of SNAPc, Oct-1, and Staf to Type 3 Promoter",
+      "stId": "R-HSA-83791",
+      "stIdVersion": "R-HSA-83791.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Binding of SNAPc, Oct-1, and Staf to Type 3 Promoter"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 76061,
+      "displayName": "RNA Polymerase III Transcription Initiation From Type 1 Promoter",
+      "stId": "R-HSA-76061",
+      "stIdVersion": "R-HSA-76061.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "RNA Polymerase III Transcription Initiation From Type 1 Promoter"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2017-06-22",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 76052,
+      "displayName": "Binding of TFIIIA To type 1 Promoter",
+      "stId": "R-HSA-76052",
+      "stIdVersion": "R-HSA-76052.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Binding of TFIIIA To type 1 Promoter"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 76054,
+      "displayName": "Binding of TFIIIC to TFIIIA:Type I Promoter complex ",
+      "stId": "R-HSA-76054",
+      "stIdVersion": "R-HSA-76054.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Binding of TFIIIC to TFIIIA:Type I Promoter complex "
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 76056,
+      "displayName": "Recruitment of  RNA polymerase III to TFIIIB:TFIIIC:TFIIIA:Type 1 Promoter Complex",
+      "stId": "R-HSA-76056",
+      "stIdVersion": "R-HSA-76056.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Recruitment of  RNA polymerase III to TFIIIB:TFIIIC:TFIIIA:Type 1 Promoter Complex"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 83723,
+      "displayName": "Binding of TFIIIB to TFIIIC:TFIIIA:Type I Promoter complex",
+      "stId": "R-HSA-83723",
+      "stIdVersion": "R-HSA-83723.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Binding of TFIIIB to TFIIIC:TFIIIA:Type I Promoter complex"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    }
+  ]
+}

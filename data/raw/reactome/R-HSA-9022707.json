@@ -1177,5 +1177,200 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 9021944,
+      "displayName": "MECP2 binds RBFOX1 gene promoter",
+      "stId": "R-HSA-9021944",
+      "stIdVersion": "R-HSA-9021944.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "MECP2 binds RBFOX1 gene promoter"
+      ],
+      "releaseDate": "2018-09-12",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 9022707,
+          "displayName": "MECP2 regulates transcription factors",
+          "stId": "R-HSA-9022707",
+          "stIdVersion": "R-HSA-9022707.2",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "MECP2 regulates transcription factors"
+          ],
+          "releaseDate": "2018-09-12",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "hasEvent": [
+            {
+              "dbId": 9021851,
+              "displayName": "MECP2 binds CREB1 gene promoter",
+              "stId": "R-HSA-9021851",
+              "stIdVersion": "R-HSA-9021851.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "MECP2 binds CREB1 gene promoter"
+              ],
+              "releaseDate": "2018-09-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9022707
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9021847,
+              "displayName": "CREB1 gene expression is stimulated by MECP2",
+              "stId": "R-HSA-9021847",
+              "stIdVersion": "R-HSA-9021847.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "CREB1 gene expression is stimulated by MECP2"
+              ],
+              "releaseDate": "2018-09-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9022707
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9021950,
+              "displayName": "MECP2 binds MEF2C gene promoter",
+              "stId": "R-HSA-9021950",
+              "stIdVersion": "R-HSA-9021950.3",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "MECP2 binds MEF2C gene promoter"
+              ],
+              "releaseDate": "2018-09-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9022707
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9021949,
+              "displayName": "MEF2C gene expression is inhibited by MECP2",
+              "stId": "R-HSA-9021949",
+              "stIdVersion": "R-HSA-9021949.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "MEF2C gene expression is inhibited by MECP2"
+              ],
+              "releaseDate": "2018-09-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9022707
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            9021944,
+            {
+              "dbId": 9021952,
+              "displayName": "RBFOX1 gene expression is inhibited by MECP2",
+              "stId": "R-HSA-9021952",
+              "stIdVersion": "R-HSA-9021952.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "RBFOX1 gene expression is inhibited by MECP2"
+              ],
+              "releaseDate": "2018-09-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9022707
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9017447,
+              "displayName": "MECP2 binds PPARG gene promoter",
+              "stId": "R-HSA-9017447",
+              "stIdVersion": "R-HSA-9017447.3",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "MECP2 binds PPARG gene promoter"
+              ],
+              "releaseDate": "2018-09-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9022707
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9017441,
+              "displayName": "PPARG gene expression is inhibited by MECP2",
+              "stId": "R-HSA-9017441",
+              "stIdVersion": "R-HSA-9017441.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "PPARG gene expression is inhibited by MECP2"
+              ],
+              "releaseDate": "2018-09-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9022707
+              ],
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    9021851,
+    9021949,
+    9021950,
+    9017441,
+    9021952,
+    9021847,
+    9017447
+  ]
 }

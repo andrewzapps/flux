@@ -983,5 +983,445 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 9626034,
+      "displayName": "EEF1A1 dissociates from p-GFAP",
+      "stId": "R-HSA-9626034",
+      "stIdVersion": "R-HSA-9626034.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "EEF1A1 dissociates from p-GFAP"
+      ],
+      "releaseDate": "2019-06-12",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 9613829,
+          "displayName": "Chaperone Mediated Autophagy",
+          "stId": "R-HSA-9613829",
+          "stIdVersion": "R-HSA-9613829.5",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "Chaperone Mediated Autophagy"
+          ],
+          "releaseDate": "2019-06-12",
+          "speciesName": "Homo sapiens",
+          "doi": "10.3180/R-HSA-9613829.1",
+          "hasDiagram": true,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2020-03-16",
+          "hasEvent": [
+            {
+              "dbId": 9615721,
+              "displayName": "HSPA8 binds substrate",
+              "stId": "R-HSA-9615721",
+              "stIdVersion": "R-HSA-9615721.5",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "HSPA8 binds substrate"
+              ],
+              "releaseDate": "2019-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9613829
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9620197,
+              "displayName": "HSPA8:Substrate binds LAMP2a",
+              "stId": "R-HSA-9620197",
+              "stIdVersion": "R-HSA-9620197.3",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "HSPA8:Substrate binds LAMP2a"
+              ],
+              "releaseDate": "2019-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9613829
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9622840,
+              "displayName": "HSPA8 dissociates from LAMP2A-bound substrate",
+              "stId": "R-HSA-9622840",
+              "stIdVersion": "R-HSA-9622840.3",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "HSPA8 dissociates from LAMP2A-bound substrate"
+              ],
+              "releaseDate": "2019-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9613829
+              ],
+              "isChimeric": false,
+              "category": "dissociation",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9622831,
+              "displayName": "Substrate:LAMP2a binds HSP90",
+              "stId": "R-HSA-9622831",
+              "stIdVersion": "R-HSA-9622831.4",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "Substrate:LAMP2a binds HSP90"
+              ],
+              "releaseDate": "2019-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9613829
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9624158,
+              "displayName": "Substrate:LAMP2a:HSP90 polymerizes",
+              "stId": "R-HSA-9624158",
+              "stIdVersion": "R-HSA-9624158.4",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "Substrate:LAMP2a:HSP90 polymerizes"
+              ],
+              "releaseDate": "2019-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9613829
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Polymerisation"
+            },
+            {
+              "dbId": 9625197,
+              "displayName": "GFAP binds LAMP2a multimer",
+              "stId": "R-HSA-9625197",
+              "stIdVersion": "R-HSA-9625197.3",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "GFAP binds LAMP2a multimer"
+              ],
+              "releaseDate": "2019-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9613829
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9625196,
+              "displayName": "Unfolded substrate in LAMP2a multimeric complex binds HSPA8",
+              "stId": "R-HSA-9625196",
+              "stIdVersion": "R-HSA-9625196.3",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "Unfolded substrate in LAMP2a multimeric complex binds HSPA8"
+              ],
+              "releaseDate": "2019-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9613829
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9625188,
+              "displayName": "HSPA8 transports unfolded substrate to lysosomal lumen for degradation",
+              "stId": "R-HSA-9625188",
+              "stIdVersion": "R-HSA-9625188.3",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "HSPA8 transports unfolded substrate to lysosomal lumen for degradation"
+              ],
+              "releaseDate": "2019-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9613829
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9626060,
+              "displayName": "HSPA8:Substrate dissociates from LAMP2a multimer",
+              "stId": "R-HSA-9626060",
+              "stIdVersion": "R-HSA-9626060.3",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "HSPA8:Substrate dissociates from LAMP2a multimer"
+              ],
+              "releaseDate": "2019-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9613829
+              ],
+              "isChimeric": false,
+              "category": "dissociation",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9626046,
+              "displayName": "p-GFAP binds EEF1A1",
+              "stId": "R-HSA-9626046",
+              "stIdVersion": "R-HSA-9626046.4",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "p-GFAP binds EEF1A1"
+              ],
+              "releaseDate": "2019-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9613829
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            9626034,
+            {
+              "dbId": 9626038,
+              "displayName": "EEF1A1 binds GTP",
+              "stId": "R-HSA-9626038",
+              "stIdVersion": "R-HSA-9626038.3",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "EEF1A1 binds GTP"
+              ],
+              "releaseDate": "2019-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9613829
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9626067,
+              "displayName": "EEF1A1:GTP translocates from lysosomal membrane to cytosol",
+              "stId": "R-HSA-9626067",
+              "stIdVersion": "R-HSA-9626067.3",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "EEF1A1:GTP translocates from lysosomal membrane to cytosol"
+              ],
+              "releaseDate": "2019-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9613829
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9626039,
+              "displayName": "pGFAP binds GFAP in LAMP2a multimer",
+              "stId": "R-HSA-9626039",
+              "stIdVersion": "R-HSA-9626039.3",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "pGFAP binds GFAP in LAMP2a multimer"
+              ],
+              "releaseDate": "2019-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9613829
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9626242,
+              "displayName": "p-GFAP:GFAP dissociates from LAMP2a multimer",
+              "stId": "R-HSA-9626242",
+              "stIdVersion": "R-HSA-9626242.3",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "p-GFAP:GFAP dissociates from LAMP2a multimer"
+              ],
+              "releaseDate": "2019-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9613829
+              ],
+              "isChimeric": false,
+              "category": "dissociation",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9626253,
+              "displayName": "HSPA8 binds LAMP2a multimers",
+              "stId": "R-HSA-9626253",
+              "stIdVersion": "R-HSA-9626253.4",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "HSPA8 binds LAMP2a multimers"
+              ],
+              "releaseDate": "2019-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9613829
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9626256,
+              "displayName": "HSPA8:LAMP2a multimers depolymerizes to monomers",
+              "stId": "R-HSA-9626256",
+              "stIdVersion": "R-HSA-9626256.3",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "HSPA8:LAMP2a multimers depolymerizes to monomers"
+              ],
+              "releaseDate": "2019-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9613829
+              ],
+              "isChimeric": false,
+              "category": "dissociation",
+              "className": "Reaction",
+              "schemaClass": "Depolymerisation"
+            },
+            {
+              "dbId": 9626235,
+              "displayName": "HSPA8 dissociates from LAMP2a",
+              "stId": "R-HSA-9626235",
+              "stIdVersion": "R-HSA-9626235.3",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "HSPA8 dissociates from LAMP2a"
+              ],
+              "releaseDate": "2019-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9613829
+              ],
+              "isChimeric": false,
+              "category": "dissociation",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9626276,
+              "displayName": "HSP90 dissociates from LAMP2a",
+              "stId": "R-HSA-9626276",
+              "stIdVersion": "R-HSA-9626276.3",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "HSP90 dissociates from LAMP2a"
+              ],
+              "releaseDate": "2019-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9613829
+              ],
+              "isChimeric": false,
+              "category": "dissociation",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "dissociation",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    9626067,
+    9626256,
+    9626038,
+    9626039,
+    9626235,
+    9622840,
+    9624158,
+    9626046,
+    9626242,
+    9625188,
+    9626276,
+    9620197,
+    9615721,
+    9622831,
+    9625196,
+    9626060,
+    9625197,
+    9626253
+  ]
 }

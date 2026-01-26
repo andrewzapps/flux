@@ -969,5 +969,132 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 450292,
+      "displayName": "Formation of Activated Protein 1 (AP-1) complex. cFOS/c-JUN heterodimer. ",
+      "stId": "R-HSA-450292",
+      "stIdVersion": "R-HSA-450292.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Formation of Activated Protein 1 (AP-1) complex. cFOS/c-JUN heterodimer. "
+      ],
+      "releaseDate": "2010-03-16",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 450341,
+          "displayName": "Activation of the AP-1 family of transcription factors",
+          "stId": "R-HSA-450341",
+          "stIdVersion": "R-HSA-450341.3",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "Activation of the AP-1 family of transcription factors"
+          ],
+          "releaseDate": "2010-03-16",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2016-12-21",
+          "hasEvent": [
+            {
+              "dbId": 168053,
+              "displayName": "Phosphorylated MAPKs phosphorylate ATF-2",
+              "stId": "R-HSA-168053",
+              "stIdVersion": "R-HSA-168053.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Phosphorylated MAPKs phosphorylate ATF-2"
+              ],
+              "releaseDate": "2010-03-16",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                450341
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 168136,
+              "displayName": "Activated JNKs phosphorylate c-JUN",
+              "stId": "R-HSA-168136",
+              "stIdVersion": "R-HSA-168136.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Activated JNKs phosphorylate c-JUN"
+              ],
+              "releaseDate": "2010-12-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                450341
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 450325,
+              "displayName": "c-FOS activation by phospho ERK1/2",
+              "stId": "R-HSA-450325",
+              "stIdVersion": "R-HSA-450325.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "c-FOS activation by phospho ERK1/2"
+              ],
+              "releaseDate": "2010-03-16",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                450341
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 168440,
+              "displayName": "Formation of Activated Protein 1 (AP-1) complex. ATF2/c-JUN heterodimer. ",
+              "stId": "R-HSA-168440",
+              "stIdVersion": "R-HSA-168440.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Formation of Activated Protein 1 (AP-1) complex. ATF2/c-JUN heterodimer. "
+              ],
+              "releaseDate": "2010-03-16",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                450341
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            450292
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    450325,
+    168053,
+    168136,
+    168440
+  ]
 }

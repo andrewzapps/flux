@@ -841,5 +841,89 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 141159,
+      "displayName": "TNF-mediated dimerization of procaspase-8",
+      "stId": "R-HSA-141159",
+      "stIdVersion": "R-HSA-141159.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "TNF-mediated dimerization of procaspase-8"
+      ],
+      "releaseDate": "2004-10-27",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 69416,
+          "displayName": "Dimerization of procaspase-8",
+          "stId": "R-HSA-69416",
+          "stIdVersion": "R-HSA-69416.5",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "Dimerization of procaspase-8"
+          ],
+          "releaseDate": "2004-10-27",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2014-12-08",
+          "hasEvent": [
+            {
+              "dbId": 73945,
+              "displayName": "FAS-mediated dimerization of procaspase-8",
+              "stId": "R-HSA-73945",
+              "stIdVersion": "R-HSA-73945.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "FAS-mediated dimerization of procaspase-8"
+              ],
+              "releaseDate": "2004-10-27",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                69416
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 141156,
+              "displayName": "TRAIL-mediated dimerization of procaspase-8",
+              "stId": "R-HSA-141156",
+              "stIdVersion": "R-HSA-141156.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "TRAIL-mediated dimerization of procaspase-8"
+              ],
+              "releaseDate": "2004-10-27",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                69416
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            141159
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    141156,
+    73945
+  ]
 }

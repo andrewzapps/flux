@@ -295,5 +295,48 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 5621888,
+      "displayName": "Defective HK1 does not phosphorylate Glc to form G6P",
+      "stId": "R-HSA-5621888",
+      "stIdVersion": "R-HSA-5621888.3",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Defective HK1 does not phosphorylate Glc to form G6P"
+      ],
+      "releaseDate": "2015-09-22",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 5619056,
+          "displayName": "Defective HK1 causes hexokinase deficiency (HK deficiency)",
+          "stId": "R-HSA-5619056",
+          "stIdVersion": "R-HSA-5619056.4",
+          "isInDisease": true,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "Defective HK1 causes hexokinase deficiency (HK deficiency)"
+          ],
+          "releaseDate": "2015-09-22",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": true,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2019-03-25",
+          "hasEvent": [
+            5621888
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "FailedReaction"
+    }
+  ]
 }

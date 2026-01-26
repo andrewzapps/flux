@@ -1,0 +1,884 @@
+{
+  "pathway_id": "R-HSA-933543",
+  "details": {
+    "dbId": 933543,
+    "displayName": "NF-kB activation through FADD/RIP-1 pathway mediated by caspase-8 and -10",
+    "stId": "R-HSA-933543",
+    "stIdVersion": "R-HSA-933543.5",
+    "created": {
+      "dbId": 933540,
+      "displayName": "Garapati, P V, 2010-08-16",
+      "dateTime": "2010-08-16 19:03:37",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 12838712,
+      "displayName": "Weiser, Joel, 2025-10-24",
+      "dateTime": "2025-10-24 18:04:13",
+      "note": "BioModels reference database creation",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "NF-kB activation through FADD/RIP-1 pathway mediated by caspase-8 and -10"
+    ],
+    "releaseDate": "2010-12-14",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 918228,
+        "displayName": "Garapati, P V, 2010-08-02",
+        "dateTime": "2010-08-02 13:42:42",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "crossReference": [
+      {
+        "dbId": 12838860,
+        "displayName": "BioModels Database:BIOMD0000000243",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000243",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000243",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838856,
+        "displayName": "BioModels Database:BIOMD0000000523",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000523",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000523",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838858,
+        "displayName": "BioModels Database:BIOMD0000000524",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000524",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000524",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838716,
+        "displayName": "BioModels Database:BIOMD0000000883",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000883",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000883",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838854,
+        "displayName": "BioModels Database:BIOMD0000000525",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000525",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000525",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838862,
+        "displayName": "BioModels Database:BIOMD0000000526",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000526",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000526",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838760,
+        "displayName": "BioModels Database:BIOMD0000000407",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000407",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000407",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 17906,
+        "displayName": "mitochondrial outer membrane",
+        "accession": "0005741",
+        "databaseName": "GO",
+        "definition": "The outer, i.e. cytoplasm-facing, lipid bilayer of the mitochondrial envelope.",
+        "name": "mitochondrial outer membrane",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005741",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      918228
+    ],
+    "eventOf": [
+      {
+        "dbId": 168928,
+        "displayName": "DDX58/IFIH1-mediated induction of interferon-alpha/beta",
+        "stId": "R-HSA-168928",
+        "stIdVersion": "R-HSA-168928.12",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "DDX58/IFIH1-mediated induction of interferon-alpha/beta",
+          "RIG-I/MDA5 mediated induction of IFN-alpha/beta pathways"
+        ],
+        "releaseDate": "2010-12-14",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 936494,
+            "displayName": "Function of RIG-I-like receptors in antiviral innate immunity",
+            "title": "Function of RIG-I-like receptors in antiviral innate immunity",
+            "journal": "J Biol Chem",
+            "pages": "15315-8",
+            "pubMedIdentifier": 17395582,
+            "volume": 282,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17395582",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 168931,
+            "displayName": "Regulation of the type I IFN induction: a current view",
+            "title": "Regulation of the type I IFN induction: a current view",
+            "journal": "Int Immunol",
+            "pages": "1367-78",
+            "pubMedIdentifier": 16214811,
+            "volume": 17,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16214811",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 936500,
+            "displayName": "RIG-I family RNA helicases: cytoplasmic sensor for antiviral innate immunity",
+            "title": "RIG-I family RNA helicases: cytoplasmic sensor for antiviral innate immunity",
+            "journal": "Cytokine Growth Factor Rev",
+            "pages": "545-51",
+            "pubMedIdentifier": 17683970,
+            "volume": 18,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17683970",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 933493,
+            "displayName": "Distinct RIG-I and MDA5 signaling by RNA viruses in innate immunity",
+            "title": "Distinct RIG-I and MDA5 signaling by RNA viruses in innate immunity",
+            "journal": "J Virol",
+            "pages": "335-45",
+            "pubMedIdentifier": 17942531,
+            "volume": 82,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17942531",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 936501,
+            "displayName": "Viral evasion and subversion of pattern-recognition receptor signalling",
+            "title": "Viral evasion and subversion of pattern-recognition receptor signalling",
+            "journal": "Nat Rev Immunol",
+            "pages": "911-22",
+            "pubMedIdentifier": 18989317,
+            "volume": 8,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18989317",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 936499,
+            "displayName": "Structural mechanism of RNA recognition by the RIG-I-like receptors",
+            "title": "Structural mechanism of RNA recognition by the RIG-I-like receptors",
+            "journal": "Immunity",
+            "pages": "178-81",
+            "pubMedIdentifier": 18701081,
+            "volume": 29,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18701081",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/R-HSA-168928.9",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2023-09-13",
+        "hasEvent": [
+          933543
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "literatureReference": [
+      {
+        "dbId": 933506,
+        "displayName": "Roles of caspase-8 and caspase-10 in innate immune responses to double-stranded RNA",
+        "title": "Roles of caspase-8 and caspase-10 in innate immune responses to double-stranded RNA",
+        "journal": "J Immunol",
+        "pages": "4520-4",
+        "pubMedIdentifier": 16585540,
+        "volume": 176,
+        "year": 2006,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/16585540",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 177847,
+        "displayName": "IPS-1, an adaptor triggering RIG-I- and Mda5-mediated type I interferon induction",
+        "title": "IPS-1, an adaptor triggering RIG-I- and Mda5-mediated type I interferon induction",
+        "journal": "Nat Immunol",
+        "pages": "981-8",
+        "pubMedIdentifier": 16127453,
+        "volume": 6,
+        "year": 2005,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/16127453",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 933435,
+        "displayName": "Caspases leave the beaten track: caspase-mediated activation of NF-kappaB",
+        "title": "Caspases leave the beaten track: caspase-mediated activation of NF-kappaB",
+        "journal": "J Cell Biol",
+        "pages": "165-71",
+        "pubMedIdentifier": 16618810,
+        "volume": 173,
+        "year": 2006,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/16618810",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 933437,
+        "displayName": "Caspase-8 and caspase-10 activate NF-kappaB through RIP, NIK and IKKalpha kinases",
+        "title": "Caspase-8 and caspase-10 activate NF-kappaB through RIP, NIK and IKKalpha kinases",
+        "journal": "Eur J Immunol",
+        "pages": "1998-2006",
+        "pubMedIdentifier": 12884866,
+        "volume": 33,
+        "year": 2003,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/12884866",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 1227739,
+        "displayName": "Caspase-8 and -10 mediated induction of NF-kB",
+        "stId": "R-GGA-1227739",
+        "stIdVersion": "R-GGA-1227739.3",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Caspase-8 and -10 mediated induction of NF-kB"
+        ],
+        "releaseDate": "2011-06-14",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          933543
+        ],
+        "literatureReference": [
+          933506,
+          933435,
+          933437
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "relatedSpecies": [
+      {
+        "dbId": 9031716,
+        "displayName": "Influenza A virus",
+        "name": [
+          "Influenza A virus"
+        ],
+        "taxId": "11320",
+        "crossReference": [
+          {
+            "dbId": 168241,
+            "displayName": "NCBI_taxonomy:11320",
+            "databaseName": "NCBI Taxonomy",
+            "identifier": "11320",
+            "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=11320",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "abbreviation": "FLU",
+        "className": "Species",
+        "schemaClass": "Species"
+      },
+      {
+        "dbId": 9717528,
+        "displayName": "Human respiratory syncytial virus A",
+        "name": [
+          "Human respiratory syncytial virus A"
+        ],
+        "taxId": "208893",
+        "crossReference": [
+          {
+            "dbId": 9835603,
+            "displayName": "NCBI Taxonomy:208893",
+            "databaseName": "NCBI Taxonomy",
+            "identifier": "208893",
+            "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=208893",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "abbreviation": "RSY",
+        "className": "Species",
+        "schemaClass": "Species"
+      },
+      {
+        "dbId": 5617433,
+        "displayName": "Rotavirus",
+        "name": [
+          "Rotavirus"
+        ],
+        "taxId": "10912",
+        "crossReference": [
+          {
+            "dbId": 5617434,
+            "displayName": "NCBI Taxonomy:10912",
+            "databaseName": "NCBI Taxonomy",
+            "identifier": "10912",
+            "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=10912",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "abbreviation": "ROT",
+        "className": "Species",
+        "schemaClass": "Species"
+      },
+      {
+        "dbId": 5621375,
+        "displayName": "Hepatitis C Virus",
+        "name": [
+          "Hepatitis C Virus",
+          "HCV"
+        ],
+        "taxId": "11103",
+        "crossReference": [
+          {
+            "dbId": 5621362,
+            "displayName": "NCBI Taxonomy:11103",
+            "databaseName": "NCBI Taxonomy",
+            "identifier": "11103",
+            "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=11103",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "abbreviation": "HCV",
+        "className": "Species",
+        "schemaClass": "Species"
+      },
+      {
+        "dbId": 9013948,
+        "displayName": "Measles virus",
+        "name": [
+          "Measles virus",
+          "rubeola virus",
+          "rougeole virus"
+        ],
+        "taxId": "11234",
+        "crossReference": [
+          {
+            "dbId": 9013947,
+            "displayName": "NCBI Taxonomy:11234",
+            "databaseName": "NCBI Taxonomy",
+            "identifier": "11234",
+            "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=11234",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "abbreviation": "MVI",
+        "className": "Species",
+        "schemaClass": "Species"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 990527,
+        "displayName": "Kawai, T, Akira, S, 2010-10-30",
+        "dateTime": "2010-10-30 16:21:23",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 933433,
+        "displayName": "Fas-AssociatedDeathDomain (FADD) and receptor interacting pr...",
+        "text": "Fas-AssociatedDeathDomain (FADD) and receptor interacting protein 1 (RIP1) are death domain containing molecules that interact with the C-terminal portion of MAVS (IPS-1) and induce NF-kB through interaction and activation of initiator caspases (caspase-8 and -10). Caspases are usually involved in apoptosis and inflammation but they also exhibit nonapoptotic functions. These nonapoptotic caspase functions involve prodomain-mediated activation of NF-kB. Processed caspases (caspase-8/10) encoding the DED (death effector domain) strongly activate NF-kB. The exact mechanism by which caspases mediate NF-kB activation is unclear, but the prodomains of caspase-8/10 may act as a scaffolding and allow the recruitment of the IKK complex in association with other signaling molecules.",
+        "literatureReference": [
+          933506
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9779429,
+        "displayName": "Update Tracker - [Pathway:933543] NF-kB activation through FADD/RIP-1 pathway mediated by caspase-8 and -10 - v65:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          933543
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9928460,
+        "displayName": "Update Tracker - [Pathway:933543] NF-kB activation through FADD/RIP-1 pathway mediated by caspase-8 and -10 - v91:[modifyText]",
+        "action": [
+          "modifyText"
+        ],
+        "updatedInstance": [
+          933543
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9781475,
+        "displayName": "Update Tracker - [Pathway:933543] NF-kB activation through FADD/RIP-1 pathway mediated by caspase-8 and -10 - v61:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          933543
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9786916,
+        "displayName": "Update Tracker - [Pathway:933543] NF-kB activation through FADD/RIP-1 pathway mediated by caspase-8 and -10 - v47:[modifyText]",
+        "action": [
+          "modifyText"
+        ],
+        "updatedInstance": [
+          933543
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2018-06-13",
+    "hasEvent": [
+      {
+        "dbId": 168934,
+        "displayName": "MAVS interacts with RIPK1 and FADD",
+        "stId": "R-HSA-168934",
+        "stIdVersion": "R-HSA-168934.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "MAVS interacts with RIPK1 and FADD"
+        ],
+        "releaseDate": "2010-12-14",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          933543
+        ],
+        "literatureReference": [
+          177847
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 933526,
+        "displayName": "Recruitment of caspase-8 and -10 to FADD complex",
+        "stId": "R-HSA-933526",
+        "stIdVersion": "R-HSA-933526.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Recruitment of caspase-8 and -10 to FADD complex"
+        ],
+        "releaseDate": "2010-12-14",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          933543
+        ],
+        "literatureReference": [
+          933506,
+          933435,
+          933437,
+          {
+            "dbId": 933511,
+            "displayName": "Non-apoptotic functions of caspase-8",
+            "title": "Non-apoptotic functions of caspase-8",
+            "journal": "Biochem Pharmacol",
+            "pages": "1365-73",
+            "pubMedIdentifier": 18761323,
+            "volume": 76,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18761323",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 141306,
+            "displayName": "Caspase-10 is an initiator caspase in death receptor signaling",
+            "title": "Caspase-10 is an initiator caspase in death receptor signaling",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "13884-8",
+            "pubMedIdentifier": 11717445,
+            "volume": 98,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11717445",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 933514,
+            "displayName": "Regulation of Fas-associated death domain interactions by the death effector domain identified by a modified reverse two-hybrid screen",
+            "title": "Regulation of Fas-associated death domain interactions by the death effector domain identified by a modified reverse two-hybrid screen",
+            "journal": "J Biol Chem",
+            "pages": "34343-8",
+            "pubMedIdentifier": 12107169,
+            "volume": 277,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12107169",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 933523,
+        "displayName": "Dimerzation of procaspase-8, procaspase-10",
+        "stId": "R-HSA-933523",
+        "stIdVersion": "R-HSA-933523.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Dimerzation of procaspase-8, procaspase-10"
+        ],
+        "releaseDate": "2010-12-14",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          933543
+        ],
+        "literatureReference": [
+          933506,
+          933435,
+          933437,
+          933511,
+          141306
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 933532,
+        "displayName": "Processing of caspases",
+        "stId": "R-HSA-933532",
+        "stIdVersion": "R-HSA-933532.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Processing of caspases"
+        ],
+        "releaseDate": "2010-12-14",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          933543
+        ],
+        "literatureReference": [
+          933506,
+          933435,
+          933437,
+          933511,
+          141306
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 933539,
+        "displayName": "Recruitment of IKK complex",
+        "stId": "R-HSA-933539",
+        "stIdVersion": "R-HSA-933539.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Recruitment of IKK complex"
+        ],
+        "releaseDate": "2010-12-14",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          933543
+        ],
+        "literatureReference": [
+          {
+            "dbId": 933424,
+            "displayName": "Activation of the NF-kappaB pathway by caspase 8 and its homologs",
+            "title": "Activation of the NF-kappaB pathway by caspase 8 and its homologs",
+            "journal": "Oncogene",
+            "pages": "4451-60",
+            "pubMedIdentifier": 11002417,
+            "volume": 19,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11002417",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": [
+    {
+      "dbId": 933532,
+      "displayName": "Processing of caspases",
+      "stId": "R-HSA-933532",
+      "stIdVersion": "R-HSA-933532.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Processing of caspases"
+      ],
+      "releaseDate": "2010-12-14",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 933543,
+          "displayName": "NF-kB activation through FADD/RIP-1 pathway mediated by caspase-8 and -10",
+          "stId": "R-HSA-933543",
+          "stIdVersion": "R-HSA-933543.5",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "NF-kB activation through FADD/RIP-1 pathway mediated by caspase-8 and -10"
+          ],
+          "releaseDate": "2010-12-14",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2018-06-13",
+          "hasEvent": [
+            {
+              "dbId": 168934,
+              "displayName": "MAVS interacts with RIPK1 and FADD",
+              "stId": "R-HSA-168934",
+              "stIdVersion": "R-HSA-168934.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "MAVS interacts with RIPK1 and FADD"
+              ],
+              "releaseDate": "2010-12-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                933543
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 933526,
+              "displayName": "Recruitment of caspase-8 and -10 to FADD complex",
+              "stId": "R-HSA-933526",
+              "stIdVersion": "R-HSA-933526.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Recruitment of caspase-8 and -10 to FADD complex"
+              ],
+              "releaseDate": "2010-12-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                933543
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 933523,
+              "displayName": "Dimerzation of procaspase-8, procaspase-10",
+              "stId": "R-HSA-933523",
+              "stIdVersion": "R-HSA-933523.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Dimerzation of procaspase-8, procaspase-10"
+              ],
+              "releaseDate": "2010-12-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                933543
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            933532,
+            {
+              "dbId": 933539,
+              "displayName": "Recruitment of IKK complex",
+              "stId": "R-HSA-933539",
+              "stIdVersion": "R-HSA-933539.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Recruitment of IKK complex"
+              ],
+              "releaseDate": "2010-12-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                933543
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    168934,
+    933526,
+    933523,
+    933539
+  ]
+}

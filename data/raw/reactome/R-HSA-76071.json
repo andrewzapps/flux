@@ -1,0 +1,927 @@
+{
+  "pathway_id": "R-HSA-76071",
+  "details": {
+    "dbId": 76071,
+    "displayName": "RNA Polymerase III Transcription Initiation From Type 3 Promoter",
+    "stId": "R-HSA-76071",
+    "stIdVersion": "R-HSA-76071.4",
+    "created": {
+      "dbId": 75942,
+      "displayName": "Hernandez, N, 2003-09-11 07:42:29",
+      "dateTime": "2003-09-11 11:42:29",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 10708456,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 02:57:26",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "RNA Polymerase III Transcription Initiation From Type 3 Promoter"
+    ],
+    "releaseDate": "2004-07-06",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      75942
+    ],
+    "compartment": [
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 165073,
+        "displayName": "Joshi-Tope, G, 0000-00-00 00:00:00",
+        "dateTime": "2025-11-12 02:04:42",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 76046,
+        "displayName": "RNA Polymerase III Transcription Initiation",
+        "stId": "R-HSA-76046",
+        "stIdVersion": "R-HSA-76046.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "RNA Polymerase III Transcription Initiation"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 83786,
+            "displayName": "A 7 bp mutation converts a human RNA polymerase II snRNA promoter into an RNA polymerase III promoter",
+            "title": "A 7 bp mutation converts a human RNA polymerase II snRNA promoter into an RNA polymerase III promoter",
+            "journal": "Cell",
+            "pages": "55-67",
+            "pubMedIdentifier": 2752422,
+            "volume": 58,
+            "year": 1989,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/2752422",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 83784,
+            "displayName": "Structure and transcription of a human gene for H1 RNA, the RNA component of human RNase P",
+            "title": "Structure and transcription of a human gene for H1 RNA, the RNA component of human RNase P",
+            "journal": "Nucleic Acids Res",
+            "pages": "97-103",
+            "pubMedIdentifier": 2308839,
+            "volume": 18,
+            "year": 1990,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/2308839",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 83782,
+            "displayName": "Internal control regions for transcription of eukaryotic tRNA genes",
+            "title": "Internal control regions for transcription of eukaryotic tRNA genes",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "6657-61",
+            "pubMedIdentifier": 6947245,
+            "volume": 78,
+            "year": 1981,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/6947245",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 83780,
+            "displayName": "Two conserved sequence blocks within eukaryotic tRNA genes are major promoter elements",
+            "title": "Two conserved sequence blocks within eukaryotic tRNA genes are major promoter elements",
+            "journal": "Nature",
+            "pages": "626-31",
+            "pubMedIdentifier": 7312050,
+            "volume": 294,
+            "year": 1981,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7312050",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 83779,
+            "displayName": "A control region in the center of the 5S RNA gene directs specific initiation of transcription: I. The 5' border of the region.",
+            "title": "A control region in the center of the 5S RNA gene directs specific initiation of transcription: I. The 5' border of the region.",
+            "journal": "Cell",
+            "pages": "13-25",
+            "pubMedIdentifier": 7357599,
+            "volume": 19,
+            "year": 1980,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7357599",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 83777,
+            "displayName": "A control region in the center of the 5S RNA gene directs specific initiation of transcription: II. The 3' border of the region.",
+            "title": "A control region in the center of the 5S RNA gene directs specific initiation of transcription: II. The 3' border of the region.",
+            "journal": "Cell",
+            "pages": "27-35",
+            "pubMedIdentifier": 7357604,
+            "volume": 19,
+            "year": 1980,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7357604",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2017-06-22",
+        "hasEvent": [
+          76071
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "figure": [
+      {
+        "dbId": 83882,
+        "displayName": "/figures/AssemblyofRNApolIIcomplexes_3.jpg",
+        "url": "/figures/AssemblyofRNApolIIcomplexes_3.jpg",
+        "className": "Figure",
+        "schemaClass": "Figure"
+      }
+    ],
+    "literatureReference": [
+      {
+        "dbId": 83854,
+        "displayName": "Activation of the U2 snRNA promoter by the octamer motif defines a new class of RNA polymerase II enhancer elements",
+        "title": "Activation of the U2 snRNA promoter by the octamer motif defines a new class of RNA polymerase II enhancer elements",
+        "journal": "Genes Dev",
+        "pages": "1764-78",
+        "pubMedIdentifier": 2853685,
+        "volume": 2,
+        "year": 1988,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/2853685",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 83852,
+        "displayName": "Identification of transcription factors required for the expression of mammalian U6 genes in vitro",
+        "title": "Identification of transcription factors required for the expression of mammalian U6 genes in vitro",
+        "journal": "EMBO J",
+        "pages": "2595-603",
+        "pubMedIdentifier": 1868835,
+        "volume": 10,
+        "year": 1991,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/1868835",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 83851,
+        "displayName": "Oct-1 and Oct-2 potentiate functional interactions of a transcription factor with the proximal sequence element of small nuclear RNA genes",
+        "title": "Oct-1 and Oct-2 potentiate functional interactions of a transcription factor with the proximal sequence element of small nuclear RNA genes",
+        "journal": "Mol Cell Biol",
+        "pages": "3247-61",
+        "pubMedIdentifier": 1535687,
+        "volume": 12,
+        "year": 1992,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/1535687",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 83864,
+        "displayName": "ZNF76 and ZNF143 are two human homologs of the transcriptional activator Staf",
+        "title": "ZNF76 and ZNF143 are two human homologs of the transcriptional activator Staf",
+        "journal": "J Biol Chem",
+        "pages": "21998-2006",
+        "pubMedIdentifier": 9705341,
+        "volume": 273,
+        "year": 1998,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/9705341",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 83865,
+        "displayName": "Molecular cloning of a cDNA encoding human SPH-binding factor, a conserved protein that binds to the enhancer-like region of the U6 small nuclear RNA gene promoter",
+        "title": "Molecular cloning of a cDNA encoding human SPH-binding factor, a conserved protein that binds to the enhancer-like region of the U6 small nuclear RNA gene promoter",
+        "journal": "Nucleic Acids Res",
+        "pages": "4846-52",
+        "pubMedIdentifier": 9776743,
+        "volume": 26,
+        "year": 1998,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/9776743",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 83862,
+        "displayName": "Identification of a SPH element in the distal region of a human U6 small nuclear RNA gene promoter and characterization of the SPH binding factor in HeLa cell extracts",
+        "title": "Identification of a SPH element in the distal region of a human U6 small nuclear RNA gene promoter and characterization of the SPH binding factor in HeLa cell extracts",
+        "journal": "Gene Expr",
+        "pages": "59-72",
+        "pubMedIdentifier": 8979085,
+        "volume": 6,
+        "year": 1996,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/8979085",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 83858,
+        "displayName": "Functional characterization of elements in a human U6 small nuclear RNA gene distal control region",
+        "title": "Functional characterization of elements in a human U6 small nuclear RNA gene distal control region",
+        "journal": "Mol Cell Biol",
+        "pages": "4670-8",
+        "pubMedIdentifier": 8336708,
+        "volume": 13,
+        "year": 1993,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/8336708",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 83859,
+        "displayName": "Targeting TBP to a non-TATA box cis-regulatory element: a TBP-containing complex activates transcription from snRNA promoters through the PSE",
+        "title": "Targeting TBP to a non-TATA box cis-regulatory element: a TBP-containing complex activates transcription from snRNA promoters through the PSE",
+        "journal": "Genes Dev",
+        "pages": "1535-48",
+        "pubMedIdentifier": 8339931,
+        "volume": 7,
+        "year": 1993,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/8339931",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 83856,
+        "displayName": "The ubiquitous octamer-binding protein Oct-1 contains a POU domain with a homeo box subdomain",
+        "title": "The ubiquitous octamer-binding protein Oct-1 contains a POU domain with a homeo box subdomain",
+        "journal": "Genes Dev",
+        "pages": "1582-99",
+        "pubMedIdentifier": 2905684,
+        "volume": 2,
+        "year": 1988,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/2905684",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10801134,
+        "displayName": "RNA Polymerase III Transcription Initiation From Type 3 Promoter",
+        "stId": "R-GGA-76071",
+        "stIdVersion": "R-GGA-76071.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase III Transcription Initiation From Type 3 Promoter"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          76071
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10624657,
+        "displayName": "RNA Polymerase III Transcription Initiation From Type 3 Promoter",
+        "stId": "R-DRE-76071",
+        "stIdVersion": "R-DRE-76071.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase III Transcription Initiation From Type 3 Promoter"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          76071
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10533332,
+        "displayName": "RNA Polymerase III Transcription Initiation From Type 3 Promoter",
+        "stId": "R-SSC-76071",
+        "stIdVersion": "R-SSC-76071.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase III Transcription Initiation From Type 3 Promoter"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          76071
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10421237,
+        "displayName": "RNA Polymerase III Transcription Initiation From Type 3 Promoter",
+        "stId": "R-BTA-76071",
+        "stIdVersion": "R-BTA-76071.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase III Transcription Initiation From Type 3 Promoter"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          76071
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10307802,
+        "displayName": "RNA Polymerase III Transcription Initiation From Type 3 Promoter",
+        "stId": "R-CFA-76071",
+        "stIdVersion": "R-CFA-76071.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase III Transcription Initiation From Type 3 Promoter"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          76071
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10201791,
+        "displayName": "RNA Polymerase III Transcription Initiation From Type 3 Promoter",
+        "stId": "R-RNO-76071",
+        "stIdVersion": "R-RNO-76071.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase III Transcription Initiation From Type 3 Promoter"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          76071
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10086379,
+        "displayName": "RNA Polymerase III Transcription Initiation From Type 3 Promoter",
+        "stId": "R-MMU-76071",
+        "stIdVersion": "R-MMU-76071.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase III Transcription Initiation From Type 3 Promoter"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          76071
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 76072,
+        "displayName": "The metazoan-specific type 3 promoters, which are exemplifie...",
+        "text": "The metazoan-specific type 3 promoters, which are exemplified by the human U6 promoter, recruit a complex variously called the snRNA activating protein complex (SNAPc) (Sadowski et al., 1993), the PSE binding protein (PBP) (Waldschmidt et al., 1991), or the PSE transcription factor (PTF) (Murphy et al., 1992).  The complex contains five types of subunits and binds to the PSE.  Type 3 promoters also recruit Brf2-TFIIIB through a combination of protein-protein contacts with SNAPc and a direct association of the TBP component of Brf2-TFIIIB with the TATA box.  This then allows RNA polymerase III to join the complex.<p>The down stream element (DSE) of type 3 promoters, which enhances transcription from the core promoter, almost invariably contains an octamer sequence and an SPH element (also called NONOCT element)(Cheung et al., 1993; Danzeiser et al., 1993; Kunkel et al., 1996; Myslinski et al., 1992).  The octamer sequence recruits the POU domain protein Oct-1 (Herr et al., 1988; Sturm et al., 1988), and the SPH element recruits a zinc finger protein known as Staf or SPH binding factor (SBF), which has been cloned from humans (Myslinski et al., 1998; Rincon et al., 1998).",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9789346,
+        "displayName": "Update Tracker - [Pathway:76071] RNA Polymerase III Transcription Initiation From Type 3 Promoter - v38:[addLiteratureReference]",
+        "action": [
+          "addLiteratureReference"
+        ],
+        "updatedInstance": [
+          76071
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9781324,
+        "displayName": "Update Tracker - [Pathway:76071] RNA Polymerase III Transcription Initiation From Type 3 Promoter - v61:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          76071
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2017-06-22",
+    "hasEvent": [
+      {
+        "dbId": 83791,
+        "displayName": "Binding of SNAPc, Oct-1, and Staf to Type 3 Promoter",
+        "stId": "R-HSA-83791",
+        "stIdVersion": "R-HSA-83791.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Binding of SNAPc, Oct-1, and Staf to Type 3 Promoter"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          76071
+        ],
+        "literatureReference": [
+          {
+            "dbId": 8984166,
+            "displayName": "A positioned nucleosome on the human U6 promoter allows recruitment of SNAPc by the Oct-1 POU domain",
+            "title": "A positioned nucleosome on the human U6 promoter allows recruitment of SNAPc by the Oct-1 POU domain",
+            "journal": "Mol. Cell",
+            "pages": "539-49",
+            "pubMedIdentifier": 11463379,
+            "volume": 7,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11463379",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8984165,
+            "displayName": "A nucleosome positioned in the distal promoter region activates transcription of the human U6 gene",
+            "title": "A nucleosome positioned in the distal promoter region activates transcription of the human U6 gene",
+            "journal": "Mol. Cell. Biol.",
+            "pages": "4397-405",
+            "pubMedIdentifier": 9234698,
+            "volume": 17,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9234698",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8984163,
+            "displayName": "The large subunit of basal transcription factor SNAPc is a Myb domain protein that interacts with Oct-1",
+            "title": "The large subunit of basal transcription factor SNAPc is a Myb domain protein that interacts with Oct-1",
+            "journal": "Mol. Cell. Biol.",
+            "pages": "368-77",
+            "pubMedIdentifier": 9418884,
+            "volume": 18,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9418884",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 6814468,
+            "displayName": "A map of protein-protein contacts within the small nuclear RNA-activating protein complex SNAPc",
+            "title": "A map of protein-protein contacts within the small nuclear RNA-activating protein complex SNAPc",
+            "journal": "J. Biol. Chem.",
+            "pages": "5027-35",
+            "pubMedIdentifier": 11056176,
+            "volume": 276,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11056176",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8984075,
+            "displayName": "Cloning and characterization of SNAP50, a subunit of the snRNA-activating protein complex SNAPc",
+            "title": "Cloning and characterization of SNAP50, a subunit of the snRNA-activating protein complex SNAPc",
+            "journal": "EMBO J.",
+            "pages": "7129-36",
+            "pubMedIdentifier": 9003788,
+            "volume": 15,
+            "year": 1996,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9003788",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8984168,
+            "displayName": "SNAP(c): a core promoter factor with a built-in DNA-binding damper that is deactivated by the Oct-1 POU domain",
+            "title": "SNAP(c): a core promoter factor with a built-in DNA-binding damper that is deactivated by the Oct-1 POU domain",
+            "journal": "Genes Dev.",
+            "pages": "1807-21",
+            "pubMedIdentifier": 10421633,
+            "volume": 13,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10421633",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8984152,
+            "displayName": "Proximal sequence element-binding transcription factor (PTF) is a multisubunit complex required for transcription of both RNA polymerase II- and RNA polymerase III-dependent small nuclear RNA genes",
+            "title": "Proximal sequence element-binding transcription factor (PTF) is a multisubunit complex required for transcription of both RNA polymerase II- and RNA polymerase III-dependent small nuclear RNA genes",
+            "journal": "Mol. Cell. Biol.",
+            "pages": "2019-27",
+            "pubMedIdentifier": 7891697,
+            "volume": 15,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7891697",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 83793,
+        "displayName": "Binding of TFIIIB to SNAPc:Oct-1:Staf:Type 3 Promoter Complex",
+        "stId": "R-HSA-83793",
+        "stIdVersion": "R-HSA-83793.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Binding of TFIIIB to SNAPc:Oct-1:Staf:Type 3 Promoter Complex"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          76071
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 83803,
+        "displayName": "Recruitment of RNA Polymerase III to TFIIIB:SNAPc:Type 3 Promoter Complex",
+        "stId": "R-HSA-83803",
+        "stIdVersion": "R-HSA-83803.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Recruitment of RNA Polymerase III to TFIIIB:SNAPc:Type 3 Promoter Complex"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          76071
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 112152,
+        "displayName": "RNA Polymerase III Promoter Opening at Type 3 Promoters",
+        "stId": "R-HSA-112152",
+        "stIdVersion": "R-HSA-112152.3",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "RNA Polymerase III Promoter Opening at Type 3 Promoters"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          76071
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": [
+    {
+      "dbId": 83793,
+      "displayName": "Binding of TFIIIB to SNAPc:Oct-1:Staf:Type 3 Promoter Complex",
+      "stId": "R-HSA-83793",
+      "stIdVersion": "R-HSA-83793.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Binding of TFIIIB to SNAPc:Oct-1:Staf:Type 3 Promoter Complex"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 76071,
+          "displayName": "RNA Polymerase III Transcription Initiation From Type 3 Promoter",
+          "stId": "R-HSA-76071",
+          "stIdVersion": "R-HSA-76071.4",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "RNA Polymerase III Transcription Initiation From Type 3 Promoter"
+          ],
+          "releaseDate": "2004-07-06",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2017-06-22",
+          "hasEvent": [
+            {
+              "dbId": 83791,
+              "displayName": "Binding of SNAPc, Oct-1, and Staf to Type 3 Promoter",
+              "stId": "R-HSA-83791",
+              "stIdVersion": "R-HSA-83791.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Binding of SNAPc, Oct-1, and Staf to Type 3 Promoter"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                76071
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            83793,
+            {
+              "dbId": 83803,
+              "displayName": "Recruitment of RNA Polymerase III to TFIIIB:SNAPc:Type 3 Promoter Complex",
+              "stId": "R-HSA-83803",
+              "stIdVersion": "R-HSA-83803.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Recruitment of RNA Polymerase III to TFIIIB:SNAPc:Type 3 Promoter Complex"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                76071
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 112152,
+              "displayName": "RNA Polymerase III Promoter Opening at Type 3 Promoters",
+              "stId": "R-HSA-112152",
+              "stIdVersion": "R-HSA-112152.3",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "RNA Polymerase III Promoter Opening at Type 3 Promoters"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                76071
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    112152,
+    83803,
+    83791
+  ]
+}

@@ -1,0 +1,1225 @@
+{
+  "pathway_id": "R-HSA-69613",
+  "details": {
+    "dbId": 69613,
+    "displayName": "p53-Independent G1/S DNA Damage Checkpoint",
+    "stId": "R-HSA-69613",
+    "stIdVersion": "R-HSA-69613.5",
+    "created": {
+      "dbId": 69595,
+      "displayName": "Hoffmann, I, 2003-06-05 08:03:42",
+      "dateTime": "2003-06-05 12:03:42",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 11054342,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 08:41:05",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 3,
+    "name": [
+      "p53-Independent G1/S DNA Damage Checkpoint"
+    ],
+    "releaseDate": "2004-07-06",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 69616,
+        "displayName": "Hoffmann, I, Khanna, K, 2003-06-05 08:03:42",
+        "dateTime": "2003-06-05 12:03:42",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 69615,
+        "displayName": "G1/S DNA Damage Checkpoints",
+        "stId": "R-HSA-69615",
+        "stIdVersion": "R-HSA-69615.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 6,
+        "name": [
+          "G1/S DNA Damage Checkpoints"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 9944000,
+            "displayName": "Cell cycle control, checkpoint mechanisms, and genotoxic stress",
+            "title": "Cell cycle control, checkpoint mechanisms, and genotoxic stress",
+            "journal": "Environ Health Perspect",
+            "pages": "5-24",
+            "pubMedIdentifier": 10229703,
+            "volume": 107,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10229703",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9944008,
+            "displayName": "Cell Cycle Control: A System of Interlinking Oscillators",
+            "title": "Cell Cycle Control: A System of Interlinking Oscillators",
+            "journal": "Methods Mol Biol",
+            "pages": "3-19",
+            "pubMedIdentifier": 26254915,
+            "volume": 1342,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/26254915",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/REACT_2254.1",
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2017-06-22",
+        "hasEvent": [
+          69613
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "literatureReference": [
+      {
+        "dbId": 9941784,
+        "displayName": "The ATM-Chk2-Cdc25A checkpoint pathway guards against radioresistant DNA synthesis",
+        "title": "The ATM-Chk2-Cdc25A checkpoint pathway guards against radioresistant DNA synthesis",
+        "journal": "Nature",
+        "pages": "842-7",
+        "pubMedIdentifier": 11298456,
+        "volume": 410,
+        "year": 2001,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/11298456",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9943993,
+        "displayName": "Mammalian G1- and S-phase checkpoints in response to DNA damage",
+        "title": "Mammalian G1- and S-phase checkpoints in response to DNA damage",
+        "journal": "Curr Opin Cell Biol",
+        "pages": "738-47",
+        "pubMedIdentifier": 11698191,
+        "volume": 13,
+        "year": 2001,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/11698191",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9944016,
+        "displayName": "Ubiquitin ligases and cell cycle control",
+        "title": "Ubiquitin ligases and cell cycle control",
+        "journal": "Annu Rev Biochem",
+        "pages": "387-414",
+        "pubMedIdentifier": 23495935,
+        "volume": 82,
+        "year": 2013,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/23495935",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      9944000,
+      {
+        "dbId": 9944002,
+        "displayName": "CDC25A: a rebel within the CDC25 phosphatases family?",
+        "title": "CDC25A: a rebel within the CDC25 phosphatases family?",
+        "journal": "Anticancer Agents Med Chem",
+        "pages": "825-31",
+        "pubMedIdentifier": 19075564,
+        "volume": 8,
+        "year": 2008,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/19075564",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 69264,
+        "displayName": "Rapid destruction of human Cdc25A in response to DNA damage.",
+        "title": "Rapid destruction of human Cdc25A in response to DNA damage.",
+        "journal": "Science",
+        "pages": "1425-9",
+        "pubMedIdentifier": 10827953,
+        "volume": 288,
+        "year": 2000,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/10827953",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10704717,
+        "displayName": "p53-Independent G1/S DNA Damage Checkpoint",
+        "stId": "R-XTR-69613",
+        "stIdVersion": "R-XTR-69613.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "p53-Independent G1/S DNA Damage Checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          69613
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11080459,
+        "displayName": "p53-Independent G1/S DNA Damage Checkpoint",
+        "stId": "R-SCE-69613",
+        "stIdVersion": "R-SCE-69613.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "p53-Independent G1/S DNA Damage Checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          69613
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11052278,
+        "displayName": "p53-Independent G1/S DNA Damage Checkpoint",
+        "stId": "R-SPO-69613",
+        "stIdVersion": "R-SPO-69613.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "p53-Independent G1/S DNA Damage Checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          69613
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11023124,
+        "displayName": "p53-Independent G1/S DNA Damage Checkpoint",
+        "stId": "R-DDI-69613",
+        "stIdVersion": "R-DDI-69613.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "p53-Independent G1/S DNA Damage Checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          69613
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10967944,
+        "displayName": "p53-Independent G1/S DNA Damage Checkpoint",
+        "stId": "R-CEL-69613",
+        "stIdVersion": "R-CEL-69613.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "p53-Independent G1/S DNA Damage Checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          69613
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10885539,
+        "displayName": "p53-Independent G1/S DNA Damage Checkpoint",
+        "stId": "R-DME-69613",
+        "stIdVersion": "R-DME-69613.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "p53-Independent G1/S DNA Damage Checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          69613
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10800774,
+        "displayName": "p53-Independent G1/S DNA Damage Checkpoint",
+        "stId": "R-GGA-69613",
+        "stIdVersion": "R-GGA-69613.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "p53-Independent G1/S DNA Damage Checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          69613
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10624293,
+        "displayName": "p53-Independent G1/S DNA Damage Checkpoint",
+        "stId": "R-DRE-69613",
+        "stIdVersion": "R-DRE-69613.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "p53-Independent G1/S DNA Damage Checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          69613
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10532936,
+        "displayName": "p53-Independent G1/S DNA Damage Checkpoint",
+        "stId": "R-SSC-69613",
+        "stIdVersion": "R-SSC-69613.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "p53-Independent G1/S DNA Damage Checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          69613
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10420843,
+        "displayName": "p53-Independent G1/S DNA Damage Checkpoint",
+        "stId": "R-BTA-69613",
+        "stIdVersion": "R-BTA-69613.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "p53-Independent G1/S DNA Damage Checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          69613
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10307410,
+        "displayName": "p53-Independent G1/S DNA Damage Checkpoint",
+        "stId": "R-CFA-69613",
+        "stIdVersion": "R-CFA-69613.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "p53-Independent G1/S DNA Damage Checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          69613
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10201393,
+        "displayName": "p53-Independent G1/S DNA Damage Checkpoint",
+        "stId": "R-RNO-69613",
+        "stIdVersion": "R-RNO-69613.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "p53-Independent G1/S DNA Damage Checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          69613
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10085981,
+        "displayName": "p53-Independent G1/S DNA Damage Checkpoint",
+        "stId": "R-MMU-69613",
+        "stIdVersion": "R-MMU-69613.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "p53-Independent G1/S DNA Damage Checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          69613
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      69616
+    ],
+    "revised": [
+      {
+        "dbId": 9943824,
+        "displayName": "Orlic-Milacic, Marija, 2025-03-31",
+        "dateTime": "2025-03-31 23:36:31",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 69614,
+        "displayName": "<p>The G1/S arrest induced by DNA damage has been ascribed t...",
+        "text": "<p>The G1/S arrest induced by DNA damage has been ascribed to the transcription factor and tumor suppressor protein TP53 (p53). To be effective within minutes after DNA damage, induction of the G1/S block should exploit transcription- and protein synthesis-independent mechanisms (reviewed in Shackelford et al. 1999).</p><p>Upon exposure to ultraviolet light (UV) or ionizing radiation (IR), the abundance and activity of the protein phosphatase CDC25A, required for G1/S transition, rapidly decreases in a p53-independent manner (Mailand et al. 2000, reviewed in Teixeira and Reed 2013). The rapid ubiquitin- and proteasome-dependent destruction of CDC25A phosphatase prevents entry of a cell into S phase by maintaining the Cyclin E:CDK2 (CCNE:CDK2) and, to a lesser extent, Cyclin A:CDK2 (CCNA:CDK2) complexes in their inhibitory phosphorylated (p-Y15) form (Mailand et al. 2000, reviewed in Teixeira and Reed 2013). The destruction of CDC25A in response to UV exposure is dependent on CHEK1 (Chk1) activity (Mailand et al. 2000, reviewed in Teixeira and Reed 2013) while CHEK2 (Chk2) contributes to CDC25A destruction in response to IR (Falck et al. 2001, reviewed in Bartek and Lukas 2001). For details, please refer to events \"Phosphorylation of CDC25A by CHEK1\", \"Phosphorylation of CDC25A by CHEK2\", and \"CHEK1 phosphorylates CHEK2-phosphorylated CDC25A\". The CDC25A-dependent G1/S arrest is reversible, allowing cells to repair UV-induced DNA damage before the onset of DNA replication (Mailand et al. 2000, reviewed in Teixeira and Reed 2013).</p><p>The overexpression of CDC25A overrides CHEK1-induced G1/S arrest in vitro and has been reported in a subset of aggressive human tumors (Mailand et al. 2000, reviewed in Fernandez-Vidal et al. 2008).</p><p>CHEK1- and CDC25A-mediated G1/S arrest precedes TP53/CDKN1A (p53/p21)-mediated G1/S arrest (Mailand et al. 2000, reviewed in Bartek and Lukas).</p>",
+        "literatureReference": [
+          9941784,
+          9943993,
+          9944016,
+          9944000,
+          9944002,
+          69264
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821385,
+      "displayName": "four stars",
+      "definition": "structure upated after externally reviewed and then internally reviewed",
+      "name": [
+        "four stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "previousReviewStatus": {
+      "dbId": 9821384,
+      "displayName": "two stars",
+      "definition": "structure updated after externally and internally reviewed",
+      "name": [
+        "two stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "deleted": [
+      {
+        "dbId": 9953052,
+        "displayName": "Deletion of instance: 69610",
+        "replacementInstances": [
+          69613
+        ],
+        "deletedInstanceDbId": [
+          69610
+        ],
+        "className": "Deleted",
+        "schemaClass": "Deleted"
+      }
+    ],
+    "updateTrackers": [
+      {
+        "dbId": 9953702,
+        "displayName": "Update Tracker - [Pathway:69613] p53-Independent G1/S DNA Damage Checkpoint - v93:[add_removeHasEvent, modifyText, removeLiteratureReference]",
+        "action": [
+          "add_removeHasEvent",
+          "modifyText",
+          "removeLiteratureReference"
+        ],
+        "updatedInstance": [
+          69613
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9781422,
+        "displayName": "Update Tracker - [Pathway:69613] p53-Independent G1/S DNA damage checkpoint - v61:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          69613
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9792061,
+        "displayName": "Update Tracker - [Pathway:69613] p53-Independent G1/S DNA damage checkpoint - v24:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          69613
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9778115,
+        "displayName": "Update Tracker - [Pathway:69613] p53-Independent G1/S DNA damage checkpoint - v68:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          69613
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9789442,
+        "displayName": "Update Tracker - [Pathway:69613] p53-Independent G1/S DNA damage checkpoint - v38:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          69613
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9790532,
+        "displayName": "Update Tracker - [Pathway:69613] p53-Independent G1/S DNA damage checkpoint - v33:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          69613
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9791154,
+        "displayName": "Update Tracker - [Pathway:69613] p53-Independent G1/S DNA damage checkpoint - v32:[removeHasEvent]",
+        "action": [
+          "removeHasEvent"
+        ],
+        "updatedInstance": [
+          69613
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2019-03-25",
+    "hasEvent": [
+      {
+        "dbId": 69601,
+        "displayName": "Ubiquitin-Mediated Degradation of Phosphorylated Cdc25A",
+        "stId": "R-HSA-69601",
+        "stIdVersion": "R-HSA-69601.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Ubiquitin-Mediated Degradation of Phosphorylated Cdc25A"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69613
+        ],
+        "literatureReference": [
+          9941784,
+          9943993,
+          9944016,
+          69264,
+          {
+            "dbId": 9942580,
+            "displayName": "Regulation of human Cdc25A stability by Serine 75 phosphorylation is not sufficient to activate a S phase checkpoint",
+            "title": "Regulation of human Cdc25A stability by Serine 75 phosphorylation is not sufficient to activate a S phase checkpoint",
+            "journal": "Cell Cycle",
+            "pages": "473-8",
+            "pubMedIdentifier": 12963847,
+            "volume": 2,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12963847",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9943731,
+            "displayName": "Casein kinase 1 functions as both penultimate and ultimate kinase in regulating Cdc25A destruction",
+            "title": "Casein kinase 1 functions as both penultimate and ultimate kinase in regulating Cdc25A destruction",
+            "journal": "Oncogene",
+            "pages": "3324-34",
+            "pubMedIdentifier": 20348946,
+            "volume": 29,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20348946",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9943730,
+            "displayName": "CK1ε targets Cdc25A for ubiquitin-mediated proteolysis under normal conditions and in response to checkpoint activation",
+            "title": "CK1ε targets Cdc25A for ubiquitin-mediated proteolysis under normal conditions and in response to checkpoint activation",
+            "journal": "Cell Cycle",
+            "pages": "531-7",
+            "pubMedIdentifier": 21252624,
+            "volume": 10,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21252624",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9941822,
+            "displayName": "SCFbeta-TRCP links Chk1 signaling to degradation of the Cdc25A protein phosphatase",
+            "title": "SCFbeta-TRCP links Chk1 signaling to degradation of the Cdc25A protein phosphatase",
+            "journal": "Genes Dev",
+            "pages": "3062-74",
+            "pubMedIdentifier": 14681206,
+            "volume": 17,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14681206",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9943677,
+            "displayName": "GSK-3 beta targets Cdc25A for ubiquitin-mediated proteolysis, and GSK-3 beta inactivation correlates with Cdc25A overproduction in human cancers",
+            "title": "GSK-3 beta targets Cdc25A for ubiquitin-mediated proteolysis, and GSK-3 beta inactivation correlates with Cdc25A overproduction in human cancers",
+            "journal": "Cancer Cell",
+            "pages": "36-47",
+            "pubMedIdentifier": 18167338,
+            "volume": 13,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18167338",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 212978,
+            "displayName": "Cdc25A stability is controlled by the ubiquitin-proteasome pathway during cell cycle progression and terminal differentiation",
+            "title": "Cdc25A stability is controlled by the ubiquitin-proteasome pathway during cell cycle progression and terminal differentiation",
+            "journal": "Oncogene",
+            "pages": "2447-54",
+            "pubMedIdentifier": 10828887,
+            "volume": 19,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10828887",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9943654,
+            "displayName": "NEK11 regulates CDC25A degradation and the IR-induced G2/M checkpoint",
+            "title": "NEK11 regulates CDC25A degradation and the IR-induced G2/M checkpoint",
+            "journal": "Nat Cell Biol",
+            "pages": "1247-53",
+            "pubMedIdentifier": 19734889,
+            "volume": 11,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19734889",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9941775,
+            "displayName": "Degradation of Cdc25A by beta-TrCP during S phase and in response to DNA damage",
+            "title": "Degradation of Cdc25A by beta-TrCP during S phase and in response to DNA damage",
+            "journal": "Nature",
+            "pages": "87-91",
+            "pubMedIdentifier": 14603323,
+            "volume": 426,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14603323",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9941771,
+            "displayName": "Human Cdc25 A inactivation in response to S phase inhibition and its role in preventing premature mitosis",
+            "title": "Human Cdc25 A inactivation in response to S phase inhibition and its role in preventing premature mitosis",
+            "journal": "EMBO Rep",
+            "pages": "71-9",
+            "pubMedIdentifier": 11256629,
+            "volume": 1,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11256629",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2019-03-25",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": [
+    {
+      "dbId": 69601,
+      "displayName": "Ubiquitin-Mediated Degradation of Phosphorylated Cdc25A",
+      "stId": "R-HSA-69601",
+      "stIdVersion": "R-HSA-69601.6",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "Ubiquitin-Mediated Degradation of Phosphorylated Cdc25A"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 69613,
+          "displayName": "p53-Independent G1/S DNA Damage Checkpoint",
+          "stId": "R-HSA-69613",
+          "stIdVersion": "R-HSA-69613.5",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 3,
+          "name": [
+            "p53-Independent G1/S DNA Damage Checkpoint"
+          ],
+          "releaseDate": "2004-07-06",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2019-03-25",
+          "hasEvent": [
+            69601
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2019-03-25",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 69598,
+      "displayName": "Ubiquitination of phosphorylated CDC25A",
+      "stId": "R-HSA-69598",
+      "stIdVersion": "R-HSA-69598.7",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Ubiquitination of phosphorylated CDC25A"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9943736,
+      "displayName": "Casein kinase I phosphorylates CDC25A",
+      "stId": "R-HSA-9943736",
+      "stIdVersion": "R-HSA-9943736.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Casein kinase I phosphorylates CDC25A"
+      ],
+      "releaseDate": "2025-09-18",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9943675,
+      "displayName": "GSK3B phosphorylates CDC25A",
+      "stId": "R-HSA-9943675",
+      "stIdVersion": "R-HSA-9943675.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "GSK3B phosphorylates CDC25A"
+      ],
+      "releaseDate": "2025-09-18",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9943676,
+      "displayName": "NEK11 phosphorylates CDC25A",
+      "stId": "R-HSA-9943676",
+      "stIdVersion": "R-HSA-9943676.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "NEK11 phosphorylates CDC25A"
+      ],
+      "releaseDate": "2025-09-18",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9943662,
+      "displayName": "CHEK1 phosphorylates NEK11",
+      "stId": "R-HSA-9943662",
+      "stIdVersion": "R-HSA-9943662.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "CHEK1 phosphorylates NEK11"
+      ],
+      "releaseDate": "2025-09-18",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9943678,
+      "displayName": "CHEK1 phosphorylates CHEK2-phosphorylated CDC25A",
+      "stId": "R-HSA-9943678",
+      "stIdVersion": "R-HSA-9943678.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "CHEK1 phosphorylates CHEK2-phosphorylated CDC25A"
+      ],
+      "releaseDate": "2025-09-18",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "uncertain",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 69608,
+      "displayName": "Phosphorylation of CDC25A by CHEK2",
+      "stId": "R-HSA-69608",
+      "stIdVersion": "R-HSA-69608.7",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Phosphorylation of CDC25A by CHEK2"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9942578,
+      "displayName": "Phosphorylation of CDC25A by p38 MAPK",
+      "stId": "R-HSA-9942578",
+      "stIdVersion": "R-HSA-9942578.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Phosphorylation of CDC25A by p38 MAPK"
+      ],
+      "releaseDate": "2025-09-18",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 69604,
+      "displayName": "Phosphorylation of CDC25A by CHEK1",
+      "stId": "R-HSA-69604",
+      "stIdVersion": "R-HSA-69604.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Phosphorylation of CDC25A by CHEK1"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 69600,
+      "displayName": "Proteolytic degradation of ubiquitinated-Cdc25A",
+      "stId": "R-HSA-69600",
+      "stIdVersion": "R-HSA-69600.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Proteolytic degradation of ubiquitinated-Cdc25A"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9943687,
+      "displayName": "PLK3 phosphorylates CDC25A",
+      "stId": "R-HSA-9943687",
+      "stIdVersion": "R-HSA-9943687.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "PLK3 phosphorylates CDC25A"
+      ],
+      "releaseDate": "2025-09-18",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    }
+  ]
+}

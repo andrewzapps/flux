@@ -4755,5 +4755,1478 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 9038052,
+      "displayName": "GREB1 binds ESR1:ESTG and co-activators",
+      "stId": "R-HSA-9038052",
+      "stIdVersion": "R-HSA-9038052.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "GREB1 binds ESR1:ESTG and co-activators"
+      ],
+      "releaseDate": "2018-03-21",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 9018519,
+          "displayName": "Estrogen-dependent gene expression",
+          "stId": "R-HSA-9018519",
+          "stIdVersion": "R-HSA-9018519.3",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "Estrogen-dependent gene expression"
+          ],
+          "releaseDate": "2018-03-21",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2022-04-07",
+          "hasEvent": [
+            {
+              "dbId": 9009371,
+              "displayName": "Binding of AP1 transcriptional activator complexes to CCND1 promoter",
+              "stId": "R-HSA-9009371",
+              "stIdVersion": "R-HSA-9009371.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Binding of AP1 transcriptional activator complexes to CCND1 promoter"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9009065,
+              "displayName": "FOXA1 and GATA3 bind to CCND1 promoter",
+              "stId": "R-HSA-9009065",
+              "stIdVersion": "R-HSA-9009065.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "FOXA1 and GATA3 bind to CCND1 promoter"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9009378,
+              "displayName": "Estrogen-responsive CCND1 gene expression",
+              "stId": "R-HSA-9009378",
+              "stIdVersion": "R-HSA-9009378.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Estrogen-responsive CCND1 gene expression"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9011975,
+              "displayName": "Estrogen-responsive MYC gene expression",
+              "stId": "R-HSA-9011975",
+              "stIdVersion": "R-HSA-9011975.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Estrogen-responsive MYC gene expression"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9011997,
+              "displayName": "ESR1:ESTG, JUND:FOSB and Cohesin Complex bind distal enhancer elements in MYC gene promoter",
+              "stId": "R-HSA-9011997",
+              "stIdVersion": "R-HSA-9011997.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "ESR1:ESTG, JUND:FOSB and Cohesin Complex bind distal enhancer elements in MYC gene promoter"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9011952,
+              "displayName": "ESR1:ESTG and KDM4B bind H3K9me3 target gene enhancers",
+              "stId": "R-HSA-9011952",
+              "stIdVersion": "R-HSA-9011952.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "ESR1:ESTG and KDM4B bind H3K9me3 target gene enhancers"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9011949,
+              "displayName": "KDM4B demethylates H3K9me3 on estrogen-responsive target enhancers",
+              "stId": "R-HSA-9011949",
+              "stIdVersion": "R-HSA-9011949.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "KDM4B demethylates H3K9me3 on estrogen-responsive target enhancers"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9011966,
+              "displayName": "Estrogen-responsive KDM4B gene expression",
+              "stId": "R-HSA-9011966",
+              "stIdVersion": "R-HSA-9011966.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Estrogen-responsive KDM4B gene expression"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9012000,
+              "displayName": "NR5A2, ZNF217 and NCOA3 bind GREB1 promoter",
+              "stId": "R-HSA-9012000",
+              "stIdVersion": "R-HSA-9012000.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "NR5A2, ZNF217 and NCOA3 bind GREB1 promoter"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9011950,
+              "displayName": "Estrogen-responsive GREB1 gene transcription",
+              "stId": "R-HSA-9011950",
+              "stIdVersion": "R-HSA-9011950.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Estrogen-responsive GREB1 gene transcription"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9011958,
+              "displayName": "miR-26A and B bind to the 3'UTR of the GREB1 mRNA",
+              "stId": "R-HSA-9011958",
+              "stIdVersion": "R-HSA-9011958.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "miR-26A and B bind to the 3'UTR of the GREB1 mRNA"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9011961,
+              "displayName": "GREB1 translation is negatively regulated by miR-26A and B",
+              "stId": "R-HSA-9011961",
+              "stIdVersion": "R-HSA-9011961.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "GREB1 translation is negatively regulated by miR-26A and B"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            9038052,
+            {
+              "dbId": 9012205,
+              "displayName": "Estrogen-responsive CHD1 gene transcription",
+              "stId": "R-HSA-9012205",
+              "stIdVersion": "R-HSA-9012205.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Estrogen-responsive CHD1 gene transcription"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9012203,
+              "displayName": "miR-26A and B bind to the 3'UTR of the CHD11 mRNA",
+              "stId": "R-HSA-9012203",
+              "stIdVersion": "R-HSA-9012203.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "miR-26A and B bind to the 3'UTR of the CHD11 mRNA"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9012186,
+              "displayName": "CHD1 translation is negatively regulated by miR-26A and B",
+              "stId": "R-HSA-9012186",
+              "stIdVersion": "R-HSA-9012186.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "CHD1 translation is negatively regulated by miR-26A and B"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9012209,
+              "displayName": "Estrogen-responsive KPNA2 gene transcription",
+              "stId": "R-HSA-9012209",
+              "stIdVersion": "R-HSA-9012209.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Estrogen-responsive KPNA2 gene transcription"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9012208,
+              "displayName": "miR-26A and B bind to the 3'UTR of the KPNA2 mRNA",
+              "stId": "R-HSA-9012208",
+              "stIdVersion": "R-HSA-9012208.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "miR-26A and B bind to the 3'UTR of the KPNA2 mRNA"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9012196,
+              "displayName": "KPNA2 translation is negatively regulated by miR-26A and B",
+              "stId": "R-HSA-9012196",
+              "stIdVersion": "R-HSA-9012196.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "KPNA2 translation is negatively regulated by miR-26A and B"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9012315,
+              "displayName": "ESR1:ESTG:P-TEFb recruited to paused RNA polymerase II on MYB gene",
+              "stId": "R-HSA-9012315",
+              "stIdVersion": "R-HSA-9012315.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "ESR1:ESTG:P-TEFb recruited to paused RNA polymerase II on MYB gene"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9011971,
+              "displayName": "Estrogen-responsive MYB gene expression",
+              "stId": "R-HSA-9011971",
+              "stIdVersion": "R-HSA-9011971.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Estrogen-responsive MYB gene expression"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9012319,
+              "displayName": "p-TEFb phosphorylates serine 2 in RNA polymerase II CTD",
+              "stId": "R-HSA-9012319",
+              "stIdVersion": "R-HSA-9012319.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "p-TEFb phosphorylates serine 2 in RNA polymerase II CTD"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9018325,
+              "displayName": "ESR1:ESTG binds CXXC5 gene",
+              "stId": "R-HSA-9018325",
+              "stIdVersion": "R-HSA-9018325.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "ESR1:ESTG binds CXXC5 gene"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9018334,
+              "displayName": "Estrogen-responsive CXXC5 gene expresion",
+              "stId": "R-HSA-9018334",
+              "stIdVersion": "R-HSA-9018334.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Estrogen-responsive CXXC5 gene expresion"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9018494,
+              "displayName": "FOXA1 and GATA3 bind TFF genes",
+              "stId": "R-HSA-9018494",
+              "stIdVersion": "R-HSA-9018494.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "FOXA1 and GATA3 bind TFF genes"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9018499,
+              "displayName": "ESR1:ESTG and EP300 are recruited to TFF3 promoter",
+              "stId": "R-HSA-9018499",
+              "stIdVersion": "R-HSA-9018499.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "ESR1:ESTG and EP300 are recruited to TFF3 promoter"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9018497,
+              "displayName": "Estrogen-responsive TFF3 gene expression",
+              "stId": "R-HSA-9018497",
+              "stIdVersion": "R-HSA-9018497.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Estrogen-responsive TFF3 gene expression"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9009541,
+              "displayName": "ESR1 binds to TFF1 gene promoter",
+              "stId": "R-HSA-9009541",
+              "stIdVersion": "R-HSA-9009541.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "ESR1 binds to TFF1 gene promoter"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9009536,
+              "displayName": "DDX5 binds ESR1:estrogen:TFF1 gene promoter",
+              "stId": "R-HSA-9009536",
+              "stIdVersion": "R-HSA-9009536.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "DDX5 binds ESR1:estrogen:TFF1 gene promoter"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9009533,
+              "displayName": "TBP and TFIIA bind TATA box on  ESR1:estrogen bound TFF1 gene promoter",
+              "stId": "R-HSA-9009533",
+              "stIdVersion": "R-HSA-9009533.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "TBP and TFIIA bind TATA box on  ESR1:estrogen bound TFF1 gene promoter"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9009526,
+              "displayName": "CARM1 binds TBP:TFIIA:DDX5:ESR1:estrogen:TFF1 gene ",
+              "stId": "R-HSA-9009526",
+              "stIdVersion": "R-HSA-9009526.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "CARM1 binds TBP:TFIIA:DDX5:ESR1:estrogen:TFF1 gene "
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9023861,
+              "displayName": "PRMT1 binds TBP:TFIIA:DDX5:ESR1:estrogen:TFF1 gene",
+              "stId": "R-HSA-9023861",
+              "stIdVersion": "R-HSA-9023861.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "PRMT1 binds TBP:TFIIA:DDX5:ESR1:estrogen:TFF1 gene"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9023860,
+              "displayName": "Histone acetyltransferases are recruited to the TFF1 gene",
+              "stId": "R-HSA-9023860",
+              "stIdVersion": "R-HSA-9023860.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Histone acetyltransferases are recruited to the TFF1 gene"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9023859,
+              "displayName": "Estrogen-responsive TFF1 gene expression",
+              "stId": "R-HSA-9023859",
+              "stIdVersion": "R-HSA-9023859.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Estrogen-responsive TFF1 gene expression"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9008267,
+              "displayName": "ESR1 binds to TGFA gene promoter",
+              "stId": "R-HSA-9008267",
+              "stIdVersion": "R-HSA-9008267.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "ESR1 binds to TGFA gene promoter"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9008271,
+              "displayName": "CITED1 and EP300 bind ESR1:estrogen:TGFA gene promoter",
+              "stId": "R-HSA-9008271",
+              "stIdVersion": "R-HSA-9008271.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "CITED1 and EP300 bind ESR1:estrogen:TGFA gene promoter"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9008315,
+              "displayName": "TGFA gene expression is stimulated by the CITED1:EP300:ESR1:estrogen",
+              "stId": "R-HSA-9008315",
+              "stIdVersion": "R-HSA-9008315.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "TGFA gene expression is stimulated by the CITED1:EP300:ESR1:estrogen"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9008270,
+              "displayName": "NCOA1 binds ESR1:estrogen:TGFA gene",
+              "stId": "R-HSA-9008270",
+              "stIdVersion": "R-HSA-9008270.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "NCOA1 binds ESR1:estrogen:TGFA gene"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9023884,
+              "displayName": "NCOA1 recruits EP300 to TGFA promoter",
+              "stId": "R-HSA-9023884",
+              "stIdVersion": "R-HSA-9023884.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "NCOA1 recruits EP300 to TGFA promoter"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9008258,
+              "displayName": "NCOA3 binds ESR1:estrogen:TFGA gene",
+              "stId": "R-HSA-9008258",
+              "stIdVersion": "R-HSA-9008258.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "NCOA3 binds ESR1:estrogen:TFGA gene"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9008285,
+              "displayName": "NCOA3 recruits EP300 to ESR1:estrogen:TFGA gene:NCOA3",
+              "stId": "R-HSA-9008285",
+              "stIdVersion": "R-HSA-9008285.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "NCOA3 recruits EP300 to ESR1:estrogen:TFGA gene:NCOA3"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9018503,
+              "displayName": "ESR1:ESTG bind the EBAG9 5' region",
+              "stId": "R-HSA-9018503",
+              "stIdVersion": "R-HSA-9018503.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "ESR1:ESTG bind the EBAG9 5' region"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9018505,
+              "displayName": "Estrogen-responsive EBAG9 gene expression",
+              "stId": "R-HSA-9018505",
+              "stIdVersion": "R-HSA-9018505.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Estrogen-responsive EBAG9 gene expression"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9011983,
+              "displayName": "Overexpressed HIST1H2AC and ESR1:ESTG bind MYC and BCL2 genes",
+              "stId": "R-HSA-9011983",
+              "stIdVersion": "R-HSA-9011983.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Overexpressed HIST1H2AC and ESR1:ESTG bind MYC and BCL2 genes"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9011984,
+              "displayName": "KDM1A is recruited to MYC and BCL2 genes",
+              "stId": "R-HSA-9011984",
+              "stIdVersion": "R-HSA-9011984.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "KDM1A is recruited to MYC and BCL2 genes"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9011985,
+              "displayName": "KDM1A demethylates H3 on MYC and BCL genes in response to estrogen",
+              "stId": "R-HSA-9011985",
+              "stIdVersion": "R-HSA-9011985.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "KDM1A demethylates H3 on MYC and BCL genes in response to estrogen"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9011981,
+              "displayName": "EP300 is recruited to MYC and BCL2 genes",
+              "stId": "R-HSA-9011981",
+              "stIdVersion": "R-HSA-9011981.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "EP300 is recruited to MYC and BCL2 genes"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9011941,
+              "displayName": "Estrogen-responsive BCL2 gene expression",
+              "stId": "R-HSA-9011941",
+              "stIdVersion": "R-HSA-9011941.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Estrogen-responsive BCL2 gene expression"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 8931981,
+              "displayName": "RUNX1 binds ESR1",
+              "stId": "R-HSA-8931981",
+              "stIdVersion": "R-HSA-8931981.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "RUNX1 binds ESR1"
+              ],
+              "releaseDate": "2017-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 8932021,
+              "displayName": "RUNX1 and ESR1 bind the GPAM gene enhancer",
+              "stId": "R-HSA-8932021",
+              "stIdVersion": "R-HSA-8932021.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "RUNX1 and ESR1 bind the GPAM gene enhancer"
+              ],
+              "releaseDate": "2017-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 8932020,
+              "displayName": "GPAM gene expression is stimulated by RUNX1 and ESR1",
+              "stId": "R-HSA-8932020",
+              "stIdVersion": "R-HSA-8932020.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "GPAM gene expression is stimulated by RUNX1 and ESR1"
+              ],
+              "releaseDate": "2017-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 8932037,
+              "displayName": "RUNX1 and ESR1 bind the KCTD6 gene enhancer",
+              "stId": "R-HSA-8932037",
+              "stIdVersion": "R-HSA-8932037.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "RUNX1 and ESR1 bind the KCTD6 gene enhancer"
+              ],
+              "releaseDate": "2017-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 8932033,
+              "displayName": "KCTD6 gene expression is stimulated by RUNX1 and ESR1",
+              "stId": "R-HSA-8932033",
+              "stIdVersion": "R-HSA-8932033.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "KCTD6 gene expression is stimulated by RUNX1 and ESR1"
+              ],
+              "releaseDate": "2017-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 8932070,
+              "displayName": "ESR1 binds the AXIN1 gene",
+              "stId": "R-HSA-8932070",
+              "stIdVersion": "R-HSA-8932070.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "ESR1 binds the AXIN1 gene"
+              ],
+              "releaseDate": "2017-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 8932076,
+              "displayName": "AXIN1 gene expression is inhibited by ESR1 and stimulated by RUNX1",
+              "stId": "R-HSA-8932076",
+              "stIdVersion": "R-HSA-8932076.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "AXIN1 gene expression is inhibited by ESR1 and stimulated by RUNX1"
+              ],
+              "releaseDate": "2017-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 8932084,
+              "displayName": "RUNX1 and ESR1 bind the AXIN1 gene",
+              "stId": "R-HSA-8932084",
+              "stIdVersion": "R-HSA-8932084.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "RUNX1 and ESR1 bind the AXIN1 gene"
+              ],
+              "releaseDate": "2017-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 1254386,
+              "displayName": "ERBB4s80 forms a complex with estrogen receptor ESR1",
+              "stId": "R-HSA-1254386",
+              "stIdVersion": "R-HSA-1254386.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "ERBB4s80 forms a complex with estrogen receptor ESR1"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 8954208,
+              "displayName": "ERBB4s80:ESR1 binds PGR gene promoter",
+              "stId": "R-HSA-8954208",
+              "stIdVersion": "R-HSA-8954208.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "ERBB4s80:ESR1 binds PGR gene promoter"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 8954207,
+              "displayName": "ERBB4s80:ESR1 binds CXCL12 gene promoter",
+              "stId": "R-HSA-8954207",
+              "stIdVersion": "R-HSA-8954207.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "ERBB4s80:ESR1 binds CXCL12 gene promoter"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 1254392,
+              "displayName": "PGR gene expression is stimulated by ERBB4s80:ESR1:estrogen",
+              "stId": "R-HSA-1254392",
+              "stIdVersion": "R-HSA-1254392.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "PGR gene expression is stimulated by ERBB4s80:ESR1:estrogen"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9038161,
+              "displayName": "Progesterone stimulation promotes PGR:P4 binding to ESR1:ESTG",
+              "stId": "R-HSA-9038161",
+              "stIdVersion": "R-HSA-9038161.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Progesterone stimulation promotes PGR:P4 binding to ESR1:ESTG"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9038163,
+              "displayName": "ESR1:ESTG:PGR:P4 bind pioneer factors and coactivators",
+              "stId": "R-HSA-9038163",
+              "stIdVersion": "R-HSA-9038163.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "ESR1:ESTG:PGR:P4 bind pioneer factors and coactivators"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 8954199,
+              "displayName": "CXCL12 gene expression is stimulated by ERBB4s80:ESR1:estrogen",
+              "stId": "R-HSA-8954199",
+              "stIdVersion": "R-HSA-8954199.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "CXCL12 gene expression is stimulated by ERBB4s80:ESR1:estrogen"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9023845,
+              "displayName": "ESR1:ESTG binds to proximal and distal regions of the CTSD promoter",
+              "stId": "R-HSA-9023845",
+              "stIdVersion": "R-HSA-9023845.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "ESR1:ESTG binds to proximal and distal regions of the CTSD promoter"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9023840,
+              "displayName": "HATs and coactivators are recruited to the CTSD gene",
+              "stId": "R-HSA-9023840",
+              "stIdVersion": "R-HSA-9023840.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "HATs and coactivators are recruited to the CTSD gene"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9023846,
+              "displayName": "Estrogen-responsive CTSD expression",
+              "stId": "R-HSA-9023846",
+              "stIdVersion": "R-HSA-9023846.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Estrogen-responsive CTSD expression"
+              ],
+              "releaseDate": "2018-03-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9018519
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    9023845,
+    9011941,
+    1254392,
+    9009378,
+    9023840,
+    8954208,
+    9011950,
+    8932076,
+    9012205,
+    9011949,
+    9012203,
+    1254386,
+    8954199,
+    9018325,
+    9038163,
+    9038161,
+    8954207,
+    9018334,
+    9012319,
+    9012186,
+    9012315,
+    9009371,
+    8932037,
+    8932033,
+    8932021,
+    8932020,
+    9008315,
+    9012000,
+    9009065,
+    9011984,
+    9011985,
+    9008285,
+    9011997,
+    9018503,
+    9011975,
+    9009541,
+    9008258,
+    9018499,
+    9011971,
+    9009536,
+    9018497,
+    9008270,
+    9011983,
+    9008271,
+    8931981,
+    9023884,
+    9011981,
+    9008267,
+    9018505,
+    9012196,
+    8932070,
+    9023846,
+    9011961,
+    9009533,
+    9011966,
+    9018494,
+    9012209,
+    9011952,
+    9012208,
+    9023859,
+    9023861,
+    8932084,
+    9023860,
+    9011958,
+    9009526
+  ]
 }

@@ -505,5 +505,69 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 1592233,
+      "displayName": "p38 MAPK phosphorylates PPARGC1A",
+      "stId": "R-HSA-1592233",
+      "stIdVersion": "R-HSA-1592233.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "p38 MAPK phosphorylates PPARGC1A"
+      ],
+      "releaseDate": "2014-03-12",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 2151209,
+          "displayName": "Activation of PPARGC1A (PGC-1alpha) by phosphorylation",
+          "stId": "R-HSA-2151209",
+          "stIdVersion": "R-HSA-2151209.2",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "Activation of PPARGC1A (PGC-1alpha) by phosphorylation"
+          ],
+          "releaseDate": "2014-03-12",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "hasEvent": [
+            {
+              "dbId": 1592244,
+              "displayName": "AMPK phosphorylates PPARGC1A",
+              "stId": "R-HSA-1592244",
+              "stIdVersion": "R-HSA-1592244.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "AMPK phosphorylates PPARGC1A"
+              ],
+              "releaseDate": "2014-03-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                2151209
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            1592233
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    1592244
+  ]
 }

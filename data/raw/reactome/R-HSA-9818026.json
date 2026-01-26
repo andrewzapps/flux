@@ -1,0 +1,391 @@
+{
+  "pathway_id": "R-HSA-9818026",
+  "details": {
+    "dbId": 9818026,
+    "displayName": "NFE2L2 regulating inflammation associated genes",
+    "stId": "R-HSA-9818026",
+    "stIdVersion": "R-HSA-9818026.1",
+    "created": {
+      "dbId": 9818037,
+      "displayName": "Tiwari, Krishna, 2022-10-10",
+      "dateTime": "2022-10-10 13:54:24",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 9842189,
+      "displayName": "Matthews, Lisa, 2023-08-21",
+      "dateTime": "2023-08-21 16:35:03",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "NFE2L2 regulating inflammation associated genes"
+    ],
+    "releaseDate": "2023-09-13",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 9841060,
+        "displayName": "Tiwari, Krishna, 2023-08-08",
+        "dateTime": "2023-08-08 14:53:40",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      9841060
+    ],
+    "eventOf": [
+      {
+        "dbId": 9759194,
+        "displayName": "Nuclear events mediated by NFE2L2",
+        "stId": "R-HSA-9759194",
+        "stIdVersion": "R-HSA-9759194.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "Nuclear events mediated by NFE2L2"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 9708494,
+            "displayName": "The Molecular Mechanisms Regulating the KEAP1-NRF2 Pathway",
+            "title": "The Molecular Mechanisms Regulating the KEAP1-NRF2 Pathway",
+            "journal": "Mol Cell Biol",
+            "pubMedIdentifier": 32284348,
+            "volume": 40,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/32284348",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2023-09-13",
+        "hasEvent": [
+          9818026
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 9818033,
+        "displayName": "Subpathway representing inflammatory genes regulated by  NFE...",
+        "text": "Subpathway representing inflammatory genes regulated by  NFE2L2. NFE2L2 plays a pivotal role in regulating inflammation directly (by regulating inflammation-related genes like CCL2, IL8) and indirectly (through the HO-1-NFKB axis). This role of NFE2L2 plays a role in inflammatory diseases and expands NFE2L2 role beyond the antioxidant system. (Ahmed et al, 2017; Saha et al, 2020)",
+        "literatureReference": [
+          {
+            "dbId": 9818730,
+            "displayName": "Nrf2 signaling pathway: Pivotal roles in inflammation",
+            "title": "Nrf2 signaling pathway: Pivotal roles in inflammation",
+            "journal": "Biochim Biophys Acta Mol Basis Dis",
+            "pages": "585-597",
+            "pubMedIdentifier": 27825853,
+            "volume": 1863,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27825853",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9818723,
+            "displayName": "An Overview of Nrf2 Signaling Pathway and Its Role in Inflammation",
+            "title": "An Overview of Nrf2 Signaling Pathway and Its Role in Inflammation",
+            "journal": "Molecules",
+            "pubMedIdentifier": 33238435,
+            "volume": 25,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33238435",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821383,
+      "displayName": "three stars",
+      "definition": "internally reviewed",
+      "name": [
+        "three stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "hasDiagram": true,
+    "hasEHLD": false,
+    "hasEvent": [
+      {
+        "dbId": 9796066,
+        "displayName": "AcK-NFE2L2 binds the CCL2 gene",
+        "stId": "R-HSA-9796066",
+        "stIdVersion": "R-HSA-9796066.1",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "AcK-NFE2L2 binds the CCL2 gene"
+        ],
+        "releaseDate": "2023-09-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9818026
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9795411,
+            "displayName": "Phosphorylated nuclear factor erythroid 2-related factor 2 promotes the secretion of C-C motif chemokine ligand 2 and the recruitment of M2 macrophages",
+            "title": "Phosphorylated nuclear factor erythroid 2-related factor 2 promotes the secretion of C-C motif chemokine ligand 2 and the recruitment of M2 macrophages",
+            "journal": "Ann Transl Med",
+            "pages": "1719",
+            "pubMedIdentifier": 35071413,
+            "volume": 9,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/35071413",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9796070,
+        "displayName": "NFE2L2 dependent CCL2 expression",
+        "stId": "R-HSA-9796070",
+        "stIdVersion": "R-HSA-9796070.1",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "NFE2L2 dependent CCL2 expression"
+        ],
+        "releaseDate": "2023-09-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9818026
+        ],
+        "literatureReference": [
+          9795411
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 9795987,
+            "displayName": "Positive gene expression regulation by 'NFE2L2:CCL2 gene complex [nucleoplasm]'",
+            "regulatedEntity": [
+              9796070
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 9796054,
+        "displayName": "NFE2L2 negatively regulates  IL8 mRNA degradation",
+        "stId": "R-HSA-9796054",
+        "stIdVersion": "R-HSA-9796054.1",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "NFE2L2 negatively regulates  IL8 mRNA degradation"
+        ],
+        "releaseDate": "2023-09-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9818026
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9795366,
+            "displayName": "Activation of the Nrf2/antioxidant response pathway increases IL-8 expression",
+            "title": "Activation of the Nrf2/antioxidant response pathway increases IL-8 expression",
+            "journal": "Eur J Immunol",
+            "pages": "3258-67",
+            "pubMedIdentifier": 16220540,
+            "volume": 35,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16220540",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 9795959,
+            "displayName": "Negative regulation by 'p-AcK-NFE2L2:CREBBP, EP300 [nucleoplasm]'",
+            "regulatedEntity": [
+              9796054
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": [
+    {
+      "dbId": 9796070,
+      "displayName": "NFE2L2 dependent CCL2 expression",
+      "stId": "R-HSA-9796070",
+      "stIdVersion": "R-HSA-9796070.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "NFE2L2 dependent CCL2 expression"
+      ],
+      "releaseDate": "2023-09-13",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 9818026,
+          "displayName": "NFE2L2 regulating inflammation associated genes",
+          "stId": "R-HSA-9818026",
+          "stIdVersion": "R-HSA-9818026.1",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "NFE2L2 regulating inflammation associated genes"
+          ],
+          "releaseDate": "2023-09-13",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": true,
+          "hasEHLD": false,
+          "hasEvent": [
+            {
+              "dbId": 9796066,
+              "displayName": "AcK-NFE2L2 binds the CCL2 gene",
+              "stId": "R-HSA-9796066",
+              "stIdVersion": "R-HSA-9796066.1",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "AcK-NFE2L2 binds the CCL2 gene"
+              ],
+              "releaseDate": "2023-09-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9818026
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            9796070,
+            {
+              "dbId": 9796054,
+              "displayName": "NFE2L2 negatively regulates  IL8 mRNA degradation",
+              "stId": "R-HSA-9796054",
+              "stIdVersion": "R-HSA-9796054.1",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "NFE2L2 negatively regulates  IL8 mRNA degradation"
+              ],
+              "releaseDate": "2023-09-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9818026
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    9796054,
+    9796066
+  ]
+}

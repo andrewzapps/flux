@@ -562,5 +562,114 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 5660503,
+      "displayName": "Expression of CSRP1",
+      "stId": "R-HSA-5660503",
+      "stIdVersion": "R-HSA-5660503.6",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Expression of CSRP1"
+      ],
+      "releaseDate": "2017-03-27",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 5660489,
+          "displayName": "MTF1 activates gene expression",
+          "stId": "R-HSA-5660489",
+          "stIdVersion": "R-HSA-5660489.3",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "MTF1 activates gene expression"
+          ],
+          "releaseDate": "2017-03-27",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": true,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2021-09-15",
+          "hasEvent": [
+            {
+              "dbId": 5660479,
+              "displayName": "MTF1 dimer:12Zn2+ binds SNCB gene (beta-synuclein)",
+              "stId": "R-HSA-5660479",
+              "stIdVersion": "R-HSA-5660479.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "MTF1 dimer:12Zn2+ binds SNCB gene (beta-synuclein)"
+              ],
+              "releaseDate": "2017-03-27",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5660489
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5660530,
+              "displayName": "Expression of SNCB",
+              "stId": "R-HSA-5660530",
+              "stIdVersion": "R-HSA-5660530.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of SNCB"
+              ],
+              "releaseDate": "2017-03-27",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5660489
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 5660514,
+              "displayName": "MTF1 dimer:12Zn2+ binds CSRP1 gene",
+              "stId": "R-HSA-5660514",
+              "stIdVersion": "R-HSA-5660514.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "MTF1 dimer:12Zn2+ binds CSRP1 gene"
+              ],
+              "releaseDate": "2017-03-27",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5660489
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            5660503
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    5660530,
+    5660514,
+    5660479
+  ]
 }

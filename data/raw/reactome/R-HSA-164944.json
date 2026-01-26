@@ -1,0 +1,772 @@
+{
+  "pathway_id": "R-HSA-164944",
+  "details": {
+    "dbId": 164944,
+    "displayName": "Nef and signal transduction",
+    "stId": "R-HSA-164944",
+    "stIdVersion": "R-HSA-164944.6",
+    "created": {
+      "dbId": 164942,
+      "displayName": "Gillespie, ME, 2005-07-22 21:04:05",
+      "dateTime": "2005-07-23 01:04:05",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 9953542,
+      "displayName": "Gillespie, Marc E, 2025-06-03",
+      "dateTime": "2025-06-03 18:46:57",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": true,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "Nef and signal transduction"
+    ],
+    "releaseDate": "2007-09-04",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 200905,
+        "displayName": "Gillespie, ME, 2007-07-25 19:42:36",
+        "dateTime": "2007-07-25 23:42:36",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "crossReference": [
+      {
+        "dbId": 12000648,
+        "displayName": "Mondo:0005109",
+        "databaseName": "Mondo",
+        "identifier": "0005109",
+        "url": "https://monarchinitiative.org/MONDO:0005109",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "disease": [
+      {
+        "dbId": 1660559,
+        "displayName": "Human immunodeficiency virus infectious disease",
+        "databaseName": "DOID",
+        "definition": "A viral infectious disease that results_in destruction of immune system, leading to life-threatening opportunistic infections and cancers, has_material_basis_in Human immunodeficiency virus 1 or has_material_basis_in Human immunodeficiency virus 2, which are transmitted_by sexual contact, transmitted_by transfer of blood, semen, vaginal fluid, pre-ejaculate, or breast milk, transmitted_by congenital method, and transmitted_by contaminated needles. The virus infects helper T cells (CD4+ T cells) which are directly or indirectly destroyed, macrophages, and dendritic cells. The infection has_symptom diarrhea, has_symptom fatigue, has_symptom fever, has_symptom vaginal yeast infection, has_symptom headache, has_symptom mouth sores, has_symptom muscle aches, has_symptom sore throat, and has_symptom swollen lymph glands.",
+        "identifier": "526",
+        "name": [
+          "Human immunodeficiency virus infectious disease"
+        ],
+        "synonym": [
+          "HIV infection"
+        ],
+        "url": "https://www.ebi.ac.uk/ols/ontologies/doid/terms?obo_id=DOID:526",
+        "className": "Disease",
+        "schemaClass": "Disease"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 164952,
+        "displayName": "The role of Nef in HIV-1 replication and disease pathogenesis",
+        "stId": "R-HSA-164952",
+        "stIdVersion": "R-HSA-164952.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "The role of Nef in HIV-1 replication and disease pathogenesis"
+        ],
+        "releaseDate": "2007-08-21",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 180703,
+            "displayName": "Roles of HIV-1 auxiliary proteins in viral pathogenesis and host-pathogen interactions",
+            "title": "Roles of HIV-1 auxiliary proteins in viral pathogenesis and host-pathogen interactions",
+            "journal": "Cell Res",
+            "pages": "923-34",
+            "pubMedIdentifier": 16354571,
+            "volume": 15,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16354571",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2014-07-15",
+        "hasEvent": [
+          164944
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 160451,
+      "displayName": "negative regulation of defense response to virus",
+      "accession": "0050687",
+      "databaseName": "GO",
+      "definition": "Any process that stops, prevents or reduces the rate or extent of antiviral mechanisms, thereby facilitating viral replication.",
+      "name": "negative regulation of defense response to virus",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0050687",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 182200,
+        "displayName": "The Nef protein of HIV-1 associates with rafts and primes T cells for activation",
+        "title": "The Nef protein of HIV-1 associates with rafts and primes T cells for activation",
+        "journal": "Proc Natl Acad Sci U S A",
+        "pages": "394-9",
+        "pubMedIdentifier": 10618429,
+        "volume": 97,
+        "year": 2000,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/10618429",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 182149,
+        "displayName": "HIV-1 Nef intersects the macrophage CD40L signalling pathway to promote resting-cell infection",
+        "title": "HIV-1 Nef intersects the macrophage CD40L signalling pathway to promote resting-cell infection",
+        "journal": "Nature",
+        "pages": "213-9",
+        "pubMedIdentifier": 12853962,
+        "volume": 424,
+        "year": 2003,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/12853962",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 182162,
+        "displayName": "Human immunodeficiency virus type 1 infection alters chemokine beta peptide expression in human monocytes: implications for recruitment of leukocytes into brain and lymph nodes",
+        "title": "Human immunodeficiency virus type 1 infection alters chemokine beta peptide expression in human monocytes: implications for recruitment of leukocytes into brain and lymph nodes",
+        "journal": "Proc Natl Acad Sci U S A",
+        "pages": "700-4",
+        "pubMedIdentifier": 8570619,
+        "volume": 93,
+        "year": 1996,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/8570619",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "relatedSpecies": [
+      {
+        "dbId": 164493,
+        "displayName": "Human immunodeficiency virus 1",
+        "name": [
+          "Human immunodeficiency virus 1",
+          "Human immunodeficiency virus type 1",
+          "HIV1",
+          "HIV-1",
+          "Human immunodeficiency virus type 1 (isolate 90CF056 group M subtype H)",
+          "Human immunodeficiency virus type 1 (isolate 92BR025 group M subtype C)",
+          "Human immunodeficiency virus type 1 (isolate 92NG083 group M subtype G)",
+          "Human immunodeficiency virus type 1 (isolate 93BR020 group M subtype F1)",
+          "Human immunodeficiency virus type 1 (isolate 96CM-MP535 group M subtype K)",
+          "Human immunodeficiency virus type 1 (isolate 97ZR-EQTB11 group M subtype K)",
+          "Human immunodeficiency virus type 1 (isolate ANT70 group O)",
+          "Human immunodeficiency virus type 1 (isolate ARV2/SF2 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate BH10 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate BH5 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate BH8 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate BRU/LAI group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate BRVA group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate CDC-451 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate ELI group M subtype D)",
+          "Human immunodeficiency virus type 1 (isolate ETH2220 group M subtype C)",
+          "Human immunodeficiency virus type 1 (isolate HXB2 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate HXB3 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate JH32 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate JRCSF group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate KB-1/ETR group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate Lai group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate LW123 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate MAL group M subtype A)",
+          "Human immunodeficiency virus type 1 (isolate MFA group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate MN group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate MP255 group M subtype F2)",
+          "Human immunodeficiency virus type 1 (isolate MP257 group M subtype F2)",
+          "Human immunodeficiency virus type 1 (isolate MVP5180 group O)",
+          "Human immunodeficiency virus type 1 (isolate N1T-A group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate NDK group M subtype D)",
+          "Human immunodeficiency virus type 1 (isolate NY5 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate OYI group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate PCV12 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate RF/HAT3 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate SC group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate SE6165 group M subtype G)",
+          "Human immunodeficiency virus type 1 (isolate SE9173 group M subtype J)",
+          "Human immunodeficiency virus type 1 (isolate SE9280 group M subtype J)",
+          "Human immunodeficiency virus type 1 (isolate SF162 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate SF33 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate U455 group M subtype A)",
+          "Human immunodeficiency virus type 1 (isolate VI850 group M subtype F1)",
+          "Human immunodeficiency virus type 1 (isolate VI991 group M subtype H)",
+          "Human immunodeficiency virus type 1 (isolate WMJ1 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate WMJ22 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate YBF106 group N)",
+          "Human immunodeficiency virus type 1 (isolate YBF30 group N)",
+          "Human immunodeficiency virus type 1 (isolate YU-2 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate Z2/CDC-Z34 group M subtype D)",
+          "Human immunodeficiency virus type 1 (isolate Z3 group M subtype U)",
+          "Human immunodeficiency virus type 1 (isolate Z321 group M subtype A)",
+          "Human immunodeficiency virus type 1 (isolate Z6 group M subtype D)",
+          "Human immunodeficiency virus type 1 (isolate Z84 group M subtype D)",
+          "Human immunodeficiency virus type 1 (strain 89.6 group M subtype B)"
+        ],
+        "taxId": "11676",
+        "crossReference": [
+          {
+            "dbId": 164488,
+            "displayName": "NCBI_taxonomy:11676",
+            "databaseName": "NCBI Taxonomy",
+            "identifier": "11676",
+            "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=11676",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "abbreviation": "HIV",
+        "className": "Species",
+        "schemaClass": "Species"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 201388,
+        "displayName": "Skowronski, J, 2007-08-07 14:33:41",
+        "dateTime": "2007-08-07 18:33:41",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 182185,
+        "displayName": "Nef interferes with cellular signal transduction pathways in...",
+        "text": "Nef interferes with cellular signal transduction pathways in a number of ways. Nef is associated with lipid rafts through its amino-terminal myristoylation and a proline-rich SH3-binding domain. These cholesterol-rich membrane microdomains appear to concentrate potent signaling mediators. Nef was found to complex with and activate serine/threonine protein kinase PAK-2, which may contribute to activation of infected cells. In vitro, HIV-infected T cells produce enhanced levels of interleukin-2 during activation. When expressed in macrophages, Nef intersects the CD40L signaling pathway inducing secretion of chemokines and other factors that attract resting T cells and promote their infection by HIV.",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9786596,
+        "displayName": "Update Tracker - [Pathway:164944] Nef and signal transduction - v49:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          164944
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9788062,
+        "displayName": "Update Tracker - [Pathway:164944] Nef and signal transduction - v44:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          164944
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9789147,
+        "displayName": "Update Tracker - [Pathway:164944] Nef and signal transduction - v38:[addLiteratureReference]",
+        "action": [
+          "addLiteratureReference"
+        ],
+        "updatedInstance": [
+          164944
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2014-07-15",
+    "hasEvent": [
+      {
+        "dbId": 164943,
+        "displayName": "Nef mediated activation of the T-cell receptor",
+        "stId": "R-HSA-164943",
+        "stIdVersion": "R-HSA-164943.5",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Nef mediated activation of the T-cell receptor"
+        ],
+        "releaseDate": "2007-09-04",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000648
+        ],
+        "eventOf": [
+          164944
+        ],
+        "literatureReference": [
+          182200,
+          {
+            "dbId": 200940,
+            "displayName": "Lentivirus Nef specifically activates Pak2",
+            "title": "Lentivirus Nef specifically activates Pak2",
+            "journal": "J Virol",
+            "pages": "11081-7",
+            "pubMedIdentifier": 11070003,
+            "volume": 74,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11070003",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 200924,
+            "displayName": "Human immunodeficiency virus type 1 Nef selectively associates with a catalytically active subpopulation of p21-activated kinase 2 (PAK2) independently of PAK2 binding to Nck or beta-PIX",
+            "title": "Human immunodeficiency virus type 1 Nef selectively associates with a catalytically active subpopulation of p21-activated kinase 2 (PAK2) independently of PAK2 binding to Nck or beta-PIX",
+            "journal": "J Virol",
+            "pages": "2154-60",
+            "pubMedIdentifier": 11160719,
+            "volume": 75,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11160719",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 200926,
+            "displayName": "CD4 and MHC-I downregulation are conserved in primary HIV-1 Nef alleles from brain and lymphoid tissues, but Pak2 activation is highly variable",
+            "title": "CD4 and MHC-I downregulation are conserved in primary HIV-1 Nef alleles from brain and lymphoid tissues, but Pak2 activation is highly variable",
+            "journal": "Virology",
+            "pages": "119-35",
+            "pubMedIdentifier": 16979207,
+            "volume": 358,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16979207",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 200959,
+            "displayName": "Identification of the Nef-associated kinase as p21-activated kinase 2",
+            "title": "Identification of the Nef-associated kinase as p21-activated kinase 2",
+            "journal": "Curr Biol",
+            "pages": "1407-10",
+            "pubMedIdentifier": 10607567,
+            "volume": 9,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10607567",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 182142,
+            "displayName": "Reconstitution and molecular analysis of an active human immunodeficiency virus type 1 Nef/p21-activated kinase 2 complex",
+            "title": "Reconstitution and molecular analysis of an active human immunodeficiency virus type 1 Nef/p21-activated kinase 2 complex",
+            "journal": "J Virol",
+            "pages": "12732-41",
+            "pubMedIdentifier": 16188976,
+            "volume": 79,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16188976",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 200923,
+            "displayName": "Activation of p21-activated kinase 2 by human immunodeficiency virus type 1 Nef induces merlin phosphorylation",
+            "title": "Activation of p21-activated kinase 2 by human immunodeficiency virus type 1 Nef induces merlin phosphorylation",
+            "journal": "J Virol",
+            "pages": "14976-80",
+            "pubMedIdentifier": 16282498,
+            "volume": 79,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16282498",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 200858,
+        "displayName": "Nef Binds and activates the Src-family tyrosine kinase Hck",
+        "stId": "R-HSA-200858",
+        "stIdVersion": "R-HSA-200858.3",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Nef Binds and activates the Src-family tyrosine kinase Hck"
+        ],
+        "releaseDate": "2005-09-26",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000648
+        ],
+        "eventOf": [
+          164944
+        ],
+        "literatureReference": [
+          {
+            "dbId": 200833,
+            "displayName": "Proline-rich (PxxP) motifs in HIV-1 Nef bind to SH3 domains of a subset of Src kinases and are required for the enhanced growth of Nef+ viruses but not for down-regulation of CD4",
+            "title": "Proline-rich (PxxP) motifs in HIV-1 Nef bind to SH3 domains of a subset of Src kinases and are required for the enhanced growth of Nef+ viruses but not for down-regulation of CD4",
+            "journal": "EMBO J",
+            "pages": "484-91",
+            "pubMedIdentifier": 7859737,
+            "volume": 14,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7859737",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 200897,
+            "displayName": "The solution structure of HIV-1 Nef reveals an unexpected fold and permits delineation of the binding surface for the SH3 domain of Hck tyrosine protein kinase",
+            "title": "The solution structure of HIV-1 Nef reveals an unexpected fold and permits delineation of the binding surface for the SH3 domain of Hck tyrosine protein kinase",
+            "journal": "Nat Struct Biol",
+            "pages": "340-5",
+            "pubMedIdentifier": 8599760,
+            "volume": 3,
+            "year": 1996,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8599760",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 200866,
+            "displayName": "Activation of the Src-family tyrosine kinase Hck by SH3 domain displacement",
+            "title": "Activation of the Src-family tyrosine kinase Hck by SH3 domain displacement",
+            "journal": "Nature",
+            "pages": "650-3",
+            "pubMedIdentifier": 9024665,
+            "volume": 385,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9024665",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 200908,
+        "displayName": "Nef Binds and activates the Src-family tyrosine kinase Fyn",
+        "stId": "R-HSA-200908",
+        "stIdVersion": "R-HSA-200908.3",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Nef Binds and activates the Src-family tyrosine kinase Fyn"
+        ],
+        "releaseDate": "2006-08-02",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000648
+        ],
+        "eventOf": [
+          164944
+        ],
+        "literatureReference": [
+          {
+            "dbId": 200913,
+            "displayName": "The crystal structure of HIV-1 Nef protein bound to the Fyn kinase SH3 domain suggests a role for this complex in altered T cell receptor signaling",
+            "title": "The crystal structure of HIV-1 Nef protein bound to the Fyn kinase SH3 domain suggests a role for this complex in altered T cell receptor signaling",
+            "journal": "Structure",
+            "pages": "1361-72",
+            "pubMedIdentifier": 9351809,
+            "volume": 5,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9351809",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          200833
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 200954,
+        "displayName": "Nef Binds and activates the Src-family tyrosine kinase Lck",
+        "stId": "R-HSA-200954",
+        "stIdVersion": "R-HSA-200954.3",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Nef Binds and activates the Src-family tyrosine kinase Lck"
+        ],
+        "releaseDate": "2005-09-26",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000648
+        ],
+        "eventOf": [
+          164944
+        ],
+        "literatureReference": [
+          200833,
+          {
+            "dbId": 200936,
+            "displayName": "The conserved core of human immunodeficiency virus type 1 Nef is essential for association with Lck and for enhanced viral replication in T-lymphocytes",
+            "title": "The conserved core of human immunodeficiency virus type 1 Nef is essential for association with Lck and for enhanced viral replication in T-lymphocytes",
+            "journal": "Virology",
+            "pages": "5-15",
+            "pubMedIdentifier": 10544125,
+            "volume": 264,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10544125",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 200952,
+        "displayName": "Nef binds a ternary complex comprising DOCK2 guanine nucleotide exchange factor for small Rho-family GTPase Rac, its cofactor ELMO1, and Rac, and activates Rac through this interaction",
+        "stId": "R-HSA-200952",
+        "stIdVersion": "R-HSA-200952.3",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Nef binds a ternary complex comprising DOCK2 guanine nucleotide exchange factor for small Rho-family GTPase Rac, its cofactor ELMO1, and Rac, and activates Rac through this interaction"
+        ],
+        "releaseDate": "2005-09-26",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000648
+        ],
+        "eventOf": [
+          164944
+        ],
+        "literatureReference": [
+          {
+            "dbId": 200934,
+            "displayName": "HIV-1 Nef binds the DOCK2-ELMO1 complex to activate rac and inhibit lymphocyte chemotaxis",
+            "title": "HIV-1 Nef binds the DOCK2-ELMO1 complex to activate rac and inhibit lymphocyte chemotaxis",
+            "journal": "PLoS Biol",
+            "pages": "E6",
+            "pubMedIdentifier": 14737186,
+            "volume": 2,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14737186",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": [
+    {
+      "dbId": 200858,
+      "displayName": "Nef Binds and activates the Src-family tyrosine kinase Hck",
+      "stId": "R-HSA-200858",
+      "stIdVersion": "R-HSA-200858.3",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Nef Binds and activates the Src-family tyrosine kinase Hck"
+      ],
+      "releaseDate": "2005-09-26",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 164944,
+          "displayName": "Nef and signal transduction",
+          "stId": "R-HSA-164944",
+          "stIdVersion": "R-HSA-164944.6",
+          "isInDisease": true,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "Nef and signal transduction"
+          ],
+          "releaseDate": "2007-09-04",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2014-07-15",
+          "hasEvent": [
+            {
+              "dbId": 164943,
+              "displayName": "Nef mediated activation of the T-cell receptor",
+              "stId": "R-HSA-164943",
+              "stIdVersion": "R-HSA-164943.5",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Nef mediated activation of the T-cell receptor"
+              ],
+              "releaseDate": "2007-09-04",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                164944
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            200858,
+            {
+              "dbId": 200908,
+              "displayName": "Nef Binds and activates the Src-family tyrosine kinase Fyn",
+              "stId": "R-HSA-200908",
+              "stIdVersion": "R-HSA-200908.3",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Nef Binds and activates the Src-family tyrosine kinase Fyn"
+              ],
+              "releaseDate": "2006-08-02",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                164944
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 200954,
+              "displayName": "Nef Binds and activates the Src-family tyrosine kinase Lck",
+              "stId": "R-HSA-200954",
+              "stIdVersion": "R-HSA-200954.3",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Nef Binds and activates the Src-family tyrosine kinase Lck"
+              ],
+              "releaseDate": "2005-09-26",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                164944
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 200952,
+              "displayName": "Nef binds a ternary complex comprising DOCK2 guanine nucleotide exchange factor for small Rho-family GTPase Rac, its cofactor ELMO1, and Rac, and activates Rac through this interaction",
+              "stId": "R-HSA-200952",
+              "stIdVersion": "R-HSA-200952.3",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Nef binds a ternary complex comprising DOCK2 guanine nucleotide exchange factor for small Rho-family GTPase Rac, its cofactor ELMO1, and Rac, and activates Rac through this interaction"
+              ],
+              "releaseDate": "2005-09-26",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                164944
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    200954,
+    200952,
+    164943,
+    200908
+  ]
+}

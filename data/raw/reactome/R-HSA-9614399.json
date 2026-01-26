@@ -865,5 +865,134 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 199299,
+      "displayName": "AKT phosphorylates FOXO transcription factors",
+      "stId": "R-HSA-199299",
+      "stIdVersion": "R-HSA-199299.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "AKT phosphorylates FOXO transcription factors"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 9614399,
+          "displayName": "Regulation of localization of FOXO transcription factors",
+          "stId": "R-HSA-9614399",
+          "stIdVersion": "R-HSA-9614399.2",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "Regulation of localization of FOXO transcription factors"
+          ],
+          "releaseDate": "2018-12-13",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "hasEvent": [
+            199299,
+            {
+              "dbId": 9614414,
+              "displayName": "AKT-phosphorylated FOXO1,FOXO3,FOXO4 translocate to the cytosol",
+              "stId": "R-HSA-9614414",
+              "stIdVersion": "R-HSA-9614414.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "AKT-phosphorylated FOXO1,FOXO3,FOXO4 translocate to the cytosol"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9614399
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9614423,
+              "displayName": "14-3-3 proteins bind AKT-phosphorylated FOXO1",
+              "stId": "R-HSA-9614423",
+              "stIdVersion": "R-HSA-9614423.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "14-3-3 proteins bind AKT-phosphorylated FOXO1"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9614399
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9614562,
+              "displayName": "14-3-3 proteins bind AKT-phosphorylated FOXO3",
+              "stId": "R-HSA-9614562",
+              "stIdVersion": "R-HSA-9614562.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "14-3-3 proteins bind AKT-phosphorylated FOXO3"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9614399
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9614564,
+              "displayName": "14-3-3 proteins bind AKT-phosphorylated FOXO4",
+              "stId": "R-HSA-9614564",
+              "stIdVersion": "R-HSA-9614564.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "14-3-3 proteins bind AKT-phosphorylated FOXO4"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9614399
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    9614562,
+    9614423,
+    9614564,
+    9614414
+  ]
 }

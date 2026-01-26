@@ -1,0 +1,1171 @@
+{
+  "pathway_id": "R-HSA-73864",
+  "details": {
+    "dbId": 73864,
+    "displayName": "RNA Polymerase I Transcription",
+    "stId": "R-HSA-73864",
+    "stIdVersion": "R-HSA-73864.5",
+    "created": {
+      "dbId": 73861,
+      "displayName": "Comai, L, 2003-07-03 17:28:24",
+      "dateTime": "2003-07-03 21:28:24",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 11054342,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 08:41:05",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 4,
+    "name": [
+      "RNA Polymerase I Transcription"
+    ],
+    "releaseDate": "2003-09-05",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 73851,
+        "displayName": "Comai, L, 2003-07-03 17:13:29",
+        "dateTime": "2003-07-03 21:13:29",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 350,
+        "displayName": "nucleolus",
+        "accession": "0005730",
+        "databaseName": "GO",
+        "definition": "A small, dense body one or more of which are present in the nucleus of eukaryotic cells. It is rich in RNA and protein, is not bounded by a limiting membrane, and is not seen during mitosis. Its prime function is the transcription of the nucleolar DNA into 45S ribosomal-precursor RNA, the processing of this RNA into 5.8S, 18S, and 28S components of ribosomal RNA, and the association of these components with 5S RNA and proteins synthesized outside the nucleolus. This association results in the formation of ribonucleoprotein precursors; these pass into the cytoplasm and mature into the 40S and 60S subunits of the ribosome.",
+        "name": "nucleolus",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005730",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 165085,
+        "displayName": "Gillespie, ME, 0000-00-00 00:00:00",
+        "dateTime": "2025-11-12 02:04:42",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 74160,
+        "displayName": "Gene expression (Transcription)",
+        "stId": "R-HSA-74160",
+        "stIdVersion": "R-HSA-74160.9",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 8,
+        "name": [
+          "Gene expression (Transcription)"
+        ],
+        "releaseDate": "2004-07-06",
+        "releaseStatus": "UPDATED",
+        "speciesName": "Homo sapiens",
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2023-03-29",
+        "hasEvent": [
+          73864
+        ],
+        "schemaClass": "TopLevelPathway",
+        "className": "TopLevelPathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 17823,
+      "displayName": "transcription by RNA polymerase I",
+      "accession": "0006360",
+      "databaseName": "GO",
+      "definition": "The synthesis of RNA from a DNA template by RNA polymerase I (RNAP I), originating at an RNAP I promoter.",
+      "name": "transcription by RNA polymerase I",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0006360",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 9006682,
+        "displayName": "Mechanism of RNA polymerase I transcription",
+        "title": "Mechanism of RNA polymerase I transcription",
+        "journal": "Adv. Protein Chem.",
+        "pages": "123-55",
+        "pubMedIdentifier": 14969726,
+        "volume": 67,
+        "year": 2004,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/14969726",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 11080615,
+        "displayName": "RNA Polymerase I Transcription",
+        "stId": "R-SCE-73864",
+        "stIdVersion": "R-SCE-73864.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "RNA Polymerase I Transcription"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          73864
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11052436,
+        "displayName": "RNA Polymerase I Transcription",
+        "stId": "R-SPO-73864",
+        "stIdVersion": "R-SPO-73864.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "RNA Polymerase I Transcription"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          73864
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11023288,
+        "displayName": "RNA Polymerase I Transcription",
+        "stId": "R-DDI-73864",
+        "stIdVersion": "R-DDI-73864.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "RNA Polymerase I Transcription"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          73864
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10968110,
+        "displayName": "RNA Polymerase I Transcription",
+        "stId": "R-CEL-73864",
+        "stIdVersion": "R-CEL-73864.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "RNA Polymerase I Transcription"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          73864
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10885699,
+        "displayName": "RNA Polymerase I Transcription",
+        "stId": "R-DME-73864",
+        "stIdVersion": "R-DME-73864.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "RNA Polymerase I Transcription"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          73864
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10800950,
+        "displayName": "RNA Polymerase I Transcription",
+        "stId": "R-GGA-73864",
+        "stIdVersion": "R-GGA-73864.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "RNA Polymerase I Transcription"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          73864
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10704885,
+        "displayName": "RNA Polymerase I Transcription",
+        "stId": "R-XTR-73864",
+        "stIdVersion": "R-XTR-73864.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "RNA Polymerase I Transcription"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          73864
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10624447,
+        "displayName": "RNA Polymerase I Transcription",
+        "stId": "R-DRE-73864",
+        "stIdVersion": "R-DRE-73864.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "RNA Polymerase I Transcription"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          73864
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10533126,
+        "displayName": "RNA Polymerase I Transcription",
+        "stId": "R-SSC-73864",
+        "stIdVersion": "R-SSC-73864.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "RNA Polymerase I Transcription"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          73864
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10421031,
+        "displayName": "RNA Polymerase I Transcription",
+        "stId": "R-BTA-73864",
+        "stIdVersion": "R-BTA-73864.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "RNA Polymerase I Transcription"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          73864
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10307600,
+        "displayName": "RNA Polymerase I Transcription",
+        "stId": "R-CFA-73864",
+        "stIdVersion": "R-CFA-73864.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "RNA Polymerase I Transcription"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          73864
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10201583,
+        "displayName": "RNA Polymerase I Transcription",
+        "stId": "R-RNO-73864",
+        "stIdVersion": "R-RNO-73864.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "RNA Polymerase I Transcription"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          73864
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10086171,
+        "displayName": "RNA Polymerase I Transcription",
+        "stId": "R-MMU-73864",
+        "stIdVersion": "R-MMU-73864.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "RNA Polymerase I Transcription"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          73864
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 165092,
+        "displayName": "Paule, M, Zhao, X, 0000-00-00 00:00:00",
+        "dateTime": "2025-11-12 02:04:42",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 73858,
+        "displayName": "RNA polymerase (Pol) I (one of three eukaryotic nuclear RNA ...",
+        "text": "RNA polymerase (Pol) I (one of three eukaryotic nuclear RNA polymerases) is devoted to the transcription of the ribosomal DNA genes, which are found in multiple arrayed copies in every eukaryotic cell. These genes encode for the large ribosomal RNA precursor, which is then processed into the three largest subunits of the ribosomal RNA, the 18S, 28S, and 5.8S RNAs. In human cells the rDNA gene clusters are localized on the short arm of the five pairs of the acrocentric chromosomes.  The rRNA promoter has two essential and specially spaced sequences: a CORE element and an upstream control element (UCE, also called UPE). The CORE element of the human promoter overlaps with the transcription start site, extending from 20 to 45, and is required for specific initiation of transcription. <br>\n\nThe polymerase is a multisubunit complex, composed of two large subunits (the most conserved portions include the catalytic site that shares similarity with other eukaryotic and bacterial multisubunit RNA polymerases) and a number of smaller subunits. Under a number of experimental conditions the core is competent to mediate ribonucleic acid synthesis, in vivo however, it requires additional factors to select the appropriate template. In humans the RNA transcript (45S) is approximately 13,000 nucleotides long. Before leaving the nucleus as assembled ribosomal particles, the 45S rRNA is cleaved to give one copy each of the 28S rRNA, the 18S rRNA, and the 5.8S rRNA. Equal quantities of the three rRNAs are produced by initially transcribing them as one transcript.",
+        "literatureReference": [
+          9006682
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "deleted": [
+      {
+        "dbId": 8953808,
+        "displayName": "Deletion of instance: 504046",
+        "replacementInstances": [
+          73864
+        ],
+        "deletedInstanceDbId": [
+          504046
+        ],
+        "className": "Deleted",
+        "schemaClass": "Deleted"
+      }
+    ],
+    "updateTrackers": [
+      {
+        "dbId": 9778341,
+        "displayName": "Update Tracker - [Pathway:73864] RNA Polymerase I Transcription - v68:[removeHasEvent, updateContainedPathway]",
+        "action": [
+          "removeHasEvent",
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          73864
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9781496,
+        "displayName": "Update Tracker - [Pathway:73864] RNA Polymerase I Transcription - v61:[updateContainedPathway, updateIndirectRLE]",
+        "action": [
+          "updateContainedPathway",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          73864
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9786896,
+        "displayName": "Update Tracker - [Pathway:73864] RNA Polymerase I Transcription - v47:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          73864
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9786713,
+        "displayName": "Update Tracker - [Pathway:73864] RNA Polymerase I Transcription - v48:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          73864
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9780420,
+        "displayName": "Update Tracker - [Pathway:73864] RNA Polymerase I Transcription - v63:[addLiteratureReference, modifyText, updateContainedPathway]",
+        "action": [
+          "addLiteratureReference",
+          "modifyText",
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          73864
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "doi": "10.3180/REACT_1309.1",
+    "hasDiagram": true,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2019-03-25",
+    "hasEvent": [
+      {
+        "dbId": 73854,
+        "displayName": "RNA Polymerase I Promoter Clearance",
+        "stId": "R-HSA-73854",
+        "stIdVersion": "R-HSA-73854.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "RNA Polymerase I Promoter Clearance"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          73864
+        ],
+        "literatureReference": [
+          9006682
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-12-08",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 73863,
+        "displayName": "RNA Polymerase I Transcription Termination",
+        "stId": "R-HSA-73863",
+        "stIdVersion": "R-HSA-73863.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase I Transcription Termination"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          73864
+        ],
+        "literatureReference": [
+          9006682
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2017-12-18",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": [
+    {
+      "dbId": 73863,
+      "displayName": "RNA Polymerase I Transcription Termination",
+      "stId": "R-HSA-73863",
+      "stIdVersion": "R-HSA-73863.6",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "RNA Polymerase I Transcription Termination"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 73864,
+          "displayName": "RNA Polymerase I Transcription",
+          "stId": "R-HSA-73864",
+          "stIdVersion": "R-HSA-73864.5",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 4,
+          "name": [
+            "RNA Polymerase I Transcription"
+          ],
+          "releaseDate": "2003-09-05",
+          "speciesName": "Homo sapiens",
+          "doi": "10.3180/REACT_1309.1",
+          "hasDiagram": true,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2019-03-25",
+          "hasEvent": [
+            {
+              "dbId": 73854,
+              "displayName": "RNA Polymerase I Promoter Clearance",
+              "stId": "R-HSA-73854",
+              "stIdVersion": "R-HSA-73854.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 3,
+              "name": [
+                "RNA Polymerase I Promoter Clearance"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                73864
+              ],
+              "hasDiagram": false,
+              "hasEHLD": false,
+              "lastUpdatedDate": "2021-12-08",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            },
+            73863
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2017-12-18",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 74993,
+      "displayName": "PTRF Binds the Polymerase I Transcription Complex/Nascent Pre rRNA Complex paused at the TTF-I:Sal Box",
+      "stId": "R-HSA-74993",
+      "stIdVersion": "R-HSA-74993.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "PTRF Binds the Polymerase I Transcription Complex/Nascent Pre rRNA Complex paused at the TTF-I:Sal Box"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 74992,
+      "displayName": "Dissociation of PTRF:Polymerase I/Nascent Pre rRNA Complex:TTF-I:Sal Box",
+      "stId": "R-HSA-74992",
+      "stIdVersion": "R-HSA-74992.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Dissociation of PTRF:Polymerase I/Nascent Pre rRNA Complex:TTF-I:Sal Box"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "dissociation",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 74994,
+      "displayName": "Polymerase I Transcription Complex/Nascent Pre rRNA Complex pauses at the TTF-I:Sal Box",
+      "stId": "R-HSA-74994",
+      "stIdVersion": "R-HSA-74994.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Polymerase I Transcription Complex/Nascent Pre rRNA Complex pauses at the TTF-I:Sal Box"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 74987,
+      "displayName": "TTF-I binds to the Sal Box",
+      "stId": "R-HSA-74987",
+      "stIdVersion": "R-HSA-74987.4",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "TTF-I binds to the Sal Box"
+      ],
+      "releaseDate": "2014-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    73854,
+    {
+      "dbId": 73728,
+      "displayName": "RNA Polymerase I Promoter Opening",
+      "stId": "R-HSA-73728",
+      "stIdVersion": "R-HSA-73728.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "RNA Polymerase I Promoter Opening"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2021-09-15",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 73718,
+      "displayName": "UBF-1 Binds rDNA Promoter",
+      "stId": "R-HSA-73718",
+      "stIdVersion": "R-HSA-73718.6",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "UBF-1 Binds rDNA Promoter"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 73722,
+      "displayName": "Phosphorylation of UBF-1:rDNA Promoter",
+      "stId": "R-HSA-73722",
+      "stIdVersion": "R-HSA-73722.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Phosphorylation of UBF-1:rDNA Promoter"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 73762,
+      "displayName": "RNA Polymerase I Transcription Initiation",
+      "stId": "R-HSA-73762",
+      "stIdVersion": "R-HSA-73762.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "RNA Polymerase I Transcription Initiation"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2021-09-15",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 73729,
+      "displayName": "Formation of SL1",
+      "stId": "R-HSA-73729",
+      "stIdVersion": "R-HSA-73729.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Formation of SL1"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 73865,
+      "displayName": "Assembly of RNA Polymerase I Holoenzyme (human)",
+      "stId": "R-HSA-73865",
+      "stIdVersion": "R-HSA-73865.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Assembly of RNA Polymerase I Holoenzyme (human)"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 73736,
+      "displayName": "Acetylation of SL1",
+      "stId": "R-HSA-73736",
+      "stIdVersion": "R-HSA-73736.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Acetylation of SL1"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 73739,
+      "displayName": "Recruitment of Acetylated SL1 to phosUBF-1:rDNA Promoter",
+      "stId": "R-HSA-73739",
+      "stIdVersion": "R-HSA-73739.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Recruitment of Acetylated SL1 to phosUBF-1:rDNA Promoter"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 73757,
+      "displayName": "Binding of RRN3 to RNA Polymerase I",
+      "stId": "R-HSA-73757",
+      "stIdVersion": "R-HSA-73757.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Binding of RRN3 to RNA Polymerase I"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 73758,
+      "displayName": "Recruitment of Active RNA Polymerase I to SL1:phos.UBF-1:rDNA Promoter",
+      "stId": "R-HSA-73758",
+      "stIdVersion": "R-HSA-73758.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Recruitment of Active RNA Polymerase I to SL1:phos.UBF-1:rDNA Promoter"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 73772,
+      "displayName": "RNA Polymerase I Promoter Escape",
+      "stId": "R-HSA-73772",
+      "stIdVersion": "R-HSA-73772.7",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "RNA Polymerase I Promoter Escape"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2021-12-08",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 73769,
+      "displayName": "Loss of Rrn3 from RNA Polymerase I promoter escape complex",
+      "stId": "R-HSA-73769",
+      "stIdVersion": "R-HSA-73769.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Loss of Rrn3 from RNA Polymerase I promoter escape complex"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "dissociation",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 74986,
+      "displayName": "Elongation of pre-rRNA transcript",
+      "stId": "R-HSA-74986",
+      "stIdVersion": "R-HSA-74986.7",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Elongation of pre-rRNA transcript"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    }
+  ]
+}

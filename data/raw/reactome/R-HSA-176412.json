@@ -1,0 +1,710 @@
+{
+  "pathway_id": "R-HSA-176412",
+  "details": {
+    "dbId": 176412,
+    "displayName": "Phosphorylation of the APC/C",
+    "stId": "R-HSA-176412",
+    "stIdVersion": "R-HSA-176412.4",
+    "created": {
+      "dbId": 176411,
+      "displayName": "Matthews, L, 2006-03-07 23:42:05",
+      "dateTime": "2006-03-08 04:42:05",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 12838712,
+      "displayName": "Weiser, Joel, 2025-10-24",
+      "dateTime": "2025-10-24 18:04:13",
+      "note": "BioModels reference database creation",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "Phosphorylation of the APC/C"
+    ],
+    "releaseDate": "2006-04-24",
+    "speciesName": "Homo sapiens",
+    "crossReference": [
+      {
+        "dbId": 12838790,
+        "displayName": "BioModels Database:BIOMD0000000186",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000186",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000186",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838792,
+        "displayName": "BioModels Database:BIOMD0000000187",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000187",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000187",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 176814,
+        "displayName": "Activation of APC/C and APC/C:Cdc20 mediated degradation of mitotic proteins",
+        "stId": "R-HSA-176814",
+        "stIdVersion": "R-HSA-176814.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 5,
+        "name": [
+          "Activation of APC/C and APC/C:Cdc20 mediated degradation of mitotic proteins"
+        ],
+        "releaseDate": "2005-04-11",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 174118,
+            "displayName": "The anaphase-promoting complex: a key factor in the regulation of cell cycle",
+            "title": "The anaphase-promoting complex: a key factor in the regulation of cell cycle",
+            "journal": "Oncogene",
+            "pages": "314-25",
+            "pubMedIdentifier": 15678131,
+            "volume": 24,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15678131",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2014-12-08",
+        "hasEvent": [
+          176412
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 3446115,
+      "displayName": "regulation of mitotic cell cycle phase transition",
+      "accession": "1901990",
+      "databaseName": "GO",
+      "definition": "Any process that modulates the frequency, rate or extent of mitotic cell cycle phase transition.",
+      "name": "regulation of mitotic cell cycle phase transition",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:1901990",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 174245,
+        "displayName": "Mitotic regulation of the APC activator proteins CDC20 and CDH1",
+        "title": "Mitotic regulation of the APC activator proteins CDC20 and CDH1",
+        "journal": "Mol Biol Cell",
+        "pages": "1555-69",
+        "pubMedIdentifier": 10793135,
+        "volume": 11,
+        "year": 2000,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/10793135",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 11023736,
+        "displayName": "Phosphorylation of the APC/C",
+        "stId": "R-DDI-176412",
+        "stIdVersion": "R-DDI-176412.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Phosphorylation of the APC/C"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          176412
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10886313,
+        "displayName": "Phosphorylation of the APC/C",
+        "stId": "R-DME-176412",
+        "stIdVersion": "R-DME-176412.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Phosphorylation of the APC/C"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          176412
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10801640,
+        "displayName": "Phosphorylation of the APC/C",
+        "stId": "R-GGA-176412",
+        "stIdVersion": "R-GGA-176412.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Phosphorylation of the APC/C"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          176412
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10705533,
+        "displayName": "Phosphorylation of the APC/C",
+        "stId": "R-XTR-176412",
+        "stIdVersion": "R-XTR-176412.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Phosphorylation of the APC/C"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          176412
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10625165,
+        "displayName": "Phosphorylation of the APC/C",
+        "stId": "R-DRE-176412",
+        "stIdVersion": "R-DRE-176412.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Phosphorylation of the APC/C"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          176412
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10533894,
+        "displayName": "Phosphorylation of the APC/C",
+        "stId": "R-SSC-176412",
+        "stIdVersion": "R-SSC-176412.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Phosphorylation of the APC/C"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          176412
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10421803,
+        "displayName": "Phosphorylation of the APC/C",
+        "stId": "R-BTA-176412",
+        "stIdVersion": "R-BTA-176412.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Phosphorylation of the APC/C"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          176412
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10308332,
+        "displayName": "Phosphorylation of the APC/C",
+        "stId": "R-CFA-176412",
+        "stIdVersion": "R-CFA-176412.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Phosphorylation of the APC/C"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          176412
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10202367,
+        "displayName": "Phosphorylation of the APC/C",
+        "stId": "R-RNO-176412",
+        "stIdVersion": "R-RNO-176412.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Phosphorylation of the APC/C"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          176412
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10086955,
+        "displayName": "Phosphorylation of the APC/C",
+        "stId": "R-MMU-176412",
+        "stIdVersion": "R-MMU-176412.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Phosphorylation of the APC/C"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          176412
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 177300,
+        "displayName": "Peters, JM, 2006-03-27 22:55:09",
+        "dateTime": "2006-03-28 03:55:09",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 176410,
+        "displayName": "Phosphorylation of APC subunits is required for Cdc20 mediat...",
+        "text": "Phosphorylation of APC subunits is required for Cdc20 mediated activation by of the APC/C at the metaphase anaphase transition (Kramer et al., 2000). While the kinases responsible for phosphorylation in vivo have not been determined with certainty,  both Plk1 and Cyclin B:Cdc2 have been implicated in this process.",
+        "literatureReference": [
+          174245
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "hasEvent": [
+      {
+        "dbId": 174119,
+        "displayName": "Free APC/C phosphorylated by Plk1",
+        "stId": "R-HSA-174119",
+        "stIdVersion": "R-HSA-174119.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Free APC/C phosphorylated by Plk1"
+        ],
+        "releaseDate": "2005-09-26",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          176412
+        ],
+        "literatureReference": [
+          {
+            "dbId": 174065,
+            "displayName": "Mitotic regulation of the human anaphase-promoting complex by phosphorylation",
+            "title": "Mitotic regulation of the human anaphase-promoting complex by phosphorylation",
+            "journal": "EMBO J",
+            "pages": "6598-609",
+            "pubMedIdentifier": 14657031,
+            "volume": 22,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14657031",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 174066,
+            "displayName": "The cyclin-ubiquitin ligase activity of cyclosome/APC is jointly activated by protein kinases Cdk1-cyclin B and Plk",
+            "title": "The cyclin-ubiquitin ligase activity of cyclosome/APC is jointly activated by protein kinases Cdk1-cyclin B and Plk",
+            "journal": "J Biol Chem",
+            "pages": "15552-7",
+            "pubMedIdentifier": 11859075,
+            "volume": 277,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11859075",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 174132,
+        "displayName": "Free APC/C phosphorylated by Cyclin B:Cdc2",
+        "stId": "R-HSA-174132",
+        "stIdVersion": "R-HSA-174132.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Free APC/C phosphorylated by Cyclin B:Cdc2"
+        ],
+        "releaseDate": "2005-04-11",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          176412
+        ],
+        "literatureReference": [
+          174065,
+          174066
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": [
+    {
+      "dbId": 174119,
+      "displayName": "Free APC/C phosphorylated by Plk1",
+      "stId": "R-HSA-174119",
+      "stIdVersion": "R-HSA-174119.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Free APC/C phosphorylated by Plk1"
+      ],
+      "releaseDate": "2005-09-26",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 176412,
+          "displayName": "Phosphorylation of the APC/C",
+          "stId": "R-HSA-176412",
+          "stIdVersion": "R-HSA-176412.4",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "Phosphorylation of the APC/C"
+          ],
+          "releaseDate": "2006-04-24",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "hasEvent": [
+            174119,
+            {
+              "dbId": 174132,
+              "displayName": "Free APC/C phosphorylated by Cyclin B:Cdc2",
+              "stId": "R-HSA-174132",
+              "stIdVersion": "R-HSA-174132.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Free APC/C phosphorylated by Cyclin B:Cdc2"
+              ],
+              "releaseDate": "2005-04-11",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                176412
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    174132
+  ]
+}

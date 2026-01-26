@@ -1010,5 +1010,839 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 9821412,
+      "displayName": "PAXIP1:PAGR1 complex, NCOA6 and KDM6A bind MLL3 complex",
+      "stId": "R-HSA-9821412",
+      "stIdVersion": "R-HSA-9821412.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "PAXIP1:PAGR1 complex, NCOA6 and KDM6A bind MLL3 complex"
+      ],
+      "releaseDate": "2023-03-29",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 9818564,
+          "displayName": "Epigenetic regulation of gene expression by MLL3 and MLL4 complexes",
+          "stId": "R-HSA-9818564",
+          "stIdVersion": "R-HSA-9818564.2",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 4,
+          "name": [
+            "Epigenetic regulation of gene expression by MLL3 and MLL4 complexes"
+          ],
+          "releaseDate": "2024-09-11",
+          "releaseStatus": "UPDATED",
+          "speciesName": "Homo sapiens",
+          "doi": "10.3180/R-HSA-9818564.2",
+          "hasDiagram": true,
+          "hasEHLD": false,
+          "hasEvent": [
+            {
+              "dbId": 9821395,
+              "displayName": "PAXIP1 binds PAGR1",
+              "stId": "R-HSA-9821395",
+              "stIdVersion": "R-HSA-9821395.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "PAXIP1 binds PAGR1"
+              ],
+              "releaseDate": "2023-03-29",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9818564
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            9821412,
+            {
+              "dbId": 9821410,
+              "displayName": "PAXIP1:PAGR1 complex, NCOA6 and KDM6A bind MLL4 complex",
+              "stId": "R-HSA-9821410",
+              "stIdVersion": "R-HSA-9821410.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "PAXIP1:PAGR1 complex, NCOA6 and KDM6A bind MLL4 complex"
+              ],
+              "releaseDate": "2023-03-29",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9818564
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9851695,
+              "displayName": "Epigenetic regulation of adipogenesis genes by MLL3 and MLL4 complexes",
+              "stId": "R-HSA-9851695",
+              "stIdVersion": "R-HSA-9851695.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 3,
+              "name": [
+                "Epigenetic regulation of adipogenesis genes by MLL3 and MLL4 complexes"
+              ],
+              "releaseDate": "2024-09-11",
+              "releaseStatus": "UPDATED",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9818564
+              ],
+              "doi": "10.3180/R-HSA-9851695.2",
+              "hasDiagram": false,
+              "hasEHLD": false,
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    9821395,
+    9821410,
+    9851695,
+    {
+      "dbId": 9841922,
+      "displayName": "MLL4 and MLL3 complexes regulate expression of PPARG target genes in adipogenesis and hepatic steatosis",
+      "stId": "R-HSA-9841922",
+      "stIdVersion": "R-HSA-9841922.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "MLL4 and MLL3 complexes regulate expression of PPARG target genes in adipogenesis and hepatic steatosis"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 9843112,
+      "displayName": "PPARG binds RXRA",
+      "stId": "R-HSA-9843112",
+      "stIdVersion": "R-HSA-9843112.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PPARG binds RXRA"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9843115,
+      "displayName": "Unliganded PPARG:RXRA heterodimer recruits corepressors to target gene loci",
+      "stId": "R-HSA-9843115",
+      "stIdVersion": "R-HSA-9843115.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Unliganded PPARG:RXRA heterodimer recruits corepressors to target gene loci"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9843117,
+      "displayName": "Corepressors are released from liganded PPARG:RXRA heterodimer",
+      "stId": "R-HSA-9843117",
+      "stIdVersion": "R-HSA-9843117.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Corepressors are released from liganded PPARG:RXRA heterodimer"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9843116,
+      "displayName": "PPARG2 transcription is stimulated by PPARG2:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9843116",
+      "stIdVersion": "R-HSA-9843116.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PPARG2 transcription is stimulated by PPARG2:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9842028,
+      "displayName": "ABL1 binds PPARG2",
+      "stId": "R-HSA-9842028",
+      "stIdVersion": "R-HSA-9842028.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ABL1 binds PPARG2"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9859119,
+      "displayName": "PDK4 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9859119",
+      "stIdVersion": "R-HSA-9859119.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PDK4 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9843119,
+      "displayName": "MLL4-ASCOM,(MLL3-ASCOM) complex is recruited to ligand- and coactivator-bound PPARG:RXRA heterodimer",
+      "stId": "R-HSA-9843119",
+      "stIdVersion": "R-HSA-9843119.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "MLL4-ASCOM,(MLL3-ASCOM) complex is recruited to ligand- and coactivator-bound PPARG:RXRA heterodimer"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9859182,
+      "displayName": "LPL gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9859182",
+      "stIdVersion": "R-HSA-9859182.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "LPL gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9843118,
+      "displayName": "RXRA binds ligands",
+      "stId": "R-HSA-9843118",
+      "stIdVersion": "R-HSA-9843118.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "RXRA binds ligands"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9856486,
+      "displayName": "CEBPA gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9856486",
+      "stIdVersion": "R-HSA-9856486.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "CEBPA gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9859005,
+      "displayName": "PEX11A gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9859005",
+      "stIdVersion": "R-HSA-9859005.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PEX11A gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9854141,
+      "displayName": "GPAM gene expression is stimulated by PPARG2:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9854141",
+      "stIdVersion": "R-HSA-9854141.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "GPAM gene expression is stimulated by PPARG2:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9859196,
+      "displayName": "PLIN2 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9859196",
+      "stIdVersion": "R-HSA-9859196.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PLIN2 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9843900,
+      "displayName": "FABP4 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9843900",
+      "stIdVersion": "R-HSA-9843900.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "FABP4 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9859007,
+      "displayName": "PLIN1 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9859007",
+      "stIdVersion": "R-HSA-9859007.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PLIN1 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9842815,
+      "displayName": "PPARG binds ligands",
+      "stId": "R-HSA-9842815",
+      "stIdVersion": "R-HSA-9842815.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PPARG binds ligands"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9854142,
+      "displayName": "ELOVL5 gene expression is stimulated by PPARG2:RXRA:MLL4(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9854142",
+      "stIdVersion": "R-HSA-9854142.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "ELOVL5 gene expression is stimulated by PPARG2:RXRA:MLL4(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9859121,
+      "displayName": "ANGPTL4 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9859121",
+      "stIdVersion": "R-HSA-9859121.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "ANGPTL4 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9843121,
+      "displayName": "MLL4-ASCOM, (MLL3-ASCOM) complex monomethylates nucleosomes at PPARG:RXRA-bound enhancers",
+      "stId": "R-HSA-9843121",
+      "stIdVersion": "R-HSA-9843121.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "MLL4-ASCOM, (MLL3-ASCOM) complex monomethylates nucleosomes at PPARG:RXRA-bound enhancers"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9854128,
+      "displayName": "ACSS3 gene expression is stimulated by PPARG2:RXRA:MLL4(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9854128",
+      "stIdVersion": "R-HSA-9854128.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "ACSS3 gene expression is stimulated by PPARG2:RXRA:MLL4(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9843120,
+      "displayName": "Coactivators are recruited to liganded PPARG:RXRA heterodimer",
+      "stId": "R-HSA-9843120",
+      "stIdVersion": "R-HSA-9843120.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Coactivators are recruited to liganded PPARG:RXRA heterodimer"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "uncertain",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9854130,
+      "displayName": "THRSP gene expression is stimulated by PPARG2:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9854130",
+      "stIdVersion": "R-HSA-9854130.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "THRSP gene expression is stimulated by PPARG2:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9843122,
+      "displayName": "PPARG:RXRA heterodimer binds target gene loci",
+      "stId": "R-HSA-9843122",
+      "stIdVersion": "R-HSA-9843122.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PPARG:RXRA heterodimer binds target gene loci"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9859188,
+      "displayName": "ACSL1 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9859188",
+      "stIdVersion": "R-HSA-9859188.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "ACSL1 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9859273,
+      "displayName": "MGLL gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9859273",
+      "stIdVersion": "R-HSA-9859273.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "MGLL gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9859082,
+      "displayName": "PNPLA2 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9859082",
+      "stIdVersion": "R-HSA-9859082.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PNPLA2 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9851530,
+      "displayName": "CD36 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9851530",
+      "stIdVersion": "R-HSA-9851530.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "CD36 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9859084,
+      "displayName": "AGPAT2 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9859084",
+      "stIdVersion": "R-HSA-9859084.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "AGPAT2 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9851534,
+      "displayName": "CIDEC gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9851534",
+      "stIdVersion": "R-HSA-9851534.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "CIDEC gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9841924,
+      "displayName": "ABL1 phosphorylates PPARG2",
+      "stId": "R-HSA-9841924",
+      "stIdVersion": "R-HSA-9841924.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ABL1 phosphorylates PPARG2"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9859206,
+      "displayName": "PLIN4 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9859206",
+      "stIdVersion": "R-HSA-9859206.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PLIN4 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9859334,
+      "displayName": "LPIN1 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9859334",
+      "stIdVersion": "R-HSA-9859334.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "LPIN1 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9859291,
+      "displayName": "DGAT2 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9859291",
+      "stIdVersion": "R-HSA-9859291.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "DGAT2 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9851539,
+      "displayName": "SCD gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9851539",
+      "stIdVersion": "R-HSA-9851539.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "SCD gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9856211,
+      "displayName": "ADIPOQ gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9856211",
+      "stIdVersion": "R-HSA-9856211.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "ADIPOQ gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9843219,
+      "displayName": "PHLDA1 binds PPARG",
+      "stId": "R-HSA-9843219",
+      "stIdVersion": "R-HSA-9843219.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PHLDA1 binds PPARG"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9859223,
+      "displayName": "LIPE gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9859223",
+      "stIdVersion": "R-HSA-9859223.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "LIPE gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    }
+  ]
 }

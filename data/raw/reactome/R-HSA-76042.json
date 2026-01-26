@@ -1,0 +1,1293 @@
+{
+  "pathway_id": "R-HSA-76042",
+  "details": {
+    "dbId": 76042,
+    "displayName": "RNA Polymerase II Transcription Initiation And Promoter Clearance",
+    "stId": "R-HSA-76042",
+    "stIdVersion": "R-HSA-76042.5",
+    "created": {
+      "dbId": 75986,
+      "displayName": "Kornblihtt, AR, Proudfoot, NJ, 2003-09-11 12:45:33",
+      "dateTime": "2003-09-11 16:45:33",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 11082479,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 09:17:55",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 3,
+    "name": [
+      "RNA Polymerase II Transcription Initiation And Promoter Clearance"
+    ],
+    "releaseDate": "2004-07-06",
+    "speciesName": "Homo sapiens",
+    "compartment": [
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 73857,
+        "displayName": "RNA Polymerase II Transcription",
+        "stId": "R-HSA-73857",
+        "stIdVersion": "R-HSA-73857.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 7,
+        "name": [
+          "RNA Polymerase II Transcription"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 9027356,
+            "displayName": "Structure and function of RNA polymerase II",
+            "title": "Structure and function of RNA polymerase II",
+            "journal": "Adv. Protein Chem.",
+            "pages": "1-42",
+            "pubMedIdentifier": 14969722,
+            "volume": 67,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14969722",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/REACT_1366.1",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2023-03-29",
+        "hasEvent": [
+          76042
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "literatureReference": [
+      {
+        "dbId": 9027350,
+        "displayName": "Promoter clearance by RNA polymerase II",
+        "title": "Promoter clearance by RNA polymerase II",
+        "journal": "Biochim. Biophys. Acta",
+        "pages": "63-8",
+        "pubMedIdentifier": 22982364,
+        "volume": 1829,
+        "year": 2013,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/22982364",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 11101991,
+        "displayName": "RNA Polymerase II Transcription Initiation And Promoter Clearance",
+        "stId": "R-PFA-76042",
+        "stIdVersion": "R-PFA-76042.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "RNA Polymerase II Transcription Initiation And Promoter Clearance"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Plasmodium falciparum",
+        "inferredFrom": [
+          76042
+        ],
+        "species": [
+          {
+            "dbId": 170928,
+            "displayName": "Plasmodium falciparum",
+            "name": [
+              "Plasmodium falciparum",
+              "malaria parasite P. falciparum"
+            ],
+            "taxId": "5833",
+            "abbreviation": "PFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11080675,
+        "displayName": "RNA Polymerase II Transcription Initiation And Promoter Clearance",
+        "stId": "R-SCE-76042",
+        "stIdVersion": "R-SCE-76042.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "RNA Polymerase II Transcription Initiation And Promoter Clearance"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          76042
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11052506,
+        "displayName": "RNA Polymerase II Transcription Initiation And Promoter Clearance",
+        "stId": "R-SPO-76042",
+        "stIdVersion": "R-SPO-76042.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "RNA Polymerase II Transcription Initiation And Promoter Clearance"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          76042
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11023360,
+        "displayName": "RNA Polymerase II Transcription Initiation And Promoter Clearance",
+        "stId": "R-DDI-76042",
+        "stIdVersion": "R-DDI-76042.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "RNA Polymerase II Transcription Initiation And Promoter Clearance"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          76042
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10968190,
+        "displayName": "RNA Polymerase II Transcription Initiation And Promoter Clearance",
+        "stId": "R-CEL-76042",
+        "stIdVersion": "R-CEL-76042.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "RNA Polymerase II Transcription Initiation And Promoter Clearance"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          76042
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10885795,
+        "displayName": "RNA Polymerase II Transcription Initiation And Promoter Clearance",
+        "stId": "R-DME-76042",
+        "stIdVersion": "R-DME-76042.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "RNA Polymerase II Transcription Initiation And Promoter Clearance"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          76042
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10801052,
+        "displayName": "RNA Polymerase II Transcription Initiation And Promoter Clearance",
+        "stId": "R-GGA-76042",
+        "stIdVersion": "R-GGA-76042.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "RNA Polymerase II Transcription Initiation And Promoter Clearance"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          76042
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10704969,
+        "displayName": "RNA Polymerase II Transcription Initiation And Promoter Clearance",
+        "stId": "R-XTR-76042",
+        "stIdVersion": "R-XTR-76042.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "RNA Polymerase II Transcription Initiation And Promoter Clearance"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          76042
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10624575,
+        "displayName": "RNA Polymerase II Transcription Initiation And Promoter Clearance",
+        "stId": "R-DRE-76042",
+        "stIdVersion": "R-DRE-76042.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "RNA Polymerase II Transcription Initiation And Promoter Clearance"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          76042
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10533236,
+        "displayName": "RNA Polymerase II Transcription Initiation And Promoter Clearance",
+        "stId": "R-SSC-76042",
+        "stIdVersion": "R-SSC-76042.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "RNA Polymerase II Transcription Initiation And Promoter Clearance"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          76042
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10421143,
+        "displayName": "RNA Polymerase II Transcription Initiation And Promoter Clearance",
+        "stId": "R-BTA-76042",
+        "stIdVersion": "R-BTA-76042.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "RNA Polymerase II Transcription Initiation And Promoter Clearance"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          76042
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10307712,
+        "displayName": "RNA Polymerase II Transcription Initiation And Promoter Clearance",
+        "stId": "R-CFA-76042",
+        "stIdVersion": "R-CFA-76042.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "RNA Polymerase II Transcription Initiation And Promoter Clearance"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          76042
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10201697,
+        "displayName": "RNA Polymerase II Transcription Initiation And Promoter Clearance",
+        "stId": "R-RNO-76042",
+        "stIdVersion": "R-RNO-76042.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "RNA Polymerase II Transcription Initiation And Promoter Clearance"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          76042
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10086285,
+        "displayName": "RNA Polymerase II Transcription Initiation And Promoter Clearance",
+        "stId": "R-MMU-76042",
+        "stIdVersion": "R-MMU-76042.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "RNA Polymerase II Transcription Initiation And Promoter Clearance"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          76042
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 9027346,
+        "displayName": "The transcription cycle is divided in three major phases: in...",
+        "text": "The transcription cycle is divided in three major phases: initiation, elongation, and termination. Transcription initiation include promoter DNA binding, DNA melting, and initial synthesis of short RNA transcripts. Many changes must occur to the RNA polymerase II (pol II) transcription complex as it makes the transition from initiation into transcript elongation. During this intermediate phase of transcription, contact with initiation factors is lost and stable association with the nascent transcript is established. These changes collectively comprise promoter clearance.",
+        "literatureReference": [
+          9027350
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9775471,
+        "displayName": "Update Tracker - [Pathway:76042] RNA Polymerase II Transcription Initiation And Promoter Clearance - v79:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          76042
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9784418,
+        "displayName": "Update Tracker - [Pathway:76042] RNA Polymerase II Transcription Initiation And Promoter Clearance - v54:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          76042
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9783218,
+        "displayName": "Update Tracker - [Pathway:76042] RNA Polymerase II Transcription Initiation And Promoter Clearance - v57:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          76042
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9786524,
+        "displayName": "Update Tracker - [Pathway:76042] RNA Polymerase II Transcription Initiation And Promoter Clearance - v49:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          76042
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9782556,
+        "displayName": "Update Tracker - [Pathway:76042] RNA Polymerase II Transcription Initiation And Promoter Clearance - v59:[updateContainedRLE, updateIndirectRLE]",
+        "action": [
+          "updateContainedRLE",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          76042
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9780198,
+        "displayName": "Update Tracker - [Pathway:76042] RNA Polymerase II Transcription Initiation And Promoter Clearance - v63:[addLiteratureReference, addSummation]",
+        "action": [
+          "addLiteratureReference",
+          "addSummation"
+        ],
+        "updatedInstance": [
+          76042
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9784755,
+        "displayName": "Update Tracker - [Pathway:76042] RNA Polymerase II Transcription Initiation And Promoter Clearance - v53:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          76042
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9779064,
+        "displayName": "Update Tracker - [Pathway:76042] RNA Polymerase II Transcription Initiation And Promoter Clearance - v66:[updateContainedPathway, updateIndirectRLE]",
+        "action": [
+          "updateContainedPathway",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          76042
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9789773,
+        "displayName": "Update Tracker - [Pathway:76042] RNA Polymerase II Transcription Initiation And Promoter Clearance - v37:[updateContainedPathway, updateContainedRLE, updateIndirectRLE]",
+        "action": [
+          "updateContainedPathway",
+          "updateContainedRLE",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          76042
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2021-12-08",
+    "hasEvent": [
+      {
+        "dbId": 75949,
+        "displayName": "RNA Polymerase II Promoter Opening: First Transition",
+        "stId": "R-HSA-75949",
+        "stIdVersion": "R-HSA-75949.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "RNA Polymerase II Promoter Opening: First Transition"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          76042
+        ],
+        "literatureReference": [
+          {
+            "dbId": 111272,
+            "displayName": "Reconstitution of the transcription factor TFIIH: assignment of functions for the three enzymatic subunits, XPB, XPD, and cdk7",
+            "title": "Reconstitution of the transcription factor TFIIH: assignment of functions for the three enzymatic subunits, XPB, XPD, and cdk7",
+            "journal": "Mol Cell",
+            "pages": "87-95",
+            "pubMedIdentifier": 10024882,
+            "volume": 3,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10024882",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 111273,
+            "displayName": "Mechanism of RNA polymerase II--specific initiation of transcription in vitro: ATP requirement and uncapped runoff transcripts.",
+            "title": "Mechanism of RNA polymerase II--specific initiation of transcription in vitro: ATP requirement and uncapped runoff transcripts.",
+            "journal": "Cell",
+            "pages": "877-86",
+            "pubMedIdentifier": 7151173,
+            "volume": 29,
+            "year": 1983,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7151173",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 111270,
+            "displayName": "DNA topology and a minimal set of basal factors for transcription by RNA polymerase II.",
+            "title": "DNA topology and a minimal set of basal factors for transcription by RNA polymerase II.",
+            "journal": "Cell",
+            "pages": "533-40",
+            "pubMedIdentifier": 8490964,
+            "volume": 73,
+            "year": 1993,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8490964",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 111271,
+            "displayName": "Peeling by binding or twisting by cranking: models for promoter opening and transcription initiation by RNA polymerase II.",
+            "title": "Peeling by binding or twisting by cranking: models for promoter opening and transcription initiation by RNA polymerase II.",
+            "journal": "Bioessays",
+            "pages": "316-26",
+            "pubMedIdentifier": 10723029,
+            "volume": 22,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10723029",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 110388,
+            "displayName": "Transcription factors IIE and IIH and ATP hydrolysis direct promoter clearance by RNA polymerase II.",
+            "title": "Transcription factors IIE and IIH and ATP hydrolysis direct promoter clearance by RNA polymerase II.",
+            "journal": "Cell",
+            "pages": "145-56",
+            "pubMedIdentifier": 8156590,
+            "volume": 77,
+            "year": 1994,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8156590",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 111269,
+            "displayName": "Polymerase II promoter activation: closed complex formation and ATP-driven start site opening.",
+            "title": "Polymerase II promoter activation: closed complex formation and ATP-driven start site opening.",
+            "journal": "Science",
+            "pages": "450-3",
+            "pubMedIdentifier": 1310361,
+            "volume": 255,
+            "year": 1992,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/1310361",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 110387,
+            "displayName": "Three transitions in the RNA polymerase II transcription complex during initiation.",
+            "title": "Three transitions in the RNA polymerase II transcription complex during initiation.",
+            "journal": "EMBO J",
+            "pages": "7468-80",
+            "pubMedIdentifier": 9405375,
+            "volume": 16,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9405375",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 110385,
+            "displayName": "The general transcription factors of RNA polymerase II.",
+            "title": "The general transcription factors of RNA polymerase II.",
+            "journal": "Genes Dev",
+            "pages": "2657-83",
+            "pubMedIdentifier": 8946909,
+            "volume": 10,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8946909",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 75953,
+        "displayName": "RNA Polymerase II Transcription Initiation",
+        "stId": "R-HSA-75953",
+        "stIdVersion": "R-HSA-75953.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Transcription Initiation"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          76042
+        ],
+        "literatureReference": [
+          110387,
+          {
+            "dbId": 111262,
+            "displayName": "Translocation after synthesis of a four-nucleotide RNA commits RNA polymerase II to promoter escape.",
+            "title": "Translocation after synthesis of a four-nucleotide RNA commits RNA polymerase II to promoter escape.",
+            "journal": "Mol Cell Biol",
+            "pages": "762-73",
+            "pubMedIdentifier": 11784853,
+            "volume": 22,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11784853",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 110394,
+            "displayName": "Abortive initiation by RNA polymerase II in vitro at the adenovirus 2 major late promoter.",
+            "title": "Abortive initiation by RNA polymerase II in vitro at the adenovirus 2 major late promoter.",
+            "journal": "J Biol Chem",
+            "pages": "14990-7",
+            "pubMedIdentifier": 3667620,
+            "volume": 262,
+            "year": 1987,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/3667620",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 110389,
+            "displayName": "Recycling of the general transcription factors during RNA polymerase II transcription.",
+            "title": "Recycling of the general transcription factors during RNA polymerase II transcription.",
+            "journal": "Genes Dev",
+            "pages": "1479-90",
+            "pubMedIdentifier": 7601352,
+            "volume": 9,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7601352",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 110384,
+            "displayName": "Opening of an RNA polymerase II promoter occurs in two distinct steps and requires the basal transcription factors IIE and IIH.",
+            "title": "Opening of an RNA polymerase II promoter occurs in two distinct steps and requires the basal transcription factors IIE and IIH.",
+            "journal": "EMBO J",
+            "pages": "1666-77",
+            "pubMedIdentifier": 8612591,
+            "volume": 15,
+            "year": 1996,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8612591",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-12-08",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 73776,
+        "displayName": "RNA Polymerase II Promoter Escape",
+        "stId": "R-HSA-73776",
+        "stIdVersion": "R-HSA-73776.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Promoter Escape"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          76042
+        ],
+        "literatureReference": [
+          110387
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-12-08",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": [
+    {
+      "dbId": 75953,
+      "displayName": "RNA Polymerase II Transcription Initiation",
+      "stId": "R-HSA-75953",
+      "stIdVersion": "R-HSA-75953.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "RNA Polymerase II Transcription Initiation"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 76042,
+          "displayName": "RNA Polymerase II Transcription Initiation And Promoter Clearance",
+          "stId": "R-HSA-76042",
+          "stIdVersion": "R-HSA-76042.5",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 3,
+          "name": [
+            "RNA Polymerase II Transcription Initiation And Promoter Clearance"
+          ],
+          "releaseDate": "2004-07-06",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2021-12-08",
+          "hasEvent": [
+            {
+              "dbId": 75949,
+              "displayName": "RNA Polymerase II Promoter Opening: First Transition",
+              "stId": "R-HSA-75949",
+              "stIdVersion": "R-HSA-75949.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "RNA Polymerase II Promoter Opening: First Transition"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                76042
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            75953,
+            {
+              "dbId": 73776,
+              "displayName": "RNA Polymerase II Promoter Escape",
+              "stId": "R-HSA-73776",
+              "stIdVersion": "R-HSA-73776.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "RNA Polymerase II Promoter Escape"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                76042
+              ],
+              "hasDiagram": false,
+              "hasEHLD": false,
+              "lastUpdatedDate": "2021-12-08",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2021-12-08",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 75861,
+      "displayName": "NTP Binds Active Site of RNA Polymerase II",
+      "stId": "R-HSA-75861",
+      "stIdVersion": "R-HSA-75861.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "NTP Binds Active Site of RNA Polymerase II"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 75864,
+      "displayName": "Newly Formed Phosphodiester Bond Stabilized and PPi Released",
+      "stId": "R-HSA-75864",
+      "stIdVersion": "R-HSA-75864.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Newly Formed Phosphodiester Bond Stabilized and PPi Released"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "dissociation",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 75866,
+      "displayName": "Nucleophillic Attack by 3'-hydroxyl Oxygen of nascent transcript on the Alpha Phosphate of NTP",
+      "stId": "R-HSA-75866",
+      "stIdVersion": "R-HSA-75866.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Nucleophillic Attack by 3'-hydroxyl Oxygen of nascent transcript on the Alpha Phosphate of NTP"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    73776,
+    {
+      "dbId": 75873,
+      "displayName": "Addition of Nucleotides 5 through 9 on the growing Transcript",
+      "stId": "R-HSA-75873",
+      "stIdVersion": "R-HSA-75873.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Addition of Nucleotides 5 through 9 on the growing Transcript"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 76576,
+      "displayName": "Addition of nucleotides 10 and 11 on the growing transcript: Third Transition",
+      "stId": "R-HSA-76576",
+      "stIdVersion": "R-HSA-76576.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Addition of nucleotides 10 and 11 on the growing transcript: Third Transition"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 111264,
+      "displayName": "Addition of nucleotides between position +11 and +30",
+      "stId": "R-HSA-111264",
+      "stIdVersion": "R-HSA-111264.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Addition of nucleotides between position +11 and +30"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9613494,
+      "displayName": "Unwinding of DNA for the Nascent Transcript: Second Transition",
+      "stId": "R-HSA-9613494",
+      "stIdVersion": "R-HSA-9613494.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Unwinding of DNA for the Nascent Transcript: Second Transition"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "uncertain",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9613497,
+      "displayName": "Unwinding DNA for the nascent transcript",
+      "stId": "R-HSA-9613497",
+      "stIdVersion": "R-HSA-9613497.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Unwinding DNA for the nascent transcript"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "uncertain",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 75850,
+      "displayName": "Addition of the third nucleotide on the nascent transcript",
+      "stId": "R-HSA-75850",
+      "stIdVersion": "R-HSA-75850.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Addition of the third nucleotide on the nascent transcript"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 75869,
+      "displayName": "Addition of the fourth nucleotide on the Nascent Transcript: Second Transition",
+      "stId": "R-HSA-75869",
+      "stIdVersion": "R-HSA-75869.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Addition of the fourth nucleotide on the Nascent Transcript: Second Transition"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    75949
+  ]
+}

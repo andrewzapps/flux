@@ -1709,5 +1709,642 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 8962039,
+      "displayName": "TK1 gene expression is stimulated by E2F1",
+      "stId": "R-HSA-8962039",
+      "stIdVersion": "R-HSA-8962039.5",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "TK1 gene expression is stimulated by E2F1"
+      ],
+      "releaseDate": "2009-09-30",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 69205,
+          "displayName": "G1/S-Specific Transcription",
+          "stId": "R-HSA-69205",
+          "stIdVersion": "R-HSA-69205.5",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "G1/S-Specific Transcription"
+          ],
+          "releaseDate": "2009-09-30",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2019-03-25",
+          "hasEvent": [
+            {
+              "dbId": 8961620,
+              "displayName": "E2F1 binds the CDC6 gene promoter",
+              "stId": "R-HSA-8961620",
+              "stIdVersion": "R-HSA-8961620.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "E2F1 binds the CDC6 gene promoter"
+              ],
+              "releaseDate": "2009-09-30",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                69205
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 8961619,
+              "displayName": "CDC6 gene expression is stimulated by E2F1 and repressed by the DREAM complex",
+              "stId": "R-HSA-8961619",
+              "stIdVersion": "R-HSA-8961619.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "CDC6 gene expression is stimulated by E2F1 and repressed by the DREAM complex"
+              ],
+              "releaseDate": "2009-09-30",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                69205
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 8961636,
+              "displayName": "E2F1 binds the POLA1 gene promoter",
+              "stId": "R-HSA-8961636",
+              "stIdVersion": "R-HSA-8961636.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "E2F1 binds the POLA1 gene promoter"
+              ],
+              "releaseDate": "2009-09-30",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                69205
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 8961632,
+              "displayName": "POLA1 gene transcription is stimulated by E2F1",
+              "stId": "R-HSA-8961632",
+              "stIdVersion": "R-HSA-8961632.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "POLA1 gene transcription is stimulated by E2F1"
+              ],
+              "releaseDate": "2009-09-30",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                69205
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 8961651,
+              "displayName": "E2F1 binds the PCNA gene promoter",
+              "stId": "R-HSA-8961651",
+              "stIdVersion": "R-HSA-8961651.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "E2F1 binds the PCNA gene promoter"
+              ],
+              "releaseDate": "2009-09-30",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                69205
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 8961665,
+              "displayName": "PCNA gene expression is stimulated by E2F1 and repressed by the DREAM complex",
+              "stId": "R-HSA-8961665",
+              "stIdVersion": "R-HSA-8961665.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "PCNA gene expression is stimulated by E2F1 and repressed by the DREAM complex"
+              ],
+              "releaseDate": "2009-09-30",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                69205
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 8961671,
+              "displayName": "E2F1 binds the ORC1 gene promoter",
+              "stId": "R-HSA-8961671",
+              "stIdVersion": "R-HSA-8961671.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "E2F1 binds the ORC1 gene promoter"
+              ],
+              "releaseDate": "2009-09-30",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                69205
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 8961678,
+              "displayName": "ORC1 gene expression is stimulated by E2F1",
+              "stId": "R-HSA-8961678",
+              "stIdVersion": "R-HSA-8961678.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "ORC1 gene expression is stimulated by E2F1"
+              ],
+              "releaseDate": "2009-09-30",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                69205
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 8961688,
+              "displayName": "E2F1 binds the FBXO5 gene promoter",
+              "stId": "R-HSA-8961688",
+              "stIdVersion": "R-HSA-8961688.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "E2F1 binds the FBXO5 gene promoter"
+              ],
+              "releaseDate": "2009-09-30",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                69205
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 8961699,
+              "displayName": "FBXO5 gene expression is stimulated by E2F1",
+              "stId": "R-HSA-8961699",
+              "stIdVersion": "R-HSA-8961699.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "FBXO5 gene expression is stimulated by E2F1"
+              ],
+              "releaseDate": "2009-09-30",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                69205
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 8961840,
+              "displayName": "E2F1 binds the CCNE1 gene promoter",
+              "stId": "R-HSA-8961840",
+              "stIdVersion": "R-HSA-8961840.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "E2F1 binds the CCNE1 gene promoter"
+              ],
+              "releaseDate": "2009-09-30",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                69205
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 8961846,
+              "displayName": "CCNE1 gene transcription is stimulated by E2F1",
+              "stId": "R-HSA-8961846",
+              "stIdVersion": "R-HSA-8961846.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "CCNE1 gene transcription is stimulated by E2F1"
+              ],
+              "releaseDate": "2009-09-30",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                69205
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 8961863,
+              "displayName": "E2F1 binds the DHFR gene promoter",
+              "stId": "R-HSA-8961863",
+              "stIdVersion": "R-HSA-8961863.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "E2F1 binds the DHFR gene promoter"
+              ],
+              "releaseDate": "2009-09-30",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                69205
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 8961874,
+              "displayName": "DHFR gene expression is stimulated by E2F1",
+              "stId": "R-HSA-8961874",
+              "stIdVersion": "R-HSA-8961874.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "DHFR gene expression is stimulated by E2F1"
+              ],
+              "releaseDate": "2009-09-30",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                69205
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 8961888,
+              "displayName": "E2F1 binds the CCNA1 gene promoter",
+              "stId": "R-HSA-8961888",
+              "stIdVersion": "R-HSA-8961888.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "E2F1 binds the CCNA1 gene promoter"
+              ],
+              "releaseDate": "2009-09-30",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                69205
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 8961895,
+              "displayName": "CCNA1 gene expression is stimulated by E2F1",
+              "stId": "R-HSA-8961895",
+              "stIdVersion": "R-HSA-8961895.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "CCNA1 gene expression is stimulated by E2F1"
+              ],
+              "releaseDate": "2009-09-30",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                69205
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 8961907,
+              "displayName": "E2F1 binds the CDC45 gene promoter",
+              "stId": "R-HSA-8961907",
+              "stIdVersion": "R-HSA-8961907.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "E2F1 binds the CDC45 gene promoter"
+              ],
+              "releaseDate": "2009-09-30",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                69205
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 8961915,
+              "displayName": "CDC45 gene expression is stimulated by E2F1",
+              "stId": "R-HSA-8961915",
+              "stIdVersion": "R-HSA-8961915.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "CDC45 gene expression is stimulated by E2F1"
+              ],
+              "releaseDate": "2009-09-30",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                69205
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 8961920,
+              "displayName": "E2F1 binds the CDK1 gene promoter",
+              "stId": "R-HSA-8961920",
+              "stIdVersion": "R-HSA-8961920.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "E2F1 binds the CDK1 gene promoter"
+              ],
+              "releaseDate": "2009-09-30",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                69205
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 8961934,
+              "displayName": "CDK1 gene expression is stimulated by E2F1 and repressed by RBL1 and RBL2",
+              "stId": "R-HSA-8961934",
+              "stIdVersion": "R-HSA-8961934.4",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "CDK1 gene expression is stimulated by E2F1 and repressed by RBL1 and RBL2"
+              ],
+              "releaseDate": "2009-09-30",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                69205
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 8961946,
+              "displayName": "E2F1 binds the CDT1 gene promoter",
+              "stId": "R-HSA-8961946",
+              "stIdVersion": "R-HSA-8961946.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "E2F1 binds the CDT1 gene promoter"
+              ],
+              "releaseDate": "2009-09-30",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                69205
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 8961952,
+              "displayName": "CDT1 gene expression is stimulated by E2F1",
+              "stId": "R-HSA-8961952",
+              "stIdVersion": "R-HSA-8961952.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "CDT1 gene expression is stimulated by E2F1"
+              ],
+              "releaseDate": "2009-09-30",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                69205
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 8961961,
+              "displayName": "E2F1 binds the CDC25A gene promoter",
+              "stId": "R-HSA-8961961",
+              "stIdVersion": "R-HSA-8961961.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "E2F1 binds the CDC25A gene promoter"
+              ],
+              "releaseDate": "2009-09-30",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                69205
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 8961972,
+              "displayName": "E2F1 binds the RRM2 gene promoter",
+              "stId": "R-HSA-8961972",
+              "stIdVersion": "R-HSA-8961972.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "E2F1 binds the RRM2 gene promoter"
+              ],
+              "releaseDate": "2009-09-30",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                69205
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 8961982,
+              "displayName": "RRM2 gene expression is stimulated by E2F1 and inhibited by E2F6",
+              "stId": "R-HSA-8961982",
+              "stIdVersion": "R-HSA-8961982.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "RRM2 gene expression is stimulated by E2F1 and inhibited by E2F6"
+              ],
+              "releaseDate": "2009-09-30",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                69205
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 8961991,
+              "displayName": "E2F1 binds the TK1 gene promoter",
+              "stId": "R-HSA-8961991",
+              "stIdVersion": "R-HSA-8961991.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "E2F1 binds the TK1 gene promoter"
+              ],
+              "releaseDate": "2009-09-30",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                69205
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            8962039,
+            {
+              "dbId": 8962050,
+              "displayName": "TYMS gene expression",
+              "stId": "R-HSA-8962050",
+              "stIdVersion": "R-HSA-8962050.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "TYMS gene expression"
+              ],
+              "releaseDate": "2009-09-30",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                69205
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    8961846,
+    8961972,
+    8961907,
+    8961651,
+    8961840,
+    8961982,
+    8961915,
+    8961895,
+    8961636,
+    8961699,
+    8961952,
+    8961888,
+    8961632,
+    8961961,
+    8961620,
+    8961619,
+    8961874,
+    8961946,
+    8961688,
+    8961991,
+    8961863,
+    8961671,
+    8962050,
+    8961665,
+    8961920,
+    8961934,
+    8961678
+  ]
 }

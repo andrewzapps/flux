@@ -529,5 +529,877 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 9710421,
+      "displayName": "Defective pyroptosis",
+      "stId": "R-HSA-9710421",
+      "stIdVersion": "R-HSA-9710421.5",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "Defective pyroptosis"
+      ],
+      "releaseDate": "2021-03-23",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 9645723,
+          "displayName": "Diseases of programmed cell death",
+          "stId": "R-HSA-9645723",
+          "stIdVersion": "R-HSA-9645723.8",
+          "isInDisease": true,
+          "isInferred": false,
+          "maxDepth": 5,
+          "name": [
+            "Diseases of programmed cell death"
+          ],
+          "releaseDate": "2019-09-10",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": true,
+          "hasEHLD": true,
+          "lastUpdatedDate": "2022-09-14",
+          "hasEvent": [
+            {
+              "dbId": 9693928,
+              "displayName": "Defective RIPK1-mediated regulated necrosis",
+              "stId": "R-HSA-9693928",
+              "stIdVersion": "R-HSA-9693928.5",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 3,
+              "name": [
+                "Defective RIPK1-mediated regulated necrosis"
+              ],
+              "releaseDate": "2020-09-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9645723
+              ],
+              "doi": "10.3180/R-HSA-9693928.1",
+              "hasDiagram": true,
+              "hasEHLD": false,
+              "lastUpdatedDate": "2022-09-14",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            },
+            9710421,
+            {
+              "dbId": 9734009,
+              "displayName": "Defective Intrinsic Pathway for Apoptosis",
+              "stId": "R-HSA-9734009",
+              "stIdVersion": "R-HSA-9734009.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 4,
+              "name": [
+                "Defective Intrinsic Pathway for Apoptosis"
+              ],
+              "releaseDate": "2021-09-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9645723
+              ],
+              "hasDiagram": true,
+              "hasEHLD": true,
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "doi": "10.3180/R-HSA-9710421.2",
+      "hasDiagram": true,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2021-06-14",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 9710468,
+      "displayName": "GSDME variant does not bind PIPs",
+      "stId": "R-HSA-9710468",
+      "stIdVersion": "R-HSA-9710468.3",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "GSDME variant does not bind PIPs"
+      ],
+      "releaseDate": "2021-03-23",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "FailedReaction"
+    },
+    {
+      "dbId": 9710480,
+      "displayName": "Decitabine triphosphate incorporates into DNA",
+      "stId": "R-HSA-9710480",
+      "stIdVersion": "R-HSA-9710480.5",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Decitabine triphosphate incorporates into DNA"
+      ],
+      "releaseDate": "2021-03-23",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9710490,
+      "displayName": "The GSDME gene promoter is hypermethylated",
+      "stId": "R-HSA-9710490",
+      "stIdVersion": "R-HSA-9710490.3",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "The GSDME gene promoter is hypermethylated"
+      ],
+      "releaseDate": "2021-03-23",
+      "speciesName": "Homo sapiens",
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    9693928,
+    {
+      "dbId": 9686347,
+      "displayName": "Microbial modulation of RIPK1-mediated regulated necrosis",
+      "stId": "R-HSA-9686347",
+      "stIdVersion": "R-HSA-9686347.3",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "Microbial modulation of RIPK1-mediated regulated necrosis"
+      ],
+      "releaseDate": "2020-09-15",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2021-03-24",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 9686338,
+      "displayName": "SARS-CoV-1 3a binds the lysosomal membrane",
+      "stId": "R-HSA-9686338",
+      "stIdVersion": "R-HSA-9686338.2",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "SARS-CoV-1 3a binds the lysosomal membrane"
+      ],
+      "releaseDate": "2020-09-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9687458,
+      "displayName": "HSV1 RIR1 binds CASP8",
+      "stId": "R-HSA-9687458",
+      "stIdVersion": "R-HSA-9687458.3",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "HSV1 RIR1 binds CASP8"
+      ],
+      "releaseDate": "2020-09-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9686336,
+      "displayName": "SARS-CoV-1 3a oligomerizes",
+      "stId": "R-HSA-9686336",
+      "stIdVersion": "R-HSA-9686336.3",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "SARS-CoV-1 3a oligomerizes"
+      ],
+      "releaseDate": "2020-09-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Polymerisation"
+    },
+    {
+      "dbId": 9686343,
+      "displayName": "NS1 binds MLKL",
+      "stId": "R-HSA-9686343",
+      "stIdVersion": "R-HSA-9686343.3",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "NS1 binds MLKL",
+        "IAV NS1 binds MLKL"
+      ],
+      "releaseDate": "2020-09-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9698677,
+      "displayName": "HCMV UL36 binds MLKL",
+      "stId": "R-HSA-9698677",
+      "stIdVersion": "R-HSA-9698677.3",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "HCMV UL36 binds MLKL"
+      ],
+      "releaseDate": "2020-09-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "systematicName": "UL36 binds MLKL",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9686345,
+      "displayName": "SARS-CoV-1 3a binds RIPK1:RIPK3 oligomer",
+      "stId": "R-HSA-9686345",
+      "stIdVersion": "R-HSA-9686345.3",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "SARS-CoV-1 3a binds RIPK1:RIPK3 oligomer"
+      ],
+      "releaseDate": "2020-09-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "systematicName": "p-S-RIPK1:p-S199,227-RIPK3 binds 3a",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9687465,
+      "displayName": "HSV1 RIR1 binds RIPK1",
+      "stId": "R-HSA-9687465",
+      "stIdVersion": "R-HSA-9687465.3",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "HSV1 RIR1 binds RIPK1"
+      ],
+      "releaseDate": "2020-09-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9687455,
+      "displayName": "HSV1 RIR1 binds RIPK3",
+      "stId": "R-HSA-9687455",
+      "stIdVersion": "R-HSA-9687455.3",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "HSV1 RIR1 binds RIPK3"
+      ],
+      "releaseDate": "2020-09-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 2672196,
+      "displayName": "Viral serpin blocks caspase-8 activity",
+      "stId": "R-HSA-2672196",
+      "stIdVersion": "R-HSA-2672196.5",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Viral serpin blocks caspase-8 activity"
+      ],
+      "releaseDate": "2015-03-19",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "systematicName": "Viral serpins bind active caspase-8",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9693929,
+      "displayName": "RIPK1 variant is not cleaved by CASP8",
+      "stId": "R-HSA-9693929",
+      "stIdVersion": "R-HSA-9693929.2",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "RIPK1 variant is not cleaved by CASP8"
+      ],
+      "releaseDate": "2020-09-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "FailedReaction"
+    },
+    9734009,
+    {
+      "dbId": 9723907,
+      "displayName": "Loss of Function of TP53 in Cancer",
+      "stId": "R-HSA-9723907",
+      "stIdVersion": "R-HSA-9723907.3",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 3,
+      "name": [
+        "Loss of Function of TP53 in Cancer"
+      ],
+      "releaseDate": "2021-06-09",
+      "speciesName": "Homo sapiens",
+      "doi": "10.3180/R-HSA-9723907.1",
+      "hasDiagram": true,
+      "hasEHLD": false,
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 9723905,
+      "displayName": "Loss of function of TP53 in cancer due to loss of tetramerization ability",
+      "stId": "R-HSA-9723905",
+      "stIdVersion": "R-HSA-9723905.2",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "Loss of function of TP53 in cancer due to loss of tetramerization ability"
+      ],
+      "releaseDate": "2021-06-09",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": true,
+      "hasEHLD": false,
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 9723906,
+      "displayName": "Defective TP53 does not tetramerize",
+      "stId": "R-HSA-9723906",
+      "stIdVersion": "R-HSA-9723906.2",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Defective TP53 does not tetramerize"
+      ],
+      "releaseDate": "2021-06-09",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "FailedReaction"
+    },
+    {
+      "dbId": 9645722,
+      "displayName": "Defective Intrinsic Pathway for Apoptosis Due to p14ARF Loss of Function",
+      "stId": "R-HSA-9645722",
+      "stIdVersion": "R-HSA-9645722.3",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "Defective Intrinsic Pathway for Apoptosis Due to p14ARF Loss of Function"
+      ],
+      "releaseDate": "2019-09-10",
+      "speciesName": "Homo sapiens",
+      "doi": "10.3180/R-HSA-9645722.1",
+      "hasDiagram": true,
+      "hasEHLD": false,
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 9645766,
+      "displayName": "p14ARF mutants do not bind C1QBP",
+      "stId": "R-HSA-9645766",
+      "stIdVersion": "R-HSA-9645766.2",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "p14ARF mutants do not bind C1QBP"
+      ],
+      "releaseDate": "2019-09-10",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "FailedReaction"
+    },
+    {
+      "dbId": 8863678,
+      "displayName": "Neurodegenerative Diseases",
+      "stId": "R-HSA-8863678",
+      "stIdVersion": "R-HSA-8863678.3",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 3,
+      "name": [
+        "Neurodegenerative Diseases"
+      ],
+      "releaseDate": "2016-09-19",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": true,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2018-12-13",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 8862803,
+      "displayName": "Deregulated CDK5 triggers multiple neurodegenerative pathways in Alzheimer's disease models",
+      "stId": "R-HSA-8862803",
+      "stIdVersion": "R-HSA-8862803.4",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "Deregulated CDK5 triggers multiple neurodegenerative pathways in Alzheimer's disease models"
+      ],
+      "releaseDate": "2016-09-19",
+      "speciesName": "Homo sapiens",
+      "doi": "10.3180/R-HSA-8862803.1",
+      "hasDiagram": true,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2018-12-13",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 8868134,
+      "displayName": "CAST binds Ca2+ bound calpain",
+      "stId": "R-HSA-8868134",
+      "stIdVersion": "R-HSA-8868134.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "CAST binds Ca2+ bound calpain"
+      ],
+      "releaseDate": "2016-09-19",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 8863014,
+      "displayName": "p25-bound CDK5 phosphorylates CDC25A",
+      "stId": "R-HSA-8863014",
+      "stIdVersion": "R-HSA-8863014.2",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "p25-bound CDK5 phosphorylates CDC25A"
+      ],
+      "releaseDate": "2016-09-19",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 8863013,
+      "displayName": "CDK5 binds p25",
+      "stId": "R-HSA-8863013",
+      "stIdVersion": "R-HSA-8863013.2",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "CDK5 binds p25"
+      ],
+      "releaseDate": "2016-09-19",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 8863012,
+      "displayName": "Calpain cleaves p35 to p25",
+      "stId": "R-HSA-8863012",
+      "stIdVersion": "R-HSA-8863012.4",
+      "isInDisease": true,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Calpain cleaves p35 to p25"
+      ],
+      "releaseDate": "2016-09-19",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 8868260,
+      "displayName": "CDK5:p25 phosphorylates GOLGA2",
+      "stId": "R-HSA-8868260",
+      "stIdVersion": "R-HSA-8868260.2",
+      "isInDisease": true,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "CDK5:p25 phosphorylates GOLGA2"
+      ],
+      "releaseDate": "2016-09-19",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 8870628,
+      "displayName": "Phosphorylated FOXO3 translocates to the nucleus",
+      "stId": "R-HSA-8870628",
+      "stIdVersion": "R-HSA-8870628.3",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Phosphorylated FOXO3 translocates to the nucleus"
+      ],
+      "releaseDate": "2016-09-19",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 8863011,
+      "displayName": "p25-bound CDK5 phosphorylates CDC25C",
+      "stId": "R-HSA-8863011",
+      "stIdVersion": "R-HSA-8863011.2",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "p25-bound CDK5 phosphorylates CDC25C"
+      ],
+      "releaseDate": "2016-09-19",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 8863587,
+      "displayName": "CDK5:p25 translocates to the nucleus",
+      "stId": "R-HSA-8863587",
+      "stIdVersion": "R-HSA-8863587.2",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "CDK5:p25 translocates to the nucleus"
+      ],
+      "releaseDate": "2016-09-19",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 8863009,
+      "displayName": "Influx of extracellular calcium",
+      "stId": "R-HSA-8863009",
+      "stIdVersion": "R-HSA-8863009.4",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Influx of extracellular calcium"
+      ],
+      "releaseDate": "2016-09-19",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 8863008,
+      "displayName": "Calpain activation",
+      "stId": "R-HSA-8863008",
+      "stIdVersion": "R-HSA-8863008.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Calpain activation"
+      ],
+      "releaseDate": "2016-09-19",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 8870703,
+      "displayName": "SOD2 (MnSOD) gene expression",
+      "stId": "R-HSA-8870703",
+      "stIdVersion": "R-HSA-8870703.8",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "SOD2 (MnSOD) gene expression"
+      ],
+      "releaseDate": "2016-09-19",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 8870698,
+      "displayName": "FASLG (FasL) gene expression",
+      "stId": "R-HSA-8870698",
+      "stIdVersion": "R-HSA-8870698.5",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "FASLG (FasL) gene expression"
+      ],
+      "releaseDate": "2016-09-19",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 8868567,
+      "displayName": "CDK5:p25 phosphorylates PRDX1",
+      "stId": "R-HSA-8868567",
+      "stIdVersion": "R-HSA-8868567.2",
+      "isInDisease": true,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "CDK5:p25 phosphorylates PRDX1"
+      ],
+      "releaseDate": "2016-09-19",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 8870710,
+      "displayName": "APP gene expression",
+      "stId": "R-HSA-8870710",
+      "stIdVersion": "R-HSA-8870710.5",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "APP gene expression"
+      ],
+      "releaseDate": "2016-09-19",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 8868340,
+      "displayName": "CDK5:p25 phosphorylates lamin B1",
+      "stId": "R-HSA-8868340",
+      "stIdVersion": "R-HSA-8868340.2",
+      "isInDisease": true,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "CDK5:p25 phosphorylates lamin B1"
+      ],
+      "releaseDate": "2016-09-19",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 8863007,
+      "displayName": "p25-bound CDK5 phosphorylates CDC25B",
+      "stId": "R-HSA-8863007",
+      "stIdVersion": "R-HSA-8863007.2",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "p25-bound CDK5 phosphorylates CDC25B"
+      ],
+      "releaseDate": "2016-09-19",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 8870558,
+      "displayName": "CDK5:p25 phosphorylates FOXO3",
+      "stId": "R-HSA-8870558",
+      "stIdVersion": "R-HSA-8870558.3",
+      "isInDisease": true,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "CDK5:p25 phosphorylates FOXO3"
+      ],
+      "releaseDate": "2016-09-19",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 8870686,
+      "displayName": "BCL2L11 (BIM) gene expression",
+      "stId": "R-HSA-8870686",
+      "stIdVersion": "R-HSA-8870686.5",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "BCL2L11 (BIM) gene expression"
+      ],
+      "releaseDate": "2016-09-19",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 8868573,
+      "displayName": "CDK5:p25 phosphorylates PRDX2",
+      "stId": "R-HSA-8868573",
+      "stIdVersion": "R-HSA-8868573.2",
+      "isInDisease": true,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "CDK5:p25 phosphorylates PRDX2"
+      ],
+      "releaseDate": "2016-09-19",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 8863674,
+      "displayName": "CDC25C binds YWHAE (14-3-3-epsilon)",
+      "stId": "R-HSA-8863674",
+      "stIdVersion": "R-HSA-8863674.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "CDC25C binds YWHAE (14-3-3-epsilon)"
+      ],
+      "releaseDate": "2016-09-19",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 8868666,
+      "displayName": "CDK5:p25 phosphorylates JUN",
+      "stId": "R-HSA-8868666",
+      "stIdVersion": "R-HSA-8868666.2",
+      "isInDisease": true,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "CDK5:p25 phosphorylates JUN"
+      ],
+      "releaseDate": "2016-09-19",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 8868344,
+      "displayName": "CDK5:p25 phosphorylates lamin A",
+      "stId": "R-HSA-8868344",
+      "stIdVersion": "R-HSA-8868344.2",
+      "isInDisease": true,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "CDK5:p25 phosphorylates lamin A"
+      ],
+      "releaseDate": "2016-09-19",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    }
+  ]
 }

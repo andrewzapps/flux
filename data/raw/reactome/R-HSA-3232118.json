@@ -1556,5 +1556,271 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 3234081,
+      "displayName": "SUMOylation of TFAP2A with SUMO1",
+      "stId": "R-HSA-3234081",
+      "stIdVersion": "R-HSA-3234081.6",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "SUMOylation of TFAP2A with SUMO1"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 3232118,
+          "displayName": "SUMOylation of transcription factors",
+          "stId": "R-HSA-3232118",
+          "stIdVersion": "R-HSA-3232118.9",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "SUMOylation of transcription factors"
+          ],
+          "releaseDate": "2015-12-15",
+          "speciesName": "Homo sapiens",
+          "doi": "10.3180/R-HSA-3232118.6",
+          "hasDiagram": true,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2022-04-07",
+          "hasEvent": [
+            {
+              "dbId": 3232162,
+              "displayName": "PIAS3 SUMOylates MITF with SUMO1",
+              "stId": "R-HSA-3232162",
+              "stIdVersion": "R-HSA-3232162.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "PIAS3 SUMOylates MITF with SUMO1"
+              ],
+              "releaseDate": "2015-12-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                3232118
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 3465545,
+              "displayName": "PIAS1,3,4 SUMOylate MTA1 with SUMO2,3",
+              "stId": "R-HSA-3465545",
+              "stIdVersion": "R-HSA-3465545.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "PIAS1,3,4 SUMOylate MTA1 with SUMO2,3"
+              ],
+              "releaseDate": "2015-12-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                3232118
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 3247493,
+              "displayName": "PIAS1 SUMOylates SP3 with SUMO1",
+              "stId": "R-HSA-3247493",
+              "stIdVersion": "R-HSA-3247493.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "PIAS1 SUMOylates SP3 with SUMO1"
+              ],
+              "releaseDate": "2015-12-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                3232118
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 6804468,
+              "displayName": "PIAS1 SUMOylates SP3 with SUMO2",
+              "stId": "R-HSA-6804468",
+              "stIdVersion": "R-HSA-6804468.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "PIAS1 SUMOylates SP3 with SUMO2"
+              ],
+              "releaseDate": "2015-12-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                3232118
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 2997723,
+              "displayName": "PIAS4 SUMOylates TP53BP1 with SUMO1",
+              "stId": "R-HSA-2997723",
+              "stIdVersion": "R-HSA-2997723.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "PIAS4 SUMOylates TP53BP1 with SUMO1",
+                "Conjugation of SUMO1 to TP53BP1"
+              ],
+              "releaseDate": "2015-12-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                3232118
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 2997706,
+              "displayName": "MDM2 SUMOylates TP53 with SUMO2,3",
+              "stId": "R-HSA-2997706",
+              "stIdVersion": "R-HSA-2997706.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "MDM2 SUMOylates TP53 with SUMO2,3",
+                "Conjugation of SUMO2,3 to TP53"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                3232118
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 4090281,
+              "displayName": "PIAS1,2-1 SUMOylate HIC1 with SUMO1",
+              "stId": "R-HSA-4090281",
+              "stIdVersion": "R-HSA-4090281.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "PIAS1,2-1 SUMOylate HIC1 with SUMO1"
+              ],
+              "releaseDate": "2017-03-27",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                3232118
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 3968414,
+              "displayName": "UBE2I (UBC9), PIAS1 SUMOylate FOXL2 with SUMO1",
+              "stId": "R-HSA-3968414",
+              "stIdVersion": "R-HSA-3968414.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "UBE2I (UBC9), PIAS1 SUMOylate FOXL2 with SUMO1"
+              ],
+              "releaseDate": "2017-03-27",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                3232118
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            3234081,
+            {
+              "dbId": 3234084,
+              "displayName": "SUMOylation of TFAP2B with SUMO1",
+              "stId": "R-HSA-3234084",
+              "stIdVersion": "R-HSA-3234084.5",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "SUMOylation of TFAP2B with SUMO1"
+              ],
+              "releaseDate": "2016-06-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                3232118
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 3234094,
+              "displayName": "SUMOylation of TFAP2C with SUMO1",
+              "stId": "R-HSA-3234094",
+              "stIdVersion": "R-HSA-3234094.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SUMOylation of TFAP2C with SUMO1"
+              ],
+              "releaseDate": "2016-06-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                3232118
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    3968414,
+    3232162,
+    6804468,
+    3247493,
+    3234084,
+    2997723,
+    2997706,
+    4090281,
+    3465545,
+    3234094
+  ]
 }

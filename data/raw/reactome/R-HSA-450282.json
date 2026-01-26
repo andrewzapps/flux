@@ -1069,5 +1069,387 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 198753,
+      "displayName": "ERK/MAPK targets",
+      "stId": "R-HSA-198753",
+      "stIdVersion": "R-HSA-198753.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 3,
+      "name": [
+        "ERK/MAPK targets"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 450282,
+          "displayName": "MAPK targets/ Nuclear events mediated by MAP kinases",
+          "stId": "R-HSA-450282",
+          "stIdVersion": "R-HSA-450282.3",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 4,
+          "name": [
+            "MAPK targets/ Nuclear events mediated by MAP kinases"
+          ],
+          "releaseDate": "2010-03-16",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": true,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2023-03-29",
+          "hasEvent": [
+            198753,
+            {
+              "dbId": 199920,
+              "displayName": "CREB phosphorylation",
+              "stId": "R-HSA-199920",
+              "stIdVersion": "R-HSA-199920.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "CREB phosphorylation"
+              ],
+              "releaseDate": "2008-03-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                450282
+              ],
+              "hasDiagram": false,
+              "hasEHLD": false,
+              "lastUpdatedDate": "2023-03-29",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            },
+            {
+              "dbId": 450341,
+              "displayName": "Activation of the AP-1 family of transcription factors",
+              "stId": "R-HSA-450341",
+              "stIdVersion": "R-HSA-450341.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "Activation of the AP-1 family of transcription factors"
+              ],
+              "releaseDate": "2010-03-16",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                450282
+              ],
+              "hasDiagram": false,
+              "hasEHLD": false,
+              "lastUpdatedDate": "2016-12-21",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2019-03-25",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 199959,
+      "displayName": "ERKs are inactivated by protein phosphatase 2A",
+      "stId": "R-HSA-199959",
+      "stIdVersion": "R-HSA-199959.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ERKs are inactivated by protein phosphatase 2A"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 198756,
+      "displayName": "ERK1/2 phosphorylates MSK1",
+      "stId": "R-HSA-198756",
+      "stIdVersion": "R-HSA-198756.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ERK1/2 phosphorylates MSK1"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 198731,
+      "displayName": "ERK1/2 activates ELK1",
+      "stId": "R-HSA-198731",
+      "stIdVersion": "R-HSA-198731.5",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "ERK1/2 activates ELK1"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 198746,
+      "displayName": "ERK1/2/5 activate RSK1/2/3",
+      "stId": "R-HSA-198746",
+      "stIdVersion": "R-HSA-198746.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ERK1/2/5 activate RSK1/2/3"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 199929,
+      "displayName": "ERK5 activates the transcription factor MEF2",
+      "stId": "R-HSA-199929",
+      "stIdVersion": "R-HSA-199929.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "ERK5 activates the transcription factor MEF2"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 202670,
+      "displayName": "ERKs are inactivated",
+      "stId": "R-HSA-202670",
+      "stIdVersion": "R-HSA-202670.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "ERKs are inactivated"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2016-12-21",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 203797,
+      "displayName": "ERKs are inactivated by dual-specific phosphatases (DUSPs)",
+      "stId": "R-HSA-203797",
+      "stIdVersion": "R-HSA-203797.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ERKs are inactivated by dual-specific phosphatases (DUSPs)"
+      ],
+      "releaseDate": "2010-12-14",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 198669,
+      "displayName": "p38MAPK phosphorylates MSK1",
+      "stId": "R-HSA-198669",
+      "stIdVersion": "R-HSA-198669.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "p38MAPK phosphorylates MSK1"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    199920,
+    {
+      "dbId": 199895,
+      "displayName": "RSK1/2/3 phosphorylates CREB at Serine 119",
+      "stId": "R-HSA-199895",
+      "stIdVersion": "R-HSA-199895.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "RSK1/2/3 phosphorylates CREB at Serine 119"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 199910,
+      "displayName": "MSK1 activates ATF1",
+      "stId": "R-HSA-199910",
+      "stIdVersion": "R-HSA-199910.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "MSK1 activates ATF1"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 199935,
+      "displayName": "MSK1 activates CREB",
+      "stId": "R-HSA-199935",
+      "stIdVersion": "R-HSA-199935.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "MSK1 activates CREB"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 199917,
+      "displayName": "MAPKAPK2 phosphorylates CREB at Serine 133",
+      "stId": "R-HSA-199917",
+      "stIdVersion": "R-HSA-199917.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "MAPKAPK2 phosphorylates CREB at Serine 133"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    450341,
+    {
+      "dbId": 450292,
+      "displayName": "Formation of Activated Protein 1 (AP-1) complex. cFOS/c-JUN heterodimer. ",
+      "stId": "R-HSA-450292",
+      "stIdVersion": "R-HSA-450292.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Formation of Activated Protein 1 (AP-1) complex. cFOS/c-JUN heterodimer. "
+      ],
+      "releaseDate": "2010-03-16",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 450325,
+      "displayName": "c-FOS activation by phospho ERK1/2",
+      "stId": "R-HSA-450325",
+      "stIdVersion": "R-HSA-450325.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "c-FOS activation by phospho ERK1/2"
+      ],
+      "releaseDate": "2010-03-16",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 168053,
+      "displayName": "Phosphorylated MAPKs phosphorylate ATF-2",
+      "stId": "R-HSA-168053",
+      "stIdVersion": "R-HSA-168053.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Phosphorylated MAPKs phosphorylate ATF-2"
+      ],
+      "releaseDate": "2010-03-16",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 168136,
+      "displayName": "Activated JNKs phosphorylate c-JUN",
+      "stId": "R-HSA-168136",
+      "stIdVersion": "R-HSA-168136.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Activated JNKs phosphorylate c-JUN"
+      ],
+      "releaseDate": "2010-12-14",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 168440,
+      "displayName": "Formation of Activated Protein 1 (AP-1) complex. ATF2/c-JUN heterodimer. ",
+      "stId": "R-HSA-168440",
+      "stIdVersion": "R-HSA-168440.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Formation of Activated Protein 1 (AP-1) complex. ATF2/c-JUN heterodimer. "
+      ],
+      "releaseDate": "2010-03-16",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    }
+  ]
 }

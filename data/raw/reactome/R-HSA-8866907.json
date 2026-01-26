@@ -1112,5 +1112,113 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 8864278,
+      "displayName": "AP-2 (TFAP2) transcription factors form homo- and heterodimers",
+      "stId": "R-HSA-8864278",
+      "stIdVersion": "R-HSA-8864278.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "AP-2 (TFAP2) transcription factors form homo- and heterodimers"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 8866907,
+          "displayName": "Activation of the TFAP2 (AP-2) family of transcription factors",
+          "stId": "R-HSA-8866907",
+          "stIdVersion": "R-HSA-8866907.3",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "Activation of the TFAP2 (AP-2) family of transcription factors"
+          ],
+          "releaseDate": "2016-06-15",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "hasEvent": [
+            {
+              "dbId": 8864577,
+              "displayName": "TFAP2C translocates to the nucleus",
+              "stId": "R-HSA-8864577",
+              "stIdVersion": "R-HSA-8864577.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "TFAP2C translocates to the nucleus"
+              ],
+              "releaseDate": "2016-06-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                8866907
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            8864278,
+            {
+              "dbId": 8864307,
+              "displayName": "TFAP2 homo- and heterodimers bind CITED and EP300/CREBBP",
+              "stId": "R-HSA-8864307",
+              "stIdVersion": "R-HSA-8864307.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "TFAP2 homo- and heterodimers bind CITED and EP300/CREBBP"
+              ],
+              "releaseDate": "2016-06-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                8866907
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 8864595,
+              "displayName": "TFAP2B homodimer binds YEATS4",
+              "stId": "R-HSA-8864595",
+              "stIdVersion": "R-HSA-8864595.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "TFAP2B homodimer binds YEATS4"
+              ],
+              "releaseDate": "2016-06-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                8866907
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    8864307,
+    8864595,
+    8864577
+  ]
 }

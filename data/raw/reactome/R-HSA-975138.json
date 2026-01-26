@@ -1,0 +1,3042 @@
+{
+  "pathway_id": "R-HSA-975138",
+  "details": {
+    "dbId": 975138,
+    "displayName": "TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation",
+    "stId": "R-HSA-975138",
+    "stIdVersion": "R-HSA-975138.5",
+    "created": {
+      "dbId": 975168,
+      "displayName": "Shamovsky, V, 2010-09-22",
+      "dateTime": "2010-09-22 17:04:37",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 11082479,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 09:17:55",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 6,
+    "name": [
+      "TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation"
+    ],
+    "releaseDate": "2010-12-14",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 937084,
+        "displayName": "Shamovsky, V, 2010-08-25",
+        "dateTime": "2010-08-25 09:08:25",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "crossReference": [
+      {
+        "dbId": 12838752,
+        "displayName": "BioModels Database:BIOMD0000000477",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000477",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000477",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 70101,
+        "displayName": "cytosol",
+        "accession": "0005829",
+        "databaseName": "GO",
+        "definition": "The part of the cytoplasm that does not contain organelles but which does contain other particulate matter, such as protein complexes.",
+        "name": "cytosol",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005829",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      },
+      {
+        "dbId": 74700,
+        "displayName": "endosome membrane",
+        "accession": "0010008",
+        "databaseName": "GO",
+        "definition": "The lipid bilayer surrounding an endosome.",
+        "name": "endosome membrane",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0010008",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      },
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 1014292,
+        "displayName": "Shamovsky, V, 2010-11-15",
+        "dateTime": "2010-11-15 11:36:05",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 975155,
+        "displayName": "MyD88 dependent cascade initiated on endosome",
+        "stId": "R-HSA-975155",
+        "stIdVersion": "R-HSA-975155.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 7,
+        "name": [
+          "MyD88 dependent cascade initiated on endosome"
+        ],
+        "releaseDate": "2010-12-14",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12838752
+        ],
+        "literatureReference": [
+          {
+            "dbId": 165842,
+            "displayName": "MD-2: the Toll 'gatekeeper' in endotoxin signalling",
+            "title": "MD-2: the Toll 'gatekeeper' in endotoxin signalling",
+            "journal": "Trends Biochem Sci",
+            "pages": "294-300",
+            "pubMedIdentifier": 15276183,
+            "volume": 29,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15276183",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2445170,
+            "displayName": "Comparison of human B cell activation by TLR7 and TLR9 agonists",
+            "title": "Comparison of human B cell activation by TLR7 and TLR9 agonists",
+            "journal": "BMC Immunol.",
+            "pages": "39",
+            "pubMedIdentifier": 18652679,
+            "volume": 9,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18652679",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2445228,
+            "displayName": "Triggering of TLR7 and TLR8 expressed by human lung cancer cells induces cell survival and chemoresistance",
+            "title": "Triggering of TLR7 and TLR8 expressed by human lung cancer cells induces cell survival and chemoresistance",
+            "journal": "J. Clin. Invest.",
+            "pages": "1285-97",
+            "pubMedIdentifier": 20237413,
+            "volume": 120,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20237413",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2022-06-09",
+        "hasEvent": [
+          975138
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "literatureReference": [
+      {
+        "dbId": 2445219,
+        "displayName": "The kinase activity of IL-1 receptor-associated kinase 4 is required for interleukin-1 receptor/toll-like receptor-induced TAK1-dependent NFkappaB activation",
+        "title": "The kinase activity of IL-1 receptor-associated kinase 4 is required for interleukin-1 receptor/toll-like receptor-induced TAK1-dependent NFkappaB activation",
+        "journal": "J. Biol. Chem.",
+        "pages": "31697-705",
+        "pubMedIdentifier": 18794297,
+        "volume": 283,
+        "year": 2008,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/18794297",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 2445180,
+        "displayName": "Essential role for IKK? in production of type 1 interferons by plasmacytoid dendritic cells",
+        "title": "Essential role for IKK? in production of type 1 interferons by plasmacytoid dendritic cells",
+        "journal": "J. Biol. Chem.",
+        "pages": "19216-28",
+        "pubMedIdentifier": 22511786,
+        "volume": 287,
+        "year": 2012,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/22511786",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10086819,
+        "displayName": "TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation",
+        "stId": "R-MMU-975138",
+        "stIdVersion": "R-MMU-975138.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          975138
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10308194,
+        "displayName": "TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation",
+        "stId": "R-CFA-975138",
+        "stIdVersion": "R-CFA-975138.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          975138
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10421667,
+        "displayName": "TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation",
+        "stId": "R-BTA-975138",
+        "stIdVersion": "R-BTA-975138.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          975138
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10533770,
+        "displayName": "TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation",
+        "stId": "R-SSC-975138",
+        "stIdVersion": "R-SSC-975138.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          975138
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10625073,
+        "displayName": "TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation",
+        "stId": "R-DRE-975138",
+        "stIdVersion": "R-DRE-975138.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          975138
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10705405,
+        "displayName": "TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation",
+        "stId": "R-XTR-975138",
+        "stIdVersion": "R-XTR-975138.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          975138
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10801512,
+        "displayName": "TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation",
+        "stId": "R-GGA-975138",
+        "stIdVersion": "R-GGA-975138.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          975138
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10886199,
+        "displayName": "TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation",
+        "stId": "R-DME-975138",
+        "stIdVersion": "R-DME-975138.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          975138
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10968572,
+        "displayName": "TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation",
+        "stId": "R-CEL-975138",
+        "stIdVersion": "R-CEL-975138.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          975138
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11023890,
+        "displayName": "TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation",
+        "stId": "R-DDI-975138",
+        "stIdVersion": "R-DDI-975138.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          975138
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11052796,
+        "displayName": "TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation",
+        "stId": "R-SPO-975138",
+        "stIdVersion": "R-SPO-975138.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          975138
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11080921,
+        "displayName": "TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation",
+        "stId": "R-SCE-975138",
+        "stIdVersion": "R-SCE-975138.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          975138
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11102455,
+        "displayName": "TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation",
+        "stId": "R-PFA-975138",
+        "stIdVersion": "R-PFA-975138.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Plasmodium falciparum",
+        "inferredFrom": [
+          975138
+        ],
+        "species": [
+          {
+            "dbId": 170928,
+            "displayName": "Plasmodium falciparum",
+            "name": [
+              "Plasmodium falciparum",
+              "malaria parasite P. falciparum"
+            ],
+            "taxId": "5833",
+            "abbreviation": "PFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10202237,
+        "displayName": "TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation",
+        "stId": "R-RNO-975138",
+        "stIdVersion": "R-RNO-975138.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 6,
+        "name": [
+          "TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          975138
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "relatedSpecies": [
+      {
+        "dbId": 9681683,
+        "displayName": "Severe acute respiratory syndrome coronavirus 2",
+        "name": [
+          "Severe acute respiratory syndrome coronavirus 2",
+          "SARS-CoV-2"
+        ],
+        "taxId": "2697049",
+        "crossReference": [
+          {
+            "dbId": 9681699,
+            "displayName": "NCBI Taxonomy:2697049",
+            "databaseName": "NCBI Taxonomy",
+            "identifier": "2697049",
+            "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=2697049",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "abbreviation": "COV",
+        "className": "Species",
+        "schemaClass": "Species"
+      },
+      {
+        "dbId": 9678119,
+        "displayName": "Human SARS coronavirus",
+        "name": [
+          "Human SARS coronavirus",
+          "Severe acute respiratory syndrome-related coronavirus",
+          "SARSr-CoV",
+          "SARS-CoV-1",
+          "HCoV-SARS",
+          "Severe acute respiratory syndrome coronavirus"
+        ],
+        "taxId": "694009",
+        "crossReference": [
+          {
+            "dbId": 9678112,
+            "displayName": "NCBI Taxonomy:694009",
+            "databaseName": "NCBI Taxonomy",
+            "identifier": "694009",
+            "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=694009",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "abbreviation": "COV",
+        "className": "Species",
+        "schemaClass": "Species"
+      },
+      {
+        "dbId": 9031716,
+        "displayName": "Influenza A virus",
+        "name": [
+          "Influenza A virus"
+        ],
+        "taxId": "11320",
+        "crossReference": [
+          {
+            "dbId": 168241,
+            "displayName": "NCBI_taxonomy:11320",
+            "databaseName": "NCBI Taxonomy",
+            "identifier": "11320",
+            "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=11320",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "abbreviation": "FLU",
+        "className": "Species",
+        "schemaClass": "Species"
+      },
+      {
+        "dbId": 164493,
+        "displayName": "Human immunodeficiency virus 1",
+        "name": [
+          "Human immunodeficiency virus 1",
+          "Human immunodeficiency virus type 1",
+          "HIV1",
+          "HIV-1",
+          "Human immunodeficiency virus type 1 (isolate 90CF056 group M subtype H)",
+          "Human immunodeficiency virus type 1 (isolate 92BR025 group M subtype C)",
+          "Human immunodeficiency virus type 1 (isolate 92NG083 group M subtype G)",
+          "Human immunodeficiency virus type 1 (isolate 93BR020 group M subtype F1)",
+          "Human immunodeficiency virus type 1 (isolate 96CM-MP535 group M subtype K)",
+          "Human immunodeficiency virus type 1 (isolate 97ZR-EQTB11 group M subtype K)",
+          "Human immunodeficiency virus type 1 (isolate ANT70 group O)",
+          "Human immunodeficiency virus type 1 (isolate ARV2/SF2 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate BH10 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate BH5 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate BH8 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate BRU/LAI group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate BRVA group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate CDC-451 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate ELI group M subtype D)",
+          "Human immunodeficiency virus type 1 (isolate ETH2220 group M subtype C)",
+          "Human immunodeficiency virus type 1 (isolate HXB2 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate HXB3 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate JH32 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate JRCSF group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate KB-1/ETR group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate Lai group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate LW123 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate MAL group M subtype A)",
+          "Human immunodeficiency virus type 1 (isolate MFA group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate MN group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate MP255 group M subtype F2)",
+          "Human immunodeficiency virus type 1 (isolate MP257 group M subtype F2)",
+          "Human immunodeficiency virus type 1 (isolate MVP5180 group O)",
+          "Human immunodeficiency virus type 1 (isolate N1T-A group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate NDK group M subtype D)",
+          "Human immunodeficiency virus type 1 (isolate NY5 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate OYI group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate PCV12 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate RF/HAT3 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate SC group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate SE6165 group M subtype G)",
+          "Human immunodeficiency virus type 1 (isolate SE9173 group M subtype J)",
+          "Human immunodeficiency virus type 1 (isolate SE9280 group M subtype J)",
+          "Human immunodeficiency virus type 1 (isolate SF162 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate SF33 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate U455 group M subtype A)",
+          "Human immunodeficiency virus type 1 (isolate VI850 group M subtype F1)",
+          "Human immunodeficiency virus type 1 (isolate VI991 group M subtype H)",
+          "Human immunodeficiency virus type 1 (isolate WMJ1 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate WMJ22 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate YBF106 group N)",
+          "Human immunodeficiency virus type 1 (isolate YBF30 group N)",
+          "Human immunodeficiency virus type 1 (isolate YU-2 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate Z2/CDC-Z34 group M subtype D)",
+          "Human immunodeficiency virus type 1 (isolate Z3 group M subtype U)",
+          "Human immunodeficiency virus type 1 (isolate Z321 group M subtype A)",
+          "Human immunodeficiency virus type 1 (isolate Z6 group M subtype D)",
+          "Human immunodeficiency virus type 1 (isolate Z84 group M subtype D)",
+          "Human immunodeficiency virus type 1 (strain 89.6 group M subtype B)"
+        ],
+        "taxId": "11676",
+        "crossReference": [
+          {
+            "dbId": 164488,
+            "displayName": "NCBI_taxonomy:11676",
+            "databaseName": "NCBI Taxonomy",
+            "identifier": "11676",
+            "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=11676",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "abbreviation": "HIV",
+        "className": "Species",
+        "schemaClass": "Species"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 983288,
+        "displayName": "Gillespie, ME, 2010-10-29",
+        "dateTime": "2010-10-29 21:31:47",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 975184,
+        "displayName": "TRAF6 mediates NFkB activation via canonical phosphorylation...",
+        "text": "TRAF6 mediates NFkB activation via canonical phosphorylation of IKK complex by TAK1. TRAF6 and TAK1 also regulate MAPK cascades leading to the activation of AP-1.",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9788770,
+        "displayName": "Update Tracker - [Pathway:975138] TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation - v40:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          975138
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9789999,
+        "displayName": "Update Tracker - [Pathway:975138] TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation - v36:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          975138
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9787581,
+        "displayName": "Update Tracker - [Pathway:975138] TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation - v44:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          975138
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9782124,
+        "displayName": "Update Tracker - [Pathway:975138] TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation - v59:[updateContainedPathway, updateIndirectRLE]",
+        "action": [
+          "updateContainedPathway",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          975138
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9781687,
+        "displayName": "Update Tracker - [Pathway:975138] TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation - v60:[updateContainedPathway, updateIndirectRLE]",
+        "action": [
+          "updateContainedPathway",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          975138
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9788545,
+        "displayName": "Update Tracker - [Pathway:975138] TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation - v41:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          975138
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9774704,
+        "displayName": "Update Tracker - [Pathway:975138] TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation - v81:[updateContainedPathway, updateIndirectRLE]",
+        "action": [
+          "updateContainedPathway",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          975138
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9775000,
+        "displayName": "Update Tracker - [Pathway:975138] TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation - v80:[updateContainedPathway, updateIndirectRLE]",
+        "action": [
+          "updateContainedPathway",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          975138
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9778256,
+        "displayName": "Update Tracker - [Pathway:975138] TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation - v68:[updateContainedPathway, updateIndirectRLE]",
+        "action": [
+          "updateContainedPathway",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          975138
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9783063,
+        "displayName": "Update Tracker - [Pathway:975138] TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation - v57:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          975138
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9775724,
+        "displayName": "Update Tracker - [Pathway:975138] TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation - v78:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          975138
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9785033,
+        "displayName": "Update Tracker - [Pathway:975138] TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation - v52:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          975138
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9779395,
+        "displayName": "Update Tracker - [Pathway:975138] TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation - v65:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          975138
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9776300,
+        "displayName": "Update Tracker - [Pathway:975138] TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation - v76:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          975138
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9784369,
+        "displayName": "Update Tracker - [Pathway:975138] TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation - v54:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          975138
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9789157,
+        "displayName": "Update Tracker - [Pathway:975138] TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation - v38:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          975138
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9789677,
+        "displayName": "Update Tracker - [Pathway:975138] TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation - v37:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          975138
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9788183,
+        "displayName": "Update Tracker - [Pathway:975138] TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation - v43:[updateContainedPathway, updateContainedRLE, updateIndirectRLE]",
+        "action": [
+          "updateContainedPathway",
+          "updateContainedRLE",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          975138
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9784760,
+        "displayName": "Update Tracker - [Pathway:975138] TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation - v53:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          975138
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9788464,
+        "displayName": "Update Tracker - [Pathway:975138] TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation - v42:[addLiteratureReference, updateContainedPathway, updateIndirectRLE]",
+        "action": [
+          "addLiteratureReference",
+          "updateContainedPathway",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          975138
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2022-06-09",
+    "hasEvent": [
+      {
+        "dbId": 975100,
+        "displayName": "Dissociation of hp-IRAK1/or IRAK2:TRAF6-oligomer from the p-IRAK4 :oligo-Myd88:activated TLR7/8 or 9 complex",
+        "stId": "R-HSA-975100",
+        "stIdVersion": "R-HSA-975100.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Dissociation of hp-IRAK1/or IRAK2:TRAF6-oligomer from the p-IRAK4 :oligo-Myd88:activated TLR7/8 or 9 complex"
+        ],
+        "releaseDate": "2010-12-14",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          975138
+        ],
+        "literatureReference": [
+          {
+            "dbId": 165896,
+            "displayName": "Sequential autophosphorylation steps in the interleukin-1 Receptor-associated Kinase-1 Regulate its Availability as an Adapter in Interleukin-1 Signaling",
+            "title": "Sequential autophosphorylation steps in the interleukin-1 Receptor-associated Kinase-1 Regulate its Availability as an Adapter in Interleukin-1 Signaling",
+            "journal": "J Biol Chem",
+            "pages": "5227-36",
+            "pubMedIdentifier": 14625308,
+            "volume": 279,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14625308",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 450126,
+            "displayName": "IRAK1: a critical signaling mediator of innate immunity",
+            "title": "IRAK1: a critical signaling mediator of innate immunity",
+            "journal": "Cell Signal",
+            "pages": "269-76",
+            "pubMedIdentifier": 17890055,
+            "volume": 20,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17890055",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "dissociation",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 975144,
+        "displayName": "IRAK1 recruits IKK complex upon TLR7/8 or 9 stimulation",
+        "stId": "R-HSA-975144",
+        "stIdVersion": "R-HSA-975144.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "IRAK1 recruits IKK complex upon TLR7/8 or 9 stimulation"
+        ],
+        "releaseDate": "2010-12-14",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12838752
+        ],
+        "eventOf": [
+          975138
+        ],
+        "literatureReference": [
+          165896,
+          {
+            "dbId": 507721,
+            "displayName": "Differential regulation of interleukin 1 receptor and Toll-like receptor signaling by MEKK3",
+            "title": "Differential regulation of interleukin 1 receptor and Toll-like receptor signaling by MEKK3",
+            "journal": "Nat Immunol",
+            "pages": "98-103",
+            "pubMedIdentifier": 14661019,
+            "volume": 5,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14661019",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 975472,
+            "displayName": "Interleukin-1 receptor-associated kinase-1 plays an essential role for Toll-like receptor (TLR)7- and TLR9-mediated interferon-{alpha} induction",
+            "title": "Interleukin-1 receptor-associated kinase-1 plays an essential role for Toll-like receptor (TLR)7- and TLR9-mediated interferon-{alpha} induction",
+            "journal": "J Exp Med",
+            "pages": "915-23",
+            "pubMedIdentifier": 15767370,
+            "volume": 201,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15767370",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 975459,
+            "displayName": "IL-1 receptor-associated kinase 1 is critical for latent membrane protein 1-induced p65/RelA serine 536 phosphorylation and NF-kappaB activation",
+            "title": "IL-1 receptor-associated kinase 1 is critical for latent membrane protein 1-induced p65/RelA serine 536 phosphorylation and NF-kappaB activation",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "2689-94",
+            "pubMedIdentifier": 16477006,
+            "volume": 103,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16477006",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 970055,
+            "displayName": "IRAK-dependent phosphorylation of Stat1 on serine 727 in response to interleukin-1 and effects on gene expression",
+            "title": "IRAK-dependent phosphorylation of Stat1 on serine 727 in response to interleukin-1 and effects on gene expression",
+            "journal": "J Interferon Cytokine Res",
+            "pages": "183-92",
+            "pubMedIdentifier": 12856330,
+            "volume": 23,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12856330",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 450158,
+            "displayName": "Lys63-linked polyubiquitination of IRAK-1 is required for interleukin-1 receptor- and toll-like receptor-mediated NF-kappaB activation",
+            "title": "Lys63-linked polyubiquitination of IRAK-1 is required for interleukin-1 receptor- and toll-like receptor-mediated NF-kappaB activation",
+            "journal": "Mol Cell Biol",
+            "pages": "3538-47",
+            "pubMedIdentifier": 18347055,
+            "volume": 28,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18347055",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 975484,
+            "displayName": "The interferon regulatory factor, IRF5, is a central mediator of toll-like receptor 7 signaling",
+            "title": "The interferon regulatory factor, IRF5, is a central mediator of toll-like receptor 7 signaling",
+            "journal": "J Biol Chem",
+            "pages": "17005-12",
+            "pubMedIdentifier": 15695821,
+            "volume": 280,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15695821",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 507718,
+            "displayName": "Interleukin-1 receptor-associated kinase (IRAK) -1-mediated NF-kappaB activation requires cytosolic and nuclear activity",
+            "title": "Interleukin-1 receptor-associated kinase (IRAK) -1-mediated NF-kappaB activation requires cytosolic and nuclear activity",
+            "journal": "FASEB J",
+            "pages": "2285-96",
+            "pubMedIdentifier": 18276832,
+            "volume": 22,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18276832",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2016-12-21",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 975163,
+        "displayName": "IRAK2 mediated activation of TAK1 complex upon TLR7/8 or 9 stimulation",
+        "stId": "R-HSA-975163",
+        "stIdVersion": "R-HSA-975163.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "IRAK2 mediated activation of TAK1 complex upon TLR7/8 or 9 stimulation"
+        ],
+        "releaseDate": "2010-12-14",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12838752,
+          {
+            "dbId": 12838748,
+            "displayName": "BioModels Database:BIOMD0000000504",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000504",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000504",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838756,
+            "displayName": "BioModels Database:BIOMD0000000293",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000293",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000293",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838758,
+            "displayName": "BioModels Database:BIOMD0000000220",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000220",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000220",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          975138
+        ],
+        "literatureReference": [
+          {
+            "dbId": 450125,
+            "displayName": "IRAK-2 participates in multiple toll-like receptor signaling pathways to NFkappaB via activation of TRAF6 ubiquitination",
+            "title": "IRAK-2 participates in multiple toll-like receptor signaling pathways to NFkappaB via activation of TRAF6 ubiquitination",
+            "journal": "J Biol Chem",
+            "pages": "33435-43",
+            "pubMedIdentifier": 17878161,
+            "volume": 282,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17878161",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 451555,
+            "displayName": "The IRAK-1-BCL10-MALT1-TRAF6-TAK1 cascade mediates signaling to NF-kappaB from Toll-like receptor 4",
+            "title": "The IRAK-1-BCL10-MALT1-TRAF6-TAK1 cascade mediates signaling to NF-kappaB from Toll-like receptor 4",
+            "journal": "J Biol Chem",
+            "pages": "26029-40",
+            "pubMedIdentifier": 16831874,
+            "volume": 281,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16831874",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 450151,
+            "displayName": "Distinct molecular mechanism for initiating TRAF6 signalling",
+            "title": "Distinct molecular mechanism for initiating TRAF6 signalling",
+            "journal": "Nature",
+            "pages": "443-7",
+            "pubMedIdentifier": 12140561,
+            "volume": 418,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12140561",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-03-24",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 445989,
+        "displayName": "TAK1-dependent IKK and NF-kappa-B activation  ",
+        "stId": "R-HSA-445989",
+        "stIdVersion": "R-HSA-445989.10",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "TAK1-dependent IKK and NF-kappa-B activation  "
+        ],
+        "releaseDate": "2010-12-14",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12838760,
+            "displayName": "BioModels Database:BIOMD0000000407",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000407",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000407",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838860,
+            "displayName": "BioModels Database:BIOMD0000000243",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000243",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000243",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838716,
+            "displayName": "BioModels Database:BIOMD0000000883",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000883",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000883",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          975138
+        ],
+        "literatureReference": [
+          {
+            "dbId": 437996,
+            "displayName": "Simultaneous blockade of NFkappaB, JNK, and p38 MAPK by a kinase-inactive mutant of the protein kinase TAK1 sensitizes cells to apoptosis and affects a distinct spectrum of tumor necrosis factor [corrected] target genes",
+            "title": "Simultaneous blockade of NFkappaB, JNK, and p38 MAPK by a kinase-inactive mutant of the protein kinase TAK1 sensitizes cells to apoptosis and affects a distinct spectrum of tumor necrosis factor [corrected] target genes",
+            "journal": "J Biol Chem",
+            "pages": "27728-41",
+            "pubMedIdentifier": 15837794,
+            "volume": 280,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15837794",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 208156,
+            "displayName": "TAK1 is a ubiquitin-dependent kinase of MKK and IKK",
+            "title": "TAK1 is a ubiquitin-dependent kinase of MKK and IKK",
+            "journal": "Nature",
+            "pages": "346-51",
+            "pubMedIdentifier": 11460167,
+            "volume": 412,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11460167",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/R-HSA-445989.7",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2022-06-09",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 166869,
+        "displayName": "TRAF6 binds MEKK1",
+        "stId": "R-HSA-166869",
+        "stIdVersion": "R-HSA-166869.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "TRAF6 binds MEKK1"
+        ],
+        "releaseDate": "2010-12-14",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          975138
+        ],
+        "literatureReference": [
+          {
+            "dbId": 166872,
+            "displayName": "ECSIT is an evolutionarily conserved intermediate in the Toll/IL-1 signal transduction pathway",
+            "title": "ECSIT is an evolutionarily conserved intermediate in the Toll/IL-1 signal transduction pathway",
+            "journal": "Genes Dev",
+            "pages": "2059-71",
+            "pubMedIdentifier": 10465784,
+            "volume": 13,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10465784",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 933487,
+            "displayName": "Activation of the IkappaB alpha kinase complex by MEKK1, a kinase of the JNK pathway",
+            "title": "Activation of the IkappaB alpha kinase complex by MEKK1, a kinase of the JNK pathway",
+            "journal": "Cell",
+            "pages": "213-22",
+            "pubMedIdentifier": 9008162,
+            "volume": 88,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9008162",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "regulatedBy": [
+          {
+            "dbId": 181968,
+            "displayName": "Requirement by 'ECSIT [cytosol]'",
+            "stId": "R-HSA-181968",
+            "stIdVersion": "R-HSA-181968.2",
+            "regulatedEntity": [
+              166869
+            ],
+            "schemaClass": "Requirement",
+            "className": "Requirement"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 450294,
+        "displayName": "MAP kinase activation",
+        "stId": "R-HSA-450294",
+        "stIdVersion": "R-HSA-450294.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 5,
+        "name": [
+          "MAP kinase activation"
+        ],
+        "releaseDate": "2010-12-14",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          975138
+        ],
+        "literatureReference": [
+          {
+            "dbId": 500532,
+            "displayName": "Selectivity of docking sites in MAPK kinases",
+            "title": "Selectivity of docking sites in MAPK kinases",
+            "journal": "J Biol Chem",
+            "pages": "13165-73",
+            "pubMedIdentifier": 19196711,
+            "volume": 284,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19196711",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 500541,
+            "displayName": "Coordinating TLR-activated signaling pathways in cells of the immune system",
+            "title": "Coordinating TLR-activated signaling pathways in cells of the immune system",
+            "journal": "Immunol Cell Biol",
+            "pages": "420-4",
+            "pubMedIdentifier": 17637696,
+            "volume": 85,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17637696",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 500539,
+            "displayName": "MAP kinases in the immune response",
+            "title": "MAP kinases in the immune response",
+            "journal": "Annu Rev Immunol",
+            "pages": "55-72",
+            "pubMedIdentifier": 11861597,
+            "volume": 20,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11861597",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 500538,
+            "displayName": "Mammalian MAP kinase signalling cascades",
+            "title": "Mammalian MAP kinase signalling cascades",
+            "journal": "Nature",
+            "pages": "37-40",
+            "pubMedIdentifier": 11242034,
+            "volume": 410,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11242034",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2022-06-09",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": [
+    {
+      "dbId": 166869,
+      "displayName": "TRAF6 binds MEKK1",
+      "stId": "R-HSA-166869",
+      "stIdVersion": "R-HSA-166869.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "TRAF6 binds MEKK1"
+      ],
+      "releaseDate": "2010-12-14",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 975138,
+          "displayName": "TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation",
+          "stId": "R-HSA-975138",
+          "stIdVersion": "R-HSA-975138.5",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 6,
+          "name": [
+            "TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation"
+          ],
+          "releaseDate": "2010-12-14",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2022-06-09",
+          "hasEvent": [
+            {
+              "dbId": 975100,
+              "displayName": "Dissociation of hp-IRAK1/or IRAK2:TRAF6-oligomer from the p-IRAK4 :oligo-Myd88:activated TLR7/8 or 9 complex",
+              "stId": "R-HSA-975100",
+              "stIdVersion": "R-HSA-975100.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Dissociation of hp-IRAK1/or IRAK2:TRAF6-oligomer from the p-IRAK4 :oligo-Myd88:activated TLR7/8 or 9 complex"
+              ],
+              "releaseDate": "2010-12-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                975138
+              ],
+              "category": "dissociation",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 975144,
+              "displayName": "IRAK1 recruits IKK complex upon TLR7/8 or 9 stimulation",
+              "stId": "R-HSA-975144",
+              "stIdVersion": "R-HSA-975144.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "IRAK1 recruits IKK complex upon TLR7/8 or 9 stimulation"
+              ],
+              "releaseDate": "2010-12-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                975138
+              ],
+              "hasDiagram": false,
+              "hasEHLD": false,
+              "lastUpdatedDate": "2016-12-21",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            },
+            {
+              "dbId": 975163,
+              "displayName": "IRAK2 mediated activation of TAK1 complex upon TLR7/8 or 9 stimulation",
+              "stId": "R-HSA-975163",
+              "stIdVersion": "R-HSA-975163.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "IRAK2 mediated activation of TAK1 complex upon TLR7/8 or 9 stimulation"
+              ],
+              "releaseDate": "2010-12-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                975138
+              ],
+              "hasDiagram": false,
+              "hasEHLD": false,
+              "lastUpdatedDate": "2021-03-24",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            },
+            {
+              "dbId": 445989,
+              "displayName": "TAK1-dependent IKK and NF-kappa-B activation  ",
+              "stId": "R-HSA-445989",
+              "stIdVersion": "R-HSA-445989.10",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 3,
+              "name": [
+                "TAK1-dependent IKK and NF-kappa-B activation  "
+              ],
+              "releaseDate": "2010-12-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                975138
+              ],
+              "doi": "10.3180/R-HSA-445989.7",
+              "hasDiagram": true,
+              "hasEHLD": false,
+              "lastUpdatedDate": "2022-06-09",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            },
+            166869,
+            {
+              "dbId": 450294,
+              "displayName": "MAP kinase activation",
+              "stId": "R-HSA-450294",
+              "stIdVersion": "R-HSA-450294.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 5,
+              "name": [
+                "MAP kinase activation"
+              ],
+              "releaseDate": "2010-12-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                975138
+              ],
+              "hasDiagram": true,
+              "hasEHLD": false,
+              "lastUpdatedDate": "2022-06-09",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    975144,
+    {
+      "dbId": 975119,
+      "displayName": "NEMO subunit of IKK complex binds to activated IRAK1 upon stimulation of TLR7/8 or 9",
+      "stId": "R-HSA-975119",
+      "stIdVersion": "R-HSA-975119.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "NEMO subunit of IKK complex binds to activated IRAK1 upon stimulation of TLR7/8 or 9"
+      ],
+      "releaseDate": "2010-12-14",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 975142,
+      "displayName": "Pellino binds hp-IRAK1:TRAF6 upon TLR7/8 or 9 activation",
+      "stId": "R-HSA-975142",
+      "stIdVersion": "R-HSA-975142.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Pellino binds hp-IRAK1:TRAF6 upon TLR7/8 or 9 activation"
+      ],
+      "releaseDate": "2010-12-14",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 975122,
+      "displayName": "Pellino ubiquitinates hp-IRAK1 upon TLR7/8 or 9 activation<br>",
+      "stId": "R-HSA-975122",
+      "stIdVersion": "R-HSA-975122.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Pellino ubiquitinates hp-IRAK1 upon TLR7/8 or 9 activation<br>"
+      ],
+      "releaseDate": "2010-12-14",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 975139,
+      "displayName": "IRAK1 phosphorylates Pellino upon TLR7/8 or 9 activation ",
+      "stId": "R-HSA-975139",
+      "stIdVersion": "R-HSA-975139.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "IRAK1 phosphorylates Pellino upon TLR7/8 or 9 activation "
+      ],
+      "releaseDate": "2010-12-14",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    975163,
+    {
+      "dbId": 450358,
+      "displayName": "Activated TRAF6 synthesizes unanchored polyubiquitin chains upon TLR stimulation ",
+      "stId": "R-HSA-450358",
+      "stIdVersion": "R-HSA-450358.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Activated TRAF6 synthesizes unanchored polyubiquitin chains upon TLR stimulation "
+      ],
+      "releaseDate": "2010-12-14",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Polymerisation"
+    },
+    {
+      "dbId": 975103,
+      "displayName": "Auto phosphorylation of TAK1 bound to p-IRAK2:pUb oligo-TRAF6: free K63 pUb:TAB1:TAB2/TAB3  upon TLR7/8 or 9 activation",
+      "stId": "R-HSA-975103",
+      "stIdVersion": "R-HSA-975103.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Auto phosphorylation of TAK1 bound to p-IRAK2:pUb oligo-TRAF6: free K63 pUb:TAB1:TAB2/TAB3  upon TLR7/8 or 9 activation"
+      ],
+      "releaseDate": "2010-12-14",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 975147,
+      "displayName": "Auto ubiquitination of oligo-TRAF6 bound to p-IRAK2 at endosome membrane",
+      "stId": "R-HSA-975147",
+      "stIdVersion": "R-HSA-975147.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Auto ubiquitination of oligo-TRAF6 bound to p-IRAK2 at endosome membrane"
+      ],
+      "releaseDate": "2010-12-14",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 975097,
+      "displayName": "Activated TRAF6:p-IRAK2 interacts with TAK1 complex upon TLR7/8 or 9 stimulation",
+      "stId": "R-HSA-975097",
+      "stIdVersion": "R-HSA-975097.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Activated TRAF6:p-IRAK2 interacts with TAK1 complex upon TLR7/8 or 9 stimulation"
+      ],
+      "releaseDate": "2010-12-14",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 975185,
+      "displayName": "IRAK2 induces TRAF6 oligomerization initiated from endosomal compartments",
+      "stId": "R-HSA-975185",
+      "stIdVersion": "R-HSA-975185.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "IRAK2 induces TRAF6 oligomerization initiated from endosomal compartments"
+      ],
+      "releaseDate": "2010-12-14",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    445989,
+    {
+      "dbId": 9773803,
+      "displayName": "Active IKBKB phosphorylates NF-kappa-B inhibitor ",
+      "stId": "R-HSA-9773803",
+      "stIdVersion": "R-HSA-9773803.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Active IKBKB phosphorylates NF-kappa-B inhibitor "
+      ],
+      "releaseDate": "2022-06-09",
+      "speciesName": "Homo sapiens",
+      "systematicName": "CHUK:IKBKB:IKBKG phosphorylates IkBs:NFkB",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 168184,
+      "displayName": "Activated TAK1 mediates phosphorylation of the IKK Complex",
+      "stId": "R-HSA-168184",
+      "stIdVersion": "R-HSA-168184.7",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Activated TAK1 mediates phosphorylation of the IKK Complex"
+      ],
+      "releaseDate": "2010-12-14",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9630923,
+      "displayName": "NF-kappa-B inhibitor binds NF-kappa-B complex",
+      "stId": "R-HSA-9630923",
+      "stIdVersion": "R-HSA-9630923.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "NF-kappa-B inhibitor binds NF-kappa-B complex"
+      ],
+      "releaseDate": "2019-03-20",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9758604,
+      "displayName": "Ubiquitination of IKBKG by TRAF6",
+      "stId": "R-HSA-9758604",
+      "stIdVersion": "R-HSA-9758604.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Ubiquitination of IKBKG by TRAF6"
+      ],
+      "releaseDate": "2022-06-09",
+      "speciesName": "Homo sapiens",
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9758274,
+      "displayName": "Regulation of NF-kappa B signaling",
+      "stId": "R-HSA-9758274",
+      "stIdVersion": "R-HSA-9758274.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "Regulation of NF-kappa B signaling"
+      ],
+      "releaseDate": "2022-06-09",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 9749494,
+      "displayName": "IKBIP binds IKBKB and CHUK",
+      "stId": "R-HSA-9749494",
+      "stIdVersion": "R-HSA-9749494.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "IKBIP binds IKBKB and CHUK",
+        "IKBIP binds IKBKB and IKBKA"
+      ],
+      "releaseDate": "2022-06-09",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9761344,
+      "displayName": "USP18 binds IKBKG within IKK complex",
+      "stId": "R-HSA-9761344",
+      "stIdVersion": "R-HSA-9761344.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP18 binds IKBKG within IKK complex"
+      ],
+      "releaseDate": "2022-06-09",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9749505,
+      "displayName": "LRRC14 binds IKBKB and CHUK",
+      "stId": "R-HSA-9749505",
+      "stIdVersion": "R-HSA-9749505.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "LRRC14 binds IKBKB and CHUK",
+        "LRRC14 binds IKBKB and IKBKA"
+      ],
+      "releaseDate": "2022-06-09",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9750226,
+      "displayName": "NLRC5 binds IKBKB and CHUK",
+      "stId": "R-HSA-9750226",
+      "stIdVersion": "R-HSA-9750226.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "NLRC5 binds IKBKB and CHUK",
+        "NLRC5 binds IKBKB and IKBKA"
+      ],
+      "releaseDate": "2022-06-09",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9750946,
+      "displayName": "TRAF2,6 ubiquitinates NLRC5",
+      "stId": "R-HSA-9750946",
+      "stIdVersion": "R-HSA-9750946.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "TRAF2,6 ubiquitinates NLRC5"
+      ],
+      "releaseDate": "2022-06-09",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9757954,
+      "displayName": "N4BP1 binds IKBKG",
+      "stId": "R-HSA-9757954",
+      "stIdVersion": "R-HSA-9757954.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "N4BP1 binds IKBKG"
+      ],
+      "releaseDate": "2022-06-09",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9750942,
+      "displayName": "USP14 deubiquitinates NLRC5",
+      "stId": "R-HSA-9750942",
+      "stIdVersion": "R-HSA-9750942.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP14 deubiquitinates NLRC5"
+      ],
+      "releaseDate": "2022-06-09",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9749487,
+      "displayName": "TP53 stimulates IKBIP gene expression",
+      "stId": "R-HSA-9749487",
+      "stIdVersion": "R-HSA-9749487.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "TP53 stimulates IKBIP gene expression"
+      ],
+      "releaseDate": "2022-06-09",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9749471,
+      "displayName": "NLRX1 binds CHUK:IKBKB:IKBKG",
+      "stId": "R-HSA-9749471",
+      "stIdVersion": "R-HSA-9749471.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "NLRX1 binds CHUK:IKBKB:IKBKG",
+        "NLRX1 binds activated IKK complex"
+      ],
+      "releaseDate": "2022-06-09",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "systematicName": "K63polyUb-NLRX1 binds p-S176,S180-CHUK:p-S177,S181-IKBKB:IKBKG",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9757951,
+      "displayName": "CASP8 cleaves N4BP1 at D424, D490",
+      "stId": "R-HSA-9757951",
+      "stIdVersion": "R-HSA-9757951.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "CASP8 cleaves N4BP1 at D424, D490"
+      ],
+      "releaseDate": "2022-06-09",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9749464,
+      "displayName": "TP53 binds the IKBIP gene promoter",
+      "stId": "R-HSA-9749464",
+      "stIdVersion": "R-HSA-9749464.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "TP53 binds the IKBIP gene promoter"
+      ],
+      "releaseDate": "2022-06-09",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 168166,
+      "displayName": "NF-kappa-B complex is transported from cytosol to nucleus",
+      "stId": "R-HSA-168166",
+      "stIdVersion": "R-HSA-168166.8",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "NF-kappa-B complex is transported from cytosol to nucleus"
+      ],
+      "releaseDate": "2010-12-14",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5609665,
+      "displayName": "CHUK, IKBKB and IKBKG form IKK complex",
+      "stId": "R-HSA-5609665",
+      "stIdVersion": "R-HSA-5609665.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "CHUK, IKBKB and IKBKG form IKK complex",
+        "IKBKA, IKBKB and IKBKG form IKK complex"
+      ],
+      "releaseDate": "2015-03-19",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "systematicName": "IKBKB, IKBKG and IKKA bind forming IKKA:IKBKB:IKBKG",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    975100,
+    450294,
+    {
+      "dbId": 5684264,
+      "displayName": "MAP3K8 (TPL2)-dependent MAPK1/3 activation",
+      "stId": "R-HSA-5684264",
+      "stIdVersion": "R-HSA-5684264.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "MAP3K8 (TPL2)-dependent MAPK1/3 activation"
+      ],
+      "releaseDate": "2015-09-22",
+      "speciesName": "Homo sapiens",
+      "doi": "10.3180/r-hsa-5684264.1",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2022-06-09",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 5684261,
+      "displayName": "MAP3K8 is phosphorylated",
+      "stId": "R-HSA-5684261",
+      "stIdVersion": "R-HSA-5684261.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "MAP3K8 is phosphorylated",
+        "TPL2 (MAP3K8) is phosphorylated at T290"
+      ],
+      "releaseDate": "2015-09-22",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "systematicName": "IKBKB phosphorylates MAP3K8",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 451634,
+      "displayName": "NFKB p105, TPL2 (COT) and ABIN2 form a stable complex",
+      "stId": "R-HSA-451634",
+      "stIdVersion": "R-HSA-451634.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "NFKB p105, TPL2 (COT) and ABIN2 form a stable complex"
+      ],
+      "releaseDate": "2010-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5684275,
+      "displayName": "IKBKB phosphorylates TPL2 (MAP3K8) at Ser400",
+      "stId": "R-HSA-5684275",
+      "stIdVersion": "R-HSA-5684275.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "IKBKB phosphorylates TPL2 (MAP3K8) at Ser400"
+      ],
+      "releaseDate": "2015-09-22",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "systematicName": "IKBKB phosphorylates MAP3K8",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5684273,
+      "displayName": "3xUb,p-S-NFkB p105:TPL2:ABIN2 dissociates due to degradation of p105",
+      "stId": "R-HSA-5684273",
+      "stIdVersion": "R-HSA-5684273.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "3xUb,p-S-NFkB p105:TPL2:ABIN2 dissociates due to degradation of p105"
+      ],
+      "releaseDate": "2015-09-22",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "uncertain",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 451649,
+      "displayName": "TPL2 phosphorylates MEK1, SEK1",
+      "stId": "R-HSA-451649",
+      "stIdVersion": "R-HSA-451649.4",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "TPL2 phosphorylates MEK1, SEK1"
+      ],
+      "releaseDate": "2010-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5684250,
+      "displayName": "SCF betaTrCP ubiquitinates NFKB p105 within p-S927, S932-NFkB p105:TPL2:ABIN2 ",
+      "stId": "R-HSA-5684250",
+      "stIdVersion": "R-HSA-5684250.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "SCF betaTrCP ubiquitinates NFKB p105 within p-S927, S932-NFkB p105:TPL2:ABIN2 "
+      ],
+      "releaseDate": "2015-09-22",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5684267,
+      "displayName": "IKBKB phosphorylates NFkB p105 within the NFkB p105:TPL2:ABIN2 complex",
+      "stId": "R-HSA-5684267",
+      "stIdVersion": "R-HSA-5684267.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "IKBKB phosphorylates NFkB p105 within the NFkB p105:TPL2:ABIN2 complex"
+      ],
+      "releaseDate": "2015-09-22",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "systematicName": "IKBKB phosphorylates NFKB1(1-968) at S927, S932",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5684248,
+      "displayName": "SCF betaTrCP1,2 binds p-NFkB p105:TPL2:ABIN2",
+      "stId": "R-HSA-5684248",
+      "stIdVersion": "R-HSA-5684248.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "SCF betaTrCP1,2 binds p-NFkB p105:TPL2:ABIN2"
+      ],
+      "releaseDate": "2015-09-22",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "systematicName": "BTRC:CUL1:SKP1 or FBXW11:CUL1:SKP1 binds p-S927, S-932-NFKB1(1-968):MAP3K8:TNIP2",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 450282,
+      "displayName": "MAPK targets/ Nuclear events mediated by MAP kinases",
+      "stId": "R-HSA-450282",
+      "stIdVersion": "R-HSA-450282.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 4,
+      "name": [
+        "MAPK targets/ Nuclear events mediated by MAP kinases"
+      ],
+      "releaseDate": "2010-03-16",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": true,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2023-03-29",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 198753,
+      "displayName": "ERK/MAPK targets",
+      "stId": "R-HSA-198753",
+      "stIdVersion": "R-HSA-198753.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 3,
+      "name": [
+        "ERK/MAPK targets"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2019-03-25",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 199959,
+      "displayName": "ERKs are inactivated by protein phosphatase 2A",
+      "stId": "R-HSA-199959",
+      "stIdVersion": "R-HSA-199959.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ERKs are inactivated by protein phosphatase 2A"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 198756,
+      "displayName": "ERK1/2 phosphorylates MSK1",
+      "stId": "R-HSA-198756",
+      "stIdVersion": "R-HSA-198756.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ERK1/2 phosphorylates MSK1"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 198731,
+      "displayName": "ERK1/2 activates ELK1",
+      "stId": "R-HSA-198731",
+      "stIdVersion": "R-HSA-198731.5",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "ERK1/2 activates ELK1"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 198746,
+      "displayName": "ERK1/2/5 activate RSK1/2/3",
+      "stId": "R-HSA-198746",
+      "stIdVersion": "R-HSA-198746.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ERK1/2/5 activate RSK1/2/3"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 199929,
+      "displayName": "ERK5 activates the transcription factor MEF2",
+      "stId": "R-HSA-199929",
+      "stIdVersion": "R-HSA-199929.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "ERK5 activates the transcription factor MEF2"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 202670,
+      "displayName": "ERKs are inactivated",
+      "stId": "R-HSA-202670",
+      "stIdVersion": "R-HSA-202670.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "ERKs are inactivated"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2016-12-21",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 203797,
+      "displayName": "ERKs are inactivated by dual-specific phosphatases (DUSPs)",
+      "stId": "R-HSA-203797",
+      "stIdVersion": "R-HSA-203797.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ERKs are inactivated by dual-specific phosphatases (DUSPs)"
+      ],
+      "releaseDate": "2010-12-14",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 198669,
+      "displayName": "p38MAPK phosphorylates MSK1",
+      "stId": "R-HSA-198669",
+      "stIdVersion": "R-HSA-198669.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "p38MAPK phosphorylates MSK1"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 199920,
+      "displayName": "CREB phosphorylation",
+      "stId": "R-HSA-199920",
+      "stIdVersion": "R-HSA-199920.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "CREB phosphorylation"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2023-03-29",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 199895,
+      "displayName": "RSK1/2/3 phosphorylates CREB at Serine 119",
+      "stId": "R-HSA-199895",
+      "stIdVersion": "R-HSA-199895.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "RSK1/2/3 phosphorylates CREB at Serine 119"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 199910,
+      "displayName": "MSK1 activates ATF1",
+      "stId": "R-HSA-199910",
+      "stIdVersion": "R-HSA-199910.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "MSK1 activates ATF1"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 199935,
+      "displayName": "MSK1 activates CREB",
+      "stId": "R-HSA-199935",
+      "stIdVersion": "R-HSA-199935.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "MSK1 activates CREB"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 199917,
+      "displayName": "MAPKAPK2 phosphorylates CREB at Serine 133",
+      "stId": "R-HSA-199917",
+      "stIdVersion": "R-HSA-199917.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "MAPKAPK2 phosphorylates CREB at Serine 133"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 450341,
+      "displayName": "Activation of the AP-1 family of transcription factors",
+      "stId": "R-HSA-450341",
+      "stIdVersion": "R-HSA-450341.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "Activation of the AP-1 family of transcription factors"
+      ],
+      "releaseDate": "2010-03-16",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2016-12-21",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 450292,
+      "displayName": "Formation of Activated Protein 1 (AP-1) complex. cFOS/c-JUN heterodimer. ",
+      "stId": "R-HSA-450292",
+      "stIdVersion": "R-HSA-450292.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Formation of Activated Protein 1 (AP-1) complex. cFOS/c-JUN heterodimer. "
+      ],
+      "releaseDate": "2010-03-16",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 450325,
+      "displayName": "c-FOS activation by phospho ERK1/2",
+      "stId": "R-HSA-450325",
+      "stIdVersion": "R-HSA-450325.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "c-FOS activation by phospho ERK1/2"
+      ],
+      "releaseDate": "2010-03-16",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 168053,
+      "displayName": "Phosphorylated MAPKs phosphorylate ATF-2",
+      "stId": "R-HSA-168053",
+      "stIdVersion": "R-HSA-168053.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Phosphorylated MAPKs phosphorylate ATF-2"
+      ],
+      "releaseDate": "2010-03-16",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 168136,
+      "displayName": "Activated JNKs phosphorylate c-JUN",
+      "stId": "R-HSA-168136",
+      "stIdVersion": "R-HSA-168136.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Activated JNKs phosphorylate c-JUN"
+      ],
+      "releaseDate": "2010-12-14",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 168440,
+      "displayName": "Formation of Activated Protein 1 (AP-1) complex. ATF2/c-JUN heterodimer. ",
+      "stId": "R-HSA-168440",
+      "stIdVersion": "R-HSA-168440.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Formation of Activated Protein 1 (AP-1) complex. ATF2/c-JUN heterodimer. "
+      ],
+      "releaseDate": "2010-03-16",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 450302,
+      "displayName": "activated TAK1 mediates p38 MAPK activation",
+      "stId": "R-HSA-450302",
+      "stIdVersion": "R-HSA-450302.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "activated TAK1 mediates p38 MAPK activation"
+      ],
+      "releaseDate": "2010-12-14",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2018-03-26",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 450257,
+      "displayName": "Nuclear export of human p38 MAPK mediated by its substrate MAPKAPK2 or 3",
+      "stId": "R-HSA-450257",
+      "stIdVersion": "R-HSA-450257.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Nuclear export of human p38 MAPK mediated by its substrate MAPKAPK2 or 3"
+      ],
+      "releaseDate": "2010-12-14",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 450222,
+      "displayName": "Active p38 MAPK phosphorylates MAPKAPK2 or 3",
+      "stId": "R-HSA-450222",
+      "stIdVersion": "R-HSA-450222.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Active p38 MAPK phosphorylates MAPKAPK2 or 3",
+        ""
+      ],
+      "releaseDate": "2010-12-14",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 450333,
+      "displayName": "Activated human MKK3/MKK6 phosphorylates p38 MAPK complexed with MAPKAPK2 or MAPKAPK3",
+      "stId": "R-HSA-450333",
+      "stIdVersion": "R-HSA-450333.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Activated human MKK3/MKK6 phosphorylates p38 MAPK complexed with MAPKAPK2 or MAPKAPK3"
+      ],
+      "releaseDate": "2010-12-14",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 450346,
+      "displayName": "activated human TAK1 phosphorylates MKK3/MKK6",
+      "stId": "R-HSA-450346",
+      "stIdVersion": "R-HSA-450346.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "activated human TAK1 phosphorylates MKK3/MKK6"
+      ],
+      "releaseDate": "2010-12-14",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 450296,
+      "displayName": "Phosphorylated MKK3/MKK6 migrates to nucleus",
+      "stId": "R-HSA-450296",
+      "stIdVersion": "R-HSA-450296.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Phosphorylated MKK3/MKK6 migrates to nucleus"
+      ],
+      "releaseDate": "2010-12-14",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 450321,
+      "displayName": "JNK (c-Jun kinases) phosphorylation and  activation mediated by activated human TAK1",
+      "stId": "R-HSA-450321",
+      "stIdVersion": "R-HSA-450321.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "JNK (c-Jun kinases) phosphorylation and  activation mediated by activated human TAK1"
+      ],
+      "releaseDate": "2010-12-14",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2018-03-26",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 168162,
+      "displayName": "Phosphorylation of human JNKs by activated MKK4/MKK7",
+      "stId": "R-HSA-168162",
+      "stIdVersion": "R-HSA-168162.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Phosphorylation of human JNKs by activated MKK4/MKK7"
+      ],
+      "releaseDate": "2010-12-14",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 450337,
+      "displayName": "Activated TAK1 phosphorylates MKK4/MKK7",
+      "stId": "R-HSA-450337",
+      "stIdVersion": "R-HSA-450337.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Activated TAK1 phosphorylates MKK4/MKK7"
+      ],
+      "releaseDate": "2010-12-14",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 450348,
+      "displayName": "Activated human JNKs migrate to nucleoplasm",
+      "stId": "R-HSA-450348",
+      "stIdVersion": "R-HSA-450348.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Activated human JNKs migrate to nucleoplasm"
+      ],
+      "releaseDate": "2010-12-14",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    }
+  ]
+}

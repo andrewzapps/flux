@@ -1,0 +1,4446 @@
+{
+  "pathway_id": "R-HSA-9705671",
+  "details": {
+    "dbId": 9705671,
+    "displayName": "SARS-CoV-2 activates/modulates innate and adaptive immune responses",
+    "stId": "R-HSA-9705671",
+    "stIdVersion": "R-HSA-9705671.5",
+    "created": {
+      "dbId": 9705656,
+      "displayName": "Shamovsky, Veronica, 2020-10-28",
+      "dateTime": "2020-10-28 22:46:10",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 9971503,
+      "displayName": "Shamovsky, Veronica, 2025-11-07",
+      "dateTime": "2025-11-07 00:03:42",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": true,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "SARS-CoV-2 activates/modulates innate and adaptive immune responses"
+    ],
+    "releaseDate": "2022-03-23",
+    "releaseStatus": "UPDATED",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 9757087,
+        "displayName": "Shamovsky, Veronica, 2021-10-27",
+        "dateTime": "2021-10-27 03:30:12",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 9729688,
+        "displayName": "Stephan, Ralf, 2021-05-03",
+        "dateTime": "2021-05-03 15:34:49",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "crossReference": [
+      {
+        "dbId": 12000629,
+        "displayName": "Mondo:0100096",
+        "databaseName": "Mondo",
+        "identifier": "0100096",
+        "url": "https://monarchinitiative.org/MONDO:0100096",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "disease": [
+      {
+        "dbId": 9683912,
+        "displayName": "COVID-19",
+        "databaseName": "DOID",
+        "definition": "A Coronavirus infection that is characterized by fever, cough and shortness of breath and that has_material_basis_in SARS-CoV-2.",
+        "identifier": "0080600",
+        "name": [
+          "COVID-19"
+        ],
+        "synonym": [
+          "2019 Novel Coronavirus (2019-nCoV)",
+          "Wuhan seafood market pneumonia virus infection",
+          "2019-nCoV infection",
+          "Wuhan coronavirus infection"
+        ],
+        "url": "https://www.ebi.ac.uk/ols/ontologies/doid/terms?obo_id=DOID:0080600",
+        "className": "Disease",
+        "schemaClass": "Disease"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 9766200,
+        "displayName": "Shamovsky, Veronica, 2022-02-18",
+        "dateTime": "2022-02-18 00:58:27",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 9705683,
+        "displayName": "SARS-CoV-2-host interactions",
+        "stId": "R-HSA-9705683",
+        "stIdVersion": "R-HSA-9705683.4",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "SARS-CoV-2-host interactions"
+        ],
+        "releaseDate": "2022-03-23",
+        "releaseStatus": "UPDATED",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000629
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9756653,
+            "displayName": "Innate immune and inflammatory responses to SARS-CoV-2: Implications for COVID-19",
+            "title": "Innate immune and inflammatory responses to SARS-CoV-2: Implications for COVID-19",
+            "journal": "Cell Host Microbe",
+            "pages": "1052-1062",
+            "pubMedIdentifier": 34022154,
+            "volume": 29,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/34022154",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9729781,
+            "displayName": "SARS-CoV-2 Disrupts Splicing, Translation, and Protein Trafficking to Suppress Host Defenses",
+            "title": "SARS-CoV-2 Disrupts Splicing, Translation, and Protein Trafficking to Suppress Host Defenses",
+            "journal": "Cell",
+            "pages": "1325-1339.e21",
+            "pubMedIdentifier": 33080218,
+            "volume": 183,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33080218",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9754567,
+            "displayName": "Manipulation of autophagy by SARS-CoV-2 proteins",
+            "title": "Manipulation of autophagy by SARS-CoV-2 proteins",
+            "journal": "Autophagy",
+            "pages": "1-3",
+            "pubMedIdentifier": 34281462,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/34281462",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9679510,
+            "displayName": "Human Coronavirus: Host-Pathogen Interaction",
+            "title": "Human Coronavirus: Host-Pathogen Interaction",
+            "journal": "Annu. Rev. Microbiol.",
+            "pages": "529-557",
+            "pubMedIdentifier": 31226023,
+            "volume": 73,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/31226023",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9756764,
+            "displayName": "Mechanisms of Antiviral Immune Evasion of SARS-CoV-2",
+            "title": "Mechanisms of Antiviral Immune Evasion of SARS-CoV-2",
+            "journal": "J Mol Biol",
+            "pages": "167265",
+            "pubMedIdentifier": 34562466,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/34562466",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9756767,
+            "displayName": "Dysregulation of Cell Signaling by SARS-CoV-2",
+            "title": "Dysregulation of Cell Signaling by SARS-CoV-2",
+            "journal": "Trends Microbiol",
+            "pages": "224-237",
+            "pubMedIdentifier": 33451855,
+            "volume": 29,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33451855",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9756777,
+            "displayName": "Cellular host factors for SARS-CoV-2 infection",
+            "title": "Cellular host factors for SARS-CoV-2 infection",
+            "journal": "Nat Microbiol",
+            "pages": "1219-1232",
+            "pubMedIdentifier": 34471255,
+            "volume": 6,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/34471255",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/R-HSA-9705683.1",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2023-03-29",
+        "hasEvent": [
+          9705671
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "literatureReference": [
+      {
+        "dbId": 9756650,
+        "displayName": "Innate immune evasion by SARS-CoV-2: Comparison with SARS-CoV",
+        "title": "Innate immune evasion by SARS-CoV-2: Comparison with SARS-CoV",
+        "journal": "Rev Med Virol",
+        "pages": "1-9",
+        "pubMedIdentifier": 32734714,
+        "volume": 30,
+        "year": 2020,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/32734714",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9756655,
+        "displayName": "Type I Interferons in COVID-19 Pathogenesis",
+        "title": "Type I Interferons in COVID-19 Pathogenesis",
+        "journal": "Biology (Basel)",
+        "pubMedIdentifier": 34571706,
+        "volume": 10,
+        "year": 2021,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/34571706",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9705662,
+        "displayName": "Type I and Type III Interferons - Induction, Signaling, Evasion, and Application to Combat COVID-19",
+        "title": "Type I and Type III Interferons - Induction, Signaling, Evasion, and Application to Combat COVID-19",
+        "journal": "Cell Host Microbe",
+        "pages": "870-878",
+        "pubMedIdentifier": 32464097,
+        "volume": 27,
+        "year": 2020,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/32464097",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      9756653,
+      {
+        "dbId": 9755756,
+        "displayName": "Innate Immune Response to SARS-CoV-2 Infection: From Cells to Soluble Mediators",
+        "title": "Innate Immune Response to SARS-CoV-2 Infection: From Cells to Soluble Mediators",
+        "journal": "Int J Mol Sci",
+        "pubMedIdentifier": 34209845,
+        "volume": 22,
+        "year": 2021,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/34209845",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9705074,
+        "displayName": "Evasion of Type I Interferon by SARS-CoV-2",
+        "title": "Evasion of Type I Interferon by SARS-CoV-2",
+        "journal": "Cell Rep",
+        "pages": "108234",
+        "pubMedIdentifier": 32979938,
+        "volume": 33,
+        "year": 2020,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/32979938",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9705680,
+        "displayName": "Interplay between SARS-CoV-2 and the type I interferon response",
+        "title": "Interplay between SARS-CoV-2 and the type I interferon response",
+        "journal": "PLoS Pathog",
+        "pages": "e1008737",
+        "pubMedIdentifier": 32726355,
+        "volume": 16,
+        "year": 2020,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/32726355",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "relatedSpecies": [
+      {
+        "dbId": 9681683,
+        "displayName": "Severe acute respiratory syndrome coronavirus 2",
+        "name": [
+          "Severe acute respiratory syndrome coronavirus 2",
+          "SARS-CoV-2"
+        ],
+        "taxId": "2697049",
+        "crossReference": [
+          {
+            "dbId": 9681699,
+            "displayName": "NCBI Taxonomy:2697049",
+            "databaseName": "NCBI Taxonomy",
+            "identifier": "2697049",
+            "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=2697049",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "abbreviation": "COV",
+        "className": "Species",
+        "schemaClass": "Species"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 9766195,
+        "displayName": "Messina, Francesco, 2022-02-18",
+        "dateTime": "2022-02-18 00:52:33",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 9705679,
+        "displayName": "Coronaviruses (CoVs) are positive-sense RNA viruses that rep...",
+        "text": "Coronaviruses (CoVs) are positive-sense RNA viruses that replicate in the interior of double membrane vesicles (DMV) in the cytoplasm of infected cells (Stertz S et al. 2007; Knoops K et al. 2008; V'kovski P et al. 2021). The viral replication and transcription are facilitated by virus-encoded non-structural proteins (SARS-CoV-2 nsp1–nsp16) that assemble to form a DMV-bound replication-transcription complex (RTC) (V'kovski P et al. 2021). The replication strategy of CoVs can generate both single-stranded RNA (ssRNA) and double-stranded RNA (dsRNA) species, that may act as pathogen-associated molecular patterns (PAMPs) recognized by pattern recognition receptor (PRR) such as toll-like receptor 7 (TLR7) and TLR8, antiviral innate immune response receptor RIG-I (also known as DEAD box protein 58, DDX58) and interferon-induced helicase C domain-containing protein 1 (IFIH1, also known as MDA5) (Salvi V et al. 2021; Campbell GR et al. 2021; Rebendenne A et al. 2021). The activated PRRs trigger signaling pathways to produce type I and type III interferons IFNs and proinflammatory mediators that perform antiviral functions. This Reactome module describes the mechanisms underlying PRR-mediated sensing of the severe acute respiratory syndrome coronavirus type 2 (SARS-CoV-2) infection. First, endosomal recognition of viral ssRNA occurs by means of TLR7 and TLR8, which detect GU-rich ssRNA sequences (Salvi V et al. 2021; Campbell GR et al. 2021). Second, SARS-CoV-2 dsRNA replication intermediates can be recognized by cytoplasmic receptors DDX58 and IFIH1 which bind to mitochondrial antiviral-signaling protein (MAVS, IPS-1) to induce the IFN-mediated antiviral response (Rebendenne A et al. 2021; Yin X et al. 2021). In addition, SARS-CoV-2 E can be sensed by TLR2 (Zheng M et al. 2021). Further, cellular nucleic acid-binding protein (CNBP) and La-related protein 1 (LARP1) can directly bind SARS-CoV-2 gRNA to repress SARS-CoV-2 replication (Schmidt N et al. 2021). This module also describes several strategies developed by SARS-CoV-2 to evade or alter host immunity, including escaping innate immune sensors, inhibiting IFN production and signaling, and evading antiviral function of IFN stimulated gene (ISG) products. For example, SARS-CoV-2 encodes nsp14 and nsp16 which possess guanine-N7-methyltransferase activity and 2’-O-methyl-transferase activity respectively (Ogando NS et al. 2020; Krafcikova P et al. 2020; Viswanatha T et al. 2020; Lin S et al. 2021; Yan L et al. 2021). In human coronaviruses nsp14 generates 5' cap-0 viral RNA (m7GpppN, guanine N7-methylated) and nsp16 further methylates cap-0 viral RNA. These viral RNA modifications mimic the 5'-cap structure of host mRNAs allowing the virus to efficiently evade recognition by cytosolic DDX58 and IFIH1 (Chen Y et al. 2009, 2011; Daffis S et al. 2010, shown for CoVs such as SARS-CoV-1 and MERS-CoV). Structural studies and computational analysis suggest that properties and biological functions of SARS-CoV-2 nsp14 and nsp16 could be very similar to these of SARS-CoV-1 (Rosas-Lemus M et al. 2020; Lin S et al. 2020; Viswanathan T et al. 2020; Krafcikova P et al. 2020; Jiang Y et al. 2020; Wilamowski M et al. 2021). Further, the uridylate‐specific endoribonuclease (EndoU) activity of SARS-CoV-2 nsp15 degrades viral RNA to hide it from innate immune sensors (Frazier MN et al. 2021). Moreover, SARS-CoV-2 encodes several proteins that directly bind to host targets associated with SARS‑CoV‑2 infection and cytokine production (Shin D et al. 2020; Viswanathan T et al. 2020; Xia H et al. 2020; Matsuyama T et al. 2020; Yuen CK et al. 2020; reviewed by Park A & Iwasaki A 2020). This Reactome module describes several such binding events and their consequences. For example, as a deubiquitinating and deISGylating enzyme, viral nsp3 binds to and removes ISG15 from signaling proteins such as IRF3 and IFIH1 thereby modulating the formation of signaling complexes and the activation of IRF3/7 and NF-kappaB (Liu CQ et al. 2021). Binding of SARS-CoV-2 nsp6, nsp13 or membrane (M) protein to cytosolic TBK1 prevents IRF3/7 activation and inhibits IFN production downstream of DDX58, IFIH1, MAVS and STING signaling pathways (Xia H et al. 2020; Sui L et al. 2021). Next, M protein targets MAVS to prevent the formation of the MAVS signalosome complex and thereby inhibits downstream signaling pathways of DDX58 and IFIH1 (Fu YZ et al. 2021). Binding of SARS-CoV-2 nucleocapsid (N) protein to E3 ubiquitin ligase TRIM25 inhibits TRIM25-mediated DDX58 ubiquitination and the DDX58 signaling pathway (Gori SG et al. 2021). N interacts with NLRP3 to promote the assembly and activation of the NLRP3 inflammasome (Pan P et al. 2021). The interaction between viral N and MASP2 promotes MASP2-mediated cleavage of C4 (Ali YM et al. 2021) and C2 (Kang S et al. 2021) leading to the hyperactivation of the complement system. Besides, viral N promotes NF-kappaB activation by targeting signaling complexes of TAK1 and IKK (Wu Y et al. 2021). The ion channel activities of accessory protein ORF3a or 3a (open reading frame 3a) and SARS‑CoV‑2 envelope (E) protein contribute to activation of the NLRP3 inflammasome leading to highly inflammatory pyroptotic cell death (based on findings for SARS-CoV-1, Siu KL et al. 2019). SARS-CoV-2 nsp5 protease (3CLpro) cleaves TAB1, a component of the TAK1 complex, thus inhibiting NF-kappaB activation (Moustaqil M et al .2021). 3CLpro targets NLRP12 which modulates the expression of inflammatory cytokines through the regulation of the NFkappaB and MAPK pathways (Moustaqil M et al. 2021). SARS-CoV-2 6 (ORF6) interacts with importin KPNA2 and components of the nuclear pore complex, NUP98 and RAE1, to block nuclear translocation of IRF3, STAT1 and STAT2 (Xia H et al. 2020; Miorin L et al. 2020). SARS-CoV-2 9b (ORF9b) inhibits the MAVS-mediated production of type I IFNs by targeting TOMM70 on the mitochondria (Jiang HW et al. 2020). Binding of mitochondrial viral 9 to IKBKG prevents MAVS-dependent NF-kappaB activation (Wu J et al. 2021). Although the evasion mechanisms are mainly conserved between SARS-CoV-1 and SARS-CoV-2 (Gordon DE et al. 2020), studies identified SARS-CoV-2-specific modulations of host immune response that may contribute to pathophysiological determinants of COVID-19 (Gordon DE et al. 2020; Schiller HB et al. 2021). This Reactome module describes several virus-host interactions identified in cells during SARS-CoV-2, but not SARS-CoV-1, infection. For example, SARS-CoV-2 8 (ORF8) regulates the expression of class I MHC on the surface of the infected cells through an autophagy-dependent lysosomal degradation of class I MHC (Zhang Y et al. 2021). At the plasma membrane, binding of secreted viral 8 to IL17RA activates IL17 signaling pathway leading to an increased secretion of cytokines/chemokines thus contributing to cytokine storm during SARS-CoV-2 infection (Lin X et al. 2021). Furthermore, SARS-CoV-2-host interactome and proteomics studies identified various human proteins that are targeted by SARS-CoV-2 proteins (Gordon DE et al. 2020a, b; Bojkova D et al. 2020; Stukalov A et al. 2021; Li J et al. 2021; Messina F et al. 2021). This Reactome module does not cover all identified SARS-CoV-2–human interactions; the module describes those associations that were functionally validated. ",
+        "literatureReference": [
+          9705662,
+          9705074,
+          {
+            "dbId": 9755242,
+            "displayName": "Characterization of SARS2 Nsp15 nuclease activity reveals it's mad about U",
+            "title": "Characterization of SARS2 Nsp15 nuclease activity reveals it's mad about U",
+            "journal": "Nucleic Acids Res",
+            "pages": "10136-10149",
+            "pubMedIdentifier": 34403466,
+            "volume": 49,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/34403466",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9754857,
+            "displayName": "Multilevel proteomics reveals host perturbations by SARS-CoV-2 and SARS-CoV",
+            "title": "Multilevel proteomics reveals host perturbations by SARS-CoV-2 and SARS-CoV",
+            "journal": "Nature",
+            "pages": "246-252",
+            "pubMedIdentifier": 33845483,
+            "volume": 594,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33845483",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9755246,
+            "displayName": "ISG15-dependent activation of the sensor MDA5 is antagonized by the SARS-CoV-2 papain-like protease to evade host innate immunity",
+            "title": "ISG15-dependent activation of the sensor MDA5 is antagonized by the SARS-CoV-2 papain-like protease to evade host innate immunity",
+            "journal": "Nat Microbiol",
+            "pages": "467-478",
+            "pubMedIdentifier": 33727702,
+            "volume": 6,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33727702",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9760674,
+            "displayName": "Looking for pathways related to COVID-19: confirmation of pathogenic mechanisms by SARS-CoV-2-host interactome",
+            "title": "Looking for pathways related to COVID-19: confirmation of pathogenic mechanisms by SARS-CoV-2-host interactome",
+            "journal": "Cell Death Dis",
+            "pages": "788",
+            "pubMedIdentifier": 34385425,
+            "volume": 12,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/34385425",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9756258,
+            "displayName": "2'-O methylation of RNA cap in SARS-CoV-2 captured by serial crystallography",
+            "title": "2'-O methylation of RNA cap in SARS-CoV-2 captured by serial crystallography",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pubMedIdentifier": 33972410,
+            "volume": 118,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33972410",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9756261,
+            "displayName": "Structural analysis, virtual screening and molecular simulation to identify potential inhibitors targeting 2'-O-ribose methyltransferase of SARS-CoV-2 coronavirus",
+            "title": "Structural analysis, virtual screening and molecular simulation to identify potential inhibitors targeting 2'-O-ribose methyltransferase of SARS-CoV-2 coronavirus",
+            "journal": "J Biomol Struct Dyn",
+            "pages": "1-16",
+            "pubMedIdentifier": 33016237,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33016237",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9757092,
+            "displayName": "SARS-CoV-2 N protein promotes NLRP3 inflammasome activation to induce hyperinflammation",
+            "title": "SARS-CoV-2 N protein promotes NLRP3 inflammasome activation to induce hyperinflammation",
+            "journal": "Nat Commun",
+            "pages": "4664",
+            "pubMedIdentifier": 34341353,
+            "volume": 12,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/34341353",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9696957,
+            "displayName": "The crystal structure of nsp10-nsp16 heterodimer from SARS-CoV-2 in complex with S-adenosylmethionine",
+            "title": "The crystal structure of nsp10-nsp16 heterodimer from SARS-CoV-2 in complex with S-adenosylmethionine",
+            "journal": "bioRxiv",
+            "pubMedIdentifier": 32511376,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/32511376",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9709690,
+            "displayName": "Comparative host-coronavirus protein interaction networks reveal pan-viral disease mechanisms",
+            "title": "Comparative host-coronavirus protein interaction networks reveal pan-viral disease mechanisms",
+            "journal": "Science",
+            "pubMedIdentifier": 33060197,
+            "volume": 370,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33060197",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9709759,
+            "displayName": "SARS-CoV-2 Orf9b suppresses type I interferon responses by targeting TOM70",
+            "title": "SARS-CoV-2 Orf9b suppresses type I interferon responses by targeting TOM70",
+            "journal": "Cell Mol Immunol",
+            "pages": "998-1000",
+            "pubMedIdentifier": 32728199,
+            "volume": 17,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/32728199",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9696948,
+            "displayName": "Structural basis of RNA cap modification by SARS-CoV-2",
+            "title": "Structural basis of RNA cap modification by SARS-CoV-2",
+            "journal": "Nat Commun",
+            "pages": "3718",
+            "pubMedIdentifier": 32709886,
+            "volume": 11,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/32709886",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9760305,
+            "displayName": "The SARS-CoV-2 RNA-protein interactome in infected human cells",
+            "title": "The SARS-CoV-2 RNA-protein interactome in infected human cells",
+            "journal": "Nat Microbiol",
+            "pages": "339-353",
+            "pubMedIdentifier": 33349665,
+            "volume": 6,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33349665",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9755760,
+            "displayName": "RNA-induced liquid phase separation of SARS-CoV-2 nucleocapsid protein facilitates NF-κB hyper-activation and inflammation",
+            "title": "RNA-induced liquid phase separation of SARS-CoV-2 nucleocapsid protein facilitates NF-κB hyper-activation and inflammation",
+            "journal": "Signal Transduct Target Ther",
+            "pages": "167",
+            "pubMedIdentifier": 33895773,
+            "volume": 6,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33895773",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9754736,
+            "displayName": "SARS-CoV-2, SARS-CoV-1, and HIV-1 derived ssRNA sequences activate the NLRP3 inflammasome in human macrophages through a non-classical pathway",
+            "title": "SARS-CoV-2, SARS-CoV-1, and HIV-1 derived ssRNA sequences activate the NLRP3 inflammasome in human macrophages through a non-classical pathway",
+            "journal": "iScience",
+            "pages": "102295",
+            "pubMedIdentifier": 33718825,
+            "volume": 24,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33718825",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9729719,
+            "displayName": "SARS-CoV-2 proteases PLpro and 3CLpro cleave IRF3 and critical modulators of inflammatory pathways (NLRP12 and TAB1): implications for disease presentation across species",
+            "title": "SARS-CoV-2 proteases PLpro and 3CLpro cleave IRF3 and critical modulators of inflammatory pathways (NLRP12 and TAB1): implications for disease presentation across species",
+            "journal": "Emerg Microbes Infect",
+            "pages": "178-195",
+            "pubMedIdentifier": 33372854,
+            "volume": 10,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33372854",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9705013,
+            "displayName": "A SARS-CoV-2 protein interaction map reveals targets for drug repurposing",
+            "title": "A SARS-CoV-2 protein interaction map reveals targets for drug repurposing",
+            "journal": "Nature",
+            "pages": "459-468",
+            "pubMedIdentifier": 32353859,
+            "volume": 583,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/32353859",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9705653,
+            "displayName": "An aberrant STAT pathway is central to COVID-19",
+            "title": "An aberrant STAT pathway is central to COVID-19",
+            "journal": "Cell Death Differ",
+            "pubMedIdentifier": 33037393,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33037393",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9756106,
+            "displayName": "Crystal structure of SARS-CoV-2 nsp10 bound to nsp14-ExoN domain reveals an exoribonuclease with both structural and functional integrity",
+            "title": "Crystal structure of SARS-CoV-2 nsp10 bound to nsp14-ExoN domain reveals an exoribonuclease with both structural and functional integrity",
+            "journal": "Nucleic Acids Res",
+            "pages": "5382-5392",
+            "pubMedIdentifier": 33956156,
+            "volume": 49,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33956156",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9758537,
+            "displayName": "Lectin Pathway Mediates Complement Activation by SARS-CoV-2 Proteins",
+            "title": "Lectin Pathway Mediates Complement Activation by SARS-CoV-2 Proteins",
+            "journal": "Front Immunol",
+            "pages": "714511",
+            "pubMedIdentifier": 34290717,
+            "volume": 12,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/34290717",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9756111,
+            "displayName": "Structural analysis of the SARS-CoV-2 methyltransferase complex involved in RNA cap creation bound to sinefungin",
+            "title": "Structural analysis of the SARS-CoV-2 methyltransferase complex involved in RNA cap creation bound to sinefungin",
+            "journal": "Nat Commun",
+            "pages": "3717",
+            "pubMedIdentifier": 32709887,
+            "volume": 11,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/32709887",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9705295,
+            "displayName": "SARS-CoV-2 nsp13, nsp14, nsp15 and orf6 function as potent interferon antagonists",
+            "title": "SARS-CoV-2 nsp13, nsp14, nsp15 and orf6 function as potent interferon antagonists",
+            "journal": "Emerg Microbes Infect",
+            "pages": "1418-1428",
+            "pubMedIdentifier": 32529952,
+            "volume": 9,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/32529952",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9755726,
+            "displayName": "SARS-CoV-2 N Protein Targets TRIM25-Mediated RIG-I Activation to Suppress Innate Immunity",
+            "title": "SARS-CoV-2 N Protein Targets TRIM25-Mediated RIG-I Activation to Suppress Innate Immunity",
+            "journal": "Viruses",
+            "pubMedIdentifier": 34452305,
+            "volume": 13,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/34452305",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9756110,
+            "displayName": "Coronavirus biology and replication: implications for SARS-CoV-2",
+            "title": "Coronavirus biology and replication: implications for SARS-CoV-2",
+            "journal": "Nat Rev Microbiol",
+            "pages": "155-170",
+            "pubMedIdentifier": 33116300,
+            "volume": 19,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33116300",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9756099,
+            "displayName": "Coupling of N7-methyltransferase and 3'-5' exoribonuclease with SARS-CoV-2 polymerase reveals mechanisms for capping and proofreading",
+            "title": "Coupling of N7-methyltransferase and 3'-5' exoribonuclease with SARS-CoV-2 polymerase reveals mechanisms for capping and proofreading",
+            "journal": "Cell",
+            "pages": "3474-3485.e11",
+            "pubMedIdentifier": 34143953,
+            "volume": 184,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/34143953",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9756098,
+            "displayName": "SARS-CoV-2-specific hotspots in virus-host interaction networks",
+            "title": "SARS-CoV-2-specific hotspots in virus-host interaction networks",
+            "journal": "Nat Immunol",
+            "pages": "806-808",
+            "pubMedIdentifier": 34155406,
+            "volume": 22,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/34155406",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9705666,
+            "displayName": "Papain-like protease regulates SARS-CoV-2 viral spread and innate immunity",
+            "title": "Papain-like protease regulates SARS-CoV-2 viral spread and innate immunity",
+            "journal": "Nature",
+            "pubMedIdentifier": 32726803,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/32726803",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9713216,
+            "displayName": "The Enzymatic Activity of the nsp14 Exoribonuclease Is Critical for Replication of MERS-CoV and SARS-CoV-2",
+            "title": "The Enzymatic Activity of the nsp14 Exoribonuclease Is Critical for Replication of MERS-CoV and SARS-CoV-2",
+            "journal": "J Virol",
+            "pubMedIdentifier": 32938769,
+            "volume": 94,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/32938769",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9708890,
+            "displayName": "SARS-CoV-2 Orf6 hijacks Nup98 to block STAT nuclear import and antagonize interferon signaling",
+            "title": "SARS-CoV-2 Orf6 hijacks Nup98 to block STAT nuclear import and antagonize interferon signaling",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "28344-28354",
+            "pubMedIdentifier": 33097660,
+            "volume": 117,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33097660",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9755226,
+            "displayName": "SARS-CoV-2 triggers an MDA-5-dependent interferon response which is unable to control replication in lung epithelial cells",
+            "title": "SARS-CoV-2 triggers an MDA-5-dependent interferon response which is unable to control replication in lung epithelial cells",
+            "journal": "J Virol",
+            "pubMedIdentifier": 33514628,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33514628",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9696799,
+            "displayName": "Virus-Host Interactome and Proteomic Survey Reveal Potential Virulence Factors Influencing SARS-CoV-2 Pathogenesis",
+            "title": "Virus-Host Interactome and Proteomic Survey Reveal Potential Virulence Factors Influencing SARS-CoV-2 Pathogenesis",
+            "journal": "Med (N Y)",
+            "pubMedIdentifier": 32838362,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/32838362",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9760670,
+            "displayName": "Proteomics of SARS-CoV-2-infected host cells reveals therapy targets",
+            "title": "Proteomics of SARS-CoV-2-infected host cells reveals therapy targets",
+            "journal": "Nature",
+            "pages": "469-472",
+            "pubMedIdentifier": 32408336,
+            "volume": 583,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/32408336",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9755230,
+            "displayName": "MDA5 Governs the Innate Immune Response to SARS-CoV-2 in Lung Epithelial Cells",
+            "title": "MDA5 Governs the Innate Immune Response to SARS-CoV-2 in Lung Epithelial Cells",
+            "journal": "Cell Rep",
+            "pages": "108628",
+            "pubMedIdentifier": 33440148,
+            "volume": 34,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33440148",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9717661,
+            "displayName": "SARS-CoV-2 membrane glycoprotein M antagonizes the MAVS-mediated innate antiviral response",
+            "title": "SARS-CoV-2 membrane glycoprotein M antagonizes the MAVS-mediated innate antiviral response",
+            "journal": "Cell Mol Immunol",
+            "pages": "613-620",
+            "pubMedIdentifier": 33110251,
+            "volume": 18,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33110251",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9754844,
+            "displayName": "SARS-CoV-2 ORF9b inhibits RIG-I-MAVS antiviral signaling by interrupting K63-linked ubiquitination of NEMO",
+            "title": "SARS-CoV-2 ORF9b inhibits RIG-I-MAVS antiviral signaling by interrupting K63-linked ubiquitination of NEMO",
+            "journal": "Cell Rep",
+            "pages": "108761",
+            "pubMedIdentifier": 33567255,
+            "volume": 34,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33567255",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9755346,
+            "displayName": "ORF8 contributes to cytokine storm during SARS-CoV-2 infection by activating IL-17 pathway",
+            "title": "ORF8 contributes to cytokine storm during SARS-CoV-2 infection by activating IL-17 pathway",
+            "journal": "iScience",
+            "pages": "102293",
+            "pubMedIdentifier": 33723527,
+            "volume": 24,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33723527",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9758545,
+            "displayName": "A SARS-CoV-2 antibody curbs viral nucleocapsid protein-induced complement hyperactivation",
+            "title": "A SARS-CoV-2 antibody curbs viral nucleocapsid protein-induced complement hyperactivation",
+            "journal": "Nat Commun",
+            "pages": "2697",
+            "pubMedIdentifier": 33976229,
+            "volume": 12,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33976229",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9754832,
+            "displayName": "SARS-CoV-2 Membrane Protein Inhibits Type I Interferon Production Through Ubiquitin-Mediated Degradation of TBK1",
+            "title": "SARS-CoV-2 Membrane Protein Inhibits Type I Interferon Production Through Ubiquitin-Mediated Degradation of TBK1",
+            "journal": "Front Immunol",
+            "pages": "662989",
+            "pubMedIdentifier": 34084167,
+            "volume": 12,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/34084167",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9755732,
+            "displayName": "SARS-CoV-2-associated ssRNAs activate inflammation and immunity via TLR7/8",
+            "title": "SARS-CoV-2-associated ssRNAs activate inflammation and immunity via TLR7/8",
+            "journal": "JCI Insight",
+            "pubMedIdentifier": 34375313,
+            "volume": 6,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/34375313",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821385,
+      "displayName": "four stars",
+      "definition": "structure upated after externally reviewed and then internally reviewed",
+      "name": [
+        "four stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "previousReviewStatus": {
+      "dbId": 9821384,
+      "displayName": "two stars",
+      "definition": "structure updated after externally and internally reviewed",
+      "name": [
+        "two stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9774781,
+        "displayName": "Update Tracker - [Pathway:9705671] SARS-CoV-2 activates/modulates innate and adaptive immune responses - v81:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          9705671
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9846787,
+        "displayName": "Update Tracker - [Pathway:9705671] SARS-CoV-2 activates/modulates innate and adaptive immune responses - v84:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          9705671
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9971951,
+        "displayName": "Update Tracker - [Pathway:9705671] SARS-CoV-2 activates/modulates innate and adaptive immune responses - v95:[removeHasEvent]",
+        "action": [
+          "removeHasEvent"
+        ],
+        "updatedInstance": [
+          9705671
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2023-03-29",
+    "hasEvent": [
+      {
+        "dbId": 9755765,
+        "displayName": "C-ter TLR7 dimer binds SARS-CoV-2 GU-rich ssRNA",
+        "stId": "R-HSA-9755765",
+        "stIdVersion": "R-HSA-9755765.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "C-ter TLR7 dimer binds SARS-CoV-2 GU-rich ssRNA"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          9755732
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "regulatedBy": [
+          {
+            "dbId": 9691206,
+            "displayName": "Negative regulation by 'C-ter TLR7 dimer:HCQ [endosome membrane]'",
+            "regulatedEntity": [
+              9755765
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9754830,
+        "displayName": "TLR8 dimer binds SARS-CoV-2 GU-rich ssRNA ",
+        "stId": "R-HSA-9754830",
+        "stIdVersion": "R-HSA-9754830.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "TLR8 dimer binds SARS-CoV-2 GU-rich ssRNA "
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          9754736,
+          9755732
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9754745,
+        "displayName": "IFIH1:TKFC binds SARS-CoV-2 dsRNA intermediates ",
+        "stId": "R-HSA-9754745",
+        "stIdVersion": "R-HSA-9754745.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "IFIH1:TKFC binds SARS-CoV-2 dsRNA intermediates ",
+          "dsRNA binds to MDA5"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          9755226,
+          9755230
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "regulatedBy": [
+          {
+            "dbId": 9755965,
+            "displayName": "Negative regulation by 'RTC [double membrane vesicle viral factory outer membrane]'",
+            "regulatedEntity": [
+              9754745
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9755258,
+        "displayName": "DDX58 binds SARS-CoV-2 dsRNA intermediates",
+        "stId": "R-HSA-9755258",
+        "stIdVersion": "R-HSA-9755258.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "DDX58 binds SARS-CoV-2 dsRNA intermediates",
+          "SARS-CoV-2 dsRNA binds to RIG-I"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          {
+            "dbId": 168671,
+            "displayName": "The RNA helicase RIG-I has an essential function in double-stranded RNA-induced innate antiviral responses",
+            "title": "The RNA helicase RIG-I has an essential function in double-stranded RNA-induced innate antiviral responses",
+            "journal": "Nat Immunol",
+            "pages": "730-7",
+            "pubMedIdentifier": 15208624,
+            "volume": 5,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15208624",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "regulatedBy": [
+          {
+            "dbId": 9755961,
+            "displayName": "Negative regulation by 'RTC [double membrane vesicle viral factory outer membrane]'",
+            "regulatedEntity": [
+              9755258
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9755368,
+        "displayName": "TLR2:TLR1 binds SARS-CoV-2 E pentamer",
+        "stId": "R-HSA-9755368",
+        "stIdVersion": "R-HSA-9755368.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "TLR2:TLR1 binds SARS-CoV-2 E pentamer"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9755361,
+            "displayName": "TLR2 senses the SARS-CoV-2 envelope protein to produce inflammatory cytokines",
+            "title": "TLR2 senses the SARS-CoV-2 envelope protein to produce inflammatory cytokines",
+            "journal": "Nat Immunol",
+            "pages": "829-838",
+            "pubMedIdentifier": 33963333,
+            "volume": 22,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33963333",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9759709,
+        "displayName": "CNBP binds SARS-CoV-2 G-rich RNA",
+        "stId": "R-HSA-9759709",
+        "stIdVersion": "R-HSA-9759709.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "CNBP binds SARS-CoV-2 G-rich RNA"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          9760305,
+          {
+            "dbId": 9759703,
+            "displayName": "CNBP Binds and Unfolds In Vitro G-Quadruplexes Formed in the SARS-CoV-2 Positive and Negative Genome Strands",
+            "title": "CNBP Binds and Unfolds In Vitro G-Quadruplexes Formed in the SARS-CoV-2 Positive and Negative Genome Strands",
+            "journal": "Int J Mol Sci",
+            "pubMedIdentifier": 33807682,
+            "volume": 22,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33807682",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "regulatedBy": [
+          {
+            "dbId": 9767613,
+            "displayName": "Negative regulation by 'MeR25,27-CNBP [cytosol]'",
+            "regulatedEntity": [
+              9759709
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9760510,
+        "displayName": "LARP1 binds SARS-CoV-2 RNA",
+        "stId": "R-HSA-9760510",
+        "stIdVersion": "R-HSA-9760510.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "LARP1 binds SARS-CoV-2 RNA"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          9760305,
+          {
+            "dbId": 9760467,
+            "displayName": "The SARS-CoV-2 RNA interactome",
+            "title": "The SARS-CoV-2 RNA interactome",
+            "journal": "Mol Cell",
+            "pages": "2838-2850.e6",
+            "pubMedIdentifier": 33989516,
+            "volume": 81,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33989516",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9755244,
+        "displayName": "SARS-CoV-2 nsp3 deISGylates ISGylated IFIH1",
+        "stId": "R-HSA-9755244",
+        "stIdVersion": "R-HSA-9755244.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-2 nsp3 deISGylates ISGylated IFIH1"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000629
+        ],
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          9755246
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9729725,
+        "displayName": "SARS-CoV-2 nsp3 deISGylates ISGylated IRF3",
+        "stId": "R-HSA-9729725",
+        "stIdVersion": "R-HSA-9729725.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-2 nsp3 deISGylates ISGylated IRF3"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000629
+        ],
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          9705666,
+          {
+            "dbId": 9729708,
+            "displayName": "Main protease of SARS-CoV-2 serves as a bifunctional molecule in restricting type I interferon antiviral signaling",
+            "title": "Main protease of SARS-CoV-2 serves as a bifunctional molecule in restricting type I interferon antiviral signaling",
+            "journal": "Signal Transduct Target Ther",
+            "pages": "221",
+            "pubMedIdentifier": 33024073,
+            "volume": 5,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33024073",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9729745,
+            "displayName": "Characterization and Noncovalent Inhibition of the Deubiquitinase and deISGylase Activity of SARS-CoV-2 Papain-Like Protease",
+            "title": "Characterization and Noncovalent Inhibition of the Deubiquitinase and deISGylase Activity of SARS-CoV-2 Papain-Like Protease",
+            "journal": "ACS Infect Dis",
+            "pages": "2099-2109",
+            "pubMedIdentifier": 32428392,
+            "volume": 6,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/32428392",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9762486,
+            "displayName": "Conformational Dynamics in the Interaction of SARS-CoV-2 Papain-like Protease with Human Interferon-Stimulated Gene 15 Protein",
+            "title": "Conformational Dynamics in the Interaction of SARS-CoV-2 Papain-like Protease with Human Interferon-Stimulated Gene 15 Protein",
+            "journal": "J Phys Chem Lett",
+            "pages": "5608-5615",
+            "pubMedIdentifier": 34110168,
+            "volume": 12,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/34110168",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9729730,
+        "displayName": "SARS-CoV-2 nsp3 cleaves IRF3",
+        "stId": "R-HSA-9729730",
+        "stIdVersion": "R-HSA-9729730.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-2 nsp3 cleaves IRF3"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000629
+        ],
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          9729719
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9705010,
+        "displayName": "SARS-CoV-2 nsp6 binds TBK1",
+        "stId": "R-HSA-9705010",
+        "stIdVersion": "R-HSA-9705010.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-2 nsp6 binds TBK1"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000629
+        ],
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          9705074
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9705082,
+        "displayName": "SARS-CoV-2 nsp13 binds TBK1",
+        "stId": "R-HSA-9705082",
+        "stIdVersion": "R-HSA-9705082.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-2 nsp13 binds TBK1"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000629
+        ],
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          9705074,
+          9705013,
+          {
+            "dbId": 9762567,
+            "displayName": "SARS-CoV-2 viral proteins NSP1 and NSP13 inhibit interferon activation through distinct mechanisms",
+            "title": "SARS-CoV-2 viral proteins NSP1 and NSP13 inhibit interferon activation through distinct mechanisms",
+            "journal": "PLoS One",
+            "pages": "e0253089",
+            "pubMedIdentifier": 34166398,
+            "volume": 16,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/34166398",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9716160,
+        "displayName": "SARS-CoV-2 M protein binds MAVS",
+        "stId": "R-HSA-9716160",
+        "stIdVersion": "R-HSA-9716160.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-2 M protein binds MAVS"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000629
+        ],
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          9717661,
+          {
+            "dbId": 9715434,
+            "displayName": "Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) membrane (M) protein inhibits type I and III interferon production by targeting RIG-I/MDA-5 signaling",
+            "title": "Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) membrane (M) protein inhibits type I and III interferon production by targeting RIG-I/MDA-5 signaling",
+            "journal": "Signal Transduct Target Ther",
+            "pages": "299",
+            "pubMedIdentifier": 33372174,
+            "volume": 5,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33372174",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 9754827,
+        "displayName": "SARS-CoV-2 M binds TBK1",
+        "stId": "R-HSA-9754827",
+        "stIdVersion": "R-HSA-9754827.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-2 M binds TBK1"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000629
+        ],
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          9754832,
+          9715434
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 918225,
+        "displayName": "TBK1/IKK epsilon complex interacts with MAVS bound TRAF3",
+        "stId": "R-HSA-918225",
+        "stIdVersion": "R-HSA-918225.10",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "TBK1/IKK epsilon complex interacts with MAVS bound TRAF3"
+        ],
+        "releaseDate": "2010-12-14",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          {
+            "dbId": 933507,
+            "displayName": "SIKE is an IKK epsilon/TBK1-associated suppressor of TLR3- and virus-triggered IRF-3 activation pathways",
+            "title": "SIKE is an IKK epsilon/TBK1-associated suppressor of TLR3- and virus-triggered IRF-3 activation pathways",
+            "journal": "EMBO J",
+            "pages": "4018-28",
+            "pubMedIdentifier": 16281057,
+            "volume": 24,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16281057",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 918164,
+            "displayName": "Critical role of TRAF3 in the Toll-like receptor-dependent and -independent antiviral response",
+            "title": "Critical role of TRAF3 in the Toll-like receptor-dependent and -independent antiviral response",
+            "journal": "Nature",
+            "pages": "208-11",
+            "pubMedIdentifier": 16306936,
+            "volume": 439,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16306936",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "regulatedBy": [
+          {
+            "dbId": 9710994,
+            "displayName": "Negative regulation by 'M:TBK1 [endoplasmic reticulum-Golgi intermediate compartment membrane]'",
+            "regulatedEntity": [
+              918225
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9705320,
+        "displayName": "TBK1, IKBKE are autophosphorylated at Ser172",
+        "stId": "R-HSA-9705320",
+        "stIdVersion": "R-HSA-9705320.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "TBK1, IKBKE are autophosphorylated at Ser172"
+        ],
+        "releaseDate": "2021-03-23",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          {
+            "dbId": 2408458,
+            "displayName": "Molecular basis of Tank-binding kinase 1 activation by transautophosphorylation",
+            "title": "Molecular basis of Tank-binding kinase 1 activation by transautophosphorylation",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "9378-83",
+            "pubMedIdentifier": 22619329,
+            "volume": 109,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22619329",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9705315,
+            "displayName": "IKK-i, a novel lipopolysaccharide-inducible kinase that is related to IkappaB kinases",
+            "title": "IKK-i, a novel lipopolysaccharide-inducible kinase that is related to IkappaB kinases",
+            "journal": "Int Immunol",
+            "pages": "1357-62",
+            "pubMedIdentifier": 10421793,
+            "volume": 11,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10421793",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5362581,
+            "displayName": "Crystal structure and mechanism of activation of TANK-binding kinase 1",
+            "title": "Crystal structure and mechanism of activation of TANK-binding kinase 1",
+            "journal": "Cell Rep",
+            "pages": "734-46",
+            "pubMedIdentifier": 23453971,
+            "volume": 3,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23453971",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "regulatedBy": [
+          {
+            "dbId": 9705329,
+            "displayName": "Negative regulation by 'TBK1:pp1ab-nsp13 [cytosol]'",
+            "regulatedEntity": [
+              9705320
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9755747,
+        "displayName": "SARS-CoV-2 N binds MAVS",
+        "stId": "R-HSA-9755747",
+        "stIdVersion": "R-HSA-9755747.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-2 N binds MAVS"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000629
+        ],
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9755753,
+            "displayName": "Targeting liquid-liquid phase separation of SARS-CoV-2 nucleocapsid protein promotes innate antiviral immunity by elevating MAVS activity",
+            "title": "Targeting liquid-liquid phase separation of SARS-CoV-2 nucleocapsid protein promotes innate antiviral immunity by elevating MAVS activity",
+            "journal": "Nat Cell Biol",
+            "pages": "718-732",
+            "pubMedIdentifier": 34239064,
+            "volume": 23,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/34239064",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "regulatedBy": [
+          {
+            "dbId": 9756487,
+            "displayName": "Negative regulation by 'SUMO1-K62,ADPr-,p-11S,2T,met-2R,Ac-K375-N dimer [cytosol]'",
+            "regulatedEntity": [
+              9755747
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9756494,
+        "displayName": "CREBBP acetylates SARS-CoV-2 N at K375",
+        "stId": "R-HSA-9756494",
+        "stIdVersion": "R-HSA-9756494.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "CREBBP acetylates SARS-CoV-2 N at K375"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000629
+        ],
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          9755753
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9717658,
+        "displayName": "SARS-CoV-2 N binds DDX58",
+        "stId": "R-HSA-9717658",
+        "stIdVersion": "R-HSA-9717658.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-2 N binds DDX58"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000629
+        ],
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9729432,
+            "displayName": "SARS-CoV-2 Nucleocapsid Protein Targets RIG-I-Like Receptor Pathways to Inhibit the Induction of Interferon Response",
+            "title": "SARS-CoV-2 Nucleocapsid Protein Targets RIG-I-Like Receptor Pathways to Inhibit the Induction of Interferon Response",
+            "journal": "Cells",
+            "pubMedIdentifier": 33801464,
+            "volume": 10,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33801464",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9717680,
+            "displayName": "SARS-CoV-2 Nucleocapsid Protein Interacts with RIG-I and Represses RIG-Mediated IFN-β Production",
+            "title": "SARS-CoV-2 Nucleocapsid Protein Interacts with RIG-I and Represses RIG-Mediated IFN-β Production",
+            "journal": "Viruses",
+            "pubMedIdentifier": 33396605,
+            "volume": 13,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33396605",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9729437,
+        "displayName": "SARS-CoV-2 N binds to TRIM25",
+        "stId": "R-HSA-9729437",
+        "stIdVersion": "R-HSA-9729437.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-2 N binds to TRIM25"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000629
+        ],
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          9755726,
+          {
+            "dbId": 9754824,
+            "displayName": "A dual-role of SARS-CoV-2 nucleocapsid protein in regulating innate immune response",
+            "title": "A dual-role of SARS-CoV-2 nucleocapsid protein in regulating innate immune response",
+            "journal": "Signal Transduct Target Ther",
+            "pages": "331",
+            "pubMedIdentifier": 34471099,
+            "volume": 6,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/34471099",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          9729432,
+          {
+            "dbId": 9705280,
+            "displayName": "The ORF6, ORF8 and nucleocapsid proteins of SARS-CoV-2 inhibit type I interferon signaling pathway",
+            "title": "The ORF6, ORF8 and nucleocapsid proteins of SARS-CoV-2 inhibit type I interferon signaling pathway",
+            "journal": "Virus Res",
+            "pages": "198074",
+            "pubMedIdentifier": 32589897,
+            "volume": 286,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/32589897",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 918224,
+        "displayName": "DDX58 is K63 polyubiquitinated",
+        "stId": "R-HSA-918224",
+        "stIdVersion": "R-HSA-918224.12",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "DDX58 is K63 polyubiquitinated",
+          "K-63-linked polyubiquitination of RIG-I"
+        ],
+        "releaseDate": "2010-12-14",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          {
+            "dbId": 918161,
+            "displayName": "TRIM25 RING-finger E3 ubiquitin ligase is essential for RIG-I-mediated antiviral activity",
+            "title": "TRIM25 RING-finger E3 ubiquitin ligase is essential for RIG-I-mediated antiviral activity",
+            "journal": "Nature",
+            "pages": "916-920",
+            "pubMedIdentifier": 17392790,
+            "volume": 446,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17392790",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 936427,
+            "displayName": "Riplet/RNF135, a RING finger protein, ubiquitinates RIG-I to promote interferon-beta induction during the early phase of viral infection",
+            "title": "Riplet/RNF135, a RING finger protein, ubiquitinates RIG-I to promote interferon-beta induction during the early phase of viral infection",
+            "journal": "J Biol Chem",
+            "pages": "807-17",
+            "pubMedIdentifier": 19017631,
+            "volume": 284,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19017631",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9717552,
+            "displayName": "TRIM4 modulates type I interferon induction and cellular antiviral response by targeting RIG-I for K63-linked ubiquitination",
+            "title": "TRIM4 modulates type I interferon induction and cellular antiviral response by targeting RIG-I for K63-linked ubiquitination",
+            "journal": "J Mol Cell Biol",
+            "pages": "154-63",
+            "pubMedIdentifier": 24755855,
+            "volume": 6,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24755855",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 983453,
+            "displayName": "Reconstitution of the RIG-I pathway reveals a signaling role of unanchored polyubiquitin chains in innate immunity",
+            "title": "Reconstitution of the RIG-I pathway reveals a signaling role of unanchored polyubiquitin chains in innate immunity",
+            "journal": "Cell",
+            "pages": "315-30",
+            "pubMedIdentifier": 20403326,
+            "volume": 141,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20403326",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 936383,
+            "displayName": "REUL is a novel E3 ubiquitin ligase and stimulator of retinoic-acid-inducible gene-I",
+            "title": "REUL is a novel E3 ubiquitin ligase and stimulator of retinoic-acid-inducible gene-I",
+            "journal": "PLoS One",
+            "pages": "e5760",
+            "pubMedIdentifier": 19484123,
+            "volume": 4,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19484123",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "regulatedBy": [
+          {
+            "dbId": 9765923,
+            "displayName": "Negative regulation by 'TRIM25:N [cytosol]'",
+            "regulatedEntity": [
+              918224
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9729481,
+        "displayName": "SARS-CoV-2 N binds to G3BP1,G3BP2",
+        "stId": "R-HSA-9729481",
+        "stIdVersion": "R-HSA-9729481.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-2 N binds to G3BP1,G3BP2"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000629
+        ],
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          9705013,
+          {
+            "dbId": 9729496,
+            "displayName": "https://doi.org/10.1101/2020.10.23.342113",
+            "title": "SARS-CoV-2 Nucleocapsid protein attenuates stress granule formation and alters gene expression via direct interaction with host mRNAs",
+            "uniformResourceLocator": "https://doi.org/10.1101/2020.10.23.342113",
+            "className": "URL",
+            "schemaClass": "URL"
+          },
+          {
+            "dbId": 9729506,
+            "displayName": "SARS-CoV-2 nucleocapsid protein undergoes liquid-liquid phase separation into stress granules through its N-terminal intrinsically disordered region",
+            "title": "SARS-CoV-2 nucleocapsid protein undergoes liquid-liquid phase separation into stress granules through its N-terminal intrinsically disordered region",
+            "journal": "Cell Discov",
+            "pages": "5",
+            "pubMedIdentifier": 33479219,
+            "volume": 7,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33479219",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9729494,
+            "displayName": "SARS-CoV-2 nucleocapsid protein phase separates with G3BPs to disassemble stress granules and facilitate viral production",
+            "title": "SARS-CoV-2 nucleocapsid protein phase separates with G3BPs to disassemble stress granules and facilitate viral production",
+            "journal": "Sci Bull (Beijing)",
+            "pubMedIdentifier": 33495715,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33495715",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9755717,
+            "displayName": "Molecular determinants for regulation of G3BP1/2 phase separation by the SARS-CoV-2 nucleocapsid protein",
+            "title": "Molecular determinants for regulation of G3BP1/2 phase separation by the SARS-CoV-2 nucleocapsid protein",
+            "journal": "Cell Discov",
+            "pages": "69",
+            "pubMedIdentifier": 34400613,
+            "volume": 7,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/34400613",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9755757,
+        "displayName": "SARS-CoV-2 N binds TAK1",
+        "stId": "R-HSA-9755757",
+        "stIdVersion": "R-HSA-9755757.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-2 N binds TAK1"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000629
+        ],
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          9755760
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9755734,
+        "displayName": "SARS-CoV-2 N binds IKBKB",
+        "stId": "R-HSA-9755734",
+        "stIdVersion": "R-HSA-9755734.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-2 N binds IKBKB",
+          "N:CHUK:IKBKB:IKBKG"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000629
+        ],
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          9755760
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 168184,
+        "displayName": "Activated TAK1 mediates phosphorylation of the IKK Complex",
+        "stId": "R-HSA-168184",
+        "stIdVersion": "R-HSA-168184.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Activated TAK1 mediates phosphorylation of the IKK Complex"
+        ],
+        "releaseDate": "2010-12-14",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          {
+            "dbId": 169969,
+            "displayName": "Tumor necrosis factor receptor-associated factors (TRAFs)--a family of adapter proteins that regulates life and death",
+            "title": "Tumor necrosis factor receptor-associated factors (TRAFs)--a family of adapter proteins that regulates life and death",
+            "journal": "Genes Dev",
+            "pages": "2821-30",
+            "pubMedIdentifier": 9744859,
+            "volume": 12,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9744859",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2685119,
+            "displayName": "The IKK complex, a central regulator of NF-kappaB activation",
+            "title": "The IKK complex, a central regulator of NF-kappaB activation",
+            "journal": "Cold Spring Harb Perspect Biol",
+            "pages": "a000158",
+            "pubMedIdentifier": 20300203,
+            "volume": 2,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20300203",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 202523,
+            "displayName": "Ubiquitin-mediated activation of TAK1 and IKK",
+            "title": "Ubiquitin-mediated activation of TAK1 and IKK",
+            "journal": "Oncogene",
+            "pages": "3214-26",
+            "pubMedIdentifier": 17496917,
+            "volume": 26,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17496917",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 202505,
+            "displayName": "Regulation and function of IKK and IKK-related kinases",
+            "title": "Regulation and function of IKK and IKK-related kinases",
+            "journal": "Sci STKE",
+            "pages": "re13",
+            "pubMedIdentifier": 17047224,
+            "volume": 2006,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17047224",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2685059,
+            "displayName": "Signal-induced ubiquitination of I kappaB Kinase-beta",
+            "title": "Signal-induced ubiquitination of I kappaB Kinase-beta",
+            "journal": "J. Biol. Chem.",
+            "pages": "48903-6",
+            "pubMedIdentifier": 14514672,
+            "volume": 278,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14514672",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 208156,
+            "displayName": "TAK1 is a ubiquitin-dependent kinase of MKK and IKK",
+            "title": "TAK1 is a ubiquitin-dependent kinase of MKK and IKK",
+            "journal": "Nature",
+            "pages": "346-51",
+            "pubMedIdentifier": 11460167,
+            "volume": 412,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11460167",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "regulatedBy": [
+          {
+            "dbId": 9765922,
+            "displayName": "Positive regulation by 'N:TAK1complex [cytosol]'",
+            "regulatedEntity": [
+              168184
+            ],
+            "schemaClass": "PositiveRegulation",
+            "className": "PositiveRegulation"
+          },
+          {
+            "dbId": 9765919,
+            "displayName": "Positive regulation by 'N:CHUK:IKBKB:IKBKG [cytosol]'",
+            "regulatedEntity": [
+              168184
+            ],
+            "schemaClass": "PositiveRegulation",
+            "className": "PositiveRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9729454,
+        "displayName": "SARS-CoV-2 N protein binds STAT1, STAT2",
+        "stId": "R-HSA-9729454",
+        "stIdVersion": "R-HSA-9729454.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-2 N protein binds STAT1, STAT2"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000629
+        ],
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          9729432,
+          9705280,
+          {
+            "dbId": 9729453,
+            "displayName": "SARS-CoV-2 N protein antagonizes type I interferon signaling by suppressing phosphorylation and nuclear translocation of STAT1 and STAT2",
+            "title": "SARS-CoV-2 N protein antagonizes type I interferon signaling by suppressing phosphorylation and nuclear translocation of STAT1 and STAT2",
+            "journal": "Cell Discov",
+            "pages": "65",
+            "pubMedIdentifier": 32953130,
+            "volume": 6,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/32953130",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 909726,
+        "displayName": "Phosphorylation of STAT1",
+        "stId": "R-HSA-909726",
+        "stIdVersion": "R-HSA-909726.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Phosphorylation of STAT1"
+        ],
+        "releaseDate": "2010-12-14",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          {
+            "dbId": 873910,
+            "displayName": "Regulation of STAT1 nuclear export by Jak1",
+            "title": "Regulation of STAT1 nuclear export by Jak1",
+            "journal": "Mol Cell Biol",
+            "pages": "7273-81",
+            "pubMedIdentifier": 10982844,
+            "volume": 20,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10982844",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 909644,
+            "displayName": "The protein tyrosine kinase JAK1 complements defects in interferon-alpha/beta and -gamma signal transduction",
+            "title": "The protein tyrosine kinase JAK1 complements defects in interferon-alpha/beta and -gamma signal transduction",
+            "journal": "Nature",
+            "pages": "129-35",
+            "pubMedIdentifier": 8232552,
+            "volume": 366,
+            "year": 1993,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8232552",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "regulatedBy": [
+          {
+            "dbId": 912707,
+            "displayName": "Negative regulation by 'PTPN6,PTPN11 [cytosol]'",
+            "stId": "R-HSA-912707",
+            "stIdVersion": "R-HSA-912707.1",
+            "regulatedEntity": [
+              909726
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          },
+          {
+            "dbId": 9765939,
+            "displayName": "Negative regulation by 'STAT1,STAT2:N [cytosol]'",
+            "regulatedEntity": [
+              909726
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9757097,
+        "displayName": "SARS-CoV-2 N binds NLRP3",
+        "stId": "R-HSA-9757097",
+        "stIdVersion": "R-HSA-9757097.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-2 N binds NLRP3"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000629
+        ],
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          9757092
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9758529,
+        "displayName": "SARS-CoV-2 N binds MASP2",
+        "stId": "R-HSA-9758529",
+        "stIdVersion": "R-HSA-9758529.3",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-2 N binds MASP2"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000629
+        ],
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          9758537,
+          {
+            "dbId": 9957106,
+            "displayName": "Highly pathogenic coronavirus N protein aggravates inflammation by MASP-2-mediated lectin complement pathway overactivation",
+            "title": "Highly pathogenic coronavirus N protein aggravates inflammation by MASP-2-mediated lectin complement pathway overactivation",
+            "journal": "Signal Transduct Target Ther",
+            "pages": "318",
+            "pubMedIdentifier": 36100602,
+            "volume": 7,
+            "year": 2022,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/36100602",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9754616,
+        "displayName": "SARS-CoV-2 E pentamer transports Ca2+ ",
+        "stId": "R-HSA-9754616",
+        "stIdVersion": "R-HSA-9754616.2",
+        "isInDisease": true,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-2 E pentamer transports Ca2+ "
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000629,
+          {
+            "dbId": 12686435,
+            "displayName": "RHEA:29671",
+            "databaseName": "RHEA",
+            "identifier": "29671",
+            "url": "https://www.rhea-db.org/rhea/29671",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9754621,
+            "displayName": "Characterization of the SARS-CoV-2 E Protein: Sequence, Structure, Viroporin, and Inhibitors",
+            "title": "Characterization of the SARS-CoV-2 E Protein: Sequence, Structure, Viroporin, and Inhibitors",
+            "journal": "Protein Sci",
+            "pages": "1114-1130",
+            "pubMedIdentifier": 33813796,
+            "volume": 30,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33813796",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9754620,
+            "displayName": "Computational Study of the Ion and Water Permeation and Transport Mechanisms of the SARS-CoV-2 Pentameric E Protein Channel",
+            "title": "Computational Study of the Ion and Water Permeation and Transport Mechanisms of the SARS-CoV-2 Pentameric E Protein Channel",
+            "journal": "Front Mol Biosci",
+            "pages": "565797",
+            "pubMedIdentifier": 33173781,
+            "volume": 7,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33173781",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9729741,
+        "displayName": "SARS-CoV-2 3CLpro dimer cleaves NLRP12",
+        "stId": "R-HSA-9729741",
+        "stIdVersion": "R-HSA-9729741.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-2 3CLpro dimer cleaves NLRP12"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000629
+        ],
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          9729719,
+          {
+            "dbId": 9729710,
+            "displayName": "Cutting edge: Monarch-1: a pyrin/nucleotide-binding domain/leucine-rich repeat protein that controls classical and nonclassical MHC class I genes",
+            "title": "Cutting edge: Monarch-1: a pyrin/nucleotide-binding domain/leucine-rich repeat protein that controls classical and nonclassical MHC class I genes",
+            "journal": "J Immunol",
+            "pages": "5354-8",
+            "pubMedIdentifier": 12759408,
+            "volume": 170,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12759408",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9729717,
+            "displayName": "PYPAF7, a novel PYRIN-containing Apaf1-like protein that regulates activation of NF-kappa B and caspase-1-dependent cytokine processing",
+            "title": "PYPAF7, a novel PYRIN-containing Apaf1-like protein that regulates activation of NF-kappa B and caspase-1-dependent cytokine processing",
+            "journal": "J Biol Chem",
+            "pages": "29874-80",
+            "pubMedIdentifier": 12019269,
+            "volume": 277,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12019269",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9729704,
+        "displayName": "SARS-CoV-2 3CLpro dimer cleaves TAB1",
+        "stId": "R-HSA-9729704",
+        "stIdVersion": "R-HSA-9729704.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-2 3CLpro dimer cleaves TAB1"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000629
+        ],
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          9729719,
+          {
+            "dbId": 9729746,
+            "displayName": "ZBP1 and TAK1: Master Regulators of NLRP3 Inflammasome/Pyroptosis, Apoptosis, and Necroptosis (PAN-optosis)",
+            "title": "ZBP1 and TAK1: Master Regulators of NLRP3 Inflammasome/Pyroptosis, Apoptosis, and Necroptosis (PAN-optosis)",
+            "journal": "Front Cell Infect Microbiol",
+            "pages": "406",
+            "pubMedIdentifier": 31850239,
+            "volume": 9,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/31850239",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 4332321,
+            "displayName": "TAK1, more than just innate immunity",
+            "title": "TAK1, more than just innate immunity",
+            "journal": "IUBMB Life",
+            "pages": "825-34",
+            "pubMedIdentifier": 22941947,
+            "volume": 64,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22941947",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9730501,
+        "displayName": "SARS-CoV-2 3CLpro dimer binds to STING",
+        "stId": "R-HSA-9730501",
+        "stIdVersion": "R-HSA-9730501.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-2 3CLpro dimer binds to STING"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000629
+        ],
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9730512,
+            "displayName": "Unique and complementary suppression of cGAS-STING and RNA sensing- triggered innate immune responses by SARS-CoV-2 proteins",
+            "title": "Unique and complementary suppression of cGAS-STING and RNA sensing- triggered innate immune responses by SARS-CoV-2 proteins",
+            "journal": "Signal Transduct Target Ther",
+            "pages": "123",
+            "pubMedIdentifier": 33723219,
+            "volume": 6,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33723219",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9730528,
+        "displayName": "SARS-CoV-2 3a binds to STING",
+        "stId": "R-HSA-9730528",
+        "stIdVersion": "R-HSA-9730528.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-2 3a binds to STING"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000629
+        ],
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          9730512
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9730521,
+        "displayName": "SARS-CoV-2 3a induces potassium efflux",
+        "stId": "R-HSA-9730521",
+        "stIdVersion": "R-HSA-9730521.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-2 3a induces potassium efflux"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000629,
+          {
+            "dbId": 12686490,
+            "displayName": "RHEA:29463",
+            "databaseName": "RHEA",
+            "identifier": "29463",
+            "url": "https://www.rhea-db.org/rhea/29463",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9730532,
+            "displayName": "SARS-CoV-2 viroporin encoded by ORF3a triggers the NLRP3 inflammatory pathway",
+            "title": "SARS-CoV-2 viroporin encoded by ORF3a triggers the NLRP3 inflammatory pathway",
+            "journal": "Virology",
+            "pages": "13-22",
+            "pubMedIdentifier": 35066302,
+            "volume": 568,
+            "year": 2022,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/35066302",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9705299,
+        "displayName": "SARS-CoV-2 6 binds KPNA2",
+        "stId": "R-HSA-9705299",
+        "stIdVersion": "R-HSA-9705299.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-2 6 binds KPNA2"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000629
+        ],
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          9705074
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9708889,
+        "displayName": "SARS-CoV-2 6 binds NUP98:RAE1 within NPC",
+        "stId": "R-HSA-9708889",
+        "stIdVersion": "R-HSA-9708889.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-2 6 binds NUP98:RAE1 within NPC"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000629
+        ],
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          9705013,
+          9708890,
+          {
+            "dbId": 9756561,
+            "displayName": "The proximal proteome of 17 SARS-CoV-2 proteins links to disrupted antiviral signaling and host translation",
+            "title": "The proximal proteome of 17 SARS-CoV-2 proteins links to disrupted antiviral signaling and host translation",
+            "journal": "PLoS Pathog",
+            "pages": "e1009412",
+            "pubMedIdentifier": 34597346,
+            "volume": 17,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/34597346",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9756560,
+            "displayName": "SARS-CoV-2 ORF6 Disrupts Bidirectional Nucleocytoplasmic Transport through Interactions with Rae1 and Nup98",
+            "title": "SARS-CoV-2 ORF6 Disrupts Bidirectional Nucleocytoplasmic Transport through Interactions with Rae1 and Nup98",
+            "journal": "mBio",
+            "pubMedIdentifier": 33849972,
+            "volume": 12,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33849972",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9730480,
+            "displayName": "Overexpression of SARS-CoV-2 protein ORF6 dislocates RAE1 and NUP98 from the nuclear pore complex",
+            "title": "Overexpression of SARS-CoV-2 protein ORF6 dislocates RAE1 and NUP98 from the nuclear pore complex",
+            "journal": "Biochem Biophys Res Commun",
+            "pages": "59-66",
+            "pubMedIdentifier": 33360543,
+            "volume": 536,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33360543",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9768142,
+        "displayName": "Dimerized phospho-IRF3, IRF7 is transported to the nucleus",
+        "stId": "R-HSA-9768142",
+        "stIdVersion": "R-HSA-9768142.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Dimerized phospho-IRF3, IRF7 is transported to the nucleus"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          {
+            "dbId": 166859,
+            "displayName": "IKKepsilon and TBK1 are essential components of the IRF3 signaling pathway",
+            "title": "IKKepsilon and TBK1 are essential components of the IRF3 signaling pathway",
+            "journal": "Nat Immunol",
+            "pages": "491-6",
+            "pubMedIdentifier": 12692549,
+            "volume": 4,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12692549",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "regulatedBy": [
+          {
+            "dbId": 9757502,
+            "displayName": "Negative regulation by '6:NPC [nuclear envelope]'",
+            "regulatedEntity": [
+              9768142
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          },
+          {
+            "dbId": 9757522,
+            "displayName": "Negative regulation by 'KPNA2:6 [endoplasmic reticulum-Golgi intermediate compartment membrane]'",
+            "regulatedEntity": [
+              9768142
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9709663,
+        "displayName": "SARS-CoV-2 9b binds TOMM70",
+        "stId": "R-HSA-9709663",
+        "stIdVersion": "R-HSA-9709663.3",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-2 9b binds TOMM70"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000629
+        ],
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          9709690,
+          9709759,
+          {
+            "dbId": 9754819,
+            "displayName": "Crystal structure of SARS-CoV-2 Orf9b in complex with human TOM70 suggests unusual virus-host interactions",
+            "title": "Crystal structure of SARS-CoV-2 Orf9b in complex with human TOM70 suggests unusual virus-host interactions",
+            "journal": "Nat Commun",
+            "pages": "2843",
+            "pubMedIdentifier": 33990585,
+            "volume": 12,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33990585",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9754818,
+            "displayName": "Phosphorylation of SARS-CoV-2 Orf9b Regulates Its Targeting to Two Binding Sites in TOM70 and Recruitment of Hsp90",
+            "title": "Phosphorylation of SARS-CoV-2 Orf9b Regulates Its Targeting to Two Binding Sites in TOM70 and Recruitment of Hsp90",
+            "journal": "Int J Mol Sci",
+            "pubMedIdentifier": 34502139,
+            "volume": 22,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/34502139",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9825253,
+            "displayName": "Binding of SARS-CoV-2 protein ORF9b to mitochondrial translocase TOM70 prevents its interaction with chaperone HSP90",
+            "title": "Binding of SARS-CoV-2 protein ORF9b to mitochondrial translocase TOM70 prevents its interaction with chaperone HSP90",
+            "journal": "Biochimie",
+            "pages": "99-106",
+            "pubMedIdentifier": 35643212,
+            "volume": 200,
+            "year": 2022,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/35643212",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "regulatedBy": [
+          {
+            "dbId": 9758498,
+            "displayName": "Negative regulation by 'p-S53-9b [cytosol]'",
+            "regulatedEntity": [
+              9709663
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9709852,
+        "displayName": "MAVS:TOMM70 recruits HSP90:TBK1:IRF3",
+        "stId": "R-HSA-9709852",
+        "stIdVersion": "R-HSA-9709852.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "MAVS:TOMM70 recruits HSP90:TBK1:IRF3"
+        ],
+        "releaseDate": "2021-03-23",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9709855,
+            "displayName": "Hsp90 regulates activation of interferon regulatory factor 3 and TBK-1 stabilization in Sendai virus-infected cells",
+            "title": "Hsp90 regulates activation of interferon regulatory factor 3 and TBK-1 stabilization in Sendai virus-infected cells",
+            "journal": "Mol Biol Cell",
+            "pages": "1461-71",
+            "pubMedIdentifier": 16394098,
+            "volume": 17,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16394098",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9709810,
+            "displayName": "Tom70 mediates activation of interferon regulatory factor 3 on mitochondria",
+            "title": "Tom70 mediates activation of interferon regulatory factor 3 on mitochondria",
+            "journal": "Cell Res",
+            "pages": "994-1011",
+            "pubMedIdentifier": 20628368,
+            "volume": 20,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20628368",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "regulatedBy": [
+          {
+            "dbId": 9765930,
+            "displayName": "Negative regulation by 'TOMM70:9b [mitochondrial outer membrane]'",
+            "regulatedEntity": [
+              9709852
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9754839,
+        "displayName": "SARS-CoV-2 9b binds IKBKG",
+        "stId": "R-HSA-9754839",
+        "stIdVersion": "R-HSA-9754839.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-2 9b binds IKBKG"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000629
+        ],
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          9754844
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9755328,
+        "displayName": "SARS-CoV-2 8 binds class I MHC",
+        "stId": "R-HSA-9755328",
+        "stIdVersion": "R-HSA-9755328.3",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-2 8 binds class I MHC"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000629
+        ],
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9755378,
+            "displayName": "The ORF8 protein of SARS-CoV-2 mediates immune evasion through down-regulating MHC-Ι",
+            "title": "The ORF8 protein of SARS-CoV-2 mediates immune evasion through down-regulating MHC-Ι",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pubMedIdentifier": 34021074,
+            "volume": 118,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/34021074",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9755359,
+        "displayName": "SARS-CoV-2 8:class I MHC binds BECN1",
+        "stId": "R-HSA-9755359",
+        "stIdVersion": "R-HSA-9755359.3",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-2 8:class I MHC binds BECN1"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000629
+        ],
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          9755378
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 983426,
+        "displayName": "Capturing cargo and formation of prebudding complex",
+        "stId": "R-HSA-983426",
+        "stIdVersion": "R-HSA-983426.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Capturing cargo and formation of prebudding complex"
+        ],
+        "releaseDate": "2011-06-14",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          {
+            "dbId": 204031,
+            "displayName": "COPI-coated ER-to-Golgi transport complexes segregate from COPII in close proximity to ER exit sites",
+            "title": "COPI-coated ER-to-Golgi transport complexes segregate from COPII in close proximity to ER exit sites",
+            "journal": "J Cell Sci",
+            "pages": "2177-85",
+            "pubMedIdentifier": 10825291,
+            "volume": 113,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10825291",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 983294,
+            "displayName": "Selective export of MHC class I molecules from the ER after their dissociation from TAP",
+            "title": "Selective export of MHC class I molecules from the ER after their dissociation from TAP",
+            "journal": "Immunity",
+            "pages": "841-51",
+            "pubMedIdentifier": 11163199,
+            "volume": 13,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11163199",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 204034,
+            "displayName": "Dynamics of transitional endoplasmic reticulum sites in vertebrate cells",
+            "title": "Dynamics of transitional endoplasmic reticulum sites in vertebrate cells",
+            "journal": "Mol Biol Cell",
+            "pages": "3013-30",
+            "pubMedIdentifier": 10982397,
+            "volume": 11,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10982397",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "regulatedBy": [
+          {
+            "dbId": 9765924,
+            "displayName": "Negative regulation by '8:class I MHC:BECN1 complex [endoplasmic reticulum membrane]'",
+            "regulatedEntity": [
+              983426
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9755413,
+        "displayName": "SARS-CoV-2 8 binds IL17RA",
+        "stId": "R-HSA-9755413",
+        "stIdVersion": "R-HSA-9755413.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-2 8 binds IL17RA"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000629
+        ],
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          9709690,
+          9755346
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 447246,
+        "displayName": "IL17RA and IL17RC bind IL17A dimer,IL17F dimer,IL17A:IL17F",
+        "stId": "R-HSA-447246",
+        "stIdVersion": "R-HSA-447246.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "IL17RA and IL17RC bind IL17A dimer,IL17F dimer,IL17A:IL17F"
+        ],
+        "releaseDate": "2016-03-23",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          {
+            "dbId": 447165,
+            "displayName": "Cutting edge: interleukin 17 signals through a heteromeric receptor complex",
+            "title": "Cutting edge: interleukin 17 signals through a heteromeric receptor complex",
+            "journal": "J Immunol",
+            "pages": "36-9",
+            "pubMedIdentifier": 16785495,
+            "volume": 177,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16785495",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 448383,
+            "displayName": "Interleukin-17 receptor-like gene is a novel antiapoptotic gene highly expressed in androgen-independent prostate cancer",
+            "title": "Interleukin-17 receptor-like gene is a novel antiapoptotic gene highly expressed in androgen-independent prostate cancer",
+            "journal": "Cancer Res",
+            "pages": "175-83",
+            "pubMedIdentifier": 16397230,
+            "volume": 66,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16397230",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 447173,
+            "displayName": "Herpesvirus Saimiri encodes a new cytokine, IL-17, which binds to a novel cytokine receptor",
+            "title": "Herpesvirus Saimiri encodes a new cytokine, IL-17, which binds to a novel cytokine receptor",
+            "journal": "Immunity",
+            "pages": "811-21",
+            "pubMedIdentifier": 8777726,
+            "volume": 3,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8777726",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 447188,
+            "displayName": "IL-17s adopt a cystine knot fold: structure and activity of a novel cytokine, IL-17F, and implications for receptor binding",
+            "title": "IL-17s adopt a cystine knot fold: structure and activity of a novel cytokine, IL-17F, and implications for receptor binding",
+            "journal": "EMBO J",
+            "pages": "5332-41",
+            "pubMedIdentifier": 11574464,
+            "volume": 20,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11574464",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 9765934,
+            "displayName": "Positive regulation by '8:IL17RA [plasma membrane]'",
+            "regulatedEntity": [
+              447246
+            ],
+            "schemaClass": "PositiveRegulation",
+            "className": "PositiveRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 9756574,
+        "displayName": "SARS-CoV-2 S binds SFTPD 12mer",
+        "stId": "R-HSA-9756574",
+        "stIdVersion": "R-HSA-9756574.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-2 S binds SFTPD 12mer"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000629
+        ],
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9756604,
+            "displayName": "Full-Length Recombinant hSP-D Binds and Inhibits SARS-CoV-2",
+            "title": "Full-Length Recombinant hSP-D Binds and Inhibits SARS-CoV-2",
+            "journal": "Biomolecules",
+            "pubMedIdentifier": 34439781,
+            "volume": 11,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/34439781",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9756593,
+            "displayName": "Human Surfactant Protein D Binds Spike Protein and Acts as an Entry Inhibitor of SARS-CoV-2 Pseudotyped Viral Particles",
+            "title": "Human Surfactant Protein D Binds Spike Protein and Acts as an Entry Inhibitor of SARS-CoV-2 Pseudotyped Viral Particles",
+            "journal": "Front Immunol",
+            "pages": "641360",
+            "pubMedIdentifier": 34054808,
+            "volume": 12,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/34054808",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9957161,
+        "displayName": "MBL2 binds SARS-CoV-2 S",
+        "stId": "R-HSA-9957161",
+        "stIdVersion": "R-HSA-9957161.1",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "MBL2 binds SARS-CoV-2 S"
+        ],
+        "releaseDate": "2025-12-08",
+        "releaseStatus": "NEW",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9705671
+        ],
+        "literatureReference": [
+          9758537,
+          {
+            "dbId": 9957130,
+            "displayName": "Unraveling the impact of SARS-CoV-2 mutations on immunity: insights from innate immune recognition to antibody and T cell responses",
+            "title": "Unraveling the impact of SARS-CoV-2 mutations on immunity: insights from innate immune recognition to antibody and T cell responses",
+            "journal": "Front Immunol",
+            "pages": "1412873",
+            "pubMedIdentifier": 39720734,
+            "volume": 15,
+            "year": 2024,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/39720734",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9957162,
+            "displayName": "Recognition and inhibition of SARS-CoV-2 by humoral innate immunity pattern recognition molecules",
+            "title": "Recognition and inhibition of SARS-CoV-2 by humoral innate immunity pattern recognition molecules",
+            "journal": "Nat Immunol",
+            "pages": "275-286",
+            "pubMedIdentifier": 35102342,
+            "volume": 23,
+            "year": 2022,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/35102342",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9957082,
+            "displayName": "Complement lectin pathway activation is associated with COVID-19 disease severity, independent of <i>MBL2</i> genotype subgroups",
+            "title": "Complement lectin pathway activation is associated with COVID-19 disease severity, independent of <i>MBL2</i> genotype subgroups",
+            "journal": "Front Immunol",
+            "pages": "1162171",
+            "pubMedIdentifier": 37051252,
+            "volume": 14,
+            "year": 2023,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/37051252",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": [
+    {
+      "dbId": 9957161,
+      "displayName": "MBL2 binds SARS-CoV-2 S",
+      "stId": "R-HSA-9957161",
+      "stIdVersion": "R-HSA-9957161.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "MBL2 binds SARS-CoV-2 S"
+      ],
+      "releaseDate": "2025-12-08",
+      "releaseStatus": "NEW",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 9705671,
+          "displayName": "SARS-CoV-2 activates/modulates innate and adaptive immune responses",
+          "stId": "R-HSA-9705671",
+          "stIdVersion": "R-HSA-9705671.5",
+          "isInDisease": true,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "SARS-CoV-2 activates/modulates innate and adaptive immune responses"
+          ],
+          "releaseDate": "2022-03-23",
+          "releaseStatus": "UPDATED",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2023-03-29",
+          "hasEvent": [
+            {
+              "dbId": 9755765,
+              "displayName": "C-ter TLR7 dimer binds SARS-CoV-2 GU-rich ssRNA",
+              "stId": "R-HSA-9755765",
+              "stIdVersion": "R-HSA-9755765.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "C-ter TLR7 dimer binds SARS-CoV-2 GU-rich ssRNA"
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9754830,
+              "displayName": "TLR8 dimer binds SARS-CoV-2 GU-rich ssRNA ",
+              "stId": "R-HSA-9754830",
+              "stIdVersion": "R-HSA-9754830.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "TLR8 dimer binds SARS-CoV-2 GU-rich ssRNA "
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9754745,
+              "displayName": "IFIH1:TKFC binds SARS-CoV-2 dsRNA intermediates ",
+              "stId": "R-HSA-9754745",
+              "stIdVersion": "R-HSA-9754745.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "IFIH1:TKFC binds SARS-CoV-2 dsRNA intermediates ",
+                "dsRNA binds to MDA5"
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9755258,
+              "displayName": "DDX58 binds SARS-CoV-2 dsRNA intermediates",
+              "stId": "R-HSA-9755258",
+              "stIdVersion": "R-HSA-9755258.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "DDX58 binds SARS-CoV-2 dsRNA intermediates",
+                "SARS-CoV-2 dsRNA binds to RIG-I"
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9755368,
+              "displayName": "TLR2:TLR1 binds SARS-CoV-2 E pentamer",
+              "stId": "R-HSA-9755368",
+              "stIdVersion": "R-HSA-9755368.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "TLR2:TLR1 binds SARS-CoV-2 E pentamer"
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9759709,
+              "displayName": "CNBP binds SARS-CoV-2 G-rich RNA",
+              "stId": "R-HSA-9759709",
+              "stIdVersion": "R-HSA-9759709.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "CNBP binds SARS-CoV-2 G-rich RNA"
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9760510,
+              "displayName": "LARP1 binds SARS-CoV-2 RNA",
+              "stId": "R-HSA-9760510",
+              "stIdVersion": "R-HSA-9760510.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "LARP1 binds SARS-CoV-2 RNA"
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9755244,
+              "displayName": "SARS-CoV-2 nsp3 deISGylates ISGylated IFIH1",
+              "stId": "R-HSA-9755244",
+              "stIdVersion": "R-HSA-9755244.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-2 nsp3 deISGylates ISGylated IFIH1"
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9729725,
+              "displayName": "SARS-CoV-2 nsp3 deISGylates ISGylated IRF3",
+              "stId": "R-HSA-9729725",
+              "stIdVersion": "R-HSA-9729725.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-2 nsp3 deISGylates ISGylated IRF3"
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9729730,
+              "displayName": "SARS-CoV-2 nsp3 cleaves IRF3",
+              "stId": "R-HSA-9729730",
+              "stIdVersion": "R-HSA-9729730.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-2 nsp3 cleaves IRF3"
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9705010,
+              "displayName": "SARS-CoV-2 nsp6 binds TBK1",
+              "stId": "R-HSA-9705010",
+              "stIdVersion": "R-HSA-9705010.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-2 nsp6 binds TBK1"
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9705082,
+              "displayName": "SARS-CoV-2 nsp13 binds TBK1",
+              "stId": "R-HSA-9705082",
+              "stIdVersion": "R-HSA-9705082.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-2 nsp13 binds TBK1"
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9716160,
+              "displayName": "SARS-CoV-2 M protein binds MAVS",
+              "stId": "R-HSA-9716160",
+              "stIdVersion": "R-HSA-9716160.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-2 M protein binds MAVS"
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9754827,
+              "displayName": "SARS-CoV-2 M binds TBK1",
+              "stId": "R-HSA-9754827",
+              "stIdVersion": "R-HSA-9754827.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-2 M binds TBK1"
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 918225,
+              "displayName": "TBK1/IKK epsilon complex interacts with MAVS bound TRAF3",
+              "stId": "R-HSA-918225",
+              "stIdVersion": "R-HSA-918225.10",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "TBK1/IKK epsilon complex interacts with MAVS bound TRAF3"
+              ],
+              "releaseDate": "2010-12-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9705320,
+              "displayName": "TBK1, IKBKE are autophosphorylated at Ser172",
+              "stId": "R-HSA-9705320",
+              "stIdVersion": "R-HSA-9705320.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "TBK1, IKBKE are autophosphorylated at Ser172"
+              ],
+              "releaseDate": "2021-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9755747,
+              "displayName": "SARS-CoV-2 N binds MAVS",
+              "stId": "R-HSA-9755747",
+              "stIdVersion": "R-HSA-9755747.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-2 N binds MAVS"
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9756494,
+              "displayName": "CREBBP acetylates SARS-CoV-2 N at K375",
+              "stId": "R-HSA-9756494",
+              "stIdVersion": "R-HSA-9756494.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "CREBBP acetylates SARS-CoV-2 N at K375"
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9717658,
+              "displayName": "SARS-CoV-2 N binds DDX58",
+              "stId": "R-HSA-9717658",
+              "stIdVersion": "R-HSA-9717658.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-2 N binds DDX58"
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9729437,
+              "displayName": "SARS-CoV-2 N binds to TRIM25",
+              "stId": "R-HSA-9729437",
+              "stIdVersion": "R-HSA-9729437.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-2 N binds to TRIM25"
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 918224,
+              "displayName": "DDX58 is K63 polyubiquitinated",
+              "stId": "R-HSA-918224",
+              "stIdVersion": "R-HSA-918224.12",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "DDX58 is K63 polyubiquitinated",
+                "K-63-linked polyubiquitination of RIG-I"
+              ],
+              "releaseDate": "2010-12-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9729481,
+              "displayName": "SARS-CoV-2 N binds to G3BP1,G3BP2",
+              "stId": "R-HSA-9729481",
+              "stIdVersion": "R-HSA-9729481.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-2 N binds to G3BP1,G3BP2"
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9755757,
+              "displayName": "SARS-CoV-2 N binds TAK1",
+              "stId": "R-HSA-9755757",
+              "stIdVersion": "R-HSA-9755757.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-2 N binds TAK1"
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9755734,
+              "displayName": "SARS-CoV-2 N binds IKBKB",
+              "stId": "R-HSA-9755734",
+              "stIdVersion": "R-HSA-9755734.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-2 N binds IKBKB",
+                "N:CHUK:IKBKB:IKBKG"
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 168184,
+              "displayName": "Activated TAK1 mediates phosphorylation of the IKK Complex",
+              "stId": "R-HSA-168184",
+              "stIdVersion": "R-HSA-168184.7",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Activated TAK1 mediates phosphorylation of the IKK Complex"
+              ],
+              "releaseDate": "2010-12-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9729454,
+              "displayName": "SARS-CoV-2 N protein binds STAT1, STAT2",
+              "stId": "R-HSA-9729454",
+              "stIdVersion": "R-HSA-9729454.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-2 N protein binds STAT1, STAT2"
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 909726,
+              "displayName": "Phosphorylation of STAT1",
+              "stId": "R-HSA-909726",
+              "stIdVersion": "R-HSA-909726.7",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Phosphorylation of STAT1"
+              ],
+              "releaseDate": "2010-12-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9757097,
+              "displayName": "SARS-CoV-2 N binds NLRP3",
+              "stId": "R-HSA-9757097",
+              "stIdVersion": "R-HSA-9757097.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-2 N binds NLRP3"
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9758529,
+              "displayName": "SARS-CoV-2 N binds MASP2",
+              "stId": "R-HSA-9758529",
+              "stIdVersion": "R-HSA-9758529.3",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-2 N binds MASP2"
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9754616,
+              "displayName": "SARS-CoV-2 E pentamer transports Ca2+ ",
+              "stId": "R-HSA-9754616",
+              "stIdVersion": "R-HSA-9754616.2",
+              "isInDisease": true,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-2 E pentamer transports Ca2+ "
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9729741,
+              "displayName": "SARS-CoV-2 3CLpro dimer cleaves NLRP12",
+              "stId": "R-HSA-9729741",
+              "stIdVersion": "R-HSA-9729741.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-2 3CLpro dimer cleaves NLRP12"
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9729704,
+              "displayName": "SARS-CoV-2 3CLpro dimer cleaves TAB1",
+              "stId": "R-HSA-9729704",
+              "stIdVersion": "R-HSA-9729704.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-2 3CLpro dimer cleaves TAB1"
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9730501,
+              "displayName": "SARS-CoV-2 3CLpro dimer binds to STING",
+              "stId": "R-HSA-9730501",
+              "stIdVersion": "R-HSA-9730501.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-2 3CLpro dimer binds to STING"
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9730528,
+              "displayName": "SARS-CoV-2 3a binds to STING",
+              "stId": "R-HSA-9730528",
+              "stIdVersion": "R-HSA-9730528.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-2 3a binds to STING"
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9730521,
+              "displayName": "SARS-CoV-2 3a induces potassium efflux",
+              "stId": "R-HSA-9730521",
+              "stIdVersion": "R-HSA-9730521.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-2 3a induces potassium efflux"
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9705299,
+              "displayName": "SARS-CoV-2 6 binds KPNA2",
+              "stId": "R-HSA-9705299",
+              "stIdVersion": "R-HSA-9705299.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-2 6 binds KPNA2"
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9708889,
+              "displayName": "SARS-CoV-2 6 binds NUP98:RAE1 within NPC",
+              "stId": "R-HSA-9708889",
+              "stIdVersion": "R-HSA-9708889.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-2 6 binds NUP98:RAE1 within NPC"
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9768142,
+              "displayName": "Dimerized phospho-IRF3, IRF7 is transported to the nucleus",
+              "stId": "R-HSA-9768142",
+              "stIdVersion": "R-HSA-9768142.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Dimerized phospho-IRF3, IRF7 is transported to the nucleus"
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9709663,
+              "displayName": "SARS-CoV-2 9b binds TOMM70",
+              "stId": "R-HSA-9709663",
+              "stIdVersion": "R-HSA-9709663.3",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-2 9b binds TOMM70"
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9709852,
+              "displayName": "MAVS:TOMM70 recruits HSP90:TBK1:IRF3",
+              "stId": "R-HSA-9709852",
+              "stIdVersion": "R-HSA-9709852.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "MAVS:TOMM70 recruits HSP90:TBK1:IRF3"
+              ],
+              "releaseDate": "2021-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9754839,
+              "displayName": "SARS-CoV-2 9b binds IKBKG",
+              "stId": "R-HSA-9754839",
+              "stIdVersion": "R-HSA-9754839.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-2 9b binds IKBKG"
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9755328,
+              "displayName": "SARS-CoV-2 8 binds class I MHC",
+              "stId": "R-HSA-9755328",
+              "stIdVersion": "R-HSA-9755328.3",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-2 8 binds class I MHC"
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9755359,
+              "displayName": "SARS-CoV-2 8:class I MHC binds BECN1",
+              "stId": "R-HSA-9755359",
+              "stIdVersion": "R-HSA-9755359.3",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-2 8:class I MHC binds BECN1"
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 983426,
+              "displayName": "Capturing cargo and formation of prebudding complex",
+              "stId": "R-HSA-983426",
+              "stIdVersion": "R-HSA-983426.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Capturing cargo and formation of prebudding complex"
+              ],
+              "releaseDate": "2011-06-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9755413,
+              "displayName": "SARS-CoV-2 8 binds IL17RA",
+              "stId": "R-HSA-9755413",
+              "stIdVersion": "R-HSA-9755413.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-2 8 binds IL17RA"
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 447246,
+              "displayName": "IL17RA and IL17RC bind IL17A dimer,IL17F dimer,IL17A:IL17F",
+              "stId": "R-HSA-447246",
+              "stIdVersion": "R-HSA-447246.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "IL17RA and IL17RC bind IL17A dimer,IL17F dimer,IL17A:IL17F"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9756574,
+              "displayName": "SARS-CoV-2 S binds SFTPD 12mer",
+              "stId": "R-HSA-9756574",
+              "stIdVersion": "R-HSA-9756574.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-2 S binds SFTPD 12mer"
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9705671
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            9957161
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    9757097,
+    9729704,
+    9705320,
+    9755368,
+    9729454,
+    168184,
+    9755757,
+    9755244,
+    9755747,
+    9730528,
+    9705082,
+    9755258,
+    9754745,
+    9754616,
+    9760510,
+    9729725,
+    9705010,
+    9755765,
+    918225,
+    9754827,
+    918224,
+    9729481,
+    9768142,
+    9756494,
+    9754830,
+    9729741,
+    9729730,
+    9758529,
+    9755328,
+    9716160,
+    909726,
+    9730501,
+    9717658,
+    983426,
+    9708889,
+    9730521,
+    9755359,
+    9709663,
+    9756574,
+    9729437,
+    9759709,
+    447246,
+    9709852,
+    9705299,
+    9754839,
+    9755734,
+    9755413
+  ]
+}

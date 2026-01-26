@@ -879,5 +879,384 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 205043,
+      "displayName": "NRIF signals cell death from the nucleus",
+      "stId": "R-HSA-205043",
+      "stIdVersion": "R-HSA-205043.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "NRIF signals cell death from the nucleus"
+      ],
+      "releaseDate": "2008-06-30",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 204998,
+          "displayName": "Cell death signalling via NRAGE, NRIF and NADE",
+          "stId": "R-HSA-204998",
+          "stIdVersion": "R-HSA-204998.3",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 3,
+          "name": [
+            "Cell death signalling via NRAGE, NRIF and NADE"
+          ],
+          "releaseDate": "2008-06-30",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2020-03-16",
+          "hasEvent": [
+            {
+              "dbId": 193648,
+              "displayName": "NRAGE signals death through JNK",
+              "stId": "R-HSA-193648",
+              "stIdVersion": "R-HSA-193648.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "NRAGE signals death through JNK"
+              ],
+              "releaseDate": "2008-06-30",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                204998
+              ],
+              "hasDiagram": false,
+              "hasEHLD": false,
+              "lastUpdatedDate": "2020-03-16",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            },
+            205043,
+            {
+              "dbId": 205025,
+              "displayName": "NADE modulates death signalling",
+              "stId": "R-HSA-205025",
+              "stIdVersion": "R-HSA-205025.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "NADE modulates death signalling"
+              ],
+              "releaseDate": "2008-06-30",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                204998
+              ],
+              "hasDiagram": false,
+              "hasEHLD": false,
+              "lastUpdatedDate": "2012-03-31",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2013-03-31",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 204947,
+      "displayName": "Polyubiquitinated NRIF migrates to the nucleus",
+      "stId": "R-HSA-204947",
+      "stIdVersion": "R-HSA-204947.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Polyubiquitinated NRIF migrates to the nucleus"
+      ],
+      "releaseDate": "2008-06-30",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 205008,
+      "displayName": "Polyubiquitinated NRIF binds to p62 (Sequestosome)",
+      "stId": "R-HSA-205008",
+      "stIdVersion": "R-HSA-205008.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Polyubiquitinated NRIF binds to p62 (Sequestosome)"
+      ],
+      "releaseDate": "2008-06-30",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 204949,
+      "displayName": "NRIF and TRAF6 may activate JNK",
+      "stId": "R-HSA-204949",
+      "stIdVersion": "R-HSA-204949.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "NRIF and TRAF6 may activate JNK"
+      ],
+      "releaseDate": "2008-06-30",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 193669,
+      "displayName": "TRAF6 binds to p75NTR:NRIF",
+      "stId": "R-HSA-193669",
+      "stIdVersion": "R-HSA-193669.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "TRAF6 binds to p75NTR:NRIF"
+      ],
+      "releaseDate": "2008-06-30",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 205112,
+      "displayName": "gamma-secretase cleaves p75NTR, releasing NRIF and TRAF6",
+      "stId": "R-HSA-205112",
+      "stIdVersion": "R-HSA-205112.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "gamma-secretase cleaves p75NTR, releasing NRIF and TRAF6"
+      ],
+      "releaseDate": "2008-06-30",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 205118,
+      "displayName": "TRAF6 polyubiquitinates NRIF",
+      "stId": "R-HSA-205118",
+      "stIdVersion": "R-HSA-205118.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "TRAF6 polyubiquitinates NRIF"
+      ],
+      "releaseDate": "2008-06-30",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 193677,
+      "displayName": "NRIF binds to p75NTR",
+      "stId": "R-HSA-193677",
+      "stIdVersion": "R-HSA-193677.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "NRIF binds to p75NTR"
+      ],
+      "releaseDate": "2008-06-30",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    193648,
+    {
+      "dbId": 205075,
+      "displayName": "JNK phosphorylates BIM, BAD and other targets",
+      "stId": "R-HSA-205075",
+      "stIdVersion": "R-HSA-205075.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "JNK phosphorylates BIM, BAD and other targets"
+      ],
+      "releaseDate": "2008-06-30",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 193666,
+      "displayName": "Active JNK moves to the nucleus and phosphorylates different transcription factors",
+      "stId": "R-HSA-193666",
+      "stIdVersion": "R-HSA-193666.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Active JNK moves to the nucleus and phosphorylates different transcription factors"
+      ],
+      "releaseDate": "2008-06-30",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 205136,
+      "displayName": "GTP-bound RAC contributes to JNK activation",
+      "stId": "R-HSA-205136",
+      "stIdVersion": "R-HSA-205136.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "GTP-bound RAC contributes to JNK activation"
+      ],
+      "releaseDate": "2008-06-30",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 205115,
+      "displayName": "NGF:p75NTR complex binds to NRAGE",
+      "stId": "R-HSA-205115",
+      "stIdVersion": "R-HSA-205115.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "NGF:p75NTR complex binds to NRAGE"
+      ],
+      "releaseDate": "2008-06-30",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 205039,
+      "displayName": "p75NTR indirectly activates RAC and Cdc42 via a guanyl-nucleotide exchange factor",
+      "stId": "R-HSA-205039",
+      "stIdVersion": "R-HSA-205039.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "p75NTR indirectly activates RAC and Cdc42 via a guanyl-nucleotide exchange factor"
+      ],
+      "releaseDate": "2008-06-30",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 204958,
+      "displayName": "NRAGE sequesters CHE1 in the cytoplasm",
+      "stId": "R-HSA-204958",
+      "stIdVersion": "R-HSA-204958.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "NRAGE sequesters CHE1 in the cytoplasm"
+      ],
+      "releaseDate": "2008-06-30",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 205132,
+      "displayName": "NRAGE activates JNK",
+      "stId": "R-HSA-205132",
+      "stIdVersion": "R-HSA-205132.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "NRAGE activates JNK"
+      ],
+      "releaseDate": "2008-06-30",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    205025,
+    {
+      "dbId": 193650,
+      "displayName": "p75NTR binds to NADE",
+      "stId": "R-HSA-193650",
+      "stIdVersion": "R-HSA-193650.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "p75NTR binds to NADE"
+      ],
+      "releaseDate": "2008-06-30",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 204981,
+      "displayName": "14-3-3epsilon attentuates NADE-related apoptosis",
+      "stId": "R-HSA-204981",
+      "stIdVersion": "R-HSA-204981.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "14-3-3epsilon attentuates NADE-related apoptosis"
+      ],
+      "releaseDate": "2008-06-30",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 205117,
+      "displayName": "p75NTR:NADE promotes caspase2/3 activation",
+      "stId": "R-HSA-205117",
+      "stIdVersion": "R-HSA-205117.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "p75NTR:NADE promotes caspase2/3 activation"
+      ],
+      "releaseDate": "2008-06-30",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    }
+  ]
 }

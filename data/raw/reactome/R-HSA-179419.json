@@ -765,5 +765,173 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 179409,
+      "displayName": "APC-Cdc20 mediated degradation of Nek2A",
+      "stId": "R-HSA-179409",
+      "stIdVersion": "R-HSA-179409.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "APC-Cdc20 mediated degradation of Nek2A"
+      ],
+      "releaseDate": "2005-06-13",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 179419,
+          "displayName": "APC:Cdc20 mediated degradation of cell cycle proteins prior to satisfation of the cell cycle checkpoint",
+          "stId": "R-HSA-179419",
+          "stIdVersion": "R-HSA-179419.4",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 3,
+          "name": [
+            "APC:Cdc20 mediated degradation of cell cycle proteins prior to satisfation of the cell cycle checkpoint"
+          ],
+          "releaseDate": "2014-12-11",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2016-12-21",
+          "hasEvent": [
+            {
+              "dbId": 174184,
+              "displayName": "Cdc20:Phospho-APC/C mediated degradation of Cyclin A",
+              "stId": "R-HSA-174184",
+              "stIdVersion": "R-HSA-174184.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "Cdc20:Phospho-APC/C mediated degradation of Cyclin A"
+              ],
+              "releaseDate": "2005-04-11",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                179419
+              ],
+              "hasDiagram": false,
+              "hasEHLD": false,
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            },
+            179409
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2016-12-21",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 179410,
+      "displayName": "Association of Nek2A with MCC:APC/C",
+      "stId": "R-HSA-179410",
+      "stIdVersion": "R-HSA-179410.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Association of Nek2A with MCC:APC/C"
+      ],
+      "releaseDate": "2006-08-02",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 179417,
+      "displayName": "Multiubiquitination of Nek2A",
+      "stId": "R-HSA-179417",
+      "stIdVersion": "R-HSA-179417.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Multiubiquitination of Nek2A"
+      ],
+      "releaseDate": "2006-08-02",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 179421,
+      "displayName": "Degradation of multiubiquitinated Nek2A",
+      "stId": "R-HSA-179421",
+      "stIdVersion": "R-HSA-179421.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Degradation of multiubiquitinated Nek2A"
+      ],
+      "releaseDate": "2006-08-02",
+      "speciesName": "Homo sapiens",
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    174184,
+    {
+      "dbId": 174171,
+      "displayName": "Association of Cyclin A with the APC/C",
+      "stId": "R-HSA-174171",
+      "stIdVersion": "R-HSA-174171.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Association of Cyclin A with the APC/C"
+      ],
+      "releaseDate": "2005-04-11",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 174104,
+      "displayName": "Ubiquitination of Cyclin A by APC/C:Cdc20 complex",
+      "stId": "R-HSA-174104",
+      "stIdVersion": "R-HSA-174104.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Ubiquitination of Cyclin A by APC/C:Cdc20 complex"
+      ],
+      "releaseDate": "2005-09-26",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 174255,
+      "displayName": "Degradation multiubiquitinated Cyclin A",
+      "stId": "R-HSA-174255",
+      "stIdVersion": "R-HSA-174255.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Degradation multiubiquitinated Cyclin A"
+      ],
+      "releaseDate": "2005-06-13",
+      "speciesName": "Homo sapiens",
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    }
+  ]
 }

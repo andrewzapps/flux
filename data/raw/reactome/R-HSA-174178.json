@@ -903,5 +903,154 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 174195,
+      "displayName": "Ubiquitination of cell cycle proteins targeted by the APC/C:Cdh1complex",
+      "stId": "R-HSA-174195",
+      "stIdVersion": "R-HSA-174195.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Ubiquitination of cell cycle proteins targeted by the APC/C:Cdh1complex"
+      ],
+      "releaseDate": "2005-04-11",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 174178,
+          "displayName": "APC/C:Cdh1 mediated degradation of Cdc20 and other APC/C:Cdh1 targeted proteins in late mitosis/early G1",
+          "stId": "R-HSA-174178",
+          "stIdVersion": "R-HSA-174178.5",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "APC/C:Cdh1 mediated degradation of Cdc20 and other APC/C:Cdh1 targeted proteins in late mitosis/early G1"
+          ],
+          "releaseDate": "2006-04-24",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2020-06-17",
+          "hasEvent": [
+            {
+              "dbId": 174088,
+              "displayName": "Association of cell cycle proteins with the APC/C:Cdh1 complex",
+              "stId": "R-HSA-174088",
+              "stIdVersion": "R-HSA-174088.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Association of cell cycle proteins with the APC/C:Cdh1 complex"
+              ],
+              "releaseDate": "2005-09-26",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                174178
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            174195,
+            {
+              "dbId": 174105,
+              "displayName": "Degradation of multiubiquitinated cell cycle proteins",
+              "stId": "R-HSA-174105",
+              "stIdVersion": "R-HSA-174105.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Degradation of multiubiquitinated cell cycle proteins"
+              ],
+              "releaseDate": "2005-09-26",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                174178
+              ],
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9686980,
+              "displayName": "RB1 recruits APC/C:Cdh1 complex to SKP2",
+              "stId": "R-HSA-9686980",
+              "stIdVersion": "R-HSA-9686980.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "RB1 recruits APC/C:Cdh1 complex to SKP2"
+              ],
+              "releaseDate": "2020-06-10",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                174178
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9686969,
+              "displayName": "APC/C:Cdh1 polyubiquitinates SKP2",
+              "stId": "R-HSA-9686969",
+              "stIdVersion": "R-HSA-9686969.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "APC/C:Cdh1 polyubiquitinates SKP2"
+              ],
+              "releaseDate": "2020-06-10",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                174178
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 188191,
+              "displayName": "APC/C:Cdh1-mediated degradation of Skp2",
+              "stId": "R-HSA-188191",
+              "stIdVersion": "R-HSA-188191.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "APC/C:Cdh1-mediated degradation of Skp2"
+              ],
+              "releaseDate": "2005-09-26",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                174178
+              ],
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    9686980,
+    174088,
+    9686969,
+    174105,
+    188191
+  ]
 }

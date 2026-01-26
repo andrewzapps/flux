@@ -870,5 +870,68 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 114261,
+      "displayName": "Cleavage of Procaspase-7 by the apoptosome",
+      "stId": "R-HSA-114261",
+      "stIdVersion": "R-HSA-114261.7",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Cleavage of Procaspase-7 by the apoptosome"
+      ],
+      "releaseDate": "2004-10-27",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 111459,
+          "displayName": "Activation of caspases through apoptosome-mediated cleavage",
+          "stId": "R-HSA-111459",
+          "stIdVersion": "R-HSA-111459.6",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "Activation of caspases through apoptosome-mediated cleavage"
+          ],
+          "releaseDate": "2004-10-27",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2018-12-13",
+          "hasEvent": [
+            {
+              "dbId": 114252,
+              "displayName": "Cleavage of Procaspase-3 by the apoptosome",
+              "stId": "R-HSA-114252",
+              "stIdVersion": "R-HSA-114252.7",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Cleavage of Procaspase-3 by the apoptosome"
+              ],
+              "releaseDate": "2004-10-27",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                111459
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            114261
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    114252
+  ]
 }

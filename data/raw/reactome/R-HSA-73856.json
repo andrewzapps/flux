@@ -1,0 +1,852 @@
+{
+  "pathway_id": "R-HSA-73856",
+  "details": {
+    "dbId": 73856,
+    "displayName": "RNA Polymerase II Transcription Termination",
+    "stId": "R-HSA-73856",
+    "stIdVersion": "R-HSA-73856.6",
+    "created": {
+      "dbId": 75961,
+      "displayName": "Proudfoot, NJ, 2003-09-11 07:42:30",
+      "dateTime": "2003-09-11 11:42:30",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 10971231,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 06:54:57",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "RNA Polymerase II Transcription Termination"
+    ],
+    "releaseDate": "2004-07-06",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      75961
+    ],
+    "compartment": [
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 165073,
+        "displayName": "Joshi-Tope, G, 0000-00-00 00:00:00",
+        "dateTime": "2025-11-12 02:04:42",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 73857,
+        "displayName": "RNA Polymerase II Transcription",
+        "stId": "R-HSA-73857",
+        "stIdVersion": "R-HSA-73857.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 7,
+        "name": [
+          "RNA Polymerase II Transcription"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 9027356,
+            "displayName": "Structure and function of RNA polymerase II",
+            "title": "Structure and function of RNA polymerase II",
+            "journal": "Adv. Protein Chem.",
+            "pages": "1-42",
+            "pubMedIdentifier": 14969722,
+            "volume": 67,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14969722",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/REACT_1366.1",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2023-03-29",
+        "hasEvent": [
+          73856
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 17843,
+      "displayName": "termination of RNA polymerase II transcription",
+      "accession": "0006369",
+      "databaseName": "GO",
+      "definition": "A transcription termination process that completes the production of a primary RNA polymerase II transcript.",
+      "name": "termination of RNA polymerase II transcription",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0006369",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "orthologousEvent": [
+      {
+        "dbId": 11023414,
+        "displayName": "RNA Polymerase II Transcription Termination",
+        "stId": "R-DDI-73856",
+        "stIdVersion": "R-DDI-73856.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Transcription Termination"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          73856
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10968074,
+        "displayName": "RNA Polymerase II Transcription Termination",
+        "stId": "R-CEL-73856",
+        "stIdVersion": "R-CEL-73856.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Transcription Termination"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          73856
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10885657,
+        "displayName": "RNA Polymerase II Transcription Termination",
+        "stId": "R-DME-73856",
+        "stIdVersion": "R-DME-73856.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Transcription Termination"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          73856
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10800916,
+        "displayName": "RNA Polymerase II Transcription Termination",
+        "stId": "R-GGA-73856",
+        "stIdVersion": "R-GGA-73856.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Transcription Termination"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          73856
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10705041,
+        "displayName": "RNA Polymerase II Transcription Termination",
+        "stId": "R-XTR-73856",
+        "stIdVersion": "R-XTR-73856.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Transcription Termination"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          73856
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10624413,
+        "displayName": "RNA Polymerase II Transcription Termination",
+        "stId": "R-DRE-73856",
+        "stIdVersion": "R-DRE-73856.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Transcription Termination"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          73856
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10533090,
+        "displayName": "RNA Polymerase II Transcription Termination",
+        "stId": "R-SSC-73856",
+        "stIdVersion": "R-SSC-73856.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Transcription Termination"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          73856
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10420995,
+        "displayName": "RNA Polymerase II Transcription Termination",
+        "stId": "R-BTA-73856",
+        "stIdVersion": "R-BTA-73856.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Transcription Termination"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          73856
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10307564,
+        "displayName": "RNA Polymerase II Transcription Termination",
+        "stId": "R-CFA-73856",
+        "stIdVersion": "R-CFA-73856.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Transcription Termination"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          73856
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10201547,
+        "displayName": "RNA Polymerase II Transcription Termination",
+        "stId": "R-RNO-73856",
+        "stIdVersion": "R-RNO-73856.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Transcription Termination"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          73856
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10086135,
+        "displayName": "RNA Polymerase II Transcription Termination",
+        "stId": "R-MMU-73856",
+        "stIdVersion": "R-MMU-73856.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Transcription Termination"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          73856
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 111620,
+        "displayName": "This section includes the cleavage of both polyadenylated an...",
+        "text": "This section includes the cleavage of both polyadenylated and non-polyadenylated transcripts.<p> In the former case polyadenylation has to precede transcript cleavage, while in the latter case there is no polyadenylation.",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "deleted": [
+      {
+        "dbId": 9632764,
+        "displayName": "Deletion of instance: 109688",
+        "replacementInstances": [
+          73856
+        ],
+        "deletedInstanceDbId": [
+          109688
+        ],
+        "className": "Deleted",
+        "schemaClass": "Deleted"
+      }
+    ],
+    "updateTrackers": [
+      {
+        "dbId": 9792186,
+        "displayName": "Update Tracker - [Pathway:73856] RNA Polymerase II Transcription Termination - v23:[removeHasEvent]",
+        "action": [
+          "removeHasEvent"
+        ],
+        "updatedInstance": [
+          73856
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9778511,
+        "displayName": "Update Tracker - [Pathway:73856] RNA Polymerase II Transcription Termination - v68:[add_removeHasEvent, modifyText]",
+        "action": [
+          "add_removeHasEvent",
+          "modifyText"
+        ],
+        "updatedInstance": [
+          73856
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9779208,
+        "displayName": "Update Tracker - [Pathway:73856] RNA Polymerase II Transcription Termination - v66:[modifyText]",
+        "action": [
+          "modifyText"
+        ],
+        "updatedInstance": [
+          73856
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2019-03-25",
+    "hasEvent": [
+      {
+        "dbId": 72180,
+        "displayName": "Cleavage of mRNA at the 3'-end",
+        "stId": "R-HSA-72180",
+        "stIdVersion": "R-HSA-72180.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Cleavage of mRNA at the 3'-end"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          73856
+        ],
+        "literatureReference": [
+          {
+            "dbId": 72190,
+            "displayName": "3'-End processing of pre-mRNA in eukaryotes.",
+            "title": "3'-End processing of pre-mRNA in eukaryotes.",
+            "journal": "FEMS Microbiol Rev",
+            "pages": "277-95",
+            "pubMedIdentifier": 10371034,
+            "volume": 23,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10371034",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 72196,
+            "displayName": "Formation of mRNA 3' ends in eukaryotes: mechanism, regulation, and interrelationships with other steps in mRNA synthesis.",
+            "title": "Formation of mRNA 3' ends in eukaryotes: mechanism, regulation, and interrelationships with other steps in mRNA synthesis.",
+            "journal": "Microbiol Mol Biol Rev",
+            "pages": "405-45",
+            "pubMedIdentifier": 10357856,
+            "volume": 63,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10357856",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 77586,
+        "displayName": "Cleavage of the 3'-end of Replication Dependent Histone Pre-mRNA",
+        "stId": "R-HSA-77586",
+        "stIdVersion": "R-HSA-77586.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Cleavage of the 3'-end of Replication Dependent Histone Pre-mRNA"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          73856
+        ],
+        "species": [
+          48887
+        ],
+        "category": "dissociation",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 111437,
+        "displayName": "Cleavage of the 3'-end of the Histone Pre-mRNA",
+        "stId": "R-HSA-111437",
+        "stIdVersion": "R-HSA-111437.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Cleavage of the 3'-end of the Histone Pre-mRNA"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          73856
+        ],
+        "species": [
+          48887
+        ],
+        "category": "dissociation",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 77592,
+        "displayName": "Cleavage of Intronless Pre-mRNA at 3'-end",
+        "stId": "R-HSA-77592",
+        "stIdVersion": "R-HSA-77592.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Cleavage of Intronless Pre-mRNA at 3'-end"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          73856
+        ],
+        "species": [
+          48887
+        ],
+        "category": "dissociation",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": [
+    {
+      "dbId": 77586,
+      "displayName": "Cleavage of the 3'-end of Replication Dependent Histone Pre-mRNA",
+      "stId": "R-HSA-77586",
+      "stIdVersion": "R-HSA-77586.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Cleavage of the 3'-end of Replication Dependent Histone Pre-mRNA"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 73856,
+          "displayName": "RNA Polymerase II Transcription Termination",
+          "stId": "R-HSA-73856",
+          "stIdVersion": "R-HSA-73856.6",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "RNA Polymerase II Transcription Termination"
+          ],
+          "releaseDate": "2004-07-06",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2019-03-25",
+          "hasEvent": [
+            {
+              "dbId": 72180,
+              "displayName": "Cleavage of mRNA at the 3'-end",
+              "stId": "R-HSA-72180",
+              "stIdVersion": "R-HSA-72180.7",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Cleavage of mRNA at the 3'-end"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                73856
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            77586,
+            {
+              "dbId": 111437,
+              "displayName": "Cleavage of the 3'-end of the Histone Pre-mRNA",
+              "stId": "R-HSA-111437",
+              "stIdVersion": "R-HSA-111437.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Cleavage of the 3'-end of the Histone Pre-mRNA"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                73856
+              ],
+              "category": "dissociation",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 77592,
+              "displayName": "Cleavage of Intronless Pre-mRNA at 3'-end",
+              "stId": "R-HSA-77592",
+              "stIdVersion": "R-HSA-77592.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Cleavage of Intronless Pre-mRNA at 3'-end"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                73856
+              ],
+              "category": "dissociation",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "category": "dissociation",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    72180,
+    77592,
+    111437
+  ]
+}

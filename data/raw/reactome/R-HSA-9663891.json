@@ -1,0 +1,2274 @@
+{
+  "pathway_id": "R-HSA-9663891",
+  "details": {
+    "dbId": 9663891,
+    "displayName": "Selective autophagy",
+    "stId": "R-HSA-9663891",
+    "stIdVersion": "R-HSA-9663891.5",
+    "created": {
+      "dbId": 9663890,
+      "displayName": "Varusai, Thawfeek, 2019-10-17",
+      "dateTime": "2019-10-17 11:03:17",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 11082479,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 09:17:55",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 4,
+    "name": [
+      "Selective autophagy"
+    ],
+    "releaseDate": "2019-12-10",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 9667290,
+        "displayName": "Varusai, Thawfeek, 2019-11-08",
+        "dateTime": "2019-11-08 19:42:02",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 5683636,
+        "displayName": "autophagosome",
+        "accession": "0005776",
+        "databaseName": "GO",
+        "definition": "A double-membrane-bounded compartment that engulfs endogenous cellular material as well as invading microorganisms to target them to the lytic vacuole/lysosome for degradation as part of macroautophagy.",
+        "name": "autophagosome",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005776",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      },
+      {
+        "dbId": 5683628,
+        "displayName": "autophagosome membrane",
+        "accession": "0000421",
+        "databaseName": "GO",
+        "definition": "The lipid bilayer surrounding an autophagosome, a double-membrane-bounded vesicle in which endogenous cellular material is sequestered.",
+        "name": "autophagosome membrane",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0000421",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      },
+      {
+        "dbId": 70101,
+        "displayName": "cytosol",
+        "accession": "0005829",
+        "databaseName": "GO",
+        "definition": "The part of the cytoplasm that does not contain organelles but which does contain other particulate matter, such as protein complexes.",
+        "name": "cytosol",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005829",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      },
+      {
+        "dbId": 161320,
+        "displayName": "lysosomal lumen",
+        "accession": "0043202",
+        "databaseName": "GO",
+        "definition": "The volume enclosed within the lysosomal membrane.",
+        "name": "lysosomal lumen",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0043202",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      },
+      {
+        "dbId": 17938,
+        "displayName": "lysosomal membrane",
+        "accession": "0005765",
+        "databaseName": "GO",
+        "definition": "The lipid bilayer surrounding the lysosome and separating its contents from the cell cytoplasm.",
+        "name": "lysosomal membrane",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005765",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      },
+      {
+        "dbId": 21994,
+        "displayName": "phagocytic vesicle",
+        "accession": "0045335",
+        "databaseName": "GO",
+        "definition": "A membrane-bounded intracellular vesicle that arises from the ingestion of particulate material by phagocytosis.",
+        "name": "phagocytic vesicle",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0045335",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      },
+      {
+        "dbId": 1222693,
+        "displayName": "phagocytic vesicle membrane",
+        "accession": "0030670",
+        "databaseName": "GO",
+        "definition": "The lipid bilayer surrounding a phagocytic vesicle.",
+        "name": "phagocytic vesicle membrane",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0030670",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      },
+      {
+        "dbId": 5679192,
+        "displayName": "phagophore assembly site membrane",
+        "accession": "0034045",
+        "databaseName": "GO",
+        "definition": "A cellular membrane associated with the phagophore assembly site.",
+        "name": "phagophore assembly site membrane",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0034045",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      9667290
+    ],
+    "eventOf": [
+      {
+        "dbId": 1632852,
+        "displayName": "Macroautophagy",
+        "stId": "R-HSA-1632852",
+        "stIdVersion": "R-HSA-1632852.12",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 5,
+        "name": [
+          "Macroautophagy"
+        ],
+        "releaseDate": "2015-06-17",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 5679256,
+            "displayName": "A current perspective of autophagosome biogenesis",
+            "title": "A current perspective of autophagosome biogenesis",
+            "journal": "Cell Res.",
+            "pages": "58-68",
+            "pubMedIdentifier": 24296784,
+            "volume": 24,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24296784",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/R-HSA-1632852.11",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2022-12-07",
+        "hasEvent": [
+          9663891
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "figure": [
+      {
+        "dbId": 9707103,
+        "displayName": "/figures/ehld/R-HSA-9663891.svg",
+        "url": "/figures/ehld/R-HSA-9663891.svg",
+        "className": "Figure",
+        "schemaClass": "Figure"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 20607,
+      "displayName": "macroautophagy",
+      "accession": "0016236",
+      "databaseName": "GO",
+      "definition": "The autophagic process that proceeds via the formation of an autophagosome.",
+      "name": "macroautophagy",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0016236",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 9663894,
+        "displayName": "Cleaning House: Selective Autophagy of Organelles",
+        "title": "Cleaning House: Selective Autophagy of Organelles",
+        "journal": "Dev. Cell",
+        "pages": "10-22",
+        "pubMedIdentifier": 28399394,
+        "volume": 41,
+        "year": 2017,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/28399394",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 11102981,
+        "displayName": "Selective autophagy",
+        "stId": "R-PFA-9663891",
+        "stIdVersion": "R-PFA-9663891.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "Selective autophagy"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Plasmodium falciparum",
+        "inferredFrom": [
+          9663891
+        ],
+        "species": [
+          {
+            "dbId": 170928,
+            "displayName": "Plasmodium falciparum",
+            "name": [
+              "Plasmodium falciparum",
+              "malaria parasite P. falciparum"
+            ],
+            "taxId": "5833",
+            "abbreviation": "PFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11081887,
+        "displayName": "Selective autophagy",
+        "stId": "R-SCE-9663891",
+        "stIdVersion": "R-SCE-9663891.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Selective autophagy"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          9663891
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11053720,
+        "displayName": "Selective autophagy",
+        "stId": "R-SPO-9663891",
+        "stIdVersion": "R-SPO-9663891.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Selective autophagy"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          9663891
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11024940,
+        "displayName": "Selective autophagy",
+        "stId": "R-DDI-9663891",
+        "stIdVersion": "R-DDI-9663891.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Selective autophagy"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          9663891
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10969876,
+        "displayName": "Selective autophagy",
+        "stId": "R-CEL-9663891",
+        "stIdVersion": "R-CEL-9663891.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Selective autophagy"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          9663891
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10887659,
+        "displayName": "Selective autophagy",
+        "stId": "R-DME-9663891",
+        "stIdVersion": "R-DME-9663891.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Selective autophagy"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          9663891
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10803252,
+        "displayName": "Selective autophagy",
+        "stId": "R-GGA-9663891",
+        "stIdVersion": "R-GGA-9663891.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Selective autophagy"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          9663891
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10706977,
+        "displayName": "Selective autophagy",
+        "stId": "R-XTR-9663891",
+        "stIdVersion": "R-XTR-9663891.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Selective autophagy"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          9663891
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10626659,
+        "displayName": "Selective autophagy",
+        "stId": "R-DRE-9663891",
+        "stIdVersion": "R-DRE-9663891.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Selective autophagy"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          9663891
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10535486,
+        "displayName": "Selective autophagy",
+        "stId": "R-SSC-9663891",
+        "stIdVersion": "R-SSC-9663891.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Selective autophagy"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          9663891
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10423443,
+        "displayName": "Selective autophagy",
+        "stId": "R-BTA-9663891",
+        "stIdVersion": "R-BTA-9663891.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Selective autophagy"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          9663891
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10309920,
+        "displayName": "Selective autophagy",
+        "stId": "R-CFA-9663891",
+        "stIdVersion": "R-CFA-9663891.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Selective autophagy"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          9663891
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10204023,
+        "displayName": "Selective autophagy",
+        "stId": "R-RNO-9663891",
+        "stIdVersion": "R-RNO-9663891.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Selective autophagy"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          9663891
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10088613,
+        "displayName": "Selective autophagy",
+        "stId": "R-MMU-9663891",
+        "stIdVersion": "R-MMU-9663891.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Selective autophagy"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          9663891
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 9663892,
+        "displayName": "Autophagy can be a selective process where specific cargo (o...",
+        "text": "Autophagy can be a selective process where specific cargo (organelles/proteins) are targetted to degradation in the lysosome. In general, selective autophagy is initiated when a cellular signal tags the cargo organelle for degradation. Subsequently, cargo recognition proteins detect and recruit the organelle to interact directly or indirectly with Atg proteins forming the phagophore. The next steps involve formation of the autophagosome and fusion with the lysosome for degradation. Depending upon the organelle, different molecules are used to for the autophagy mechanism (Andling AL et al. 2017). Consequently, the different mechanisms are known by the organelle degraded such as mitophagy for mitochondia, lipophagy for lipid droplets, pexophagy for peroxisomes and aggrephagy for aggregated proteins.",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9910951,
+        "displayName": "Update Tracker - [Pathway:9663891] Selective autophagy - v89:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          9663891
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9775057,
+        "displayName": "Update Tracker - [Pathway:9663891] Selective autophagy - v80:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          9663891
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9777396,
+        "displayName": "Update Tracker - [Pathway:9663891] Selective autophagy - v72:[addHasEvent]",
+        "action": [
+          "addHasEvent"
+        ],
+        "updatedInstance": [
+          9663891
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9842341,
+        "displayName": "Update Tracker - [Pathway:9663891] Selective autophagy - v86:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          9663891
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9864021,
+        "displayName": "Update Tracker - [Pathway:9663891] Selective autophagy - v88:[updateContainedPathway]",
+        "action": [
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          9663891
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9776539,
+        "displayName": "Update Tracker - [Pathway:9663891] Selective autophagy - v75:[modifyText]",
+        "action": [
+          "modifyText"
+        ],
+        "updatedInstance": [
+          9663891
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": true,
+    "hasEHLD": true,
+    "lastUpdatedDate": "2023-09-13",
+    "hasEvent": [
+      {
+        "dbId": 5205647,
+        "displayName": "Mitophagy",
+        "stId": "R-HSA-5205647",
+        "stIdVersion": "R-HSA-5205647.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "Mitophagy"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9663891
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5205687,
+            "displayName": "Mechanisms of mitophagy",
+            "title": "Mechanisms of mitophagy",
+            "journal": "Nat. Rev. Mol. Cell Biol.",
+            "pages": "9-14",
+            "pubMedIdentifier": 21179058,
+            "volume": 12,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21179058",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/r-hsa-5205647",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2023-09-13",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 9646399,
+        "displayName": "Aggrephagy",
+        "stId": "R-HSA-9646399",
+        "stIdVersion": "R-HSA-9646399.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Aggrephagy"
+        ],
+        "releaseDate": "2019-12-10",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12838756,
+            "displayName": "BioModels Database:BIOMD0000000293",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000293",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000293",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838870,
+            "displayName": "BioModels Database:BIOMD0000000575",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000575",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000575",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838758,
+            "displayName": "BioModels Database:BIOMD0000000220",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000220",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000220",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838880,
+            "displayName": "BioModels Database:BIOMD0000000634",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000634",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000634",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          9663891
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9646386,
+            "displayName": "Hassles with taking out the garbage: aggravating aggresomes",
+            "title": "Hassles with taking out the garbage: aggravating aggresomes",
+            "journal": "Traffic",
+            "pages": "388-96",
+            "pubMedIdentifier": 12010457,
+            "volume": 3,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12010457",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/R-HSA-9646399.1",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 9613354,
+        "displayName": "Lipophagy",
+        "stId": "R-HSA-9613354",
+        "stIdVersion": "R-HSA-9613354.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Lipophagy"
+        ],
+        "releaseDate": "2019-06-12",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12838886,
+            "displayName": "BioModels Database:BIOMD0000000582",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000582",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000582",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          9663891
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9613348,
+            "displayName": "Autophagy regulates lipid metabolism",
+            "title": "Autophagy regulates lipid metabolism",
+            "journal": "Nature",
+            "pages": "1131-5",
+            "pubMedIdentifier": 19339967,
+            "volume": 458,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19339967",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9613334,
+            "displayName": "Breaking fat: The regulation and mechanisms of lipophagy",
+            "title": "Breaking fat: The regulation and mechanisms of lipophagy",
+            "journal": "Biochim. Biophys. Acta",
+            "pages": "1178-1187",
+            "pubMedIdentifier": 28642194,
+            "volume": 1862,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28642194",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9613330,
+            "displayName": "Autophagy, lipophagy and lysosomal lipid storage disorders",
+            "title": "Autophagy, lipophagy and lysosomal lipid storage disorders",
+            "journal": "Biochim. Biophys. Acta",
+            "pages": "269-84",
+            "pubMedIdentifier": 26778751,
+            "volume": 1861,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/26778751",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 9664873,
+        "displayName": "Pexophagy",
+        "stId": "R-HSA-9664873",
+        "stIdVersion": "R-HSA-9664873.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Pexophagy"
+        ],
+        "releaseDate": "2020-03-17",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12838880,
+          {
+            "dbId": 12838820,
+            "displayName": "BioModels Database:BIOMD0000000287",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000287",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000287",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          9663891
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9664860,
+            "displayName": "Autophagic degradation of peroxisomes in mammals",
+            "title": "Autophagic degradation of peroxisomes in mammals",
+            "journal": "Biochem. Soc. Trans.",
+            "pages": "431-40",
+            "pubMedIdentifier": 27068951,
+            "volume": 44,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27068951",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "doi": "10.3180/R-HSA-9664873.1",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2022-04-07",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": [
+    {
+      "dbId": 5205647,
+      "displayName": "Mitophagy",
+      "stId": "R-HSA-5205647",
+      "stIdVersion": "R-HSA-5205647.7",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 3,
+      "name": [
+        "Mitophagy"
+      ],
+      "releaseDate": "2015-09-22",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 9663891,
+          "displayName": "Selective autophagy",
+          "stId": "R-HSA-9663891",
+          "stIdVersion": "R-HSA-9663891.5",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 4,
+          "name": [
+            "Selective autophagy"
+          ],
+          "releaseDate": "2019-12-10",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": true,
+          "hasEHLD": true,
+          "lastUpdatedDate": "2023-09-13",
+          "hasEvent": [
+            5205647,
+            {
+              "dbId": 9646399,
+              "displayName": "Aggrephagy",
+              "stId": "R-HSA-9646399",
+              "stIdVersion": "R-HSA-9646399.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "Aggrephagy"
+              ],
+              "releaseDate": "2019-12-10",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9663891
+              ],
+              "doi": "10.3180/R-HSA-9646399.1",
+              "hasDiagram": true,
+              "hasEHLD": false,
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            },
+            {
+              "dbId": 9613354,
+              "displayName": "Lipophagy",
+              "stId": "R-HSA-9613354",
+              "stIdVersion": "R-HSA-9613354.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "Lipophagy"
+              ],
+              "releaseDate": "2019-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9663891
+              ],
+              "hasDiagram": true,
+              "hasEHLD": false,
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            },
+            {
+              "dbId": 9664873,
+              "displayName": "Pexophagy",
+              "stId": "R-HSA-9664873",
+              "stIdVersion": "R-HSA-9664873.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "Pexophagy"
+              ],
+              "releaseDate": "2020-03-17",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9663891
+              ],
+              "doi": "10.3180/R-HSA-9664873.1",
+              "hasDiagram": true,
+              "hasEHLD": false,
+              "lastUpdatedDate": "2022-04-07",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "doi": "10.3180/r-hsa-5205647",
+      "hasDiagram": true,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2023-09-13",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 5205685,
+      "displayName": "PINK1-PRKN Mediated Mitophagy",
+      "stId": "R-HSA-5205685",
+      "stIdVersion": "R-HSA-5205685.9",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "PINK1-PRKN Mediated Mitophagy"
+      ],
+      "releaseDate": "2015-09-22",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2023-09-13",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 5205649,
+      "displayName": "p62 links damaged mitochondria to LC3",
+      "stId": "R-HSA-5205649",
+      "stIdVersion": "R-HSA-5205649.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "p62 links damaged mitochondria to LC3"
+      ],
+      "releaseDate": "2015-09-22",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5205681,
+      "displayName": "Pink1 is cleaved on healthy mitochondria",
+      "stId": "R-HSA-5205681",
+      "stIdVersion": "R-HSA-5205681.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Pink1 is cleaved on healthy mitochondria"
+      ],
+      "releaseDate": "2015-09-22",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9835009,
+      "displayName": "PRKN binds p-S-Ub:MOM proteins",
+      "stId": "R-HSA-9835009",
+      "stIdVersion": "R-HSA-9835009.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "PRKN binds p-S-Ub:MOM proteins"
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9834945,
+      "displayName": "PINK1 phosphorylates Ub on MOM proteins",
+      "stId": "R-HSA-9834945",
+      "stIdVersion": "R-HSA-9834945.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "PINK1 phosphorylates Ub on MOM proteins",
+        "PINK1 phosphorylates Ub on mitochondrial proteins"
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9835011,
+      "displayName": "PINK1 phosphorylates PRKN at S65",
+      "stId": "R-HSA-9835011",
+      "stIdVersion": "R-HSA-9835011.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "PINK1 phosphorylates PRKN at S65"
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9824897,
+      "displayName": "p-S-TBK1 phosphorylates OPTN",
+      "stId": "R-HSA-9824897",
+      "stIdVersion": "R-HSA-9824897.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "p-S-TBK1 phosphorylates OPTN"
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5205661,
+      "displayName": "Pink1 is recruited from the cytoplasm to the mitochondria",
+      "stId": "R-HSA-5205661",
+      "stIdVersion": "R-HSA-5205661.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Pink1 is recruited from the cytoplasm to the mitochondria"
+      ],
+      "releaseDate": "2015-09-22",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9840807,
+      "displayName": "OPTN binds ATG9A",
+      "stId": "R-HSA-9840807",
+      "stIdVersion": "R-HSA-9840807.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "OPTN binds ATG9A"
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5205663,
+      "displayName": "LC3 binds the autophagosome membrane Atg5-Atg12 complex",
+      "stId": "R-HSA-5205663",
+      "stIdVersion": "R-HSA-5205663.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "LC3 binds the autophagosome membrane Atg5-Atg12 complex"
+      ],
+      "releaseDate": "2015-09-22",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9824888,
+      "displayName": "OPTN, TBK1 bind ubiquitinated MOM proteins",
+      "stId": "R-HSA-9824888",
+      "stIdVersion": "R-HSA-9824888.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "OPTN, TBK1 bind ubiquitinated MOM proteins"
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9824894,
+      "displayName": "TBK1 is phosphorylated within TBK1:OPTN:Ub-mitochondrial proteins",
+      "stId": "R-HSA-9824894",
+      "stIdVersion": "R-HSA-9824894.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "TBK1 is phosphorylated within TBK1:OPTN:Ub-mitochondrial proteins"
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9834076,
+      "displayName": "PINK1 is autophosphorylated",
+      "stId": "R-HSA-9834076",
+      "stIdVersion": "R-HSA-9834076.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "PINK1 is autophosphorylated"
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9824892,
+      "displayName": "MAP1LC3B binds p-S-OPTN bound to Ub-mitochondria ",
+      "stId": "R-HSA-9824892",
+      "stIdVersion": "R-HSA-9824892.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "MAP1LC3B binds p-S-OPTN bound to Ub-mitochondria "
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5205672,
+      "displayName": "Uncleaved Pink1 accumulates in damaged mitochondria",
+      "stId": "R-HSA-5205672",
+      "stIdVersion": "R-HSA-5205672.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Uncleaved Pink1 accumulates in damaged mitochondria"
+      ],
+      "releaseDate": "2015-09-22",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5205673,
+      "displayName": "p62 binds ubiquitinated mitochondrial substrates",
+      "stId": "R-HSA-5205673",
+      "stIdVersion": "R-HSA-5205673.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "p62 binds ubiquitinated mitochondrial substrates"
+      ],
+      "releaseDate": "2015-09-22",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9834070,
+      "displayName": "PRKN ubiquitinates MOM substrates",
+      "stId": "R-HSA-9834070",
+      "stIdVersion": "R-HSA-9834070.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "PRKN ubiquitinates MOM substrates",
+        "Parkin promotes K48, K63-linked ubiquitination of mitochondrial substrates"
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 8934903,
+      "displayName": "Receptor Mediated Mitophagy",
+      "stId": "R-HSA-8934903",
+      "stIdVersion": "R-HSA-8934903.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "Receptor Mediated Mitophagy"
+      ],
+      "releaseDate": "2017-03-27",
+      "speciesName": "Homo sapiens",
+      "doi": "10.3180/R-HSA-8934903.1",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2018-09-30",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 8948136,
+      "displayName": "ULK1 Translocates to the mitochondria",
+      "stId": "R-HSA-8948136",
+      "stIdVersion": "R-HSA-8948136.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ULK1 Translocates to the mitochondria"
+      ],
+      "releaseDate": "2017-03-27",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 8948139,
+      "displayName": "p-S13-FUNDC1 is dephosphorylated by PGAM5",
+      "stId": "R-HSA-8948139",
+      "stIdVersion": "R-HSA-8948139.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "p-S13-FUNDC1 is dephosphorylated by PGAM5"
+      ],
+      "releaseDate": "2017-03-27",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 8948143,
+      "displayName": "p-S13, FUNDC1 is phosphorylated by CK2 at Tyr18",
+      "stId": "R-HSA-8948143",
+      "stIdVersion": "R-HSA-8948143.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "p-S13, FUNDC1 is phosphorylated by CK2 at Tyr18"
+      ],
+      "releaseDate": "2017-03-27",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 8948146,
+      "displayName": "FUNDC1 is phosphorylated by ULK1 at Ser17",
+      "stId": "R-HSA-8948146",
+      "stIdVersion": "R-HSA-8948146.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "FUNDC1 is phosphorylated by ULK1 at Ser17"
+      ],
+      "releaseDate": "2017-03-27",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 8959571,
+      "displayName": "LC3 binds the autophagosome membrane Atg5-Atg12 complex",
+      "stId": "R-HSA-8959571",
+      "stIdVersion": "R-HSA-8959571.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "LC3 binds the autophagosome membrane Atg5-Atg12 complex"
+      ],
+      "releaseDate": "2015-09-22",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 8959573,
+      "displayName": "Phosphorylated FUNDC1 links damaged mitochondria to LC3",
+      "stId": "R-HSA-8959573",
+      "stIdVersion": "R-HSA-8959573.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Phosphorylated FUNDC1 links damaged mitochondria to LC3"
+      ],
+      "releaseDate": "2017-03-27",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 8948039,
+      "displayName": "FUNDC1 is phosphorylated by CK2",
+      "stId": "R-HSA-8948039",
+      "stIdVersion": "R-HSA-8948039.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "FUNDC1 is phosphorylated by CK2"
+      ],
+      "releaseDate": "2017-03-27",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    9613354,
+    {
+      "dbId": 9613666,
+      "displayName": "p-PLINs translocate from lipid droplet surface to cytosol",
+      "stId": "R-HSA-9613666",
+      "stIdVersion": "R-HSA-9613666.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "p-PLINs translocate from lipid droplet surface to cytosol"
+      ],
+      "releaseDate": "2019-06-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9613530,
+      "displayName": "PRKAA2 phosphorylates PLINs",
+      "stId": "R-HSA-9613530",
+      "stIdVersion": "R-HSA-9613530.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PRKAA2 phosphorylates PLINs"
+      ],
+      "releaseDate": "2019-06-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9613352,
+      "displayName": "PLINs bind HSPA8",
+      "stId": "R-HSA-9613352",
+      "stIdVersion": "R-HSA-9613352.4",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PLINs bind HSPA8"
+      ],
+      "releaseDate": "2019-06-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9613513,
+      "displayName": "PLINs:HSPA8 binds PRKAA2",
+      "stId": "R-HSA-9613513",
+      "stIdVersion": "R-HSA-9613513.4",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PLINs:HSPA8 binds PRKAA2"
+      ],
+      "releaseDate": "2019-06-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9613565,
+      "displayName": "PRKAA2 dissociate from p-PLINs:HSPA8",
+      "stId": "R-HSA-9613565",
+      "stIdVersion": "R-HSA-9613565.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PRKAA2 dissociate from p-PLINs:HSPA8"
+      ],
+      "releaseDate": "2019-06-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    9664873,
+    {
+      "dbId": 9664883,
+      "displayName": "ATM:PEX5 translocates from cytosol to peroxisomal membrane",
+      "stId": "R-HSA-9664883",
+      "stIdVersion": "R-HSA-9664883.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ATM:PEX5 translocates from cytosol to peroxisomal membrane"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9674131,
+      "displayName": "USP30 binds ATM dimer:Ub-p-PEX5",
+      "stId": "R-HSA-9674131",
+      "stIdVersion": "R-HSA-9674131.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP30 binds ATM dimer:Ub-p-PEX5"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9664850,
+      "displayName": "ATM binds PEX5",
+      "stId": "R-HSA-9664850",
+      "stIdVersion": "R-HSA-9664850.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ATM binds PEX5"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9664881,
+      "displayName": "NBR1 binds ATM:Ub-p-PEX5:SQSTM1",
+      "stId": "R-HSA-9664881",
+      "stIdVersion": "R-HSA-9664881.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "NBR1 binds ATM:Ub-p-PEX5:SQSTM1"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9664880,
+      "displayName": "MAP1LC3B binds ATM dimer:Ub-p-PEX5:SQSTM1:NBR1",
+      "stId": "R-HSA-9664880",
+      "stIdVersion": "R-HSA-9664880.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "MAP1LC3B binds ATM dimer:Ub-p-PEX5:SQSTM1:NBR1"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9664855,
+      "displayName": "MAP1LC3B binds ATM dimer:Ub-p-PEX5:SQSTM1",
+      "stId": "R-HSA-9664855",
+      "stIdVersion": "R-HSA-9664855.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "MAP1LC3B binds ATM dimer:Ub-p-PEX5:SQSTM1"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9664888,
+      "displayName": "ATM dimer:p-PEX5 ubiquitinates to form ATM dimer:Ub-p-PEX5",
+      "stId": "R-HSA-9664888",
+      "stIdVersion": "R-HSA-9664888.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ATM dimer:p-PEX5 ubiquitinates to form ATM dimer:Ub-p-PEX5"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9664862,
+      "displayName": "ATM dimer:PEX5 phosphorylates PEX5",
+      "stId": "R-HSA-9664862",
+      "stIdVersion": "R-HSA-9664862.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ATM dimer:PEX5 phosphorylates PEX5"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9664892,
+      "displayName": "SQSTM1 binds ATM dimer:Ub-p-PEX5",
+      "stId": "R-HSA-9664892",
+      "stIdVersion": "R-HSA-9664892.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "SQSTM1 binds ATM dimer:Ub-p-PEX5"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9664867,
+      "displayName": "NBR1 binds MAP1LC3B",
+      "stId": "R-HSA-9664867",
+      "stIdVersion": "R-HSA-9664867.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "NBR1 binds MAP1LC3B"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9664871,
+      "displayName": "NBR1 translocates from cytosol to perixosomal membrane",
+      "stId": "R-HSA-9664871",
+      "stIdVersion": "R-HSA-9664871.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "NBR1 translocates from cytosol to perixosomal membrane"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "uncertain",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9664879,
+      "displayName": "ATM:PEX5 binds ATM",
+      "stId": "R-HSA-9664879",
+      "stIdVersion": "R-HSA-9664879.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ATM:PEX5 binds ATM"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9674127,
+      "displayName": "USP30 deubiquitinates ATM dimer:Ub-p-PEX5",
+      "stId": "R-HSA-9674127",
+      "stIdVersion": "R-HSA-9674127.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP30 deubiquitinates ATM dimer:Ub-p-PEX5"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    9646399,
+    {
+      "dbId": 9639698,
+      "displayName": "ROS positively regulates misfolding of cilia proteins",
+      "stId": "R-HSA-9639698",
+      "stIdVersion": "R-HSA-9639698.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "ROS positively regulates misfolding of cilia proteins"
+      ],
+      "releaseDate": "2019-12-10",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9640114,
+      "displayName": "Misfolded proteins translocate from cilium to cytosol",
+      "stId": "R-HSA-9640114",
+      "stIdVersion": "R-HSA-9640114.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Misfolded proteins translocate from cilium to cytosol"
+      ],
+      "releaseDate": "2019-12-10",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9646354,
+      "displayName": "PolyUb-Misfolded Proteins:HDAC6 dissociate from complex",
+      "stId": "R-HSA-9646354",
+      "stIdVersion": "R-HSA-9646354.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PolyUb-Misfolded Proteins:HDAC6 dissociate from complex"
+      ],
+      "releaseDate": "2019-12-10",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "dissociation",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9641111,
+      "displayName": "Parkin transfers Ub to misfolded proteins",
+      "stId": "R-HSA-9641111",
+      "stIdVersion": "R-HSA-9641111.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Parkin transfers Ub to misfolded proteins"
+      ],
+      "releaseDate": "2019-12-10",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9646679,
+      "displayName": "PolyUb-Misfolded proteins bind vimentin to form aggresome",
+      "stId": "R-HSA-9646679",
+      "stIdVersion": "R-HSA-9646679.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "PolyUb-Misfolded proteins bind vimentin to form aggresome"
+      ],
+      "releaseDate": "2019-12-10",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9646390,
+      "displayName": "Misfolded proteins:HDAC6:Dynein motor binds microtubule",
+      "stId": "R-HSA-9646390",
+      "stIdVersion": "R-HSA-9646390.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Misfolded proteins:HDAC6:Dynein motor binds microtubule"
+      ],
+      "releaseDate": "2019-12-10",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9641109,
+      "displayName": "PolyUb:misfolded proteins dissociate from PRKN:UBE2N:UBE2V1",
+      "stId": "R-HSA-9641109",
+      "stIdVersion": "R-HSA-9641109.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "PolyUb:misfolded proteins dissociate from PRKN:UBE2N:UBE2V1"
+      ],
+      "releaseDate": "2019-12-10",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "dissociation",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9646685,
+      "displayName": "Aggresome dissociates from dynein and microtubule",
+      "stId": "R-HSA-9646685",
+      "stIdVersion": "R-HSA-9646685.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Aggresome dissociates from dynein and microtubule"
+      ],
+      "releaseDate": "2019-12-10",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "dissociation",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9641089,
+      "displayName": "Parkin binds Ub:UBE2N:UBE2V1",
+      "stId": "R-HSA-9641089",
+      "stIdVersion": "R-HSA-9641089.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Parkin binds Ub:UBE2N:UBE2V1"
+      ],
+      "releaseDate": "2019-12-10",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9640480,
+      "displayName": "E2 enzyme UBE2N:UBE2V1 binds ubiquitin",
+      "stId": "R-HSA-9640480",
+      "stIdVersion": "R-HSA-9640480.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "E2 enzyme UBE2N:UBE2V1 binds ubiquitin"
+      ],
+      "releaseDate": "2019-12-10",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9641127,
+      "displayName": "Ub:misfolded proteins polymerize to PolyUb:misfolded proteins",
+      "stId": "R-HSA-9641127",
+      "stIdVersion": "R-HSA-9641127.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Ub:misfolded proteins polymerize to PolyUb:misfolded proteins"
+      ],
+      "releaseDate": "2019-12-10",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Polymerisation"
+    },
+    {
+      "dbId": 9646347,
+      "displayName": "PolyUb-misfolded proteins bind VCP:HDAC6:HSP90:HSF1",
+      "stId": "R-HSA-9646347",
+      "stIdVersion": "R-HSA-9646347.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PolyUb-misfolded proteins bind VCP:HDAC6:HSP90:HSF1"
+      ],
+      "releaseDate": "2019-12-10",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9641096,
+      "displayName": "Misfolded proteins bind PRKN:UBE2N:UBE2V1:Ub",
+      "stId": "R-HSA-9641096",
+      "stIdVersion": "R-HSA-9641096.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Misfolded proteins bind PRKN:UBE2N:UBE2V1:Ub"
+      ],
+      "releaseDate": "2019-12-10",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9646383,
+      "displayName": "Dynein motors transport misfolded proteins",
+      "stId": "R-HSA-9646383",
+      "stIdVersion": "R-HSA-9646383.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Dynein motors transport misfolded proteins"
+      ],
+      "releaseDate": "2019-12-10",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9646348,
+      "displayName": "PolyUb-Misfolded Proteins:HDAC6 bind dynein motor",
+      "stId": "R-HSA-9646348",
+      "stIdVersion": "R-HSA-9646348.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "PolyUb-Misfolded Proteins:HDAC6 bind dynein motor"
+      ],
+      "releaseDate": "2019-12-10",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    }
+  ]
+}

@@ -1,0 +1,1778 @@
+{
+  "pathway_id": "R-HSA-674695",
+  "details": {
+    "dbId": 674695,
+    "displayName": "RNA Polymerase II Pre-transcription Events",
+    "stId": "R-HSA-674695",
+    "stIdVersion": "R-HSA-674695.5",
+    "created": {
+      "dbId": 674696,
+      "displayName": "Gillespie, ME, 2010-05-05",
+      "dateTime": "2010-05-05 04:47:07",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 11082479,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 09:17:55",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "RNA Polymerase II Pre-transcription Events"
+    ],
+    "releaseDate": "2010-06-15",
+    "speciesName": "Homo sapiens",
+    "compartment": [
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 73857,
+        "displayName": "RNA Polymerase II Transcription",
+        "stId": "R-HSA-73857",
+        "stIdVersion": "R-HSA-73857.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 7,
+        "name": [
+          "RNA Polymerase II Transcription"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 9027356,
+            "displayName": "Structure and function of RNA polymerase II",
+            "title": "Structure and function of RNA polymerase II",
+            "journal": "Adv. Protein Chem.",
+            "pages": "1-42",
+            "pubMedIdentifier": 14969722,
+            "volume": 67,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14969722",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/REACT_1366.1",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2023-03-29",
+        "hasEvent": [
+          674695
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "literatureReference": [
+      9027356
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 11102113,
+        "displayName": "RNA Polymerase II Pre-transcription Events",
+        "stId": "R-PFA-674695",
+        "stIdVersion": "R-PFA-674695.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Pre-transcription Events"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Plasmodium falciparum",
+        "inferredFrom": [
+          674695
+        ],
+        "species": [
+          {
+            "dbId": 170928,
+            "displayName": "Plasmodium falciparum",
+            "name": [
+              "Plasmodium falciparum",
+              "malaria parasite P. falciparum"
+            ],
+            "taxId": "5833",
+            "abbreviation": "PFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11080627,
+        "displayName": "RNA Polymerase II Pre-transcription Events",
+        "stId": "R-SCE-674695",
+        "stIdVersion": "R-SCE-674695.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Pre-transcription Events"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          674695
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11052512,
+        "displayName": "RNA Polymerase II Pre-transcription Events",
+        "stId": "R-SPO-674695",
+        "stIdVersion": "R-SPO-674695.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Pre-transcription Events"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          674695
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11023306,
+        "displayName": "RNA Polymerase II Pre-transcription Events",
+        "stId": "R-DDI-674695",
+        "stIdVersion": "R-DDI-674695.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Pre-transcription Events"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          674695
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10968120,
+        "displayName": "RNA Polymerase II Pre-transcription Events",
+        "stId": "R-CEL-674695",
+        "stIdVersion": "R-CEL-674695.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Pre-transcription Events"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          674695
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10885713,
+        "displayName": "RNA Polymerase II Pre-transcription Events",
+        "stId": "R-DME-674695",
+        "stIdVersion": "R-DME-674695.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Pre-transcription Events"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          674695
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10801054,
+        "displayName": "RNA Polymerase II Pre-transcription Events",
+        "stId": "R-GGA-674695",
+        "stIdVersion": "R-GGA-674695.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Pre-transcription Events"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          674695
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10704975,
+        "displayName": "RNA Polymerase II Pre-transcription Events",
+        "stId": "R-XTR-674695",
+        "stIdVersion": "R-XTR-674695.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Pre-transcription Events"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          674695
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10624479,
+        "displayName": "RNA Polymerase II Pre-transcription Events",
+        "stId": "R-DRE-674695",
+        "stIdVersion": "R-DRE-674695.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Pre-transcription Events"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          674695
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10533242,
+        "displayName": "RNA Polymerase II Pre-transcription Events",
+        "stId": "R-SSC-674695",
+        "stIdVersion": "R-SSC-674695.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Pre-transcription Events"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          674695
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10421061,
+        "displayName": "RNA Polymerase II Pre-transcription Events",
+        "stId": "R-BTA-674695",
+        "stIdVersion": "R-BTA-674695.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Pre-transcription Events"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          674695
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10307630,
+        "displayName": "RNA Polymerase II Pre-transcription Events",
+        "stId": "R-CFA-674695",
+        "stIdVersion": "R-CFA-674695.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Pre-transcription Events"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          674695
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10201613,
+        "displayName": "RNA Polymerase II Pre-transcription Events",
+        "stId": "R-RNO-674695",
+        "stIdVersion": "R-RNO-674695.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Pre-transcription Events"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          674695
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10086201,
+        "displayName": "RNA Polymerase II Pre-transcription Events",
+        "stId": "R-MMU-674695",
+        "stIdVersion": "R-MMU-674695.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Pre-transcription Events"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          674695
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 9027345,
+        "displayName": "For initiation, Pol II assembles with the general transcript...",
+        "text": "For initiation, Pol II assembles with the general transcription factors TFIIB, TFIID, TFIIE, TFIIF and TFIIH, which are collectively known as the general transcription factors, at promoter DNA to form the pre-initiation complex (PIC). Until the nascent transcript is about 15 nucleotides long, the early transcribing complex is functionally unstable. In the beginning, short RNAs are frequently released and Pol II has to restart transcription (abortive cycling). There is a decline in the level of abortive transcription when the RNA reaches a length of about four nucleotides, and this transition is termed escape commitment",
+        "literatureReference": [
+          9027356
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "deleted": [
+      {
+        "dbId": 2076699,
+        "displayName": "Deletion of instance: 112386",
+        "replacementInstances": [
+          674695
+        ],
+        "deletedInstanceDbId": [
+          112386
+        ],
+        "className": "Deleted",
+        "schemaClass": "Deleted"
+      },
+      {
+        "dbId": 8985725,
+        "displayName": "Deletion of instance: 112387",
+        "replacementInstances": [
+          674695
+        ],
+        "deletedInstanceDbId": [
+          112387
+        ],
+        "className": "Deleted",
+        "schemaClass": "Deleted"
+      }
+    ],
+    "updateTrackers": [
+      {
+        "dbId": 9787557,
+        "displayName": "Update Tracker - [Pathway:674695] RNA Polymerase II Pre-transcription Events - v44:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          674695
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9780486,
+        "displayName": "Update Tracker - [Pathway:674695] RNA Polymerase II Pre-transcription Events - v63:[addLiteratureReference, addSummation]",
+        "action": [
+          "addLiteratureReference",
+          "addSummation"
+        ],
+        "updatedInstance": [
+          674695
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9781318,
+        "displayName": "Update Tracker - [Pathway:674695] RNA Polymerase II Pre-transcription Events - v61:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          674695
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9782837,
+        "displayName": "Update Tracker - [Pathway:674695] RNA Polymerase II Pre-transcription Events - v58:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          674695
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9783882,
+        "displayName": "Update Tracker - [Pathway:674695] RNA Polymerase II Pre-transcription Events - v55:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          674695
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9784402,
+        "displayName": "Update Tracker - [Pathway:674695] RNA Polymerase II Pre-transcription Events - v54:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          674695
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9783270,
+        "displayName": "Update Tracker - [Pathway:674695] RNA Polymerase II Pre-transcription Events - v57:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          674695
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9775301,
+        "displayName": "Update Tracker - [Pathway:674695] RNA Polymerase II Pre-transcription Events - v79:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          674695
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2021-12-08",
+    "hasEvent": [
+      {
+        "dbId": 73946,
+        "displayName": "Abortive initiation after formation of the first phosphodiester bond",
+        "stId": "R-HSA-73946",
+        "stIdVersion": "R-HSA-73946.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Abortive initiation after formation of the first phosphodiester bond"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          674695
+        ],
+        "literatureReference": [
+          {
+            "dbId": 110396,
+            "displayName": "Abortive initiation is increased only for the weakest members of a set of down mutants of the adenovirus 2 major late promoter.",
+            "title": "Abortive initiation is increased only for the weakest members of a set of down mutants of the adenovirus 2 major late promoter.",
+            "journal": "J Biol Chem",
+            "pages": "22537-44",
+            "pubMedIdentifier": 1939271,
+            "volume": 266,
+            "year": 1991,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/1939271",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "dissociation",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 75891,
+        "displayName": "Abortive Initiation After Second Transition",
+        "stId": "R-HSA-75891",
+        "stIdVersion": "R-HSA-75891.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Abortive Initiation After Second Transition"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          674695
+        ],
+        "literatureReference": [
+          110396
+        ],
+        "species": [
+          48887
+        ],
+        "category": "dissociation",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 75856,
+        "displayName": "Abortive Initiation Before Second Transition",
+        "stId": "R-HSA-75856",
+        "stIdVersion": "R-HSA-75856.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Abortive Initiation Before Second Transition"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          674695
+        ],
+        "literatureReference": [
+          110396
+        ],
+        "species": [
+          48887
+        ],
+        "category": "dissociation",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 112434,
+        "displayName": "Formation of DSIF complex ",
+        "stId": "R-HSA-112434",
+        "stIdVersion": "R-HSA-112434.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Formation of DSIF complex "
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          674695
+        ],
+        "literatureReference": [
+          {
+            "dbId": 113798,
+            "displayName": "DSIF, a novel transcription elongation factor that regulates RNA polymerase II processivity, is composed of human Spt4 and Spt5 homologs.",
+            "title": "DSIF, a novel transcription elongation factor that regulates RNA polymerase II processivity, is composed of human Spt4 and Spt5 homologs.",
+            "journal": "Genes Dev",
+            "pages": "343-56",
+            "pubMedIdentifier": 9450929,
+            "volume": 12,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9450929",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 112435,
+        "displayName": "Formation of Elongin BC complex",
+        "stId": "R-HSA-112435",
+        "stIdVersion": "R-HSA-112435.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Formation of Elongin BC complex"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          674695
+        ],
+        "literatureReference": [
+          {
+            "dbId": 8984084,
+            "displayName": "Inhibition of transcription elongation by the VHL tumor suppressor protein",
+            "title": "Inhibition of transcription elongation by the VHL tumor suppressor protein",
+            "journal": "Science",
+            "pages": "1402-6",
+            "pubMedIdentifier": 7660122,
+            "volume": 269,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7660122",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8984107,
+            "displayName": "Elongin (SIII): a multisubunit regulator of elongation by RNA polymerase II",
+            "title": "Elongin (SIII): a multisubunit regulator of elongation by RNA polymerase II",
+            "journal": "Science",
+            "pages": "1439-43",
+            "pubMedIdentifier": 7660129,
+            "volume": 269,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7660129",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8984123,
+            "displayName": "Binding of the von Hippel-Lindau tumor suppressor protein to Elongin B and C",
+            "title": "Binding of the von Hippel-Lindau tumor suppressor protein to Elongin B and C",
+            "journal": "Science",
+            "pages": "1444-6",
+            "pubMedIdentifier": 7660130,
+            "volume": 269,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7660130",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 112429,
+        "displayName": "Formation of FACT complex",
+        "stId": "R-HSA-112429",
+        "stIdVersion": "R-HSA-112429.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Formation of FACT complex"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          674695
+        ],
+        "literatureReference": [
+          {
+            "dbId": 8984151,
+            "displayName": "Potentiation of RNA polymerase II transcription by Gal4-VP16 during but not after DNA replication and chromatin assembly",
+            "title": "Potentiation of RNA polymerase II transcription by Gal4-VP16 during but not after DNA replication and chromatin assembly",
+            "journal": "Genes Dev.",
+            "pages": "1779-95",
+            "pubMedIdentifier": 8370526,
+            "volume": 7,
+            "year": 1993,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8370526",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8984080,
+            "displayName": "FACT, a factor that facilitates transcript elongation through nucleosomes",
+            "title": "FACT, a factor that facilitates transcript elongation through nucleosomes",
+            "journal": "Cell",
+            "pages": "105-16",
+            "pubMedIdentifier": 9489704,
+            "volume": 92,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9489704",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 112437,
+        "displayName": "Formation of NELF complex ",
+        "stId": "R-HSA-112437",
+        "stIdVersion": "R-HSA-112437.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Formation of NELF complex "
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          674695
+        ],
+        "literatureReference": [
+          {
+            "dbId": 170758,
+            "displayName": "NELF, a multisubunit complex containing RD, cooperates with DSIF to repress RNA polymerase II elongation",
+            "title": "NELF, a multisubunit complex containing RD, cooperates with DSIF to repress RNA polymerase II elongation",
+            "journal": "Cell",
+            "pages": "41-51",
+            "pubMedIdentifier": 10199401,
+            "volume": 97,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10199401",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 112430,
+        "displayName": "Formation of P-TEFb complex",
+        "stId": "R-HSA-112430",
+        "stIdVersion": "R-HSA-112430.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Formation of P-TEFb complex"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          674695
+        ],
+        "literatureReference": [
+          {
+            "dbId": 6807465,
+            "displayName": "P-TEFb containing cyclin K and Cdk9 can activate transcription via RNA",
+            "title": "P-TEFb containing cyclin K and Cdk9 can activate transcription via RNA",
+            "journal": "J. Biol. Chem.",
+            "pages": "16873-8",
+            "pubMedIdentifier": 11884399,
+            "volume": 277,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11884399",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 112436,
+        "displayName": "Formation of Elongin complex",
+        "stId": "R-HSA-112436",
+        "stIdVersion": "R-HSA-112436.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Formation of Elongin complex"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          674695
+        ],
+        "literatureReference": [
+          8984084,
+          8984107,
+          8984123
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 112392,
+        "displayName": "Resumption of elongation after recovery from pausing",
+        "stId": "R-HSA-112392",
+        "stIdVersion": "R-HSA-112392.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Resumption of elongation after recovery from pausing"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          674695
+        ],
+        "literatureReference": [
+          {
+            "dbId": 113793,
+            "displayName": "The RNA polymerase II elongation complex.",
+            "title": "The RNA polymerase II elongation complex.",
+            "journal": "Annu Rev Biochem",
+            "pages": "693-715",
+            "pubMedIdentifier": 12676794,
+            "volume": 72,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12676794",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 113411,
+        "displayName": "2-4 nt.backtracking of Pol II complex on the template leading to elongation pausing",
+        "stId": "R-HSA-113411",
+        "stIdVersion": "R-HSA-113411.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "2-4 nt.backtracking of Pol II complex on the template leading to elongation pausing"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          674695
+        ],
+        "literatureReference": [
+          113793
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 113414,
+        "displayName": "7-14 nt. Backtracking of Pol II complex on the template leading to elongation arrest",
+        "stId": "R-HSA-113414",
+        "stIdVersion": "R-HSA-113414.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "7-14 nt. Backtracking of Pol II complex on the template leading to elongation arrest"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          674695
+        ],
+        "literatureReference": [
+          113793
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 113413,
+        "displayName": "TFIIS-mediated recovery of elongation from arrest",
+        "stId": "R-HSA-113413",
+        "stIdVersion": "R-HSA-113413.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "TFIIS-mediated recovery of elongation from arrest"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          674695
+        ],
+        "literatureReference": [
+          113793
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 113409,
+        "displayName": "Abortive termination of early transcription elongation by DSIF:NELF",
+        "stId": "R-HSA-113409",
+        "stIdVersion": "R-HSA-113409.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Abortive termination of early transcription elongation by DSIF:NELF"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          674695
+        ],
+        "literatureReference": [
+          113793
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 112395,
+        "displayName": "Abortive termination of elongation after arrest",
+        "stId": "R-HSA-112395",
+        "stIdVersion": "R-HSA-112395.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Abortive termination of elongation after arrest"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          674695
+        ],
+        "literatureReference": [
+          113793
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 113429,
+        "displayName": "Elongating transcript encounters a lesion in the template",
+        "stId": "R-HSA-113429",
+        "stIdVersion": "R-HSA-113429.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Elongating transcript encounters a lesion in the template"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          674695
+        ],
+        "literatureReference": [
+          {
+            "dbId": 8984402,
+            "displayName": "A Rad26-Def1 complex coordinates repair and RNA pol II proteolysis in response to DNA damage",
+            "title": "A Rad26-Def1 complex coordinates repair and RNA pol II proteolysis in response to DNA damage",
+            "journal": "Nature",
+            "pages": "929-33",
+            "pubMedIdentifier": 11859374,
+            "volume": 415,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11859374",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8984440,
+            "displayName": "Elongation by RNA polymerase II: the short and long of it",
+            "title": "Elongation by RNA polymerase II: the short and long of it",
+            "journal": "Genes Dev.",
+            "pages": "2437-68",
+            "pubMedIdentifier": 15489290,
+            "volume": 18,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15489290",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "dissociation",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 75862,
+        "displayName": "Fall Back to Closed Pre-initiation Complex",
+        "stId": "R-HSA-75862",
+        "stIdVersion": "R-HSA-75862.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Fall Back to Closed Pre-initiation Complex"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          674695
+        ],
+        "literatureReference": [
+          {
+            "dbId": 110395,
+            "displayName": "ATP activates transcription initiation from promoters by RNA polymerase II in a reversible step prior to RNA synthesis.",
+            "title": "ATP activates transcription initiation from promoters by RNA polymerase II in a reversible step prior to RNA synthesis.",
+            "journal": "J Biol Chem",
+            "pages": "2962-8",
+            "pubMedIdentifier": 2449431,
+            "volume": 263,
+            "year": 1988,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/2449431",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": [
+    {
+      "dbId": 113409,
+      "displayName": "Abortive termination of early transcription elongation by DSIF:NELF",
+      "stId": "R-HSA-113409",
+      "stIdVersion": "R-HSA-113409.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Abortive termination of early transcription elongation by DSIF:NELF"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 674695,
+          "displayName": "RNA Polymerase II Pre-transcription Events",
+          "stId": "R-HSA-674695",
+          "stIdVersion": "R-HSA-674695.5",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "RNA Polymerase II Pre-transcription Events"
+          ],
+          "releaseDate": "2010-06-15",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2021-12-08",
+          "hasEvent": [
+            {
+              "dbId": 73946,
+              "displayName": "Abortive initiation after formation of the first phosphodiester bond",
+              "stId": "R-HSA-73946",
+              "stIdVersion": "R-HSA-73946.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Abortive initiation after formation of the first phosphodiester bond"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                674695
+              ],
+              "category": "dissociation",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 75891,
+              "displayName": "Abortive Initiation After Second Transition",
+              "stId": "R-HSA-75891",
+              "stIdVersion": "R-HSA-75891.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Abortive Initiation After Second Transition"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                674695
+              ],
+              "category": "dissociation",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 75856,
+              "displayName": "Abortive Initiation Before Second Transition",
+              "stId": "R-HSA-75856",
+              "stIdVersion": "R-HSA-75856.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Abortive Initiation Before Second Transition"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                674695
+              ],
+              "category": "dissociation",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 112434,
+              "displayName": "Formation of DSIF complex ",
+              "stId": "R-HSA-112434",
+              "stIdVersion": "R-HSA-112434.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Formation of DSIF complex "
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                674695
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 112435,
+              "displayName": "Formation of Elongin BC complex",
+              "stId": "R-HSA-112435",
+              "stIdVersion": "R-HSA-112435.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Formation of Elongin BC complex"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                674695
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 112429,
+              "displayName": "Formation of FACT complex",
+              "stId": "R-HSA-112429",
+              "stIdVersion": "R-HSA-112429.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Formation of FACT complex"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                674695
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 112437,
+              "displayName": "Formation of NELF complex ",
+              "stId": "R-HSA-112437",
+              "stIdVersion": "R-HSA-112437.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Formation of NELF complex "
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                674695
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 112430,
+              "displayName": "Formation of P-TEFb complex",
+              "stId": "R-HSA-112430",
+              "stIdVersion": "R-HSA-112430.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Formation of P-TEFb complex"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                674695
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 112436,
+              "displayName": "Formation of Elongin complex",
+              "stId": "R-HSA-112436",
+              "stIdVersion": "R-HSA-112436.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Formation of Elongin complex"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                674695
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 112392,
+              "displayName": "Resumption of elongation after recovery from pausing",
+              "stId": "R-HSA-112392",
+              "stIdVersion": "R-HSA-112392.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Resumption of elongation after recovery from pausing"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                674695
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 113411,
+              "displayName": "2-4 nt.backtracking of Pol II complex on the template leading to elongation pausing",
+              "stId": "R-HSA-113411",
+              "stIdVersion": "R-HSA-113411.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "2-4 nt.backtracking of Pol II complex on the template leading to elongation pausing"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                674695
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 113414,
+              "displayName": "7-14 nt. Backtracking of Pol II complex on the template leading to elongation arrest",
+              "stId": "R-HSA-113414",
+              "stIdVersion": "R-HSA-113414.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "7-14 nt. Backtracking of Pol II complex on the template leading to elongation arrest"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                674695
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 113413,
+              "displayName": "TFIIS-mediated recovery of elongation from arrest",
+              "stId": "R-HSA-113413",
+              "stIdVersion": "R-HSA-113413.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "TFIIS-mediated recovery of elongation from arrest"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                674695
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            113409,
+            {
+              "dbId": 112395,
+              "displayName": "Abortive termination of elongation after arrest",
+              "stId": "R-HSA-112395",
+              "stIdVersion": "R-HSA-112395.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Abortive termination of elongation after arrest"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                674695
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 113429,
+              "displayName": "Elongating transcript encounters a lesion in the template",
+              "stId": "R-HSA-113429",
+              "stIdVersion": "R-HSA-113429.7",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Elongating transcript encounters a lesion in the template"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                674695
+              ],
+              "category": "dissociation",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 75862,
+              "displayName": "Fall Back to Closed Pre-initiation Complex",
+              "stId": "R-HSA-75862",
+              "stIdVersion": "R-HSA-75862.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Fall Back to Closed Pre-initiation Complex"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                674695
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    113411,
+    113413,
+    113414,
+    112392,
+    112395,
+    112429,
+    112430,
+    75856,
+    75891,
+    112435,
+    112434,
+    112437,
+    113429,
+    112436,
+    75862,
+    73946
+  ]
+}

@@ -938,5 +938,179 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 9027273,
+      "displayName": "JAK2 phosphorylates GAB1 in EPO:phospho-EPOR:phospho-JAK2:LYN:IRS2:GAB1",
+      "stId": "R-HSA-9027273",
+      "stIdVersion": "R-HSA-9027273.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "JAK2 phosphorylates GAB1 in EPO:phospho-EPOR:phospho-JAK2:LYN:IRS2:GAB1"
+      ],
+      "releaseDate": "2018-09-12",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 9027276,
+          "displayName": "Erythropoietin activates Phosphoinositide-3-kinase (PI3K)",
+          "stId": "R-HSA-9027276",
+          "stIdVersion": "R-HSA-9027276.3",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "Erythropoietin activates Phosphoinositide-3-kinase (PI3K)"
+          ],
+          "releaseDate": "2018-09-12",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "hasEvent": [
+            {
+              "dbId": 9027280,
+              "displayName": "EPO:phospho-EPOR:phospho-JAK2:LYN:IRS2 binds PI3K",
+              "stId": "R-HSA-9027280",
+              "stIdVersion": "R-HSA-9027280.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "EPO:phospho-EPOR:phospho-JAK2:LYN:IRS2 binds PI3K"
+              ],
+              "releaseDate": "2018-09-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9027276
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9027272,
+              "displayName": "EPO:phospho-EPOR:phospho-JAK2:LYN:IRS2 phosphorylates IRS2",
+              "stId": "R-HSA-9027272",
+              "stIdVersion": "R-HSA-9027272.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "EPO:phospho-EPOR:phospho-JAK2:LYN:IRS2 phosphorylates IRS2"
+              ],
+              "releaseDate": "2018-09-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9027276
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9012657,
+              "displayName": "EPO:phospho-EPOR:phospho-JAK2:LYN:phospho-IRS2 binds PI3K",
+              "stId": "R-HSA-9012657",
+              "stIdVersion": "R-HSA-9012657.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "EPO:phospho-EPOR:phospho-JAK2:LYN:phospho-IRS2 binds PI3K"
+              ],
+              "releaseDate": "2018-09-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9027276
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9027281,
+              "displayName": "EPO:phospho-EPOR:phospho-JAK2:LYN:IRS2 binds GAB1",
+              "stId": "R-HSA-9027281",
+              "stIdVersion": "R-HSA-9027281.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "EPO:phospho-EPOR:phospho-JAK2:LYN:IRS2 binds GAB1"
+              ],
+              "releaseDate": "2018-09-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9027276
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            9027273,
+            {
+              "dbId": 9027275,
+              "displayName": "EPO:phospho-EPOR:phospho-JAK2:LYN:IRS2:phospho-GAB1 binds PI3K",
+              "stId": "R-HSA-9027275",
+              "stIdVersion": "R-HSA-9027275.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "EPO:phospho-EPOR:phospho-JAK2:LYN:IRS2:phospho-GAB1 binds PI3K"
+              ],
+              "releaseDate": "2018-09-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9027276
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9021627,
+              "displayName": "EPOR-associated PI3K phosphorylates PIP2 to PIP3",
+              "stId": "R-HSA-9021627",
+              "stIdVersion": "R-HSA-9021627.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "EPOR-associated PI3K phosphorylates PIP2 to PIP3"
+              ],
+              "releaseDate": "2018-09-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9027276
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    9027272,
+    9027275,
+    9021627,
+    9012657,
+    9027281,
+    9027280
+  ]
 }

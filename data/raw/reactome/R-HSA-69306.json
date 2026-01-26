@@ -1537,5 +1537,1658 @@
     "schemaClass": "TopLevelPathway",
     "className": "TopLevelPathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 69002,
+      "displayName": "DNA Replication Pre-Initiation",
+      "stId": "R-HSA-69002",
+      "stIdVersion": "R-HSA-69002.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 4,
+      "name": [
+        "DNA Replication Pre-Initiation"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 69306,
+          "displayName": "DNA Replication",
+          "stId": "R-HSA-69306",
+          "stIdVersion": "R-HSA-69306.9",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 7,
+          "name": [
+            "DNA Replication"
+          ],
+          "releaseDate": "2003-01-06",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": true,
+          "hasEHLD": true,
+          "lastUpdatedDate": "2021-12-08",
+          "hasEvent": [
+            69002,
+            {
+              "dbId": 69239,
+              "displayName": "Synthesis of DNA",
+              "stId": "R-HSA-69239",
+              "stIdVersion": "R-HSA-69239.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 6,
+              "name": [
+                "Synthesis of DNA"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                69306
+              ],
+              "hasDiagram": true,
+              "hasEHLD": false,
+              "lastUpdatedDate": "2021-12-08",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            },
+            {
+              "dbId": 9913635,
+              "displayName": "Strand-asynchronous mitochondrial DNA replication",
+              "stId": "R-HSA-9913635",
+              "stIdVersion": "R-HSA-9913635.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "Strand-asynchronous mitochondrial DNA replication",
+                "Strand-displacement mitochondrial DNA replication"
+              ],
+              "releaseDate": "2024-12-04",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                69306
+              ],
+              "doi": "10.3180/R-HSA-9913635.1",
+              "hasDiagram": true,
+              "hasEHLD": false,
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            }
+          ],
+          "schemaClass": "TopLevelPathway",
+          "className": "TopLevelPathway"
+        }
+      ],
+      "doi": "10.3180/REACT_734.2",
+      "hasDiagram": true,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2021-12-08",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 68867,
+      "displayName": "Assembly of the pre-replicative complex",
+      "stId": "R-HSA-68867",
+      "stIdVersion": "R-HSA-68867.10",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 3,
+      "name": [
+        "Assembly of the pre-replicative complex"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "doi": "10.3180/R-HSA-68867.7",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2021-12-08",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 9757258,
+      "displayName": "MCM2 binds MCM4:MCM6:MCM7 heterotrimer",
+      "stId": "R-HSA-9757258",
+      "stIdVersion": "R-HSA-9757258.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "MCM2 binds MCM4:MCM6:MCM7 heterotrimer"
+      ],
+      "releaseDate": "2021-12-08",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9757257,
+      "displayName": "MCM4, MCM6 and MCM7 form a heterotrimer",
+      "stId": "R-HSA-9757257",
+      "stIdVersion": "R-HSA-9757257.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "MCM4, MCM6 and MCM7 form a heterotrimer"
+      ],
+      "releaseDate": "2021-12-08",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9749320,
+      "displayName": "CDT1-mediated loading of MCM2-7 to replication origins",
+      "stId": "R-HSA-9749320",
+      "stIdVersion": "R-HSA-9749320.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "CDT1-mediated loading of MCM2-7 to replication origins"
+      ],
+      "releaseDate": "2021-12-08",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9757256,
+      "displayName": "MCM3 binds MCM5",
+      "stId": "R-HSA-9757256",
+      "stIdVersion": "R-HSA-9757256.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "MCM3 binds MCM5"
+      ],
+      "releaseDate": "2021-12-08",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 68712,
+      "displayName": "The geminin component of geminin:Cdt1 complexes is ubiquitinated, releasing Cdt1",
+      "stId": "R-HSA-68712",
+      "stIdVersion": "R-HSA-68712.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "The geminin component of geminin:Cdt1 complexes is ubiquitinated, releasing Cdt1"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 68616,
+      "displayName": "Assembly of the ORC complex at the origin of replication",
+      "stId": "R-HSA-68616",
+      "stIdVersion": "R-HSA-68616.6",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "Assembly of the ORC complex at the origin of replication"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "doi": "10.3180/R-HSA-68616.3",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2021-12-08",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 9749098,
+      "displayName": "ORC1 binds to DNA at origin of replication sites",
+      "stId": "R-HSA-9749098",
+      "stIdVersion": "R-HSA-9749098.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ORC1 binds to DNA at origin of replication sites"
+      ],
+      "releaseDate": "2021-09-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9734730,
+      "displayName": "ORC1 translocates to the nucleus",
+      "stId": "R-HSA-9734730",
+      "stIdVersion": "R-HSA-9734730.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ORC1 translocates to the nucleus"
+      ],
+      "releaseDate": "2021-09-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9734713,
+      "displayName": "ORC6 translocates to the nucleus",
+      "stId": "R-HSA-9734713",
+      "stIdVersion": "R-HSA-9734713.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ORC6 translocates to the nucleus"
+      ],
+      "releaseDate": "2021-09-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9734687,
+      "displayName": "ORC6 is phosphorylated on T195",
+      "stId": "R-HSA-9734687",
+      "stIdVersion": "R-HSA-9734687.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ORC6 is phosphorylated on T195"
+      ],
+      "releaseDate": "2021-09-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "uncertain",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 68603,
+      "displayName": "ORC5 binds ORC2:ORC3",
+      "stId": "R-HSA-68603",
+      "stIdVersion": "R-HSA-68603.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ORC5 binds ORC2:ORC3"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9734670,
+      "displayName": "ORC6 binds KPNA1 or KPNA6",
+      "stId": "R-HSA-9734670",
+      "stIdVersion": "R-HSA-9734670.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ORC6 binds KPNA1 or KPNA6"
+      ],
+      "releaseDate": "2021-09-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9749197,
+      "displayName": "ORC1 binds to H4K20me2",
+      "stId": "R-HSA-9749197",
+      "stIdVersion": "R-HSA-9749197.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ORC1 binds to H4K20me2"
+      ],
+      "releaseDate": "2021-09-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 68615,
+      "displayName": "Formation of ORC(1-6) complex",
+      "stId": "R-HSA-68615",
+      "stIdVersion": "R-HSA-68615.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Formation of ORC(1-6) complex"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 68610,
+      "displayName": "Formation of ORC(2-5) complex",
+      "stId": "R-HSA-68610",
+      "stIdVersion": "R-HSA-68610.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Formation of ORC(2-5) complex"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 68611,
+      "displayName": "Formation of ORC(1-5) complex",
+      "stId": "R-HSA-68611",
+      "stIdVersion": "R-HSA-68611.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Formation of ORC(1-5) complex"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 68595,
+      "displayName": "ORC2 binds ORC3",
+      "stId": "R-HSA-68595",
+      "stIdVersion": "R-HSA-68595.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ORC2 binds ORC3"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 68825,
+      "displayName": "Ubiquitinated geminin is degraded by the proteasome",
+      "stId": "R-HSA-68825",
+      "stIdVersion": "R-HSA-68825.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Ubiquitinated geminin is degraded by the proteasome"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9749351,
+      "displayName": "CDT1-mediated formation of MCM2-7 double hexamer at the replication origin",
+      "stId": "R-HSA-9749351",
+      "stIdVersion": "R-HSA-9749351.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "CDT1-mediated formation of MCM2-7 double hexamer at the replication origin"
+      ],
+      "releaseDate": "2021-12-08",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9749350,
+      "displayName": "ATP-dependent release of CDT1 from the OCCM complex",
+      "stId": "R-HSA-9749350",
+      "stIdVersion": "R-HSA-9749350.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "ATP-dependent release of CDT1 from the OCCM complex"
+      ],
+      "releaseDate": "2021-12-08",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9749286,
+      "displayName": "CDT1 binds MCM2-7",
+      "stId": "R-HSA-9749286",
+      "stIdVersion": "R-HSA-9749286.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "CDT1 binds MCM2-7"
+      ],
+      "releaseDate": "2021-12-08",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9749253,
+      "displayName": "Formation of MCM2-7 complex",
+      "stId": "R-HSA-9749253",
+      "stIdVersion": "R-HSA-9749253.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Formation of MCM2-7 complex"
+      ],
+      "releaseDate": "2021-12-08",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 68689,
+      "displayName": "CDC6 association with the ORC:origin complex",
+      "stId": "R-HSA-68689",
+      "stIdVersion": "R-HSA-68689.6",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "CDC6 association with the ORC:origin complex"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2021-12-08",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 68688,
+      "displayName": "CDC6 association with ORC(1-6) at replication origins",
+      "stId": "R-HSA-68688",
+      "stIdVersion": "R-HSA-68688.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "CDC6 association with ORC(1-6) at replication origins"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9749215,
+      "displayName": "MCM8 binds CDC6",
+      "stId": "R-HSA-9749215",
+      "stIdVersion": "R-HSA-9749215.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "MCM8 binds CDC6"
+      ],
+      "releaseDate": "2021-12-08",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 68962,
+      "displayName": "Activation of the pre-replicative complex",
+      "stId": "R-HSA-68962",
+      "stIdVersion": "R-HSA-68962.6",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "Activation of the pre-replicative complex"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": true,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2021-12-08",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 68940,
+      "displayName": "Cdt1 is displaced from the pre-replicative complex",
+      "stId": "R-HSA-68940",
+      "stIdVersion": "R-HSA-68940.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Cdt1 is displaced from the pre-replicative complex"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "dissociation",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 68954,
+      "displayName": "Mcm2-7 is phosphorylated by DDK",
+      "stId": "R-HSA-68954",
+      "stIdVersion": "R-HSA-68954.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Mcm2-7 is phosphorylated by DDK"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 68918,
+      "displayName": "CDK and DDK associate with the Mcm10:pre-replicative complex",
+      "stId": "R-HSA-68918",
+      "stIdVersion": "R-HSA-68918.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "CDK and DDK associate with the Mcm10:pre-replicative complex"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 68919,
+      "displayName": "Mcm10 associates with the pre-replicative complex, stabilizing Mcm2-7",
+      "stId": "R-HSA-68919",
+      "stIdVersion": "R-HSA-68919.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Mcm10 associates with the pre-replicative complex, stabilizing Mcm2-7"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 68916,
+      "displayName": "DNA Replication Factor A (RPA) associates with the pre-replicative complex at the origin",
+      "stId": "R-HSA-68916",
+      "stIdVersion": "R-HSA-68916.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "DNA Replication Factor A (RPA) associates with the pre-replicative complex at the origin"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 68917,
+      "displayName": "Cdc45 associates with the pre-replicative complex at the origin",
+      "stId": "R-HSA-68917",
+      "stIdVersion": "R-HSA-68917.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Cdc45 associates with the pre-replicative complex at the origin"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 68914,
+      "displayName": "DNA polymerase alpha:primase binds at the origin",
+      "stId": "R-HSA-68914",
+      "stIdVersion": "R-HSA-68914.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "DNA polymerase alpha:primase binds at the origin"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 69299,
+      "displayName": "CDT1 binds geminin",
+      "stId": "R-HSA-69299",
+      "stIdVersion": "R-HSA-69299.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "CDT1 binds geminin"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 68960,
+      "displayName": "DNA polymerase epsilon binds at the origin",
+      "stId": "R-HSA-68960",
+      "stIdVersion": "R-HSA-68960.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "DNA polymerase epsilon binds at the origin"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    69239,
+    {
+      "dbId": 69190,
+      "displayName": "DNA strand elongation",
+      "stId": "R-HSA-69190",
+      "stIdVersion": "R-HSA-69190.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 5,
+      "name": [
+        "DNA strand elongation"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "doi": "10.3180/REACT_932.2",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2017-06-22",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 69186,
+      "displayName": "Lagging Strand Synthesis",
+      "stId": "R-HSA-69186",
+      "stIdVersion": "R-HSA-69186.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 4,
+      "name": [
+        "Lagging Strand Synthesis"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2020-06-17",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 69091,
+      "displayName": "Polymerase switching",
+      "stId": "R-HSA-69091",
+      "stIdVersion": "R-HSA-69091.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "Polymerase switching"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2020-06-17",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 69074,
+      "displayName": "Formation of Processive Complex",
+      "stId": "R-HSA-69074",
+      "stIdVersion": "R-HSA-69074.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Formation of Processive Complex"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 69063,
+      "displayName": "Loading of PCNA - Sliding Clamp Formation",
+      "stId": "R-HSA-69063",
+      "stIdVersion": "R-HSA-69063.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Loading of PCNA - Sliding Clamp Formation"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 69053,
+      "displayName": "RFC binding displaces Pol Alpha",
+      "stId": "R-HSA-69053",
+      "stIdVersion": "R-HSA-69053.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "RFC binding displaces Pol Alpha"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 69068,
+      "displayName": "RFC dissociates after sliding clamp formation",
+      "stId": "R-HSA-69068",
+      "stIdVersion": "R-HSA-69068.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "RFC dissociates after sliding clamp formation"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "dissociation",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 69183,
+      "displayName": "Processive synthesis on the lagging strand",
+      "stId": "R-HSA-69183",
+      "stIdVersion": "R-HSA-69183.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 3,
+      "name": [
+        "Processive synthesis on the lagging strand"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2020-03-16",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 69173,
+      "displayName": "Joining of adjacent Okazaki fragments",
+      "stId": "R-HSA-69173",
+      "stIdVersion": "R-HSA-69173.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Joining of adjacent Okazaki fragments"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 69127,
+      "displayName": "Formation of the Flap Intermediate",
+      "stId": "R-HSA-69127",
+      "stIdVersion": "R-HSA-69127.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Formation of the Flap Intermediate"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 69116,
+      "displayName": "Formation of Okazaki fragments",
+      "stId": "R-HSA-69116",
+      "stIdVersion": "R-HSA-69116.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Formation of Okazaki fragments"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 69166,
+      "displayName": "Removal of the Flap Intermediate",
+      "stId": "R-HSA-69166",
+      "stIdVersion": "R-HSA-69166.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "Removal of the Flap Intermediate"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2017-06-22",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 69152,
+      "displayName": "Removal of remaining Flap",
+      "stId": "R-HSA-69152",
+      "stIdVersion": "R-HSA-69152.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Removal of remaining Flap"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 69140,
+      "displayName": "RPA binds to the Flap",
+      "stId": "R-HSA-69140",
+      "stIdVersion": "R-HSA-69140.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "RPA binds to the Flap"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 69142,
+      "displayName": "Recruitment of Dna2 endonuclease",
+      "stId": "R-HSA-69142",
+      "stIdVersion": "R-HSA-69142.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Recruitment of Dna2 endonuclease"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 69144,
+      "displayName": "Removal of RNA primer and dissociation of RPA and Dna2",
+      "stId": "R-HSA-69144",
+      "stIdVersion": "R-HSA-69144.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Removal of RNA primer and dissociation of RPA and Dna2"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "dissociation",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 69109,
+      "displayName": "Leading Strand Synthesis",
+      "stId": "R-HSA-69109",
+      "stIdVersion": "R-HSA-69109.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 3,
+      "name": [
+        "Leading Strand Synthesis"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2020-06-17",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 176974,
+      "displayName": "Unwinding of DNA",
+      "stId": "R-HSA-176974",
+      "stIdVersion": "R-HSA-176974.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "Unwinding of DNA"
+      ],
+      "releaseDate": "2005-09-26",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2017-06-22",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 169461,
+      "displayName": "MCM8 mediated fork unwinding",
+      "stId": "R-HSA-169461",
+      "stIdVersion": "R-HSA-169461.4",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "MCM8 mediated fork unwinding"
+      ],
+      "releaseDate": "2005-06-13",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 176942,
+      "displayName": "Multiple proteins are localized at replication fork",
+      "stId": "R-HSA-176942",
+      "stIdVersion": "R-HSA-176942.4",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Multiple proteins are localized at replication fork"
+      ],
+      "releaseDate": "2006-04-24",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 169468,
+      "displayName": "MCM2-7 mediated fork unwinding",
+      "stId": "R-HSA-169468",
+      "stIdVersion": "R-HSA-169468.4",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "MCM2-7 mediated fork unwinding"
+      ],
+      "releaseDate": "2006-04-24",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 176956,
+      "displayName": "Formation of GINS complex",
+      "stId": "R-HSA-176956",
+      "stIdVersion": "R-HSA-176956.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Formation of GINS complex"
+      ],
+      "releaseDate": "2006-04-24",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 68952,
+      "displayName": "DNA replication initiation",
+      "stId": "R-HSA-68952",
+      "stIdVersion": "R-HSA-68952.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "DNA replication initiation"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "doi": "10.3180/REACT_2244.1",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2021-12-08",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 68913,
+      "displayName": "The primase component of DNA polymerase:primase synthesizes a 6-10 nucleotide RNA primer at the origin",
+      "stId": "R-HSA-68913",
+      "stIdVersion": "R-HSA-68913.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "The primase component of DNA polymerase:primase synthesizes a 6-10 nucleotide RNA primer at the origin"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 68950,
+      "displayName": "The polymerase component of DNA polymerase alpha:primase synthesizes a 20-nucleotide primer at the origin",
+      "stId": "R-HSA-68950",
+      "stIdVersion": "R-HSA-68950.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "The polymerase component of DNA polymerase alpha:primase synthesizes a 20-nucleotide primer at the origin"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 69052,
+      "displayName": "Switching of origins to a post-replicative state",
+      "stId": "R-HSA-69052",
+      "stIdVersion": "R-HSA-69052.6",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 3,
+      "name": [
+        "Switching of origins to a post-replicative state"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "doi": "10.3180/REACT_2148.1",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2021-12-08",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 68949,
+      "displayName": "Orc1 removal from chromatin",
+      "stId": "R-HSA-68949",
+      "stIdVersion": "R-HSA-68949.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "Orc1 removal from chromatin"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2018-03-26",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 68944,
+      "displayName": "Orc1 is phosphorylated by cyclin A/CDK2",
+      "stId": "R-HSA-68944",
+      "stIdVersion": "R-HSA-68944.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Orc1 is phosphorylated by cyclin A/CDK2"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 68947,
+      "displayName": "Ubiquitinated Orc1 enters the cytosol",
+      "stId": "R-HSA-68947",
+      "stIdVersion": "R-HSA-68947.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Ubiquitinated Orc1 enters the cytosol"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 68946,
+      "displayName": "Phosphorylated Orc1 is ubiquitinated while still associated with chromatin",
+      "stId": "R-HSA-68946",
+      "stIdVersion": "R-HSA-68946.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Phosphorylated Orc1 is ubiquitinated while still associated with chromatin"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 68948,
+      "displayName": "Ubiquitinated Orc1 is degraded by the proteasome",
+      "stId": "R-HSA-68948",
+      "stIdVersion": "R-HSA-68948.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Ubiquitinated Orc1 is degraded by the proteasome"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 69017,
+      "displayName": "CDK-mediated phosphorylation and removal of Cdc6",
+      "stId": "R-HSA-69017",
+      "stIdVersion": "R-HSA-69017.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "CDK-mediated phosphorylation and removal of Cdc6"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2018-03-26",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 69015,
+      "displayName": "Cytoplasmic phosphorylated Cdc6 is ubiquitinated by the anaphase-promoting complex",
+      "stId": "R-HSA-69015",
+      "stIdVersion": "R-HSA-69015.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Cytoplasmic phosphorylated Cdc6 is ubiquitinated by the anaphase-promoting complex"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 69016,
+      "displayName": "Ubiquitinated Cdc6 is degraded by the proteasome",
+      "stId": "R-HSA-69016",
+      "stIdVersion": "R-HSA-69016.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Ubiquitinated Cdc6 is degraded by the proteasome"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 69005,
+      "displayName": "Cdc6 protein is phosphorylated by CDK",
+      "stId": "R-HSA-69005",
+      "stIdVersion": "R-HSA-69005.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Cdc6 protein is phosphorylated by CDK"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 69006,
+      "displayName": "Phosphorylated Cdc6 is exported from the nucleus",
+      "stId": "R-HSA-69006",
+      "stIdVersion": "R-HSA-69006.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Phosphorylated Cdc6 is exported from the nucleus"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 69019,
+      "displayName": "Mcm4,6,7 trimer forms and associates with the replication fork",
+      "stId": "R-HSA-69019",
+      "stIdVersion": "R-HSA-69019.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Mcm4,6,7 trimer forms and associates with the replication fork",
+        "Rearrangement and mobilization of Mcm2-7"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "dissociation",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    9913635,
+    {
+      "dbId": 9914409,
+      "displayName": "POLRMT polymerizes RNA primer for mitochondrial L strand replication",
+      "stId": "R-HSA-9914409",
+      "stIdVersion": "R-HSA-9914409.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "POLRMT polymerizes RNA primer for mitochondrial L strand replication"
+      ],
+      "releaseDate": "2024-12-04",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9914922,
+      "displayName": "TOP3A (Topoisomerase 3a) decatenates mitochondrial DNA",
+      "stId": "R-HSA-9914922",
+      "stIdVersion": "R-HSA-9914922.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "TOP3A (Topoisomerase 3a) decatenates mitochondrial DNA"
+      ],
+      "releaseDate": "2024-12-04",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9914858,
+      "displayName": "RNASEH1 cleaves RNA primer from nascent H strand, leaving RNA dinucleotides",
+      "stId": "R-HSA-9914858",
+      "stIdVersion": "R-HSA-9914858.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "RNASEH1 cleaves RNA primer from nascent H strand, leaving RNA dinucleotides"
+      ],
+      "releaseDate": "2024-12-04",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "uncertain",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9914478,
+      "displayName": "SSBP1 binds the displaced parental H strand",
+      "stId": "R-HSA-9914478",
+      "stIdVersion": "R-HSA-9914478.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "SSBP1 binds the displaced parental H strand"
+      ],
+      "releaseDate": "2024-12-04",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9914498,
+      "displayName": "POLG in the replisome polymerizes the L strand",
+      "stId": "R-HSA-9914498",
+      "stIdVersion": "R-HSA-9914498.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "POLG in the replisome polymerizes the L strand"
+      ],
+      "releaseDate": "2024-12-04",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9913634,
+      "displayName": "POLG:POLG2 and TWNK (PEO1) bind mitochondrial DNA:RNA primer to form H strand replisome",
+      "stId": "R-HSA-9913634",
+      "stIdVersion": "R-HSA-9913634.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "POLG:POLG2 and TWNK (PEO1) bind mitochondrial DNA:RNA primer to form H strand replisome"
+      ],
+      "releaseDate": "2024-12-04",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9914404,
+      "displayName": "POLRMT and POLG bind the mitochondrial L strand replication origin (OriL)",
+      "stId": "R-HSA-9914404",
+      "stIdVersion": "R-HSA-9914404.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "POLRMT and POLG bind the mitochondrial L strand replication origin (OriL)"
+      ],
+      "releaseDate": "2024-12-04",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9913637,
+      "displayName": "RNASEH1 cleaves R-loop RNA to yield RNA primer for H strand polymerization",
+      "stId": "R-HSA-9913637",
+      "stIdVersion": "R-HSA-9913637.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "RNASEH1 cleaves R-loop RNA to yield RNA primer for H strand polymerization"
+      ],
+      "releaseDate": "2024-12-04",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9914438,
+      "displayName": "TWNK (PEO1) unwinds double-stranded mitochondrial DNA at the replication fork",
+      "stId": "R-HSA-9914438",
+      "stIdVersion": "R-HSA-9914438.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "TWNK (PEO1) unwinds double-stranded mitochondrial DNA at the replication fork"
+      ],
+      "releaseDate": "2024-12-04",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9915448,
+      "displayName": "POLRMT polymerizes R-loop RNA",
+      "stId": "R-HSA-9915448",
+      "stIdVersion": "R-HSA-9915448.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "POLRMT polymerizes R-loop RNA"
+      ],
+      "releaseDate": "2024-12-04",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "uncertain",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9915449,
+      "displayName": "RNASEH1 cleaves RNA primer from nascent L strand, leaving RNA dinucleotides",
+      "stId": "R-HSA-9915449",
+      "stIdVersion": "R-HSA-9915449.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "RNASEH1 cleaves RNA primer from nascent L strand, leaving RNA dinucleotides"
+      ],
+      "releaseDate": "2024-12-04",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9914364,
+      "displayName": "POLG in the replisome polymerizes the H strand",
+      "stId": "R-HSA-9914364",
+      "stIdVersion": "R-HSA-9914364.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "POLG in the replisome polymerizes the H strand"
+      ],
+      "releaseDate": "2024-12-04",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9915442,
+      "displayName": "EXOG cleaves RNA dinucleotide from nascent mitochondrial DNA",
+      "stId": "R-HSA-9915442",
+      "stIdVersion": "R-HSA-9915442.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "EXOG cleaves RNA dinucleotide from nascent mitochondrial DNA"
+      ],
+      "releaseDate": "2024-12-04",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9914870,
+      "displayName": "MGME1 cleaves 5' DNA flap from nascent mitochondrial DNA",
+      "stId": "R-HSA-9914870",
+      "stIdVersion": "R-HSA-9914870.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "MGME1 cleaves 5' DNA flap from nascent mitochondrial DNA"
+      ],
+      "releaseDate": "2024-12-04",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9914903,
+      "displayName": "LIG3 (Ligase III) ligates nascent mitochondrial DNA strands",
+      "stId": "R-HSA-9914903",
+      "stIdVersion": "R-HSA-9914903.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "LIG3 (Ligase III) ligates nascent mitochondrial DNA strands"
+      ],
+      "releaseDate": "2024-12-04",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    }
+  ]
 }

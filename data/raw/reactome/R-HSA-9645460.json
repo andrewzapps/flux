@@ -1042,5 +1042,246 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 9645394,
+      "displayName": "Activated TRAF6 synthesizes unanchored polyubiquitin chains upon ALPK1:ADP-heptose stimulation ",
+      "stId": "R-HSA-9645394",
+      "stIdVersion": "R-HSA-9645394.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Activated TRAF6 synthesizes unanchored polyubiquitin chains upon ALPK1:ADP-heptose stimulation "
+      ],
+      "releaseDate": "2019-09-10",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 9645460,
+          "displayName": "Alpha-protein kinase 1 signaling pathway",
+          "stId": "R-HSA-9645460",
+          "stIdVersion": "R-HSA-9645460.3",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "Alpha-protein kinase 1 signaling pathway",
+            "ALPK1 signaling pathway"
+          ],
+          "releaseDate": "2019-09-10",
+          "speciesName": "Homo sapiens",
+          "doi": "10.3180/R-HSA-9645460.1",
+          "hasDiagram": true,
+          "hasEHLD": false,
+          "hasEvent": [
+            {
+              "dbId": 9645428,
+              "displayName": "ALPK1 binds ADP-heptose",
+              "stId": "R-HSA-9645428",
+              "stIdVersion": "R-HSA-9645428.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "ALPK1 binds ADP-heptose"
+              ],
+              "releaseDate": "2019-09-10",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9645460
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9645524,
+              "displayName": "ALPK1:ADP-heptose binds TIFA",
+              "stId": "R-HSA-9645524",
+              "stIdVersion": "R-HSA-9645524.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "ALPK1:ADP-heptose binds TIFA"
+              ],
+              "releaseDate": "2019-09-10",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9645460
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9645535,
+              "displayName": "ALPK1 phosphorylates TIFA",
+              "stId": "R-HSA-9645535",
+              "stIdVersion": "R-HSA-9645535.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "ALPK1 phosphorylates TIFA"
+              ],
+              "releaseDate": "2019-09-10",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9645460
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9645481,
+              "displayName": "TIFA oligomerization",
+              "stId": "R-HSA-9645481",
+              "stIdVersion": "R-HSA-9645481.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "TIFA oligomerization"
+              ],
+              "releaseDate": "2019-09-10",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9645460
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9645520,
+              "displayName": "ALPK1:ADP-heptose:TIFA oligomer recruits TRAF6",
+              "stId": "R-HSA-9645520",
+              "stIdVersion": "R-HSA-9645520.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "ALPK1:ADP-heptose:TIFA oligomer recruits TRAF6"
+              ],
+              "releaseDate": "2019-09-10",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9645460
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9645501,
+              "displayName": "TRAF6 oligomerizes within the ALPK1:ADP-heptose:TIFA oligomer complex",
+              "stId": "R-HSA-9645501",
+              "stIdVersion": "R-HSA-9645501.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "TRAF6 oligomerizes within the ALPK1:ADP-heptose:TIFA oligomer complex"
+              ],
+              "releaseDate": "2019-09-10",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9645460
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9645414,
+              "displayName": "Auto ubiquitination of TRAF6 bound to ALPK1:ADP-heptose:TIFA oligomer",
+              "stId": "R-HSA-9645414",
+              "stIdVersion": "R-HSA-9645414.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Auto ubiquitination of TRAF6 bound to ALPK1:ADP-heptose:TIFA oligomer"
+              ],
+              "releaseDate": "2019-09-10",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9645460
+              ],
+              "isChimeric": false,
+              "category": "uncertain",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            9645394,
+            {
+              "dbId": 9645406,
+              "displayName": "ALPK1:ADP-heptose:p-T9-TIFA oligomer:K63pUb-TRAF6 oligomer recruits MAP3K7 (TAK1)",
+              "stId": "R-HSA-9645406",
+              "stIdVersion": "R-HSA-9645406.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "ALPK1:ADP-heptose:p-T9-TIFA oligomer:K63pUb-TRAF6 oligomer recruits MAP3K7 (TAK1)"
+              ],
+              "releaseDate": "2019-09-10",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9645460
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9645442,
+              "displayName": "Auto phosphorylation of TAK1 within the ALPK1:ADP-heptose:p-T9-TIFA:pUb-TRAF6: free K63 pUb:TAB1:TAB2/TAB3 :MAP3K7 complex",
+              "stId": "R-HSA-9645442",
+              "stIdVersion": "R-HSA-9645442.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Auto phosphorylation of TAK1 within the ALPK1:ADP-heptose:p-T9-TIFA:pUb-TRAF6: free K63 pUb:TAB1:TAB2/TAB3 :MAP3K7 complex"
+              ],
+              "releaseDate": "2019-09-10",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9645460
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Polymerisation"
+    },
+    9645442,
+    9645520,
+    9645414,
+    9645428,
+    9645524,
+    9645481,
+    9645535,
+    9645406,
+    9645501
+  ]
 }

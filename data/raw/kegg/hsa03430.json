@@ -1,0 +1,107 @@
+{
+  "pathway_id": "hsa03430",
+  "entry": "hsa03430",
+  "name": "Mismatch repair - Homo sapiens (human)",
+  "description": "DNA mismatch repair (MMR) is a highly conserved biological pathway that plays a key role in maintaining genomic stability. MMR corrects DNA mismatches generated during DNA replication, thereby preventing mutations from becoming permanent in dividing cells. MMR also suppresses homologous recombination and was recently shown to play a role in DNA damage signaling. Defects in MMR are associated with genome-wide instability, predisposition to certain types of cancer including HNPCC, resistance to certain chemotherapeutic agents, and abnormalities in meiosis and sterility in mammalian systems. The Escherichia coli MMR pathway has been extensively studied and is well characterized. In E. coli, the mismatch-activated MutS-MutL-ATP complex licenses MutH to incise the nearest unmethylated GATC sequence. UvrD and an exonuclease generate a gap. This gap is filled by pol III and DNA ligase. The GATC sites are then methylated by Dam. Several human MMR proteins have been identified based on their homology to E. coli MMR proteins. These include human homologs of MutS and MutL. Although E. coli MutS and MutL proteins are homodimers, human MutS and MutL homologs are heterodimers. The role of hemimethylated dGATC sites as a signal for strand discrimination is not conserved from E. coli to human. Human MMR is presumed to be nick-directed in vivo, and is thought to discriminate daughter and template strands using a strand-specific nick.",
+  "classes": [
+    "Genetic Information Processing",
+    "Replication and repair"
+  ],
+  "genes": [
+    {
+      "id": "10714",
+      "name": "POLD3; DNA polymerase delta 3, accessory subunit [KO:K03504]"
+    },
+    {
+      "id": "27030",
+      "name": "MLH3; mutL homolog 3 [KO:K08739]"
+    },
+    {
+      "id": "2956",
+      "name": "MSH6; mutS homolog 6 [KO:K08737]"
+    },
+    {
+      "id": "29935",
+      "name": "RPA4; replication protein A4 [KO:K10741]"
+    },
+    {
+      "id": "3978",
+      "name": "LIG1; DNA ligase 1 [KO:K10747] [EC:6.5.1.1 6.5.1.6 6.5.1.7]"
+    },
+    {
+      "id": "4292",
+      "name": "MLH1; mutL homolog 1 [KO:K08734]"
+    },
+    {
+      "id": "4436",
+      "name": "MSH2; mutS homolog 2 [KO:K08735]"
+    },
+    {
+      "id": "4437",
+      "name": "MSH3; mutS homolog 3 [KO:K08736]"
+    },
+    {
+      "id": "5111",
+      "name": "PCNA; proliferating cell nuclear antigen [KO:K04802]"
+    },
+    {
+      "id": "5395",
+      "name": "PMS2; PMS1 homolog 2, mismatch repair system component [KO:K10858]"
+    },
+    {
+      "id": "5424",
+      "name": "POLD1; DNA polymerase delta 1, catalytic subunit [KO:K02327] [EC:2.7.7.7]"
+    },
+    {
+      "id": "5425",
+      "name": "POLD2; DNA polymerase delta 2, accessory subunit [KO:K02328]"
+    },
+    {
+      "id": "57804",
+      "name": "POLD4; DNA polymerase delta 4, accessory subunit [KO:K03505]"
+    },
+    {
+      "id": "5981",
+      "name": "RFC1; replication factor C subunit 1 [KO:K10754]"
+    },
+    {
+      "id": "5982",
+      "name": "RFC2; replication factor C subunit 2 [KO:K10755]"
+    },
+    {
+      "id": "5983",
+      "name": "RFC3; replication factor C subunit 3 [KO:K10756]"
+    },
+    {
+      "id": "5984",
+      "name": "RFC4; replication factor C subunit 4 [KO:K10755]"
+    },
+    {
+      "id": "5985",
+      "name": "RFC5; replication factor C subunit 5 [KO:K10756]"
+    },
+    {
+      "id": "6117",
+      "name": "RPA1; replication protein A1 [KO:K07466]"
+    },
+    {
+      "id": "6118",
+      "name": "RPA2; replication protein A2 [KO:K10739]"
+    },
+    {
+      "id": "6119",
+      "name": "RPA3; replication protein A3 [KO:K10740]"
+    },
+    {
+      "id": "6742",
+      "name": "SSBP1; single stranded DNA binding protein 1 [KO:K03111]"
+    },
+    {
+      "id": "9156",
+      "name": "EXO1; exonuclease 1 [KO:K10746] [EC:3.1.-.-]"
+    }
+  ],
+  "compounds": [],
+  "reactions": [],
+  "raw_text": "ENTRY       hsa03430                    Pathway\nNAME        Mismatch repair - Homo sapiens (human)\nDESCRIPTION DNA mismatch repair (MMR) is a highly conserved biological pathway that plays a key role in maintaining genomic stability. MMR corrects DNA mismatches generated during DNA replication, thereby preventing mutations from becoming permanent in dividing cells. MMR also suppresses homologous recombination and was recently shown to play a role in DNA damage signaling. Defects in MMR are associated with genome-wide instability, predisposition to certain types of cancer including HNPCC, resistance to certain chemotherapeutic agents, and abnormalities in meiosis and sterility in mammalian systems.\n            The Escherichia coli MMR pathway has been extensively studied and is well characterized. In E. coli, the mismatch-activated MutS-MutL-ATP complex licenses MutH to incise the nearest unmethylated GATC sequence. UvrD and an exonuclease generate a gap. This gap is filled by pol III and DNA ligase. The GATC sites are then methylated by Dam. Several human MMR proteins have been identified based on their homology to E. coli MMR proteins. These include human homologs of MutS and MutL. Although E. coli MutS and MutL proteins are homodimers, human MutS and MutL homologs are heterodimers. The role of hemimethylated dGATC sites as a signal for strand discrimination is not conserved from E. coli to human. Human MMR is presumed to be nick-directed in vivo, and is thought to discriminate daughter and template strands using a strand-specific nick.\nCLASS       Genetic Information Processing; Replication and repair\nPATHWAY_MAP hsa03430  Mismatch repair\nNETWORK     nt06503  Mismatch repair\n  ELEMENT   N01432  Mismatch repair\nDBLINKS     GO: 0006298\nORGANISM    Homo sapiens (human) [GN:hsa]\nGENE        10714  POLD3; DNA polymerase delta 3, accessory subunit [KO:K03504]\n            27030  MLH3; mutL homolog 3 [KO:K08739]\n            2956  MSH6; mutS homolog 6 [KO:K08737]\n            29935  RPA4; replication protein A4 [KO:K10741]\n            3978  LIG1; DNA ligase 1 [KO:K10747] [EC:6.5.1.1 6.5.1.6 6.5.1.7]\n            4292  MLH1; mutL homolog 1 [KO:K08734]\n            4436  MSH2; mutS homolog 2 [KO:K08735]\n            4437  MSH3; mutS homolog 3 [KO:K08736]\n            5111  PCNA; proliferating cell nuclear antigen [KO:K04802]\n            5395  PMS2; PMS1 homolog 2, mismatch repair system component [KO:K10858]\n            5424  POLD1; DNA polymerase delta 1, catalytic subunit [KO:K02327] [EC:2.7.7.7]\n            5425  POLD2; DNA polymerase delta 2, accessory subunit [KO:K02328]\n            57804  POLD4; DNA polymerase delta 4, accessory subunit [KO:K03505]\n            5981  RFC1; replication factor C subunit 1 [KO:K10754]\n            5982  RFC2; replication factor C subunit 2 [KO:K10755]\n            5983  RFC3; replication factor C subunit 3 [KO:K10756]\n            5984  RFC4; replication factor C subunit 4 [KO:K10755]\n            5985  RFC5; replication factor C subunit 5 [KO:K10756]\n            6117  RPA1; replication protein A1 [KO:K07466]\n            6118  RPA2; replication protein A2 [KO:K10739]\n            6119  RPA3; replication protein A3 [KO:K10740]\n            6742  SSBP1; single stranded DNA binding protein 1 [KO:K03111]\n            9156  EXO1; exonuclease 1 [KO:K10746] [EC:3.1.-.-]\nREFERENCE   PMID:16612326\n  AUTHORS   Jiricny J.\n  TITLE     The multifaceted mismatch-repair system.\n  JOURNAL   Nat Rev Mol Cell Biol 7:335-46 (2006)\n            DOI:10.1038/nrm1907\nREFERENCE   PMID:18157157\n  AUTHORS   Li GM.\n  TITLE     Mechanisms and functions of DNA mismatch repair.\n  JOURNAL   Cell Res 18:85-98 (2008)\n            DOI:10.1038/cr.2007.115\nREFERENCE   PMID:11920679\n  AUTHORS   Marti TM, Kunz C, Fleck O.\n  TITLE     DNA mismatch repair and mutation avoidance pathways.\n  JOURNAL   J Cell Physiol 191:28-41 (2002)\n            DOI:10.1002/jcp.10077\nREFERENCE   PMID:11436301\n  AUTHORS   Ikejima M, Shimada T.\n  TITLE     [Molecular mechanism of mismatch repair]\n  JOURNAL   Tanpakushitsu Kakusan Koso 46:1124-9 (2001)\nREL_PATHWAY hsa05210  Colorectal cancer\nKO_PATHWAY  ko03430\n///\n"
+}

@@ -549,5 +549,113 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 9706336,
+      "displayName": "Active FLT3 binds to SYK",
+      "stId": "R-HSA-9706336",
+      "stIdVersion": "R-HSA-9706336.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Active FLT3 binds to SYK"
+      ],
+      "releaseDate": "2020-12-08",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 9706374,
+          "displayName": "FLT3 signaling through SRC family kinases",
+          "stId": "R-HSA-9706374",
+          "stIdVersion": "R-HSA-9706374.2",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "FLT3 signaling through SRC family kinases"
+          ],
+          "releaseDate": "2020-12-08",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "hasEvent": [
+            {
+              "dbId": 9605259,
+              "displayName": "Active FLT3 binds FYN",
+              "stId": "R-HSA-9605259",
+              "stIdVersion": "R-HSA-9605259.3",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "Active FLT3 binds FYN"
+              ],
+              "releaseDate": "2019-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9706374
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9609274,
+              "displayName": "Active FLT3 binds HCK",
+              "stId": "R-HSA-9609274",
+              "stIdVersion": "R-HSA-9609274.3",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "Active FLT3 binds HCK"
+              ],
+              "releaseDate": "2019-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9706374
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9706312,
+              "displayName": "Active FLT3 binds to LCK",
+              "stId": "R-HSA-9706312",
+              "stIdVersion": "R-HSA-9706312.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Active FLT3 binds to LCK"
+              ],
+              "releaseDate": "2020-12-08",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9706374
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            9706336
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    9609274,
+    9605259,
+    9706312
+  ]
 }

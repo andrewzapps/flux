@@ -1072,5 +1072,278 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 5625717,
+      "displayName": "Phosphorylated PKN1 binds androgen receptor (AR)",
+      "stId": "R-HSA-5625717",
+      "stIdVersion": "R-HSA-5625717.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Phosphorylated PKN1 binds androgen receptor (AR)"
+      ],
+      "releaseDate": "2015-03-19",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 5625886,
+          "displayName": "Activated PKN1 stimulates transcription of AR (androgen receptor) regulated genes KLK2 and KLK3",
+          "stId": "R-HSA-5625886",
+          "stIdVersion": "R-HSA-5625886.3",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "Activated PKN1 stimulates transcription of AR (androgen receptor) regulated genes KLK2 and KLK3"
+          ],
+          "releaseDate": "2015-03-19",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": true,
+          "hasEHLD": false,
+          "hasEvent": [
+            5625717,
+            {
+              "dbId": 5625738,
+              "displayName": "p-T774-PKN1:AR:Androgen complex translocates to the nucleus",
+              "stId": "R-HSA-5625738",
+              "stIdVersion": "R-HSA-5625738.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "p-T774-PKN1:AR:Androgen complex translocates to the nucleus"
+              ],
+              "releaseDate": "2015-03-19",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5625886
+              ],
+              "isChimeric": false,
+              "systematicName": "p-T774-PKN1:AR:Androgen translocates from cytosol to nucleoplasm",
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5625745,
+              "displayName": "PKN1 stimulates association of AR with NCOA2",
+              "stId": "R-HSA-5625745",
+              "stIdVersion": "R-HSA-5625745.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "PKN1 stimulates association of AR with NCOA2"
+              ],
+              "releaseDate": "2015-03-19",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5625886
+              ],
+              "isChimeric": false,
+              "systematicName": "Complexed AR binds NCOA2",
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5625774,
+              "displayName": "PKN1:AR complex binds promoters of KLK2 and KLK3 genes",
+              "stId": "R-HSA-5625774",
+              "stIdVersion": "R-HSA-5625774.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "PKN1:AR complex binds promoters of KLK2 and KLK3 genes"
+              ],
+              "releaseDate": "2015-03-19",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5625886
+              ],
+              "isChimeric": false,
+              "systematicName": "Complexed p-T774-PKN1 binds complexed KLK2,3",
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5625784,
+              "displayName": "PKN1 phosphorylates histone 3 of nucleosomes associate with KLK2 and KLK3 promoters",
+              "stId": "R-HSA-5625784",
+              "stIdVersion": "R-HSA-5625784.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "PKN1 phosphorylates histone 3 of nucleosomes associate with KLK2 and KLK3 promoters"
+              ],
+              "releaseDate": "2015-03-19",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5625886
+              ],
+              "isChimeric": false,
+              "systematicName": "Complexed p-T774-PKN1 phosphorylates complexed Me3K-10-H3",
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5625796,
+              "displayName": "Demethylase KDM4C binds KLK2 and KLK3 promoters",
+              "stId": "R-HSA-5625796",
+              "stIdVersion": "R-HSA-5625796.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Demethylase KDM4C binds KLK2 and KLK3 promoters"
+              ],
+              "releaseDate": "2015-03-19",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5625886
+              ],
+              "isChimeric": false,
+              "systematicName": "Complexed KLK2, KLK3 bind KDM4C",
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5625797,
+              "displayName": "KDM4C demethylates Me3K-10-H3 associated with KLK2 and KLK3 promoters",
+              "stId": "R-HSA-5625797",
+              "stIdVersion": "R-HSA-5625797.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "KDM4C demethylates Me3K-10-H3 associated with KLK2 and KLK3 promoters"
+              ],
+              "releaseDate": "2015-03-19",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5625886
+              ],
+              "isChimeric": false,
+              "systematicName": "Complexed KDM4C demethylates complexed p-T12,Me3K-10-H3",
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5625849,
+              "displayName": "Demethylase KDM1A binds KLK2 and KLK3 promoters",
+              "stId": "R-HSA-5625849",
+              "stIdVersion": "R-HSA-5625849.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Demethylase KDM1A binds KLK2 and KLK3 promoters"
+              ],
+              "releaseDate": "2015-03-19",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5625886
+              ],
+              "isChimeric": false,
+              "systematicName": "Complexed KLK2,3 bind KDM1A",
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5625848,
+              "displayName": "KDM1A demethylates dimethylated H3K9 (Me2K-10-H3) at KLK2 and KLK3 promoters",
+              "stId": "R-HSA-5625848",
+              "stIdVersion": "R-HSA-5625848.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "KDM1A demethylates dimethylated H3K9 (Me2K-10-H3) at KLK2 and KLK3 promoters"
+              ],
+              "releaseDate": "2015-03-19",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5625886
+              ],
+              "isChimeric": false,
+              "systematicName": "Complexed KDM1A demethylates complexed p-T12,Me2K-10-H3",
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5625870,
+              "displayName": "KDM1A demethylates monomethylated H3K9 (MeK-10-H3) at KLK2 and KLK3 promoters",
+              "stId": "R-HSA-5625870",
+              "stIdVersion": "R-HSA-5625870.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "KDM1A demethylates monomethylated H3K9 (MeK-10-H3) at KLK2 and KLK3 promoters"
+              ],
+              "releaseDate": "2015-03-19",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5625886
+              ],
+              "isChimeric": false,
+              "systematicName": "Complexed KDM1A demethylates complexed p-T12,MeK-10-H3",
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5625883,
+              "displayName": "PKN1 in complex with AR positively regulates expression of KLK2 and KLK3",
+              "stId": "R-HSA-5625883",
+              "stIdVersion": "R-HSA-5625883.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "PKN1 in complex with AR positively regulates expression of KLK2 and KLK3"
+              ],
+              "releaseDate": "2015-03-19",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5625886
+              ],
+              "isChimeric": false,
+              "systematicName": "KLK2,3 genes express KLK2,3 proteins",
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "systematicName": "p-T774-PKN1 binds AR:Androgen",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    5625797,
+    5625796,
+    5625745,
+    5625774,
+    5625870,
+    5625849,
+    5625784,
+    5625848,
+    5625883,
+    5625738
+  ]
 }

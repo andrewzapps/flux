@@ -959,5 +959,403 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 140534,
+      "displayName": "Caspase activation via Death Receptors in the presence of ligand",
+      "stId": "R-HSA-140534",
+      "stIdVersion": "R-HSA-140534.8",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 3,
+      "name": [
+        "Caspase activation via Death Receptors in the presence of ligand",
+        "Ligand-dependent caspase activation"
+      ],
+      "releaseDate": "2004-10-27",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 5357769,
+          "displayName": "Caspase activation via extrinsic apoptotic signalling pathway",
+          "stId": "R-HSA-5357769",
+          "stIdVersion": "R-HSA-5357769.5",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 4,
+          "name": [
+            "Caspase activation via extrinsic apoptotic signalling pathway"
+          ],
+          "releaseDate": "2015-03-19",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": true,
+          "hasEHLD": true,
+          "lastUpdatedDate": "2018-06-13",
+          "hasEvent": [
+            140534,
+            {
+              "dbId": 418889,
+              "displayName": "Caspase activation via Dependence Receptors in the absence of ligand",
+              "stId": "R-HSA-418889",
+              "stIdVersion": "R-HSA-418889.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "Caspase activation via Dependence Receptors in the absence of ligand",
+                "Ligand-independent caspase activation via DCC"
+              ],
+              "releaseDate": "2010-06-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5357769
+              ],
+              "hasDiagram": true,
+              "hasEHLD": false,
+              "lastUpdatedDate": "2015-12-15",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "doi": "10.3180/REACT_1503.5",
+      "hasDiagram": true,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2022-12-07",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 69416,
+      "displayName": "Dimerization of procaspase-8",
+      "stId": "R-HSA-69416",
+      "stIdVersion": "R-HSA-69416.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "Dimerization of procaspase-8"
+      ],
+      "releaseDate": "2004-10-27",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2014-12-08",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 141159,
+      "displayName": "TNF-mediated dimerization of procaspase-8",
+      "stId": "R-HSA-141159",
+      "stIdVersion": "R-HSA-141159.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "TNF-mediated dimerization of procaspase-8"
+      ],
+      "releaseDate": "2004-10-27",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 141156,
+      "displayName": "TRAIL-mediated dimerization of procaspase-8",
+      "stId": "R-HSA-141156",
+      "stIdVersion": "R-HSA-141156.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "TRAIL-mediated dimerization of procaspase-8"
+      ],
+      "releaseDate": "2004-10-27",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 73945,
+      "displayName": "FAS-mediated dimerization of procaspase-8",
+      "stId": "R-HSA-73945",
+      "stIdVersion": "R-HSA-73945.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "FAS-mediated dimerization of procaspase-8"
+      ],
+      "releaseDate": "2004-10-27",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 2562564,
+      "displayName": "Caspase-8 processing within TLR4 complex",
+      "stId": "R-HSA-2562564",
+      "stIdVersion": "R-HSA-2562564.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Caspase-8 processing within TLR4 complex"
+      ],
+      "releaseDate": "2012-12-04",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 139952,
+      "displayName": "Caspase-8 processing in the DISC",
+      "stId": "R-HSA-139952",
+      "stIdVersion": "R-HSA-139952.6",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Caspase-8 processing in the DISC"
+      ],
+      "releaseDate": "2004-10-27",
+      "speciesName": "Homo sapiens",
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 3371378,
+      "displayName": "Regulation by c-FLIP",
+      "stId": "R-HSA-3371378",
+      "stIdVersion": "R-HSA-3371378.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "Regulation by c-FLIP"
+      ],
+      "releaseDate": "2013-06-11",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2022-12-07",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 3371360,
+      "displayName": "FLIP(L) and procaspase-8 form heterodimer in TNF signaling",
+      "stId": "R-HSA-3371360",
+      "stIdVersion": "R-HSA-3371360.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "FLIP(L) and procaspase-8 form heterodimer in TNF signaling"
+      ],
+      "releaseDate": "2013-06-11",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 3465459,
+      "displayName": "FLIP(L) and procaspase-8 form heterodimer in FasL/CD95 signaling",
+      "stId": "R-HSA-3465459",
+      "stIdVersion": "R-HSA-3465459.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "FLIP(L) and procaspase-8 form heterodimer in FasL/CD95 signaling"
+      ],
+      "releaseDate": "2013-06-11",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 3371359,
+      "displayName": "FLIP(L) and procaspase-8 form heterodimer in TRAIL signaling",
+      "stId": "R-HSA-3371359",
+      "stIdVersion": "R-HSA-3371359.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "FLIP(L) and procaspase-8 form heterodimer in TRAIL signaling"
+      ],
+      "releaseDate": "2013-06-11",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 3465448,
+      "displayName": "Caspase-8 and FLIP(L) processing at DISC",
+      "stId": "R-HSA-3465448",
+      "stIdVersion": "R-HSA-3465448.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Caspase-8 and FLIP(L) processing at DISC"
+      ],
+      "releaseDate": "2013-06-11",
+      "speciesName": "Homo sapiens",
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    418889,
+    {
+      "dbId": 373717,
+      "displayName": "DCC interacts with DIP13alpha",
+      "stId": "R-HSA-373717",
+      "stIdVersion": "R-HSA-373717.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "DCC interacts with DIP13alpha"
+      ],
+      "releaseDate": "2010-06-15",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 373700,
+      "displayName": "Caspase-9 binds DCC:DIP13alpha complex",
+      "stId": "R-HSA-373700",
+      "stIdVersion": "R-HSA-373700.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Caspase-9 binds DCC:DIP13alpha complex"
+      ],
+      "releaseDate": "2010-06-15",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 418852,
+      "displayName": "Caspase cleavage of UNC5B",
+      "stId": "R-HSA-418852",
+      "stIdVersion": "R-HSA-418852.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Caspase cleavage of UNC5B"
+      ],
+      "releaseDate": "2010-06-15",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 418849,
+      "displayName": "DAPK binds UNC5B",
+      "stId": "R-HSA-418849",
+      "stIdVersion": "R-HSA-418849.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "DAPK binds UNC5B"
+      ],
+      "releaseDate": "2010-06-15",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 418846,
+      "displayName": "Caspase cleavage of UNC5A",
+      "stId": "R-HSA-418846",
+      "stIdVersion": "R-HSA-418846.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Caspase cleavage of UNC5A"
+      ],
+      "releaseDate": "2010-06-15",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 418845,
+      "displayName": "Activation of caspase-3",
+      "stId": "R-HSA-418845",
+      "stIdVersion": "R-HSA-418845.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Activation of caspase-3"
+      ],
+      "releaseDate": "2010-06-15",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 373705,
+      "displayName": "Caspase cleavage of DCC",
+      "stId": "R-HSA-373705",
+      "stIdVersion": "R-HSA-373705.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Caspase cleavage of DCC"
+      ],
+      "releaseDate": "2010-06-15",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 374699,
+      "displayName": "UNC5A binds NRAGE",
+      "stId": "R-HSA-374699",
+      "stIdVersion": "R-HSA-374699.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "UNC5A binds NRAGE"
+      ],
+      "releaseDate": "2010-06-15",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    }
+  ]
 }

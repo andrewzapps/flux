@@ -2080,5 +2080,1665 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 9614657,
+      "displayName": "FOXO-mediated transcription of cell death genes",
+      "stId": "R-HSA-9614657",
+      "stIdVersion": "R-HSA-9614657.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "FOXO-mediated transcription of cell death genes"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 9614085,
+          "displayName": "FOXO-mediated transcription",
+          "stId": "R-HSA-9614085",
+          "stIdVersion": "R-HSA-9614085.3",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 3,
+          "name": [
+            "FOXO-mediated transcription"
+          ],
+          "releaseDate": "2018-12-13",
+          "speciesName": "Homo sapiens",
+          "doi": "10.3180/R-HSA-9614085.1",
+          "hasDiagram": true,
+          "hasEHLD": false,
+          "hasEvent": [
+            {
+              "dbId": 9614399,
+              "displayName": "Regulation of localization of FOXO transcription factors",
+              "stId": "R-HSA-9614399",
+              "stIdVersion": "R-HSA-9614399.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "Regulation of localization of FOXO transcription factors"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9614085
+              ],
+              "hasDiagram": false,
+              "hasEHLD": false,
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            },
+            {
+              "dbId": 9617629,
+              "displayName": "Regulation of FOXO transcriptional activity by acetylation",
+              "stId": "R-HSA-9617629",
+              "stIdVersion": "R-HSA-9617629.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "Regulation of FOXO transcriptional activity by acetylation"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9614085
+              ],
+              "hasDiagram": false,
+              "hasEHLD": false,
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            },
+            9614657,
+            {
+              "dbId": 9617828,
+              "displayName": "FOXO-mediated transcription of cell cycle genes",
+              "stId": "R-HSA-9617828",
+              "stIdVersion": "R-HSA-9617828.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "FOXO-mediated transcription of cell cycle genes"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9614085
+              ],
+              "hasDiagram": true,
+              "hasEHLD": false,
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            },
+            {
+              "dbId": 9615017,
+              "displayName": "FOXO-mediated transcription of oxidative stress, metabolic and neuronal genes",
+              "stId": "R-HSA-9615017",
+              "stIdVersion": "R-HSA-9615017.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "FOXO-mediated transcription of oxidative stress, metabolic and neuronal genes"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9614085
+              ],
+              "hasDiagram": true,
+              "hasEHLD": false,
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "hasDiagram": true,
+      "hasEHLD": false,
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 9622579,
+      "displayName": "FOXO1,FOXO3,(FOXO4) bind BCL2L11 gene promoter",
+      "stId": "R-HSA-9622579",
+      "stIdVersion": "R-HSA-9622579.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "FOXO1,FOXO3,(FOXO4) bind BCL2L11 gene promoter"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9621270,
+      "displayName": "FOXO1,FOXO3 bind PINK1 gene promoter",
+      "stId": "R-HSA-9621270",
+      "stIdVersion": "R-HSA-9621270.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "FOXO1,FOXO3 bind PINK1 gene promoter"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9621242,
+      "displayName": "CITED2 gene expression is stimulated by FOXO1,FOXO3",
+      "stId": "R-HSA-9621242",
+      "stIdVersion": "R-HSA-9621242.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "CITED2 gene expression is stimulated by FOXO1,FOXO3"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9625375,
+      "displayName": "FOXO3,FOXO4 bind STK11 gene promoter",
+      "stId": "R-HSA-9625375",
+      "stIdVersion": "R-HSA-9625375.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "FOXO3,FOXO4 bind STK11 gene promoter"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9621116,
+      "displayName": "FOXO1,FOXO3 bind CITED2 gene promoter",
+      "stId": "R-HSA-9621116",
+      "stIdVersion": "R-HSA-9621116.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "FOXO1,FOXO3 bind CITED2 gene promoter"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9625378,
+      "displayName": "STK11 gene transcription is stimulated by FOXO3,FOXO4",
+      "stId": "R-HSA-9625378",
+      "stIdVersion": "R-HSA-9625378.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "STK11 gene transcription is stimulated by FOXO3,FOXO4"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9622627,
+      "displayName": "BCL6 gene expression is stimulated by FOXO3,FOXO4,(FOXO1)",
+      "stId": "R-HSA-9622627",
+      "stIdVersion": "R-HSA-9622627.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "BCL6 gene expression is stimulated by FOXO3,FOXO4,(FOXO1)"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9614662,
+      "displayName": "FOXO1,FOXO3,(FOXO4) bind FASLG gene promoter",
+      "stId": "R-HSA-9614662",
+      "stIdVersion": "R-HSA-9614662.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "FOXO1,FOXO3,(FOXO4) bind FASLG gene promoter"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9622630,
+      "displayName": "FOXO3,FOXO4,(FOXO1) bind BCL6 gene promoter",
+      "stId": "R-HSA-9622630",
+      "stIdVersion": "R-HSA-9622630.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "FOXO3,FOXO4,(FOXO1) bind BCL6 gene promoter"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9622667,
+      "displayName": "BBC3 gene expression is stimulated by FOXO3,(FOXO1)",
+      "stId": "R-HSA-9622667",
+      "stIdVersion": "R-HSA-9622667.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "BBC3 gene expression is stimulated by FOXO3,(FOXO1)"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9621289,
+      "displayName": "PINK1 gene expression is stimulated by FOXO1,FOXO3",
+      "stId": "R-HSA-9621289",
+      "stIdVersion": "R-HSA-9621289.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PINK1 gene expression is stimulated by FOXO1,FOXO3"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9622572,
+      "displayName": "NF-Y and CREBBP,EP300 constitutively bind BCL2L11 gene promoter",
+      "stId": "R-HSA-9622572",
+      "stIdVersion": "R-HSA-9622572.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "NF-Y and CREBBP,EP300 constitutively bind BCL2L11 gene promoter"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9622604,
+      "displayName": "BCL2L11 gene expression is stimulated by FOXO1,FOXO3,(FOXO4) and NF-Y",
+      "stId": "R-HSA-9622604",
+      "stIdVersion": "R-HSA-9622604.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "BCL2L11 gene expression is stimulated by FOXO1,FOXO3,(FOXO4) and NF-Y"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9622668,
+      "displayName": "FOXO3,(FOXO1) bind BBC3 gene first intron",
+      "stId": "R-HSA-9622668",
+      "stIdVersion": "R-HSA-9622668.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "FOXO3,(FOXO1) bind BBC3 gene first intron"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9614669,
+      "displayName": "FASLG gene expression is stimulated by FOXO1,FOXO3,(FOXO4)",
+      "stId": "R-HSA-9614669",
+      "stIdVersion": "R-HSA-9614669.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "FASLG gene expression is stimulated by FOXO1,FOXO3,(FOXO4)"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    9617828,
+    {
+      "dbId": 9620813,
+      "displayName": "RBL2 gene expression is stimulated by FOXO1,FOXO3,FOXO4",
+      "stId": "R-HSA-9620813",
+      "stIdVersion": "R-HSA-9620813.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "RBL2 gene expression is stimulated by FOXO1,FOXO3,FOXO4"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9617996,
+      "displayName": "FOXO1,FOXO3,FOXO4 bind p-2S-SMAD2/3:SMAD4",
+      "stId": "R-HSA-9617996",
+      "stIdVersion": "R-HSA-9617996.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "FOXO1,FOXO3,FOXO4 bind p-2S-SMAD2/3:SMAD4"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9617838,
+      "displayName": "CDKN1A gene transcription is stimulated by FOXO1,FOXO3,FOXO4",
+      "stId": "R-HSA-9617838",
+      "stIdVersion": "R-HSA-9617838.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "CDKN1A gene transcription is stimulated by FOXO1,FOXO3,FOXO4"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9620837,
+      "displayName": "CCNG2 gene expression is stimulated by FOXO1,FOXO3,(FOXO4)",
+      "stId": "R-HSA-9620837",
+      "stIdVersion": "R-HSA-9620837.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "CCNG2 gene expression is stimulated by FOXO1,FOXO3,(FOXO4)"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9618021,
+      "displayName": "FOXG1 binds FOXO:SMAD complexes",
+      "stId": "R-HSA-9618021",
+      "stIdVersion": "R-HSA-9618021.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "FOXG1 binds FOXO:SMAD complexes"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9625510,
+      "displayName": "FOXO1 and p-2S-SMAD2/3:SMAD4 bind MSTN gene promoter",
+      "stId": "R-HSA-9625510",
+      "stIdVersion": "R-HSA-9625510.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "FOXO1 and p-2S-SMAD2/3:SMAD4 bind MSTN gene promoter"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 6803411,
+      "displayName": "PCBP4 modulates CDKN1A translation",
+      "stId": "R-HSA-6803411",
+      "stIdVersion": "R-HSA-6803411.6",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "PCBP4 modulates CDKN1A translation"
+      ],
+      "releaseDate": "2016-03-23",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9625409,
+      "displayName": "KLF4 gene expression is stimulated by FOXO1,FOXO3",
+      "stId": "R-HSA-9625409",
+      "stIdVersion": "R-HSA-9625409.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "KLF4 gene expression is stimulated by FOXO1,FOXO3"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9617853,
+      "displayName": "GADD45A gene expression is stimulated by FOXO3,FOXO4,(FOXO1)",
+      "stId": "R-HSA-9617853",
+      "stIdVersion": "R-HSA-9617853.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "GADD45A gene expression is stimulated by FOXO3,FOXO4,(FOXO1)"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9620828,
+      "displayName": "FOXO1,FOXO3,(FOXO4) binds CCNG2 gene promoter",
+      "stId": "R-HSA-9620828",
+      "stIdVersion": "R-HSA-9620828.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "FOXO1,FOXO3,(FOXO4) binds CCNG2 gene promoter"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9617852,
+      "displayName": "FOXO3,FOXO4,(FOXO1) bind GADD45A gene promoter",
+      "stId": "R-HSA-9617852",
+      "stIdVersion": "R-HSA-9617852.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "FOXO3,FOXO4,(FOXO1) bind GADD45A gene promoter"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9625406,
+      "displayName": "FOXO1,FOXO3 bind KLF4 gene promoter",
+      "stId": "R-HSA-9625406",
+      "stIdVersion": "R-HSA-9625406.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "FOXO1,FOXO3 bind KLF4 gene promoter"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 6803403,
+      "displayName": "PCBP4 binds the CDKN1A mRNA",
+      "stId": "R-HSA-6803403",
+      "stIdVersion": "R-HSA-6803403.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "PCBP4 binds the CDKN1A mRNA"
+      ],
+      "releaseDate": "2016-03-23",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9624985,
+      "displayName": "CAV1 gene expression is stimulated by FOXO1,FOXO3",
+      "stId": "R-HSA-9624985",
+      "stIdVersion": "R-HSA-9624985.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "CAV1 gene expression is stimulated by FOXO1,FOXO3"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9617848,
+      "displayName": "CDKN1B gene expression is stimulated by FOXO1,FOXO3,FOXO4",
+      "stId": "R-HSA-9617848",
+      "stIdVersion": "R-HSA-9617848.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "CDKN1B gene expression is stimulated by FOXO1,FOXO3,FOXO4"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9620891,
+      "displayName": "FOXO3 binds BTG1 gene promoter",
+      "stId": "R-HSA-9620891",
+      "stIdVersion": "R-HSA-9620891.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "FOXO3 binds BTG1 gene promoter"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9620788,
+      "displayName": "FOXO1,FOXO3,FOXO4 binds RBL2 gene",
+      "stId": "R-HSA-9620788",
+      "stIdVersion": "R-HSA-9620788.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "FOXO1,FOXO3,FOXO4 binds RBL2 gene"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9618004,
+      "displayName": "FOXO:SMAD complex binds CDKN1A gene promoter",
+      "stId": "R-HSA-9618004",
+      "stIdVersion": "R-HSA-9618004.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "FOXO:SMAD complex binds CDKN1A gene promoter"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9625520,
+      "displayName": "MSTN gene expression is stimulated by FOXO1 and p-2S-SMAD2/3:SMAD4",
+      "stId": "R-HSA-9625520",
+      "stIdVersion": "R-HSA-9625520.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "MSTN gene expression is stimulated by FOXO1 and p-2S-SMAD2/3:SMAD4"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9624976,
+      "displayName": "FOXO1,FOXO3 binds CAV1 gene promoter",
+      "stId": "R-HSA-9624976",
+      "stIdVersion": "R-HSA-9624976.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "FOXO1,FOXO3 binds CAV1 gene promoter"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9617840,
+      "displayName": "FOXO1,FOXO3,FOXO4 bind CDKN1A gene promoter",
+      "stId": "R-HSA-9617840",
+      "stIdVersion": "R-HSA-9617840.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "FOXO1,FOXO3,FOXO4 bind CDKN1A gene promoter"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9620915,
+      "displayName": "BTG1 gene expression is stimulated by FOXO3",
+      "stId": "R-HSA-9620915",
+      "stIdVersion": "R-HSA-9620915.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "BTG1 gene expression is stimulated by FOXO3"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    9615017,
+    {
+      "dbId": 9625324,
+      "displayName": "FOXO1 binds SREBF1 gene promoter",
+      "stId": "R-HSA-9625324",
+      "stIdVersion": "R-HSA-9625324.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "FOXO1 binds SREBF1 gene promoter"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9623023,
+      "displayName": "AGRP gene expression is stimulated by FOXO1",
+      "stId": "R-HSA-9623023",
+      "stIdVersion": "R-HSA-9623023.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "AGRP gene expression is stimulated by FOXO1"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9615023,
+      "displayName": "PLXNA4 gene expression is stimulated by FOXO6",
+      "stId": "R-HSA-9615023",
+      "stIdVersion": "R-HSA-9615023.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PLXNA4 gene expression is stimulated by FOXO6"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9617833,
+      "displayName": "SOD2 gene expression is stimulated by FOXO4, FOXO3 and FOXO1",
+      "stId": "R-HSA-9617833",
+      "stIdVersion": "R-HSA-9617833.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "SOD2 gene expression is stimulated by FOXO4, FOXO3 and FOXO1"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9617832,
+      "displayName": "FOXO4:ATXN3 binds SOD2 gene promoter",
+      "stId": "R-HSA-9617832",
+      "stIdVersion": "R-HSA-9617832.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "FOXO4:ATXN3 binds SOD2 gene promoter"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9623018,
+      "displayName": "FOXO1 binds AGRP gene promoter",
+      "stId": "R-HSA-9623018",
+      "stIdVersion": "R-HSA-9623018.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "FOXO1 binds AGRP gene promoter"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9625828,
+      "displayName": "FOXO1 binds RETN gene promoter",
+      "stId": "R-HSA-9625828",
+      "stIdVersion": "R-HSA-9625828.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "FOXO1 binds RETN gene promoter"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9625124,
+      "displayName": "GCK gene expression is inhibited by FOXO1, SIN3A and HDACs",
+      "stId": "R-HSA-9625124",
+      "stIdVersion": "R-HSA-9625124.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "GCK gene expression is inhibited by FOXO1, SIN3A and HDACs"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9615015,
+      "displayName": "FOXO6 binds PLXNA4 gene",
+      "stId": "R-HSA-9615015",
+      "stIdVersion": "R-HSA-9615015.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "FOXO6 binds PLXNA4 gene"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9623072,
+      "displayName": "POMC gene expression is inhibited by FOXO1",
+      "stId": "R-HSA-9623072",
+      "stIdVersion": "R-HSA-9623072.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "POMC gene expression is inhibited by FOXO1"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9625699,
+      "displayName": "FOXO1 and NR3C1 bind TRIM63 gene promoter",
+      "stId": "R-HSA-9625699",
+      "stIdVersion": "R-HSA-9625699.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "FOXO1 and NR3C1 bind TRIM63 gene promoter"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9624611,
+      "displayName": "FOXO1,FOXO3,(FOXO4) bind FBXO32 gene promoter",
+      "stId": "R-HSA-9624611",
+      "stIdVersion": "R-HSA-9624611.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "FOXO1,FOXO3,(FOXO4) bind FBXO32 gene promoter"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9617972,
+      "displayName": "FOXO3 binds SOD2 gene promoter",
+      "stId": "R-HSA-9617972",
+      "stIdVersion": "R-HSA-9617972.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "FOXO3 binds SOD2 gene promoter"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9623415,
+      "displayName": "FOXO1,FOXO3,FOXO4 bind IGFBP1 gene promoter",
+      "stId": "R-HSA-9623415",
+      "stIdVersion": "R-HSA-9623415.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "FOXO1,FOXO3,FOXO4 bind IGFBP1 gene promoter"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9623281,
+      "displayName": "FOXO1:PPARGC1A,FOXO4 binds PCK1 gene promoter",
+      "stId": "R-HSA-9623281",
+      "stIdVersion": "R-HSA-9623281.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "FOXO1:PPARGC1A,FOXO4 binds PCK1 gene promoter"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9624624,
+      "displayName": "FBXO32 gene expression is stimulated by FOXO1,FOXO3,(FOXO4)",
+      "stId": "R-HSA-9624624",
+      "stIdVersion": "R-HSA-9624624.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "FBXO32 gene expression is stimulated by FOXO1,FOXO3,(FOXO4)"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9623280,
+      "displayName": "PCK1 gene expression is stimulated by FOXO1:PPARGC1A",
+      "stId": "R-HSA-9623280",
+      "stIdVersion": "R-HSA-9623280.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PCK1 gene expression is stimulated by FOXO1:PPARGC1A"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9625101,
+      "displayName": "FOXO1 and SIN3A:HDAC complex bind GCK gene promoter",
+      "stId": "R-HSA-9625101",
+      "stIdVersion": "R-HSA-9625101.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "FOXO1 and SIN3A:HDAC complex bind GCK gene promoter"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9623240,
+      "displayName": "FOXO1 binds PPARGC1A",
+      "stId": "R-HSA-9623240",
+      "stIdVersion": "R-HSA-9623240.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "FOXO1 binds PPARGC1A"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9622981,
+      "displayName": "NPY gene expression is stimulated by FOXO1",
+      "stId": "R-HSA-9622981",
+      "stIdVersion": "R-HSA-9622981.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "NPY gene expression is stimulated by FOXO1"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9625092,
+      "displayName": "ABCA6 gene expression is stimulated by FOXO1,FOXO3",
+      "stId": "R-HSA-9625092",
+      "stIdVersion": "R-HSA-9625092.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ABCA6 gene expression is stimulated by FOXO1,FOXO3"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9622980,
+      "displayName": "FOXO1 binds NPY gene promoter",
+      "stId": "R-HSA-9622980",
+      "stIdVersion": "R-HSA-9622980.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "FOXO1 binds NPY gene promoter"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9625863,
+      "displayName": "RETN gene expression is stimulated by FOXO1",
+      "stId": "R-HSA-9625863",
+      "stIdVersion": "R-HSA-9625863.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "RETN gene expression is stimulated by FOXO1"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9617927,
+      "displayName": "FOXO4 binds ATXN3",
+      "stId": "R-HSA-9617927",
+      "stIdVersion": "R-HSA-9617927.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "FOXO4 binds ATXN3"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9623168,
+      "displayName": "FOXO1,FOXO1:PPARGC1A,FOXO3,FOXO4,FOXO6 bind G6PC gene promoter",
+      "stId": "R-HSA-9623168",
+      "stIdVersion": "R-HSA-9623168.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "FOXO1,FOXO1:PPARGC1A,FOXO3,FOXO4,FOXO6 bind G6PC gene promoter"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9625091,
+      "displayName": "FOXO1,FOXO3 bind ABCA6 gene promoter",
+      "stId": "R-HSA-9625091",
+      "stIdVersion": "R-HSA-9625091.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "FOXO1,FOXO3 bind ABCA6 gene promoter"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9623427,
+      "displayName": "IGFBP1 gene expression is stimulated by FOXO1,FOXO3,FOXO4",
+      "stId": "R-HSA-9623427",
+      "stIdVersion": "R-HSA-9623427.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "IGFBP1 gene expression is stimulated by FOXO1,FOXO3,FOXO4"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9625346,
+      "displayName": "SREBF1 gene expression is inhibited by FOXO1",
+      "stId": "R-HSA-9625346",
+      "stIdVersion": "R-HSA-9625346.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "SREBF1 gene expression is inhibited by FOXO1"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9625693,
+      "displayName": "TRIM63 gene expression is stimulated by FOXO1 and FOXO3",
+      "stId": "R-HSA-9625693",
+      "stIdVersion": "R-HSA-9625693.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "TRIM63 gene expression is stimulated by FOXO1 and FOXO3"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9623192,
+      "displayName": "G6PC gene expression is stimulated by FOXO1,FOXO3,FOXO4,FOXO6",
+      "stId": "R-HSA-9623192",
+      "stIdVersion": "R-HSA-9623192.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "G6PC gene expression is stimulated by FOXO1,FOXO3,FOXO4,FOXO6"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9625749,
+      "displayName": "FOXO1,FOXO3 and SMAD3 bind TRIM63 gene promoter",
+      "stId": "R-HSA-9625749",
+      "stIdVersion": "R-HSA-9625749.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "FOXO1,FOXO3 and SMAD3 bind TRIM63 gene promoter"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9622737,
+      "displayName": "FOXO3,FOXO6,(FOXO1) binds CAT gene promoter",
+      "stId": "R-HSA-9622737",
+      "stIdVersion": "R-HSA-9622737.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "FOXO3,FOXO6,(FOXO1) binds CAT gene promoter"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9623059,
+      "displayName": "FOXO1 binds POMC gene promoter",
+      "stId": "R-HSA-9623059",
+      "stIdVersion": "R-HSA-9623059.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "FOXO1 binds POMC gene promoter"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9622738,
+      "displayName": "CAT gene expression is stimulated by FOXO3,FOXO6,(FOXO1)",
+      "stId": "R-HSA-9622738",
+      "stIdVersion": "R-HSA-9622738.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "CAT gene expression is stimulated by FOXO3,FOXO6,(FOXO1)"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    9614399,
+    {
+      "dbId": 199299,
+      "displayName": "AKT phosphorylates FOXO transcription factors",
+      "stId": "R-HSA-199299",
+      "stIdVersion": "R-HSA-199299.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "AKT phosphorylates FOXO transcription factors"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9614562,
+      "displayName": "14-3-3 proteins bind AKT-phosphorylated FOXO3",
+      "stId": "R-HSA-9614562",
+      "stIdVersion": "R-HSA-9614562.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "14-3-3 proteins bind AKT-phosphorylated FOXO3"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9614423,
+      "displayName": "14-3-3 proteins bind AKT-phosphorylated FOXO1",
+      "stId": "R-HSA-9614423",
+      "stIdVersion": "R-HSA-9614423.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "14-3-3 proteins bind AKT-phosphorylated FOXO1"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9614564,
+      "displayName": "14-3-3 proteins bind AKT-phosphorylated FOXO4",
+      "stId": "R-HSA-9614564",
+      "stIdVersion": "R-HSA-9614564.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "14-3-3 proteins bind AKT-phosphorylated FOXO4"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9614414,
+      "displayName": "AKT-phosphorylated FOXO1,FOXO3,FOXO4 translocate to the cytosol",
+      "stId": "R-HSA-9614414",
+      "stIdVersion": "R-HSA-9614414.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "AKT-phosphorylated FOXO1,FOXO3,FOXO4 translocate to the cytosol"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    9617629,
+    {
+      "dbId": 9626962,
+      "displayName": "SIRT1 deacetylates FOXO1",
+      "stId": "R-HSA-9626962",
+      "stIdVersion": "R-HSA-9626962.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "SIRT1 deacetylates FOXO1"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9617683,
+      "displayName": "EP300,CREBBP bind SOH-C481-FOXO4",
+      "stId": "R-HSA-9617683",
+      "stIdVersion": "R-HSA-9617683.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "EP300,CREBBP bind SOH-C481-FOXO4"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9620515,
+      "displayName": "KAT2B,EP300 acetylate FOXO3 under oxidative stress",
+      "stId": "R-HSA-9620515",
+      "stIdVersion": "R-HSA-9620515.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "KAT2B,EP300 acetylate FOXO3 under oxidative stress"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9626928,
+      "displayName": "CREBBP binds FOXO1",
+      "stId": "R-HSA-9626928",
+      "stIdVersion": "R-HSA-9626928.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "CREBBP binds FOXO1"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9626945,
+      "displayName": "CREBBP acetylates FOXO1",
+      "stId": "R-HSA-9626945",
+      "stIdVersion": "R-HSA-9626945.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "CREBBP acetylates FOXO1"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9617735,
+      "displayName": "TXN disrupts FOXO4 complex with EP300",
+      "stId": "R-HSA-9617735",
+      "stIdVersion": "R-HSA-9617735.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "TXN disrupts FOXO4 complex with EP300"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9620532,
+      "displayName": "SIRT1,SIRT3 deacetylate FOXO3",
+      "stId": "R-HSA-9620532",
+      "stIdVersion": "R-HSA-9620532.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "SIRT1,SIRT3 deacetylate FOXO3"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9617758,
+      "displayName": "EP300,CREBBP acetylate FOXO4",
+      "stId": "R-HSA-9617758",
+      "stIdVersion": "R-HSA-9617758.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "EP300,CREBBP acetylate FOXO4"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9617660,
+      "displayName": "ROS oxidize FOXO4 cysteine residues",
+      "stId": "R-HSA-9617660",
+      "stIdVersion": "R-HSA-9617660.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "ROS oxidize FOXO4 cysteine residues"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    }
+  ]
 }

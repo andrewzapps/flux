@@ -1,0 +1,498 @@
+{
+  "pathway_id": "R-HSA-73980",
+  "details": {
+    "dbId": 73980,
+    "displayName": "RNA Polymerase III Transcription Termination",
+    "stId": "R-HSA-73980",
+    "stIdVersion": "R-HSA-73980.5",
+    "created": {
+      "dbId": 111619,
+      "displayName": "Kassavetis, GA, Geiduschek, EP, 2004-02-27 13:21:23",
+      "dateTime": "2004-02-27 18:21:23",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 9847082,
+      "displayName": "Weiser, Joel, 2023-10-12",
+      "dateTime": "2023-10-12 00:40:25",
+      "note": "Pathway updated date",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "RNA Polymerase III Transcription Termination"
+    ],
+    "releaseDate": "2004-07-06",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      111619
+    ],
+    "compartment": [
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 165073,
+        "displayName": "Joshi-Tope, G, 0000-00-00 00:00:00",
+        "dateTime": "2025-11-12 02:04:42",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 74158,
+        "displayName": "RNA Polymerase III Transcription",
+        "stId": "R-HSA-74158",
+        "stIdVersion": "R-HSA-74158.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "RNA Polymerase III Transcription"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 83806,
+            "displayName": "Transcriptional Regulation McKnight, SL 9780879694258 RNA polymerase III Transcription Complexes",
+            "title": "Transcriptional Regulation",
+            "chapterTitle": "RNA polymerase III Transcription Complexes",
+            "pages": "247-280",
+            "year": 1992,
+            "isbn": "9780879694258",
+            "className": "Book",
+            "schemaClass": "Book"
+          },
+          {
+            "dbId": 83801,
+            "displayName": "Identification of an autonomously initiating RNA polymerase III holoenzyme containing a novel factor that is selectively inactivated during protein synthesis inhibition",
+            "title": "Identification of an autonomously initiating RNA polymerase III holoenzyme containing a novel factor that is selectively inactivated during protein synthesis inhibition",
+            "journal": "Genes Dev",
+            "pages": "2371-82",
+            "pubMedIdentifier": 9308965,
+            "volume": 11,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9308965",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 83799,
+            "displayName": "A stable complex of a novel transcription factor IIB- related factor, human TFIIIB50, and associated proteins mediate selective transcription by RNA polymerase III of genes with upstream promoter elements",
+            "title": "A stable complex of a novel transcription factor IIB- related factor, human TFIIIB50, and associated proteins mediate selective transcription by RNA polymerase III of genes with upstream promoter elements",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "14200-5",
+            "pubMedIdentifier": 11121026,
+            "volume": 97,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11121026",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 83797,
+            "displayName": "Different human TFIIIB activities direct RNA polymerase III transcription from TATA-containing and TATA-less promoters",
+            "title": "Different human TFIIIB activities direct RNA polymerase III transcription from TATA-containing and TATA-less promoters",
+            "journal": "Genes Dev",
+            "pages": "2650-63",
+            "pubMedIdentifier": 11040218,
+            "volume": 14,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11040218",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/REACT_1371.1",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-12-08",
+        "hasEvent": [
+          73980
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "precedingEvent": [
+      {
+        "dbId": 73780,
+        "displayName": "RNA Polymerase III Chain Elongation",
+        "stId": "R-HSA-73780",
+        "stIdVersion": "R-HSA-73780.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase III Chain Elongation"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "followingEvent": [
+          73980
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-12-08",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 17891,
+      "displayName": "termination of RNA polymerase III transcription",
+      "accession": "0006386",
+      "databaseName": "GO",
+      "definition": "A transcription termination process that completes the production of a primary RNA polymerase II transcript. RNA polymerase III has an intrinsic ability to terminate transcription upon incorporation of at least 4 contiguous U residues.",
+      "name": "termination of RNA polymerase III transcription",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0006386",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 9027344,
+        "displayName": "Mechanism of Transcription Termination by RNA Polymerase III Utilizes a Non-template Strand Sequence-Specific Signal Element",
+        "title": "Mechanism of Transcription Termination by RNA Polymerase III Utilizes a Non-template Strand Sequence-Specific Signal Element",
+        "journal": "Mol. Cell",
+        "pages": "1124-32",
+        "pubMedIdentifier": 25959395,
+        "volume": 58,
+        "year": 2015,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/25959395",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 9027351,
+        "displayName": "At the end of the cycle, the elongation complex (EC) must be...",
+        "text": "At the end of the cycle, the elongation complex (EC) must be destabilized to release its transcript and DNA. Analogous to initiation, cis-signals and protein factors are required to mediate EC destabilization and release of the transcript from the grip of the RNA polymerase (RNAP). RNAP III achieves efficient termination despite the apparent simplicity of its cis-acting DNA terminator element, a stretch of five or more T residues on the non-template (NT) strand, which directs termination within this site without need for additional cis-elements or trans-acting factors.",
+        "literatureReference": [
+          9027344
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9780344,
+        "displayName": "Update Tracker - [Pathway:73980] RNA Polymerase III Transcription Termination - v63:[addLiteratureReference, addSummation]",
+        "action": [
+          "addLiteratureReference",
+          "addSummation"
+        ],
+        "updatedInstance": [
+          73980
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9775819,
+        "displayName": "Update Tracker - [Pathway:73980] RNA Polymerase III Transcription Termination - v78:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          73980
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2021-09-15",
+    "hasEvent": [
+      {
+        "dbId": 113449,
+        "displayName": "RNA Polymerase III Transcriptional Pause at Terminator Sequence",
+        "stId": "R-HSA-113449",
+        "stIdVersion": "R-HSA-113449.3",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "RNA Polymerase III Transcriptional Pause at Terminator Sequence"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          73980
+        ],
+        "literatureReference": [
+          {
+            "dbId": 112142,
+            "displayName": "Analysis of RNA chain elongation and termination by Saccharomyces cerevisiae RNA polymerase III.",
+            "title": "Analysis of RNA chain elongation and termination by Saccharomyces cerevisiae RNA polymerase III.",
+            "journal": "J Mol Biol",
+            "pages": "1173-92",
+            "pubMedIdentifier": 8308883,
+            "volume": 235,
+            "year": 1994,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8308883",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 113454,
+        "displayName": "RNA Polymerase III Termination and release of transcribed RNA",
+        "stId": "R-HSA-113454",
+        "stIdVersion": "R-HSA-113454.7",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "RNA Polymerase III Termination and release of transcribed RNA"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          73980
+        ],
+        "literatureReference": [
+          112142,
+          {
+            "dbId": 112462,
+            "displayName": "Nuclear factor 1 (NF1) affects accurate termination and multiple-round transcription by human RNA polymerase III.",
+            "title": "Nuclear factor 1 (NF1) affects accurate termination and multiple-round transcription by human RNA polymerase III.",
+            "journal": "EMBO J",
+            "pages": "6823-32",
+            "pubMedIdentifier": 11118217,
+            "volume": 19,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11118217",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 112460,
+            "displayName": "La proteins from Drosophila melanogaster and Saccharomyces cerevisiae: a yeast homolog of the La autoantigen is dispensable for growth.",
+            "title": "La proteins from Drosophila melanogaster and Saccharomyces cerevisiae: a yeast homolog of the La autoantigen is dispensable for growth.",
+            "journal": "Mol Cell Biol",
+            "pages": "5412-24",
+            "pubMedIdentifier": 8035818,
+            "volume": 14,
+            "year": 1994,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8035818",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 112461,
+            "displayName": "DNA topoisomerase I and PC4 can interact with human TFIIIC to promote both accurate termination and transcription reinitiation by RNA polymerase III.",
+            "title": "DNA topoisomerase I and PC4 can interact with human TFIIIC to promote both accurate termination and transcription reinitiation by RNA polymerase III.",
+            "journal": "Mol Cell",
+            "pages": "749-57",
+            "pubMedIdentifier": 9660958,
+            "volume": 1,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9660958",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "dissociation",
+        "regulatedBy": [
+          {
+            "dbId": 113460,
+            "displayName": "Positive regulation by 'NFIB [nucleoplasm]'",
+            "stId": "R-HSA-113460",
+            "stIdVersion": "R-HSA-113460.1",
+            "regulatedEntity": [
+              113454
+            ],
+            "schemaClass": "PositiveRegulation",
+            "className": "PositiveRegulation"
+          },
+          {
+            "dbId": 113461,
+            "displayName": "Positive regulation by 'NFIC [nucleoplasm]'",
+            "stId": "R-HSA-113461",
+            "stIdVersion": "R-HSA-113461.1",
+            "regulatedEntity": [
+              113454
+            ],
+            "schemaClass": "PositiveRegulation",
+            "className": "PositiveRegulation"
+          },
+          {
+            "dbId": 113458,
+            "displayName": "Positive regulation by 'SSB [nucleoplasm]'",
+            "stId": "R-HSA-113458",
+            "stIdVersion": "R-HSA-113458.1",
+            "regulatedEntity": [
+              113454
+            ],
+            "schemaClass": "PositiveRegulation",
+            "className": "PositiveRegulation"
+          },
+          {
+            "dbId": 113459,
+            "displayName": "Positive regulation by 'NFIA [nucleoplasm]'",
+            "stId": "R-HSA-113459",
+            "stIdVersion": "R-HSA-113459.1",
+            "regulatedEntity": [
+              113454
+            ],
+            "schemaClass": "PositiveRegulation",
+            "className": "PositiveRegulation"
+          },
+          {
+            "dbId": 113456,
+            "displayName": "Positive regulation by 'NFIX [nucleoplasm]'",
+            "stId": "R-HSA-113456",
+            "stIdVersion": "R-HSA-113456.1",
+            "regulatedEntity": [
+              113454
+            ],
+            "schemaClass": "PositiveRegulation",
+            "className": "PositiveRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": [
+    {
+      "dbId": 113449,
+      "displayName": "RNA Polymerase III Transcriptional Pause at Terminator Sequence",
+      "stId": "R-HSA-113449",
+      "stIdVersion": "R-HSA-113449.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "RNA Polymerase III Transcriptional Pause at Terminator Sequence"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 73980,
+          "displayName": "RNA Polymerase III Transcription Termination",
+          "stId": "R-HSA-73980",
+          "stIdVersion": "R-HSA-73980.5",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "RNA Polymerase III Transcription Termination"
+          ],
+          "releaseDate": "2004-07-06",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2021-09-15",
+          "hasEvent": [
+            113449,
+            {
+              "dbId": 113454,
+              "displayName": "RNA Polymerase III Termination and release of transcribed RNA",
+              "stId": "R-HSA-113454",
+              "stIdVersion": "R-HSA-113454.7",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "RNA Polymerase III Termination and release of transcribed RNA"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                73980
+              ],
+              "category": "dissociation",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    113454
+  ]
+}

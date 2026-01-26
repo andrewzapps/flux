@@ -1,0 +1,1133 @@
+{
+  "pathway_id": "R-HSA-202427",
+  "details": {
+    "dbId": 202427,
+    "displayName": "Phosphorylation of CD3 and TCR zeta chains",
+    "stId": "R-HSA-202427",
+    "stIdVersion": "R-HSA-202427.8",
+    "created": {
+      "dbId": 202429,
+      "displayName": "Garapati, P V, 2007-10-29 14:53:34",
+      "dateTime": "2007-10-29 18:53:34",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 12838712,
+      "displayName": "Weiser, Joel, 2025-10-24",
+      "dateTime": "2025-10-24 18:04:13",
+      "note": "BioModels reference database creation",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "Phosphorylation of CD3 and TCR zeta chains"
+    ],
+    "releaseDate": "2008-03-12",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 211006,
+        "displayName": "Rudd, C.E., de Bono, B, Garapati, P V, 2008-01-24 15:53:10",
+        "dateTime": "2008-01-24 20:53:10",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "crossReference": [
+      {
+        "dbId": 12838768,
+        "displayName": "BioModels Database:BIOMD0000000724",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000724",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000724",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 876,
+        "displayName": "plasma membrane",
+        "accession": "0005886",
+        "databaseName": "GO",
+        "definition": "The membrane surrounding a cell that separates the cell from its external environment. It consists of a phospholipid bilayer and associated proteins.",
+        "name": "plasma membrane",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005886",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 202403,
+        "displayName": "TCR signaling",
+        "stId": "R-HSA-202403",
+        "stIdVersion": "R-HSA-202403.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "TCR signaling"
+        ],
+        "releaseDate": "2008-03-12",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 202588,
+            "displayName": "T cell antigen-receptor signal transduction",
+            "title": "T cell antigen-receptor signal transduction",
+            "journal": "Curr Opin Immunol",
+            "pages": "242-8",
+            "pubMedIdentifier": 10375551,
+            "volume": 11,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10375551",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 212482,
+            "displayName": "Adaptors and molecular scaffolds in immune cell signaling",
+            "title": "Adaptors and molecular scaffolds in immune cell signaling",
+            "journal": "Cell",
+            "pages": "5-8",
+            "pubMedIdentifier": 9989491,
+            "volume": 96,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9989491",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 212481,
+            "displayName": "Unifying concepts in CD28, ICOS and CTLA4 co-receptor signalling",
+            "title": "Unifying concepts in CD28, ICOS and CTLA4 co-receptor signalling",
+            "journal": "Nat Rev Immunol",
+            "pages": "544-56",
+            "pubMedIdentifier": 12876557,
+            "volume": 3,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12876557",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/react_12526.1",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2023-03-29",
+        "hasEvent": [
+          202427
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "figure": [
+      {
+        "dbId": 9689489,
+        "displayName": "/figures/static/R-HSA-202427.svg",
+        "url": "/figures/static/R-HSA-202427.svg",
+        "className": "Figure",
+        "schemaClass": "Figure"
+      }
+    ],
+    "literatureReference": [
+      202588
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10087325,
+        "displayName": "Phosphorylation of CD3 and TCR zeta chains",
+        "stId": "R-MMU-202427",
+        "stIdVersion": "R-MMU-202427.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Phosphorylation of CD3 and TCR zeta chains"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          202427
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10802036,
+        "displayName": "Phosphorylation of CD3 and TCR zeta chains",
+        "stId": "R-GGA-202427",
+        "stIdVersion": "R-GGA-202427.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Phosphorylation of CD3 and TCR zeta chains"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          202427
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10705831,
+        "displayName": "Phosphorylation of CD3 and TCR zeta chains",
+        "stId": "R-XTR-202427",
+        "stIdVersion": "R-XTR-202427.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Phosphorylation of CD3 and TCR zeta chains"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          202427
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10625521,
+        "displayName": "Phosphorylation of CD3 and TCR zeta chains",
+        "stId": "R-DRE-202427",
+        "stIdVersion": "R-DRE-202427.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Phosphorylation of CD3 and TCR zeta chains"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          202427
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10534222,
+        "displayName": "Phosphorylation of CD3 and TCR zeta chains",
+        "stId": "R-SSC-202427",
+        "stIdVersion": "R-SSC-202427.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Phosphorylation of CD3 and TCR zeta chains"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          202427
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10422161,
+        "displayName": "Phosphorylation of CD3 and TCR zeta chains",
+        "stId": "R-BTA-202427",
+        "stIdVersion": "R-BTA-202427.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Phosphorylation of CD3 and TCR zeta chains"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          202427
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10308678,
+        "displayName": "Phosphorylation of CD3 and TCR zeta chains",
+        "stId": "R-CFA-202427",
+        "stIdVersion": "R-CFA-202427.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Phosphorylation of CD3 and TCR zeta chains"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          202427
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10202737,
+        "displayName": "Phosphorylation of CD3 and TCR zeta chains",
+        "stId": "R-RNO-202427",
+        "stIdVersion": "R-RNO-202427.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Phosphorylation of CD3 and TCR zeta chains"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          202427
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 214481,
+        "displayName": "Trowsdale, J, 2008-02-26 12:02:59",
+        "dateTime": "2008-02-26 17:02:59",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "revised": [
+      {
+        "dbId": 8870542,
+        "displayName": "Bottini, Nunzio, 2016-05-10",
+        "dateTime": "2016-05-10 20:16:52",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 8870543,
+        "displayName": "Stanford, Stephanie, 2016-05-10",
+        "dateTime": "2016-05-10 20:26:02",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 202646,
+        "displayName": "Prior to T cell receptor (TCR) stimulation, CD4/CD8 associat...",
+        "text": "Prior to T cell receptor (TCR) stimulation, CD4/CD8 associated LCK remains seperated from the TCR and is maintained in an inactive state by the action of CSK. PAG bound CSK phosphorylates the negative regulatory tyrosine of LCK and inactivates the LCK kinase domain (step 1). CSK also inhibits PTPN22 by sequestering it via binding (step 2).\r Upon TCR stimulation, CSK dissociates from PAG1 (step 3) and PTPN22 (step4) and is unable to inhibit LCK. Furthermore, LCK becomes activated via PTPRC-mediated dephosphorylation of negative regulatory tyrosine residues (step 5). CD4/CD8 binds MHCII receptor in APC and the associated LCK co-localizes with the TCR. \r LCK is further activated by trans-autophosphorylation on the tyrosine residue on its activation loop (step 6). Active LCK further phosphorylates the tyrosine residues on CD3 chains. The signal-transducing CD3 delta/epsilon/gamma and TCR zeta chains contain a critical signaling motif known as the immunoreceptor tyrosine-based activation motif (ITAM). The two critical tyrosines of each ITAM motif are phosphorylated by LCK (step 7).",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9784462,
+        "displayName": "Update Tracker - [Pathway:202427] Phosphorylation of CD3 and TCR zeta chains - v54:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          202427
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9775910,
+        "displayName": "Update Tracker - [Pathway:202427] Phosphorylation of CD3 and TCR zeta chains - v78:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          202427
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9791175,
+        "displayName": "Update Tracker - [Pathway:202427] Phosphorylation of CD3 and TCR zeta chains - v32:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          202427
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9789083,
+        "displayName": "Update Tracker - [Pathway:202427] Phosphorylation of CD3 and TCR zeta chains - v38:[addLiteratureReference]",
+        "action": [
+          "addLiteratureReference"
+        ],
+        "updatedInstance": [
+          202427
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9777073,
+        "displayName": "Update Tracker - [Pathway:202427] Phosphorylation of CD3 and TCR zeta chains - v73:[modifyText]",
+        "action": [
+          "modifyText"
+        ],
+        "updatedInstance": [
+          202427
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9783181,
+        "displayName": "Update Tracker - [Pathway:202427] Phosphorylation of CD3 and TCR zeta chains - v57:[addHasEvent]",
+        "action": [
+          "addHasEvent"
+        ],
+        "updatedInstance": [
+          202427
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2021-09-15",
+    "hasEvent": [
+      {
+        "dbId": 203774,
+        "displayName": "Interaction of Csk with PAG",
+        "stId": "R-HSA-203774",
+        "stIdVersion": "R-HSA-203774.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Interaction of Csk with PAG"
+        ],
+        "releaseDate": "2008-03-12",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          202427
+        ],
+        "literatureReference": [
+          {
+            "dbId": 204109,
+            "displayName": "The activation of Csk by CD4 interferes with TCR-mediated activatory signaling",
+            "title": "The activation of Csk by CD4 interferes with TCR-mediated activatory signaling",
+            "journal": "Eur J Immunol",
+            "pages": "2609-18",
+            "pubMedIdentifier": 12938237,
+            "volume": 33,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12938237",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 204096,
+            "displayName": "Phosphoprotein associated with glycosphingolipid-enriched microdomains (PAG), a novel ubiquitously expressed transmembrane adaptor protein, binds the protein tyrosine kinase csk and is involved in regulation of T cell activation",
+            "title": "Phosphoprotein associated with glycosphingolipid-enriched microdomains (PAG), a novel ubiquitously expressed transmembrane adaptor protein, binds the protein tyrosine kinase csk and is involved in regulation of T cell activation",
+            "journal": "J Exp Med",
+            "pages": "1591-604",
+            "pubMedIdentifier": 10790433,
+            "volume": 191,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10790433",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 202233,
+        "displayName": "Inactivation of Lck by Csk",
+        "stId": "R-HSA-202233",
+        "stIdVersion": "R-HSA-202233.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Inactivation of Lck by Csk"
+        ],
+        "releaseDate": "2008-03-12",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          202427
+        ],
+        "literatureReference": [
+          {
+            "dbId": 202415,
+            "displayName": "Function of the Src-family kinases, Lck and Fyn, in T-cell development and activation",
+            "title": "Function of the Src-family kinases, Lck and Fyn, in T-cell development and activation",
+            "journal": "Oncogene",
+            "pages": "7990-8000",
+            "pubMedIdentifier": 15489916,
+            "volume": 23,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15489916",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 202290,
+            "displayName": "Structure and regulation of Src family kinases",
+            "title": "Structure and regulation of Src family kinases",
+            "journal": "Oncogene",
+            "pages": "7918-27",
+            "pubMedIdentifier": 15489910,
+            "volume": 23,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15489910",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "regulatedBy": [
+          {
+            "dbId": 6785250,
+            "displayName": "Negative regulation by 'CD45,CD148 [plasma membrane]'",
+            "stId": "R-HSA-6785250",
+            "stIdVersion": "R-HSA-6785250.1",
+            "regulatedEntity": [
+              202233
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 202214,
+        "displayName": "Dephosphorylation of Lck-pY505 by CD45",
+        "stId": "R-HSA-202214",
+        "stIdVersion": "R-HSA-202214.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Dephosphorylation of Lck-pY505 by CD45"
+        ],
+        "releaseDate": "2008-03-12",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          202427
+        ],
+        "literatureReference": [
+          {
+            "dbId": 6785272,
+            "displayName": "CD45-Csk phosphatase-kinase titration uncouples basal and inducible T cell receptor signaling during thymic development",
+            "title": "CD45-Csk phosphatase-kinase titration uncouples basal and inducible T cell receptor signaling during thymic development",
+            "journal": "Immunity",
+            "pages": "342-54",
+            "pubMedIdentifier": 20346773,
+            "volume": 32,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20346773",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 6785262,
+            "displayName": "Regulation of Src family kinases involved in T cell receptor signaling by protein-tyrosine phosphatase CD148",
+            "title": "Regulation of Src family kinases involved in T cell receptor signaling by protein-tyrosine phosphatase CD148",
+            "journal": "J. Biol. Chem.",
+            "pages": "22101-12",
+            "pubMedIdentifier": 21543337,
+            "volume": 286,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21543337",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 202347,
+            "displayName": "Adapters in lymphocyte signaling",
+            "title": "Adapters in lymphocyte signaling",
+            "journal": "J Clin Invest",
+            "pages": "301-9",
+            "pubMedIdentifier": 11827988,
+            "volume": 109,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11827988",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 6785299,
+            "displayName": "Expression of CD45 alters phosphorylation of the lck-encoded tyrosine protein kinase in murine lymphoma T-cell lines",
+            "title": "Expression of CD45 alters phosphorylation of the lck-encoded tyrosine protein kinase in murine lymphoma T-cell lines",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "8959-63",
+            "pubMedIdentifier": 2530588,
+            "volume": 86,
+            "year": 1989,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/2530588",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 6785301,
+            "displayName": "The large ectodomains of CD45 and CD148 regulate their segregation from and inhibition of ligated T-cell receptor",
+            "title": "The large ectodomains of CD45 and CD148 regulate their segregation from and inhibition of ligated T-cell receptor",
+            "journal": "Blood",
+            "pages": "4295-302",
+            "pubMedIdentifier": 23580664,
+            "volume": 121,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23580664",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 202291,
+        "displayName": "Activation of Lck",
+        "stId": "R-HSA-202291",
+        "stIdVersion": "R-HSA-202291.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Activation of Lck"
+        ],
+        "releaseDate": "2008-03-12",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          202427
+        ],
+        "literatureReference": [
+          202415
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 8855375,
+        "displayName": "PTPN22 dissociates from CSK",
+        "stId": "R-HSA-8855375",
+        "stIdVersion": "R-HSA-8855375.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "PTPN22 dissociates from CSK"
+        ],
+        "releaseDate": "2016-06-15",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          202427
+        ],
+        "literatureReference": [
+          {
+            "dbId": 8855345,
+            "displayName": "LYP inhibits T-cell activation when dissociated from CSK",
+            "title": "LYP inhibits T-cell activation when dissociated from CSK",
+            "journal": "Nat. Chem. Biol.",
+            "pages": "437-46",
+            "pubMedIdentifier": 22426112,
+            "volume": 8,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22426112",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "dissociation",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 8852200,
+        "displayName": "Inactivation of LCK by PTPN22",
+        "stId": "R-HSA-8852200",
+        "stIdVersion": "R-HSA-8852200.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Inactivation of LCK by PTPN22",
+          "Inactivation of LCK by LYP"
+        ],
+        "releaseDate": "2016-06-15",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          202427
+        ],
+        "literatureReference": [
+          8855345,
+          {
+            "dbId": 8855363,
+            "displayName": "Identification of substrates of human protein-tyrosine phosphatase PTPN22",
+            "title": "Identification of substrates of human protein-tyrosine phosphatase PTPN22",
+            "journal": "J. Biol. Chem.",
+            "pages": "11002-10",
+            "pubMedIdentifier": 16461343,
+            "volume": 281,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16461343",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 202165,
+        "displayName": "Phosphorylation of ITAM motifs in CD3 complexes",
+        "stId": "R-HSA-202165",
+        "stIdVersion": "R-HSA-202165.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Phosphorylation of ITAM motifs in CD3 complexes"
+        ],
+        "releaseDate": "2008-03-12",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          202427
+        ],
+        "literatureReference": [
+          {
+            "dbId": 202217,
+            "displayName": "T cell receptor signaling: beyond complex complexes",
+            "title": "T cell receptor signaling: beyond complex complexes",
+            "journal": "J Biol Chem",
+            "pages": "28827-30",
+            "pubMedIdentifier": 15084594,
+            "volume": 279,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15084594",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 212485,
+            "displayName": "T-cell signalling and immune system disorders",
+            "title": "T-cell signalling and immune system disorders",
+            "journal": "Expert Rev Mol Med",
+            "pages": "1-29",
+            "pubMedIdentifier": 16364187,
+            "volume": 7,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16364187",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": [
+    {
+      "dbId": 202291,
+      "displayName": "Activation of Lck",
+      "stId": "R-HSA-202291",
+      "stIdVersion": "R-HSA-202291.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Activation of Lck"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 202427,
+          "displayName": "Phosphorylation of CD3 and TCR zeta chains",
+          "stId": "R-HSA-202427",
+          "stIdVersion": "R-HSA-202427.8",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "Phosphorylation of CD3 and TCR zeta chains"
+          ],
+          "releaseDate": "2008-03-12",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2021-09-15",
+          "hasEvent": [
+            {
+              "dbId": 203774,
+              "displayName": "Interaction of Csk with PAG",
+              "stId": "R-HSA-203774",
+              "stIdVersion": "R-HSA-203774.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Interaction of Csk with PAG"
+              ],
+              "releaseDate": "2008-03-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                202427
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 202233,
+              "displayName": "Inactivation of Lck by Csk",
+              "stId": "R-HSA-202233",
+              "stIdVersion": "R-HSA-202233.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Inactivation of Lck by Csk"
+              ],
+              "releaseDate": "2008-03-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                202427
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 202214,
+              "displayName": "Dephosphorylation of Lck-pY505 by CD45",
+              "stId": "R-HSA-202214",
+              "stIdVersion": "R-HSA-202214.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Dephosphorylation of Lck-pY505 by CD45"
+              ],
+              "releaseDate": "2008-03-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                202427
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            202291,
+            {
+              "dbId": 8855375,
+              "displayName": "PTPN22 dissociates from CSK",
+              "stId": "R-HSA-8855375",
+              "stIdVersion": "R-HSA-8855375.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "PTPN22 dissociates from CSK"
+              ],
+              "releaseDate": "2016-06-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                202427
+              ],
+              "isChimeric": false,
+              "category": "dissociation",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 8852200,
+              "displayName": "Inactivation of LCK by PTPN22",
+              "stId": "R-HSA-8852200",
+              "stIdVersion": "R-HSA-8852200.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Inactivation of LCK by PTPN22",
+                "Inactivation of LCK by LYP"
+              ],
+              "releaseDate": "2016-06-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                202427
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 202165,
+              "displayName": "Phosphorylation of ITAM motifs in CD3 complexes",
+              "stId": "R-HSA-202165",
+              "stIdVersion": "R-HSA-202165.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Phosphorylation of ITAM motifs in CD3 complexes"
+              ],
+              "releaseDate": "2008-03-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                202427
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    202214,
+    202165,
+    8855375,
+    202233,
+    203774,
+    8852200
+  ]
+}

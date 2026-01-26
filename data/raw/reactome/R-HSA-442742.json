@@ -1112,5 +1112,202 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 442982,
+      "displayName": "Ras activation upon Ca2+ influx through NMDA receptor",
+      "stId": "R-HSA-442982",
+      "stIdVersion": "R-HSA-442982.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "Ras activation upon Ca2+ influx through NMDA receptor"
+      ],
+      "releaseDate": "2009-12-15",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 442742,
+          "displayName": "CREB1 phosphorylation through NMDA receptor-mediated activation of RAS signaling",
+          "stId": "R-HSA-442742",
+          "stIdVersion": "R-HSA-442742.5",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 3,
+          "name": [
+            "CREB1 phosphorylation through NMDA receptor-mediated activation of RAS signaling"
+          ],
+          "releaseDate": "2009-12-15",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2023-03-29",
+          "hasEvent": [
+            442982,
+            {
+              "dbId": 444257,
+              "displayName": "RSK activation",
+              "stId": "R-HSA-444257",
+              "stIdVersion": "R-HSA-444257.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "RSK activation"
+              ],
+              "releaseDate": "2009-12-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                442742
+              ],
+              "hasDiagram": false,
+              "hasEHLD": false,
+              "lastUpdatedDate": "2018-12-13",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            },
+            {
+              "dbId": 442724,
+              "displayName": "Phosphorylation of CREB1 by ribosomal protein S6 kinases (RSKs)",
+              "stId": "R-HSA-442724",
+              "stIdVersion": "R-HSA-442724.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Phosphorylation of CREB1 by ribosomal protein S6 kinases (RSKs)"
+              ],
+              "releaseDate": "2009-12-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                442742
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2018-12-13",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 442732,
+      "displayName": "NMDA-activated RASGRF1 activates RAS",
+      "stId": "R-HSA-442732",
+      "stIdVersion": "R-HSA-442732.4",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "NMDA-activated RASGRF1 activates RAS"
+      ],
+      "releaseDate": "2009-12-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 442760,
+      "displayName": "Activation of RasGRF",
+      "stId": "R-HSA-442760",
+      "stIdVersion": "R-HSA-442760.5",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Activation of RasGRF"
+      ],
+      "releaseDate": "2009-12-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    442724,
+    444257,
+    {
+      "dbId": 9619843,
+      "displayName": "ERKs phosphorylate RSKs",
+      "stId": "R-HSA-9619843",
+      "stIdVersion": "R-HSA-9619843.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "ERKs phosphorylate RSKs"
+      ],
+      "releaseDate": "2009-12-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9029434,
+      "displayName": "p-S363,S380,T573 RS6K translocates to the nucleus",
+      "stId": "R-HSA-9029434",
+      "stIdVersion": "R-HSA-9029434.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "p-S363,S380,T573 RS6K translocates to the nucleus"
+      ],
+      "releaseDate": "2018-03-21",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 442739,
+      "displayName": "PDPK1 phosphorylates RSKs",
+      "stId": "R-HSA-442739",
+      "stIdVersion": "R-HSA-442739.4",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PDPK1 phosphorylates RSKs"
+      ],
+      "releaseDate": "2009-12-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9620004,
+      "displayName": "RSKs autophosphorylate",
+      "stId": "R-HSA-9620004",
+      "stIdVersion": "R-HSA-9620004.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "RSKs autophosphorylate"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    }
+  ]
 }

@@ -434,5 +434,47 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 9912480,
+      "displayName": "BCKDK loss-of-function mutations do not phosphorylate BCKDH",
+      "stId": "R-HSA-9912480",
+      "stIdVersion": "R-HSA-9912480.1",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "BCKDK loss-of-function mutations do not phosphorylate BCKDH"
+      ],
+      "releaseDate": "2024-09-11",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 9912481,
+          "displayName": "Branched-chain ketoacid dehydrogenase kinase deficiency",
+          "stId": "R-HSA-9912481",
+          "stIdVersion": "R-HSA-9912481.1",
+          "isInDisease": true,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "Branched-chain ketoacid dehydrogenase kinase deficiency"
+          ],
+          "releaseDate": "2024-09-11",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": true,
+          "hasEHLD": false,
+          "hasEvent": [
+            9912480
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "FailedReaction"
+    }
+  ]
 }

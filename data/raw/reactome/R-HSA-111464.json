@@ -1,0 +1,874 @@
+{
+  "pathway_id": "R-HSA-111464",
+  "details": {
+    "dbId": 111464,
+    "displayName": "SMAC(DIABLO)-mediated dissociation of IAP:caspase complexes ",
+    "stId": "R-HSA-111464",
+    "stIdVersion": "R-HSA-111464.5",
+    "created": {
+      "dbId": 111451,
+      "displayName": "Alnemri, E, 2004-02-17 00:23:30",
+      "dateTime": "2004-02-17 05:23:30",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 12838712,
+      "displayName": "Weiser, Joel, 2025-10-24",
+      "dateTime": "2025-10-24 18:04:13",
+      "note": "BioModels reference database creation",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "SMAC(DIABLO)-mediated dissociation of IAP:caspase complexes "
+    ],
+    "releaseDate": "2004-10-27",
+    "speciesName": "Homo sapiens",
+    "crossReference": [
+      {
+        "dbId": 12838760,
+        "displayName": "BioModels Database:BIOMD0000000407",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000407",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000407",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838758,
+        "displayName": "BioModels Database:BIOMD0000000220",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000220",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000220",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838864,
+        "displayName": "BioModels Database:BIOMD0000000256",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000256",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000256",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 70101,
+        "displayName": "cytosol",
+        "accession": "0005829",
+        "databaseName": "GO",
+        "definition": "The part of the cytoplasm that does not contain organelles but which does contain other particulate matter, such as protein complexes.",
+        "name": "cytosol",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005829",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 9627414,
+        "displayName": "Shamovsky, Veronica, 2018-11-02",
+        "dateTime": "2018-11-02 05:38:07",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 111469,
+        "displayName": "SMAC, XIAP-regulated apoptotic response",
+        "stId": "R-HSA-111469",
+        "stIdVersion": "R-HSA-111469.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "SMAC, XIAP-regulated apoptotic response"
+        ],
+        "releaseDate": "2004-10-27",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12838760,
+          12838758,
+          12838864
+        ],
+        "literatureReference": [
+          {
+            "dbId": 140365,
+            "displayName": "Toxic proteins released from mitochondria in cell death",
+            "title": "Toxic proteins released from mitochondria in cell death",
+            "journal": "Oncogene",
+            "pages": "2861-74",
+            "pubMedIdentifier": 15077149,
+            "volume": 23,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15077149",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2018-12-13",
+        "hasEvent": [
+          111464
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "precedingEvent": [
+      {
+        "dbId": 111463,
+        "displayName": "SMAC (DIABLO) binds to IAPs ",
+        "stId": "R-HSA-111463",
+        "stIdVersion": "R-HSA-111463.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "SMAC (DIABLO) binds to IAPs "
+        ],
+        "releaseDate": "2004-10-27",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12838760,
+          12838758,
+          12838864
+        ],
+        "followingEvent": [
+          111464
+        ],
+        "literatureReference": [
+          {
+            "dbId": 140369,
+            "displayName": "IAP proteins: blocking the road to death's door",
+            "title": "IAP proteins: blocking the road to death's door",
+            "journal": "Nat Rev Mol Cell Biol",
+            "pages": "401-10",
+            "pubMedIdentifier": 12042762,
+            "volume": 3,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12042762",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2018-12-13",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "literatureReference": [
+      140369
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10801276,
+        "displayName": "SMAC(DIABLO)-mediated dissociation of IAP:caspase complexes ",
+        "stId": "R-GGA-111464",
+        "stIdVersion": "R-GGA-111464.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "SMAC(DIABLO)-mediated dissociation of IAP:caspase complexes "
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          111464
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10624819,
+        "displayName": "SMAC(DIABLO)-mediated dissociation of IAP:caspase complexes ",
+        "stId": "R-DRE-111464",
+        "stIdVersion": "R-DRE-111464.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "SMAC(DIABLO)-mediated dissociation of IAP:caspase complexes "
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          111464
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10533500,
+        "displayName": "SMAC(DIABLO)-mediated dissociation of IAP:caspase complexes ",
+        "stId": "R-SSC-111464",
+        "stIdVersion": "R-SSC-111464.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "SMAC(DIABLO)-mediated dissociation of IAP:caspase complexes "
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          111464
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10421411,
+        "displayName": "SMAC(DIABLO)-mediated dissociation of IAP:caspase complexes ",
+        "stId": "R-BTA-111464",
+        "stIdVersion": "R-BTA-111464.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "SMAC(DIABLO)-mediated dissociation of IAP:caspase complexes "
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          111464
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10307944,
+        "displayName": "SMAC(DIABLO)-mediated dissociation of IAP:caspase complexes ",
+        "stId": "R-CFA-111464",
+        "stIdVersion": "R-CFA-111464.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "SMAC(DIABLO)-mediated dissociation of IAP:caspase complexes "
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          111464
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10201963,
+        "displayName": "SMAC(DIABLO)-mediated dissociation of IAP:caspase complexes ",
+        "stId": "R-RNO-111464",
+        "stIdVersion": "R-RNO-111464.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "SMAC(DIABLO)-mediated dissociation of IAP:caspase complexes "
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          111464
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10086555,
+        "displayName": "SMAC(DIABLO)-mediated dissociation of IAP:caspase complexes ",
+        "stId": "R-MMU-111464",
+        "stIdVersion": "R-MMU-111464.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "SMAC(DIABLO)-mediated dissociation of IAP:caspase complexes "
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          111464
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 9038528,
+        "displayName": "Matthews, Lisa, 2018-03-02",
+        "dateTime": "2018-03-02 23:23:02",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 212971,
+        "displayName": "Second mitochondria derived activator of caspase/direct inhi...",
+        "text": "Second mitochondria derived activator of caspase/direct inhibitor of apoptosis binding protein with low pI (SMAC, also known as DIABLO) regulates XIAP function and potentiates caspase-3, -7 and -9 activity by disrupting the interaction of caspases with XIAP. Residues 56-59 of SMAC (DIABLO) are homologous to the amino-terminal motif that is used by caspase-9 (CASP9) to bind to the BIR3 domain of XIAP. SMAC (DIABLO) competes with CASP9 for binding to BIR3 domain of XIAP promoting the release of XIAP from the CASP9:apoptosome complex (Srinivasula SM et al. 2001; Salvesen et al. 2002). The binding of SMAC to the BIR2 and BIR3 regions of XIAP creates a steric hindrance that is essential for preventing binding of XIAP linker region with effector caspases CASP3 and CASP7 thus achieving neutralization of XIAP inhibition. The strong affinity for XIAP allows SMAC (DIABLO) to displace caspase-3, -7 from the XIAP:caspase complexes (Wu G et al. 2000; Chai J et al. 2001; Huang Y et al. 2003; Abhari BA & Davoodi J 2008).",
+        "literatureReference": [
+          140369,
+          {
+            "dbId": 9627437,
+            "displayName": "Structural basis of IAP recognition by Smac/DIABLO",
+            "title": "Structural basis of IAP recognition by Smac/DIABLO",
+            "journal": "Nature",
+            "pages": "1008-12",
+            "pubMedIdentifier": 11140638,
+            "volume": 408,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11140638",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9627083,
+            "displayName": "A conserved XIAP-interaction motif in caspase-9 and Smac/DIABLO regulates caspase activity and apoptosis",
+            "title": "A conserved XIAP-interaction motif in caspase-9 and Smac/DIABLO regulates caspase activity and apoptosis",
+            "journal": "Nature",
+            "pages": "112-6",
+            "pubMedIdentifier": 11242052,
+            "volume": 410,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11242052",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9627061,
+            "displayName": "Structural and biochemical basis of apoptotic activation by Smac/DIABLO",
+            "title": "Structural and biochemical basis of apoptotic activation by Smac/DIABLO",
+            "journal": "Nature",
+            "pages": "855-62",
+            "pubMedIdentifier": 10972280,
+            "volume": 406,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10972280",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 6804352,
+            "displayName": "A mechanistic insight into SMAC peptide interference with XIAP-Bir2 inhibition of executioner caspases",
+            "title": "A mechanistic insight into SMAC peptide interference with XIAP-Bir2 inhibition of executioner caspases",
+            "journal": "J. Mol. Biol.",
+            "pages": "645-54",
+            "pubMedIdentifier": 18619610,
+            "volume": 381,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18619610",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9627380,
+            "displayName": "Structural basis of caspase-7 inhibition by XIAP",
+            "title": "Structural basis of caspase-7 inhibition by XIAP",
+            "journal": "Cell",
+            "pages": "769-80",
+            "pubMedIdentifier": 11257230,
+            "volume": 104,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11257230",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9627409,
+            "displayName": "Requirement of both the second and third BIR domains for the relief of X-linked inhibitor of apoptosis protein (XIAP)-mediated caspase inhibition by Smac",
+            "title": "Requirement of both the second and third BIR domains for the relief of X-linked inhibitor of apoptosis protein (XIAP)-mediated caspase inhibition by Smac",
+            "journal": "J. Biol. Chem.",
+            "pages": "49517-22",
+            "pubMedIdentifier": 14512414,
+            "volume": 278,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14512414",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9783965,
+        "displayName": "Update Tracker - [Pathway:111464] SMAC(DIABLO)-mediated dissociation of IAP:caspase complexes  - v55:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          111464
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9778747,
+        "displayName": "Update Tracker - [Pathway:111464] SMAC(DIABLO)-mediated dissociation of IAP:caspase complexes  - v67:[modifyText, updateContainedRLE]",
+        "action": [
+          "modifyText",
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          111464
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9792047,
+        "displayName": "Update Tracker - [Pathway:111464] SMAC(DIABLO)-mediated dissociation of IAP:caspase complexes  - v24:[addSummation]",
+        "action": [
+          "addSummation"
+        ],
+        "updatedInstance": [
+          111464
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9789322,
+        "displayName": "Update Tracker - [Pathway:111464] SMAC(DIABLO)-mediated dissociation of IAP:caspase complexes  - v38:[addLiteratureReference]",
+        "action": [
+          "addLiteratureReference"
+        ],
+        "updatedInstance": [
+          111464
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9789758,
+        "displayName": "Update Tracker - [Pathway:111464] SMAC(DIABLO)-mediated dissociation of IAP:caspase complexes  - v37:[modifyText]",
+        "action": [
+          "modifyText"
+        ],
+        "updatedInstance": [
+          111464
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9786402,
+        "displayName": "Update Tracker - [Pathway:111464] SMAC(DIABLO)-mediated dissociation of IAP:caspase complexes  - v49:[modifyText]",
+        "action": [
+          "modifyText"
+        ],
+        "updatedInstance": [
+          111464
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9787794,
+        "displayName": "Update Tracker - [Pathway:111464] SMAC(DIABLO)-mediated dissociation of IAP:caspase complexes  - v44:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          111464
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2018-12-13",
+    "hasEvent": [
+      {
+        "dbId": 114419,
+        "displayName": "Dissociation of Caspase-3 from DIABLO:XIAP:Caspase-3",
+        "stId": "R-HSA-114419",
+        "stIdVersion": "R-HSA-114419.5",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "Dissociation of Caspase-3 from DIABLO:XIAP:Caspase-3"
+        ],
+        "releaseDate": "2004-10-27",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          111464
+        ],
+        "literatureReference": [
+          {
+            "dbId": 3148619,
+            "displayName": "XIAP-mediated caspase inhibition in Hodgkin's lymphoma-derived B cells",
+            "title": "XIAP-mediated caspase inhibition in Hodgkin's lymphoma-derived B cells",
+            "journal": "J. Exp. Med.",
+            "pages": "341-7",
+            "pubMedIdentifier": 12874265,
+            "volume": 198,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12874265",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "dissociation",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 114392,
+        "displayName": "Dissociation of Caspase-7 from DIABLO:XIAP:Caspase-7",
+        "stId": "R-HSA-114392",
+        "stIdVersion": "R-HSA-114392.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Dissociation of Caspase-7 from DIABLO:XIAP:Caspase-7"
+        ],
+        "releaseDate": "2004-10-27",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          111464
+        ],
+        "literatureReference": [
+          {
+            "dbId": 114476,
+            "displayName": "Structural basis of caspase inhibition by XIAP: differential roles of the linker versus the BIR domain",
+            "title": "Structural basis of caspase inhibition by XIAP: differential roles of the linker versus the BIR domain",
+            "journal": "Cell",
+            "pages": "781-90",
+            "pubMedIdentifier": 11257231,
+            "volume": 104,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11257231",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "dissociation",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 114440,
+        "displayName": "Dissociation of DIABLO:XIAP from the apoptosome complex",
+        "stId": "R-HSA-114440",
+        "stIdVersion": "R-HSA-114440.4",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "Dissociation of DIABLO:XIAP from the apoptosome complex"
+        ],
+        "releaseDate": "2004-10-27",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          111464
+        ],
+        "literatureReference": [
+          {
+            "dbId": 3148617,
+            "displayName": "Smac, a mitochondrial protein that promotes cytochrome c-dependent caspase activation by eliminating IAP inhibition",
+            "title": "Smac, a mitochondrial protein that promotes cytochrome c-dependent caspase activation by eliminating IAP inhibition",
+            "journal": "Cell",
+            "pages": "33-42",
+            "pubMedIdentifier": 10929711,
+            "volume": 102,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10929711",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "dissociation",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": [
+    {
+      "dbId": 114419,
+      "displayName": "Dissociation of Caspase-3 from DIABLO:XIAP:Caspase-3",
+      "stId": "R-HSA-114419",
+      "stIdVersion": "R-HSA-114419.5",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Dissociation of Caspase-3 from DIABLO:XIAP:Caspase-3"
+      ],
+      "releaseDate": "2004-10-27",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 111464,
+          "displayName": "SMAC(DIABLO)-mediated dissociation of IAP:caspase complexes ",
+          "stId": "R-HSA-111464",
+          "stIdVersion": "R-HSA-111464.5",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "SMAC(DIABLO)-mediated dissociation of IAP:caspase complexes "
+          ],
+          "releaseDate": "2004-10-27",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2018-12-13",
+          "hasEvent": [
+            114419,
+            {
+              "dbId": 114392,
+              "displayName": "Dissociation of Caspase-7 from DIABLO:XIAP:Caspase-7",
+              "stId": "R-HSA-114392",
+              "stIdVersion": "R-HSA-114392.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Dissociation of Caspase-7 from DIABLO:XIAP:Caspase-7"
+              ],
+              "releaseDate": "2004-10-27",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                111464
+              ],
+              "category": "dissociation",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 114440,
+              "displayName": "Dissociation of DIABLO:XIAP from the apoptosome complex",
+              "stId": "R-HSA-114440",
+              "stIdVersion": "R-HSA-114440.4",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "Dissociation of DIABLO:XIAP from the apoptosome complex"
+              ],
+              "releaseDate": "2004-10-27",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                111464
+              ],
+              "category": "dissociation",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "category": "dissociation",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    114392,
+    114440
+  ]
+}

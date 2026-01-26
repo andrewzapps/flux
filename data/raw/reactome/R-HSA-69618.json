@@ -1,0 +1,1193 @@
+{
+  "pathway_id": "R-HSA-69618",
+  "details": {
+    "dbId": 69618,
+    "displayName": "Mitotic Spindle Checkpoint",
+    "stId": "R-HSA-69618",
+    "stIdVersion": "R-HSA-69618.4",
+    "created": {
+      "dbId": 143430,
+      "displayName": "Yen, T, 2004-05-05 00:00:00",
+      "dateTime": "2004-05-05 04:00:00",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 11054342,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 08:41:05",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 4,
+    "name": [
+      "Mitotic Spindle Checkpoint"
+    ],
+    "releaseDate": "2004-07-06",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      143430
+    ],
+    "compartment": [
+      {
+        "dbId": 70101,
+        "displayName": "cytosol",
+        "accession": "0005829",
+        "databaseName": "GO",
+        "definition": "The part of the cytoplasm that does not contain organelles but which does contain other particulate matter, such as protein complexes.",
+        "name": "cytosol",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005829",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 69620,
+        "displayName": "Cell Cycle Checkpoints",
+        "stId": "R-HSA-69620",
+        "stIdVersion": "R-HSA-69620.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 7,
+        "name": [
+          "Cell Cycle Checkpoints"
+        ],
+        "releaseDate": "2005-01-24",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 9944005,
+            "displayName": "The Hammer and the Dance of Cell Cycle Control",
+            "title": "The Hammer and the Dance of Cell Cycle Control",
+            "journal": "Trends Biochem Sci",
+            "pages": "301-314",
+            "pubMedIdentifier": 33279370,
+            "volume": 46,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33279370",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9944003,
+            "displayName": "Cell cycle checkpoints: the role and evaluation for early diagnosis of senescence, cardiovascular, cancer, and neurodegenerative diseases",
+            "title": "Cell cycle checkpoints: the role and evaluation for early diagnosis of senescence, cardiovascular, cancer, and neurodegenerative diseases",
+            "journal": "Amino Acids",
+            "pages": "359-71",
+            "pubMedIdentifier": 17136506,
+            "volume": 32,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17136506",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9944001,
+            "displayName": "Time-keeping and decision-making in the cell cycle",
+            "title": "Time-keeping and decision-making in the cell cycle",
+            "journal": "Interface Focus",
+            "pages": "20210075",
+            "pubMedIdentifier": 35860005,
+            "volume": 12,
+            "year": 2022,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/35860005",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9944000,
+            "displayName": "Cell cycle control, checkpoint mechanisms, and genotoxic stress",
+            "title": "Cell cycle control, checkpoint mechanisms, and genotoxic stress",
+            "journal": "Environ Health Perspect",
+            "pages": "5-24",
+            "pubMedIdentifier": 10229703,
+            "volume": 107,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10229703",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9943997,
+            "displayName": "Targeting DNA damage response pathways in cancer",
+            "title": "Targeting DNA damage response pathways in cancer",
+            "journal": "Nat Rev Cancer",
+            "pages": "78-94",
+            "pubMedIdentifier": 36471053,
+            "volume": 23,
+            "year": 2023,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/36471053",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9944008,
+            "displayName": "Cell Cycle Control: A System of Interlinking Oscillators",
+            "title": "Cell Cycle Control: A System of Interlinking Oscillators",
+            "journal": "Methods Mol Biol",
+            "pages": "3-19",
+            "pubMedIdentifier": 26254915,
+            "volume": 1342,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/26254915",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2017-06-22",
+        "hasEvent": [
+          69618
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "followingEvent": [
+      {
+        "dbId": 68881,
+        "displayName": "Mitotic Metaphase/Anaphase Transition",
+        "stId": "R-HSA-68881",
+        "stIdVersion": "R-HSA-68881.4",
+        "definition": "The onset of anaphase in mitosis, triggered by the destruction of mitotic cyclins. definition_",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Mitotic Metaphase/Anaphase Transition"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12838836,
+            "displayName": "BioModels Database:BIOMD0000000700",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000700",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000700",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838876,
+            "displayName": "BioModels Database:BIOMD0000000954",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000954",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000954",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "precedingEvent": [
+          69618
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2018-09-30",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 18633,
+      "displayName": "mitotic spindle assembly checkpoint signaling",
+      "accession": "0007094",
+      "databaseName": "GO",
+      "definition": "A mitotic cell cycle checkpoint that delays mitotic sister chromatid separation and consequently the mitotic metaphase/anaphase transition until the spindle is correctly assembled and chromosomes are attached to the spindle. Spindle assembly checkpoint signaling begins with the activated Mph family kinase, and results in the inhibition of the Anaphase Promoting Complex and its activator Sleepy/Cdc20 by the mitotic checkpoint complex (MCC).",
+      "name": "mitotic spindle assembly checkpoint signaling",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0007094",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 143454,
+        "displayName": "The mitotic checkpoint: a signaling pathway that allows a single unattached kinetochore to inhibit mitotic exit",
+        "title": "The mitotic checkpoint: a signaling pathway that allows a single unattached kinetochore to inhibit mitotic exit",
+        "journal": "Prog Cell Cycle Res",
+        "pages": "431-9",
+        "pubMedIdentifier": 14593737,
+        "volume": 5,
+        "year": 2003,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/14593737",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 143445,
+        "displayName": "The spindle checkpoint: structural insights into dynamic signalling",
+        "title": "The spindle checkpoint: structural insights into dynamic signalling",
+        "journal": "Nat Rev Mol Cell Biol",
+        "pages": "731-41",
+        "pubMedIdentifier": 12360190,
+        "volume": 3,
+        "year": 2002,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/12360190",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 11080845,
+        "displayName": "Mitotic Spindle Checkpoint",
+        "stId": "R-SCE-69618",
+        "stIdVersion": "R-SCE-69618.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Mitotic Spindle Checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          69618
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11052692,
+        "displayName": "Mitotic Spindle Checkpoint",
+        "stId": "R-SPO-69618",
+        "stIdVersion": "R-SPO-69618.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Mitotic Spindle Checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          69618
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11023626,
+        "displayName": "Mitotic Spindle Checkpoint",
+        "stId": "R-DDI-69618",
+        "stIdVersion": "R-DDI-69618.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Mitotic Spindle Checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          69618
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10968464,
+        "displayName": "Mitotic Spindle Checkpoint",
+        "stId": "R-CEL-69618",
+        "stIdVersion": "R-CEL-69618.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Mitotic Spindle Checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          69618
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10886083,
+        "displayName": "Mitotic Spindle Checkpoint",
+        "stId": "R-DME-69618",
+        "stIdVersion": "R-DME-69618.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Mitotic Spindle Checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          69618
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10801352,
+        "displayName": "Mitotic Spindle Checkpoint",
+        "stId": "R-GGA-69618",
+        "stIdVersion": "R-GGA-69618.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Mitotic Spindle Checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          69618
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10705251,
+        "displayName": "Mitotic Spindle Checkpoint",
+        "stId": "R-XTR-69618",
+        "stIdVersion": "R-XTR-69618.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Mitotic Spindle Checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          69618
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10624881,
+        "displayName": "Mitotic Spindle Checkpoint",
+        "stId": "R-DRE-69618",
+        "stIdVersion": "R-DRE-69618.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Mitotic Spindle Checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          69618
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10533580,
+        "displayName": "Mitotic Spindle Checkpoint",
+        "stId": "R-SSC-69618",
+        "stIdVersion": "R-SSC-69618.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Mitotic Spindle Checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          69618
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10421487,
+        "displayName": "Mitotic Spindle Checkpoint",
+        "stId": "R-BTA-69618",
+        "stIdVersion": "R-BTA-69618.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Mitotic Spindle Checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          69618
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10308020,
+        "displayName": "Mitotic Spindle Checkpoint",
+        "stId": "R-CFA-69618",
+        "stIdVersion": "R-CFA-69618.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Mitotic Spindle Checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          69618
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10202043,
+        "displayName": "Mitotic Spindle Checkpoint",
+        "stId": "R-RNO-69618",
+        "stIdVersion": "R-RNO-69618.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Mitotic Spindle Checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          69618
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10086635,
+        "displayName": "Mitotic Spindle Checkpoint",
+        "stId": "R-MMU-69618",
+        "stIdVersion": "R-MMU-69618.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 4,
+        "name": [
+          "Mitotic Spindle Checkpoint"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          69618
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 141417,
+        "displayName": "The mitotic checkpoint or spindle assembly checkpoint is an ...",
+        "text": "The mitotic checkpoint or spindle assembly checkpoint is an evolutionarily conserved mechanism that ensures that cells with misaligned chromosomes do not exit mitosis and divide to form aneuploid cells. As chromosome attachment to the spindle microtubules is a stochastic process, not all chromosomes achieve alignment at the spindle equator at the same time. It is therefore essential that even a single unaligned chromosome can prevent the onset of anaphase. The ability of the checkpoint to monitor the status of chromosome alignment is achieved by assigning checkpoint proteins to the kinetochore, a macromolecular complex that resides at centromeres of chromosomes that establishes connections with spindle microtubules. <P>The checkpoint proteins monitor, in an unknown way, the mechanical activities between kinetochore-associated proteins and microtubules.  Defects in mechanical activities at kinetochores activate the resident checkpoint proteins to initiate a signal that is amplified throughout the cell that ultimately prevents the activation of the proteolytic process that is required for sister chromatid separation and the onset of anaphase.\r\nKinetochores of unaligned chromosomes differ from those of aligned chromosomes in two ways. Kinetochores of aligned chromosomes are saturated with between 20 to 30 microtubules. In addition, poleward directed forces exerted at each sister kinetochore generates tension between them. Unaligned kinetochores on the other hand, are not saturated with microtubules and are not under tension. The mitotic checkpoint detects the presence of unattached kinetochores rather than monitoring for the presence of attached kinetochores. Consequently, unattached kinetochores emit an inhibitory signal that inhibits the biochemical events that are required to initiate the onset of anaphase. The mechanism by which this inhibitory signal is generated at unattached kinetochores has not precisely been determined but the signal is generated as a result of the lack of microtubule occupancy and kinetochore tension.\r\nA single unattached kinetochore is capable of preventing cells from exiting mitosis. The mitotic checkpoint provides a way for a localized defect to affect the global biochemical status of the cell. In principle, the signal that is generated at an unattached kinetochore diffuses throughout the cell to affect its target.  There are currently two models for how this is achieved.  One model is based on the observation that the Mad2 checkpoint protein binds and is rapidly released from unattached kinetochores. The kinetochore is believed to act as a catalyst that converts Mad2 into an inhibitory state that diffuses throughout the cell upon its release from the  kinetochore. A second model proposes that the signal is amplified by a kinase cascade much like a conventional signal transduction pathway. This kinase cascade is believed to be comprised of the checkpoint kinases, hBUBR1, hBUB1, hMPS1.",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "deleted": [
+      {
+        "dbId": 1591213,
+        "displayName": "Deletion of instance: 141407",
+        "replacementInstances": [
+          69618
+        ],
+        "deletedInstanceDbId": [
+          141407
+        ],
+        "className": "Deleted",
+        "schemaClass": "Deleted"
+      },
+      {
+        "dbId": 1591214,
+        "displayName": "Deletion of instance: 141401",
+        "replacementInstances": [
+          69618
+        ],
+        "deletedInstanceDbId": [
+          141401
+        ],
+        "className": "Deleted",
+        "schemaClass": "Deleted"
+      },
+      {
+        "dbId": 1591215,
+        "displayName": "Deletion of instance: 141428",
+        "replacementInstances": [
+          69618
+        ],
+        "deletedInstanceDbId": [
+          141428
+        ],
+        "className": "Deleted",
+        "schemaClass": "Deleted"
+      },
+      {
+        "dbId": 1591218,
+        "displayName": "Deletion of instance: 141404",
+        "replacementInstances": [
+          69618
+        ],
+        "deletedInstanceDbId": [
+          141404
+        ],
+        "className": "Deleted",
+        "schemaClass": "Deleted"
+      }
+    ],
+    "updateTrackers": [
+      {
+        "dbId": 9780987,
+        "displayName": "Update Tracker - [Pathway:69618] Mitotic Spindle Checkpoint - v61:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          69618
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9789500,
+        "displayName": "Update Tracker - [Pathway:69618] Mitotic Spindle Checkpoint - v38:[modifyText, removeHasEvent, updateContainedPathway]",
+        "action": [
+          "modifyText",
+          "removeHasEvent",
+          "updateContainedPathway"
+        ],
+        "updatedInstance": [
+          69618
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9788675,
+        "displayName": "Update Tracker - [Pathway:69618] Mitotic Spindle Checkpoint - v41:[modifyText]",
+        "action": [
+          "modifyText"
+        ],
+        "updatedInstance": [
+          69618
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "doi": "10.3180/REACT_2137.1",
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2017-06-22",
+    "hasEvent": [
+      {
+        "dbId": 141424,
+        "displayName": "Amplification of signal from the kinetochores",
+        "stId": "R-HSA-141424",
+        "stIdVersion": "R-HSA-141424.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "Amplification of signal from the kinetochores"
+        ],
+        "releaseDate": "2005-02-01",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          69618
+        ],
+        "literatureReference": [
+          143454
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2017-06-22",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 141405,
+        "displayName": "Inhibition of the proteolytic activity of APC/C required for the onset of anaphase by mitotic spindle checkpoint components",
+        "stId": "R-HSA-141405",
+        "stIdVersion": "R-HSA-141405.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "Inhibition of the proteolytic activity of APC/C required for the onset of anaphase by mitotic spindle checkpoint components"
+        ],
+        "releaseDate": "2005-02-01",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12838926,
+            "displayName": "BioModels Database:BIOMD0000000194",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000194",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000194",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838792,
+            "displayName": "BioModels Database:BIOMD0000000187",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000187",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000187",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838790,
+            "displayName": "BioModels Database:BIOMD0000000186",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000186",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000186",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838928,
+            "displayName": "BioModels Database:BIOMD0000000193",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000193",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000193",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          69618
+        ],
+        "literatureReference": [
+          143454
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2017-06-22",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": [
+    {
+      "dbId": 141424,
+      "displayName": "Amplification of signal from the kinetochores",
+      "stId": "R-HSA-141424",
+      "stIdVersion": "R-HSA-141424.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 3,
+      "name": [
+        "Amplification of signal from the kinetochores"
+      ],
+      "releaseDate": "2005-02-01",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 69618,
+          "displayName": "Mitotic Spindle Checkpoint",
+          "stId": "R-HSA-69618",
+          "stIdVersion": "R-HSA-69618.4",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 4,
+          "name": [
+            "Mitotic Spindle Checkpoint"
+          ],
+          "releaseDate": "2004-07-06",
+          "speciesName": "Homo sapiens",
+          "doi": "10.3180/REACT_2137.1",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2017-06-22",
+          "hasEvent": [
+            141424,
+            {
+              "dbId": 141405,
+              "displayName": "Inhibition of the proteolytic activity of APC/C required for the onset of anaphase by mitotic spindle checkpoint components",
+              "stId": "R-HSA-141405",
+              "stIdVersion": "R-HSA-141405.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 3,
+              "name": [
+                "Inhibition of the proteolytic activity of APC/C required for the onset of anaphase by mitotic spindle checkpoint components"
+              ],
+              "releaseDate": "2005-02-01",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                69618
+              ],
+              "hasDiagram": false,
+              "hasEHLD": false,
+              "lastUpdatedDate": "2017-06-22",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2017-06-22",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 141444,
+      "displayName": "Amplification  of signal from unattached  kinetochores via a MAD2  inhibitory signal",
+      "stId": "R-HSA-141444",
+      "stIdVersion": "R-HSA-141444.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "Amplification  of signal from unattached  kinetochores via a MAD2  inhibitory signal"
+      ],
+      "releaseDate": "2005-02-01",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2017-06-22",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 141409,
+      "displayName": "Mad1 binds kinetochore",
+      "stId": "R-HSA-141409",
+      "stIdVersion": "R-HSA-141409.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Mad1 binds kinetochore"
+      ],
+      "releaseDate": "2005-02-01",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 141431,
+      "displayName": "MAD2 associates with the Mad1 kinetochore complex",
+      "stId": "R-HSA-141431",
+      "stIdVersion": "R-HSA-141431.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "MAD2 associates with the Mad1 kinetochore complex"
+      ],
+      "releaseDate": "2005-02-01",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 141422,
+      "displayName": "MAD2 converted  to an inhibitory state via interaction with Mad1",
+      "stId": "R-HSA-141422",
+      "stIdVersion": "R-HSA-141422.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "MAD2 converted  to an inhibitory state via interaction with Mad1"
+      ],
+      "releaseDate": "2005-02-01",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 141439,
+      "displayName": "Release of activated MAD2 from kinetochores",
+      "stId": "R-HSA-141439",
+      "stIdVersion": "R-HSA-141439.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Release of activated MAD2 from kinetochores"
+      ],
+      "releaseDate": "2005-02-01",
+      "speciesName": "Homo sapiens",
+      "category": "dissociation",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    141405,
+    {
+      "dbId": 141430,
+      "displayName": "Inactivation of APC/C via direct inhibition of the APC/C complex",
+      "stId": "R-HSA-141430",
+      "stIdVersion": "R-HSA-141430.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "Inactivation of APC/C via direct inhibition of the APC/C complex"
+      ],
+      "releaseDate": "2005-02-01",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 141423,
+      "displayName": "Binding of the MCC complex to the APC/C complex",
+      "stId": "R-HSA-141423",
+      "stIdVersion": "R-HSA-141423.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Binding of the MCC complex to the APC/C complex"
+      ],
+      "releaseDate": "2005-02-01",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 141437,
+      "displayName": "Formation of the MCC complex",
+      "stId": "R-HSA-141437",
+      "stIdVersion": "R-HSA-141437.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Formation of the MCC complex"
+      ],
+      "releaseDate": "2005-02-01",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 141429,
+      "displayName": "Inactivation of APC/C via CDC20 sequestration",
+      "stId": "R-HSA-141429",
+      "stIdVersion": "R-HSA-141429.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Inactivation of APC/C via CDC20 sequestration"
+      ],
+      "releaseDate": "2005-02-01",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    }
+  ]
+}

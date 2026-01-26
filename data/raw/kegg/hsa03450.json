@@ -1,0 +1,67 @@
+{
+  "pathway_id": "hsa03450",
+  "entry": "hsa03450",
+  "name": "Non-homologous end-joining - Homo sapiens (human)",
+  "description": "Nonhomologous end joining (NHEJ) eliminates DNA double-strand breaks (DSBs) by direct ligation. NHEJ involves binding of the KU heterodimer to double-stranded DNA ends, recruitment of DNA-PKcs (MRX complex in yeast), processing of ends, and recruitment of the DNA ligase IV (LIG4)-XRCC4 complex, which brings about ligation. A recent study shows that bacteria accomplish NHEJ using just two proteins (Ku and DNA ligase), whereas eukaryotes require many factors. NHEJ repairs DSBs at all stages of the cell cycle, bringing about the ligation of two DNA DSBs without the need for sequence homology, and so is error-prone.",
+  "classes": [
+    "Genetic Information Processing",
+    "Replication and repair"
+  ],
+  "genes": [
+    {
+      "id": "10111",
+      "name": "RAD50; RAD50 double strand break repair protein [KO:K10866] [EC:3.6.-.-]"
+    },
+    {
+      "id": "1791",
+      "name": "DNTT; DNA nucleotidylexotransferase [KO:K00977] [EC:2.7.7.31]"
+    },
+    {
+      "id": "2237",
+      "name": "FEN1; flap structure-specific endonuclease 1 [KO:K04799] [EC:3.1.-.-]"
+    },
+    {
+      "id": "2547",
+      "name": "XRCC6; X-ray repair cross complementing 6 [KO:K10884]"
+    },
+    {
+      "id": "27343",
+      "name": "POLL; DNA polymerase lambda [KO:K03512] [EC:2.7.7.7 4.2.99.-]"
+    },
+    {
+      "id": "27434",
+      "name": "POLM; DNA polymerase mu [KO:K03513] [EC:2.7.7.7]"
+    },
+    {
+      "id": "3981",
+      "name": "LIG4; DNA ligase 4 [KO:K10777] [EC:6.5.1.1]"
+    },
+    {
+      "id": "4361",
+      "name": "MRE11; MRE11 homolog, double strand break repair nuclease [KO:K10865]"
+    },
+    {
+      "id": "5591",
+      "name": "PRKDC; protein kinase, DNA-activated, catalytic subunit [KO:K06642] [EC:2.7.11.1]"
+    },
+    {
+      "id": "64421",
+      "name": "DCLRE1C; DNA cross-link repair 1C [KO:K10887] [EC:3.1.-.-]"
+    },
+    {
+      "id": "7518",
+      "name": "XRCC4; X-ray repair cross complementing 4 [KO:K10886]"
+    },
+    {
+      "id": "7520",
+      "name": "XRCC5; X-ray repair cross complementing 5 [KO:K10885]"
+    },
+    {
+      "id": "79840",
+      "name": "NHEJ1; non-homologous end joining factor 1 [KO:K10980]"
+    }
+  ],
+  "compounds": [],
+  "reactions": [],
+  "raw_text": "ENTRY       hsa03450                    Pathway\nNAME        Non-homologous end-joining - Homo sapiens (human)\nDESCRIPTION Nonhomologous end joining (NHEJ) eliminates DNA double-strand breaks (DSBs) by direct ligation. NHEJ involves binding of the KU heterodimer to double-stranded DNA ends, recruitment of DNA-PKcs (MRX complex in yeast), processing of ends, and recruitment of the DNA ligase IV (LIG4)-XRCC4 complex, which brings about ligation. A recent study shows that bacteria accomplish NHEJ using just two proteins (Ku and DNA ligase), whereas eukaryotes require many factors. NHEJ repairs DSBs at all stages of the cell cycle, bringing about the ligation of two DNA DSBs without the need for sequence homology, and so is error-prone.\nCLASS       Genetic Information Processing; Replication and repair\nPATHWAY_MAP hsa03450  Non-homologous end-joining\nNETWORK     nt06506  Double-strand break repair\n  ELEMENT   N01439  Double-strand break signaling\n            N01445  Non-homologous end-joining\n            N01467  V(D)J recombination\nDBLINKS     GO: 0006303\nORGANISM    Homo sapiens (human) [GN:hsa]\nGENE        10111  RAD50; RAD50 double strand break repair protein [KO:K10866] [EC:3.6.-.-]\n            1791  DNTT; DNA nucleotidylexotransferase [KO:K00977] [EC:2.7.7.31]\n            2237  FEN1; flap structure-specific endonuclease 1 [KO:K04799] [EC:3.1.-.-]\n            2547  XRCC6; X-ray repair cross complementing 6 [KO:K10884]\n            27343  POLL; DNA polymerase lambda [KO:K03512] [EC:2.7.7.7 4.2.99.-]\n            27434  POLM; DNA polymerase mu [KO:K03513] [EC:2.7.7.7]\n            3981  LIG4; DNA ligase 4 [KO:K10777] [EC:6.5.1.1]\n            4361  MRE11; MRE11 homolog, double strand break repair nuclease [KO:K10865]\n            5591  PRKDC; protein kinase, DNA-activated, catalytic subunit [KO:K06642] [EC:2.7.11.1]\n            64421  DCLRE1C; DNA cross-link repair 1C [KO:K10887] [EC:3.1.-.-]\n            7518  XRCC4; X-ray repair cross complementing 4 [KO:K10886]\n            7520  XRCC5; X-ray repair cross complementing 5 [KO:K10885]\n            79840  NHEJ1; non-homologous end joining factor 1 [KO:K10980]\nREFERENCE   PMID:16971555\n  AUTHORS   Gennery AR.\n  TITLE     Primary immunodeficiency syndromes associated with defective DNA double-strand break repair.\n  JOURNAL   Br Med Bull 77-78:71-85 (2006)\n            DOI:10.1093/bmb/ldl006\nREFERENCE   PMID:17589524\n  AUTHORS   Zhang Y, Hefferin ML, Chen L, Shim EY, Tseng HM, Kwon Y, Sung P, Lee SE, Tomkinson AE.\n  TITLE     Role of Dnl4-Lif1 in nonhomologous end-joining repair complex assembly and suppression of homologous recombination.\n  JOURNAL   Nat Struct Mol Biol 14:639-46 (2007)\n            DOI:10.1038/nsmb1261\nREFERENCE   PMID:16895466\n  AUTHORS   Wyman C, Kanaar R.\n  TITLE     DNA double-strand break repair: all's well that ends well.\n  JOURNAL   Annu Rev Genet 40:363-83 (2006)\n            DOI:10.1146/annurev.genet.40.110405.090451\nREFERENCE   PMID:15578053\n  AUTHORS   Weller GR, Brandt VL, Roth DB.\n  TITLE     Doing more with less in bacterial DNA repair.\n  JOURNAL   Nat Struct Mol Biol 11:1158-9 (2004)\n            DOI:10.1038/nsmb1204-1158\nREFERENCE   PMID:12215643\n  AUTHORS   Weller GR, Kysela B, Roy R, Tonkin LM, Scanlan E, Della M, Devine SK, Day JP, Wilkinson A, d'Adda di Fagagna F, Devine KM, Bowater RP, Jeggo PA, Jackson SP, Doherty AJ.\n  TITLE     Identification of a DNA nonhomologous end-joining complex in bacteria.\n  JOURNAL   Science 297:1686-9 (2002)\n            DOI:10.1126/science.1074584\nREFERENCE   PMID:17506672\n  AUTHORS   Pitcher RS, Brissett NC, Doherty AJ.\n  TITLE     Nonhomologous end-joining in bacteria: a microbial perspective.\n  JOURNAL   Annu Rev Microbiol 61:259-82 (2007)\n            DOI:10.1146/annurev.micro.61.080706.093354\nKO_PATHWAY  ko03450\n///\n"
+}

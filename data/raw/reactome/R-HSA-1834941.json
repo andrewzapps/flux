@@ -1,0 +1,1893 @@
+{
+  "pathway_id": "R-HSA-1834941",
+  "details": {
+    "dbId": 1834941,
+    "displayName": "STING mediated induction of host immune responses",
+    "stId": "R-HSA-1834941",
+    "stIdVersion": "R-HSA-1834941.5",
+    "created": {
+      "dbId": 1834959,
+      "displayName": "Shamovsky, V, 2011-10-26",
+      "dateTime": "2011-10-27 00:35:45",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 10971231,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 06:54:57",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 3,
+    "name": [
+      "STING mediated induction of host immune responses"
+    ],
+    "releaseDate": "2012-09-18",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 2396013,
+        "displayName": "Shamovsky, V, 2012-07-09",
+        "dateTime": "2012-07-09 18:13:38",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 3465604,
+        "displayName": "Shamovsky, V, 2013-05-17",
+        "dateTime": "2013-05-17 12:23:21",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 1834949,
+        "displayName": "Cytosolic sensors of pathogen-associated DNA ",
+        "stId": "R-HSA-1834949",
+        "stIdVersion": "R-HSA-1834949.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "Cytosolic sensors of pathogen-associated DNA "
+        ],
+        "releaseDate": "2012-03-13",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 3632886,
+            "displayName": "Cytosolic Sensing of Viruses",
+            "title": "Cytosolic Sensing of Viruses",
+            "journal": "Immunity",
+            "pages": "855-869",
+            "pubMedIdentifier": 23706667,
+            "volume": 38,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23706667",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1834946,
+            "displayName": "Innate immune sensing of DNA",
+            "title": "Innate immune sensing of DNA",
+            "journal": "PLoS Pathog",
+            "pages": "e1001310",
+            "pubMedIdentifier": 21533068,
+            "volume": 7,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21533068",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 3632894,
+            "displayName": "Immune Sensing of DNA",
+            "title": "Immune Sensing of DNA",
+            "journal": "Immunity",
+            "pages": "870-880",
+            "pubMedIdentifier": 23706668,
+            "volume": 38,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23706668",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/REACT_118823.3",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2022-04-07",
+        "hasEvent": [
+          1834941
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 259970,
+      "displayName": "positive regulation of type I interferon production",
+      "accession": "0032481",
+      "databaseName": "GO",
+      "definition": "Any process that activates or increases the frequency, rate, or extent of type I interferon production. Type I interferons include the interferon-alpha, beta, delta, episilon, zeta, kappa, tau, and omega gene families.",
+      "name": "positive regulation of type I interferon production",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0032481",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 2396006,
+        "displayName": "STING specifies IRF3 phosphorylation by TBK1 in the cytosolic DNA signaling pathway",
+        "title": "STING specifies IRF3 phosphorylation by TBK1 in the cytosolic DNA signaling pathway",
+        "journal": "Sci Signal",
+        "pages": "ra20",
+        "pubMedIdentifier": 22394562,
+        "volume": 5,
+        "year": 2012,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/22394562",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 1834943,
+        "displayName": "IFI16 is an innate immune sensor for intracellular DNA",
+        "title": "IFI16 is an innate immune sensor for intracellular DNA",
+        "journal": "Nat Immunol",
+        "pages": "997-1004",
+        "pubMedIdentifier": 20890285,
+        "volume": 11,
+        "year": 2010,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/20890285",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 2408386,
+        "displayName": "Atg9a controls dsDNA-driven dynamic translocation of STING and the innate immune response",
+        "title": "Atg9a controls dsDNA-driven dynamic translocation of STING and the innate immune response",
+        "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+        "pages": "20842-6",
+        "pubMedIdentifier": 19926846,
+        "volume": 106,
+        "year": 2009,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/19926846",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 2453986,
+        "displayName": "The cytosolic exonuclease TREX1 inhibits the innate immune response to human immunodeficiency virus type 1",
+        "title": "The cytosolic exonuclease TREX1 inhibits the innate immune response to human immunodeficiency virus type 1",
+        "journal": "Nat. Immunol.",
+        "pages": "1005-13",
+        "pubMedIdentifier": 20871604,
+        "volume": 11,
+        "year": 2010,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/20871604",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 1834930,
+        "displayName": "STING regulates intracellular DNA-mediated, type I interferon-dependent innate immunity",
+        "title": "STING regulates intracellular DNA-mediated, type I interferon-dependent innate immunity",
+        "journal": "Nature",
+        "pages": "788-92",
+        "pubMedIdentifier": 19776740,
+        "volume": 461,
+        "year": 2009,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/19776740",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 2453998,
+        "displayName": "Innate immune recognition of an AT-rich stem-loop DNA motif in the Plasmodium falciparum genome",
+        "title": "Innate immune recognition of an AT-rich stem-loop DNA motif in the Plasmodium falciparum genome",
+        "journal": "Immunity",
+        "pages": "194-207",
+        "pubMedIdentifier": 21820332,
+        "volume": 35,
+        "year": 2011,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/21820332",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 2396011,
+        "displayName": "STING is a direct innate immune sensor of cyclic di-GMP",
+        "title": "STING is a direct innate immune sensor of cyclic di-GMP",
+        "journal": "Nature",
+        "pages": "515-8",
+        "pubMedIdentifier": 21947006,
+        "volume": 478,
+        "year": 2011,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/21947006",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 2408491,
+        "displayName": "The helicase DDX41 senses intracellular DNA mediated by the adaptor STING in dendritic cells",
+        "title": "The helicase DDX41 senses intracellular DNA mediated by the adaptor STING in dendritic cells",
+        "journal": "Nat. Immunol.",
+        "pages": "959-65",
+        "pubMedIdentifier": 21892174,
+        "volume": 12,
+        "year": 2011,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/21892174",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 2453973,
+        "displayName": "Virus-cell fusion as a trigger of innate immunity dependent on the adaptor STING",
+        "title": "Virus-cell fusion as a trigger of innate immunity dependent on the adaptor STING",
+        "journal": "Nat. Immunol.",
+        "pages": "737-43",
+        "pubMedIdentifier": 22706339,
+        "volume": 13,
+        "year": 2012,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/22706339",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 3508901,
+        "displayName": "Mouse, but not Human STING, Binds and Signals in Response to the Vascular Disrupting Agent 5,6-Dimethylxanthenone-4-Acetic Acid",
+        "title": "Mouse, but not Human STING, Binds and Signals in Response to the Vascular Disrupting Agent 5,6-Dimethylxanthenone-4-Acetic Acid",
+        "journal": "J. Immunol.",
+        "pages": "5216-25",
+        "pubMedIdentifier": 23585680,
+        "volume": 190,
+        "year": 2013,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/23585680",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 2408464,
+        "displayName": "STING is an endoplasmic reticulum adaptor that facilitates innate immune signalling",
+        "title": "STING is an endoplasmic reticulum adaptor that facilitates innate immune signalling",
+        "journal": "Nature",
+        "pages": "674-8",
+        "pubMedIdentifier": 18724357,
+        "volume": 455,
+        "year": 2008,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/18724357",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 2408467,
+        "displayName": "Stimulator of IFN gene is critical for induction of IFN-beta during Chlamydia muridarum infection",
+        "title": "Stimulator of IFN gene is critical for induction of IFN-beta during Chlamydia muridarum infection",
+        "journal": "J. Immunol.",
+        "pages": "2551-60",
+        "pubMedIdentifier": 20107183,
+        "volume": 184,
+        "year": 2010,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/20107183",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 3508911,
+        "displayName": "Species-specific detection of the antiviral small-molecule compound CMA by STING",
+        "title": "Species-specific detection of the antiviral small-molecule compound CMA by STING",
+        "journal": "EMBO J.",
+        "pages": "1440-50",
+        "pubMedIdentifier": 23604073,
+        "volume": 32,
+        "year": 2013,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/23604073",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 2408415,
+        "displayName": "ERIS, an endoplasmic reticulum IFN stimulator, activates innate immune signaling through dimerization",
+        "title": "ERIS, an endoplasmic reticulum IFN stimulator, activates innate immune signaling through dimerization",
+        "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+        "pages": "8653-8",
+        "pubMedIdentifier": 19433799,
+        "volume": 106,
+        "year": 2009,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/19433799",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 3508904,
+        "displayName": "STING Recognition of Cytoplasmic DNA Instigates Cellular Defense",
+        "title": "STING Recognition of Cytoplasmic DNA Instigates Cellular Defense",
+        "journal": "Mol. Cell",
+        "pages": "5-15",
+        "pubMedIdentifier": 23478444,
+        "volume": 50,
+        "year": 2013,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/23478444",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 2453978,
+        "displayName": "Mycobacterium tuberculosis activates the DNA-dependent cytosolic surveillance pathway within macrophages",
+        "title": "Mycobacterium tuberculosis activates the DNA-dependent cytosolic surveillance pathway within macrophages",
+        "journal": "Cell Host Microbe",
+        "pages": "469-80",
+        "pubMedIdentifier": 22607800,
+        "volume": 11,
+        "year": 2012,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/22607800",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10088369,
+        "displayName": "STING mediated induction of host immune responses",
+        "stId": "R-MMU-1834941",
+        "stIdVersion": "R-MMU-1834941.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "STING mediated induction of host immune responses"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          1834941
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10203771,
+        "displayName": "STING mediated induction of host immune responses",
+        "stId": "R-RNO-1834941",
+        "stIdVersion": "R-RNO-1834941.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "STING mediated induction of host immune responses"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          1834941
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10309704,
+        "displayName": "STING mediated induction of host immune responses",
+        "stId": "R-CFA-1834941",
+        "stIdVersion": "R-CFA-1834941.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "STING mediated induction of host immune responses"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          1834941
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10423195,
+        "displayName": "STING mediated induction of host immune responses",
+        "stId": "R-BTA-1834941",
+        "stIdVersion": "R-BTA-1834941.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "STING mediated induction of host immune responses"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          1834941
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10535232,
+        "displayName": "STING mediated induction of host immune responses",
+        "stId": "R-SSC-1834941",
+        "stIdVersion": "R-SSC-1834941.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "STING mediated induction of host immune responses"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          1834941
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10626479,
+        "displayName": "STING mediated induction of host immune responses",
+        "stId": "R-DRE-1834941",
+        "stIdVersion": "R-DRE-1834941.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "STING mediated induction of host immune responses"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          1834941
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10706805,
+        "displayName": "STING mediated induction of host immune responses",
+        "stId": "R-XTR-1834941",
+        "stIdVersion": "R-XTR-1834941.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "STING mediated induction of host immune responses"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          1834941
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10803072,
+        "displayName": "STING mediated induction of host immune responses",
+        "stId": "R-GGA-1834941",
+        "stIdVersion": "R-GGA-1834941.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "STING mediated induction of host immune responses"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          1834941
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10887475,
+        "displayName": "STING mediated induction of host immune responses",
+        "stId": "R-DME-1834941",
+        "stIdVersion": "R-DME-1834941.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "STING mediated induction of host immune responses"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          1834941
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10969804,
+        "displayName": "STING mediated induction of host immune responses",
+        "stId": "R-CEL-1834941",
+        "stIdVersion": "R-CEL-1834941.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "STING mediated induction of host immune responses"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          1834941
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11024610,
+        "displayName": "STING mediated induction of host immune responses",
+        "stId": "R-DDI-1834941",
+        "stIdVersion": "R-DDI-1834941.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 3,
+        "name": [
+          "STING mediated induction of host immune responses"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          1834941
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 2422404,
+        "displayName": "D'Eustachio, P, 2012-07-18",
+        "dateTime": "2012-07-18 21:22:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 3597627,
+        "displayName": "Jin, Lei, 2013-05-21",
+        "dateTime": "2013-05-22 02:39:25",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 3597624,
+        "displayName": "Wu, Jiaxi, 2013-05-21",
+        "dateTime": "2013-05-22 03:07:23",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 2408461,
+        "displayName": "STING (stimulator of IFN genes; also known as MITA/ERIS/MPYS...",
+        "text": "STING (stimulator of IFN genes; also known as MITA/ERIS/MPYS/TMEM173) is an endoplasmic reticulum (ER) resident, which is required for effective type I IFN production in response to nucleic acids. Indeed, select pathogen-derived DNA or RNA were shown to activate STING in human and mouse cells (Ishikawa H and Barber GN 2008; Ishikawa H et al. 2009; Sun W et al. 2009; Prantner D et al. 2010). Importantly, in vitro studies have shown that STING is essential for Mycobacterium tuberculosis (Manzanillo PS et al. 2012), Plasmodium falciparum (Sharma S et al. 2011) and human immunodeficiency virus (HIV) induced type I IFN production [Yan N et al 2010]. Mycobacterium tuberculosis, plasmodium falciparum and HIV are three deadliest pathogens, which kill millions of people each year worldwide.<p>STING has been also implicated in type I IFN response which was stimulated by fusion of viral and target-cell membrane in a manner independent of DNA, RNA and viral capsid  [Holm CK et al 2012].<p>Under steady state conditions, STING is positioned at the translocon complex within the ER membrane. However upon stimulation with intracellular DNA it translocates from ER to perinuclear vesicles via the Golgi by mechanisms that remain unclear (Ishikawa H and Barber GN 2008; Sun W et al. 2009; Ishikawa H et al. 2009; Saitoh T et al. 2009). Mouse Sting trafficking in dsDNA-stimulated mouse embryonic fibroblasts (MEF) cells was found to depend on autophagy-related gene 9a (Atg9a) (Saitoh T et al. 2009).<p>STING was reported to function as a signaling adaptor or coreceptor in response to cytosolic dsDNA (Unterholzner L et al. 2010; Zhang Z et al. 2011). STING was also shown to function as a direct DNA sensor to induce the innate immune response in human telomerase fibroblasts (hTERT-BJ1) and murine embryonic fibroblasts (MEFs) (Abe T et al. 2013). Additionally, STING is thought to function as a direct sensor of cyclic dinucleotides. STING was shown to interact directly with c-di-GMP in human embryonic kidney HEK293T cell lysates (Burdette DL et al. 2011). Once STING is stimulated, its C-terminus serves as a signaling scaffold to recruit IRF3 and TBK1, which leads to TBK1-dependent phosphorylation of IRF3 (Tanaka Y and Chen ZJ 2012).<p>Mouse, but not human STING, can also bind vascular disrupting agents 5,6-dimethylxanthenone-4-acetic acid (DMXAA) and the antiviral small molecule 10-carboxymethyl-9-acridanone (CMA) to induce type I IFN production, suggesting a species-specific drug effect on the STING-mediated host response (Conlon J et al. 2013; Cavlar T et al. 2013).",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9783023,
+        "displayName": "Update Tracker - [Pathway:1834941] STING mediated induction of host immune responses - v57:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          1834941
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9780777,
+        "displayName": "Update Tracker - [Pathway:1834941] STING mediated induction of host immune responses - v62:[addHasEvent, updateContainedRLE]",
+        "action": [
+          "addHasEvent",
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          1834941
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9782132,
+        "displayName": "Update Tracker - [Pathway:1834941] STING mediated induction of host immune responses - v59:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          1834941
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9778849,
+        "displayName": "Update Tracker - [Pathway:1834941] STING mediated induction of host immune responses - v67:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          1834941
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9780177,
+        "displayName": "Update Tracker - [Pathway:1834941] STING mediated induction of host immune responses - v63:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          1834941
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9787839,
+        "displayName": "Update Tracker - [Pathway:1834941] STING mediated induction of host immune responses - v44:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          1834941
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9776343,
+        "displayName": "Update Tracker - [Pathway:1834941] STING mediated induction of host immune responses - v76:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          1834941
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9775007,
+        "displayName": "Update Tracker - [Pathway:1834941] STING mediated induction of host immune responses - v80:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          1834941
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9787299,
+        "displayName": "Update Tracker - [Pathway:1834941] STING mediated induction of host immune responses - v45:[addLiteratureReference, add_removeHasEvent, modifyText]",
+        "action": [
+          "addLiteratureReference",
+          "add_removeHasEvent",
+          "modifyText"
+        ],
+        "updatedInstance": [
+          1834941
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "doi": "10.3180/REACT_147841.1",
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2022-04-07",
+    "hasEvent": [
+      {
+        "dbId": 3244647,
+        "displayName": "cGAS binds cytosolic DNA",
+        "stId": "R-HSA-3244647",
+        "stIdVersion": "R-HSA-3244647.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "cGAS binds cytosolic DNA"
+        ],
+        "releaseDate": "2013-06-11",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1834941
+        ],
+        "literatureReference": [
+          {
+            "dbId": 3244594,
+            "displayName": "Cyclic GMP-AMP synthase is a cytosolic DNA sensor that activates the type I interferon pathway",
+            "title": "Cyclic GMP-AMP synthase is a cytosolic DNA sensor that activates the type I interferon pathway",
+            "journal": "Science",
+            "pages": "786-91",
+            "pubMedIdentifier": 23258413,
+            "volume": 339,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23258413",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 3244614,
+        "displayName": "cGAS produces cyclic GMP-AMP",
+        "stId": "R-HSA-3244614",
+        "stIdVersion": "R-HSA-3244614.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "cGAS produces cyclic GMP-AMP"
+        ],
+        "releaseDate": "2013-06-11",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12687090,
+            "displayName": "RHEA:35648",
+            "databaseName": "RHEA",
+            "identifier": "35648",
+            "url": "https://www.rhea-db.org/rhea/35648",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          1834941
+        ],
+        "literatureReference": [
+          {
+            "dbId": 3244591,
+            "displayName": "Cyclic GMP-AMP is an endogenous second messenger in innate immune signaling by cytosolic DNA",
+            "title": "Cyclic GMP-AMP is an endogenous second messenger in innate immune signaling by cytosolic DNA",
+            "journal": "Science",
+            "pages": "826-30",
+            "pubMedIdentifier": 23258412,
+            "volume": 339,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23258412",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          3244594
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 1834951,
+        "displayName": "IFI16 binds cytosolic dsDNA",
+        "stId": "R-HSA-1834951",
+        "stIdVersion": "R-HSA-1834951.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "IFI16 binds cytosolic dsDNA"
+        ],
+        "releaseDate": "2012-09-18",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1834941
+        ],
+        "literatureReference": [
+          1834943,
+          {
+            "dbId": 2453914,
+            "displayName": "Acetylation modulates cellular distribution and DNA sensing ability of interferon-inducible protein IFI16",
+            "title": "Acetylation modulates cellular distribution and DNA sensing ability of interferon-inducible protein IFI16",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "10558-63",
+            "pubMedIdentifier": 22691496,
+            "volume": 109,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22691496",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2453933,
+            "displayName": "IFI16 acts as a nuclear pathogen sensor to induce the inflammasome in response to Kaposi Sarcoma-associated herpesvirus infection",
+            "title": "IFI16 acts as a nuclear pathogen sensor to induce the inflammasome in response to Kaposi Sarcoma-associated herpesvirus infection",
+            "journal": "Cell Host Microbe",
+            "pages": "363-75",
+            "pubMedIdentifier": 21575908,
+            "volume": 9,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21575908",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9013869,
+        "displayName": "DDX41 binds bacterial c-di-AMP, c-di-GMP  ",
+        "stId": "R-HSA-9013869",
+        "stIdVersion": "R-HSA-9013869.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "DDX41 binds bacterial c-di-AMP, c-di-GMP  "
+        ],
+        "releaseDate": "2013-06-11",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1834941
+        ],
+        "literatureReference": [
+          {
+            "dbId": 3134825,
+            "displayName": "The E3 ubiquitin ligase TRIM21 negatively regulates the innate immune response to intracellular double-stranded DNA",
+            "title": "The E3 ubiquitin ligase TRIM21 negatively regulates the innate immune response to intracellular double-stranded DNA",
+            "journal": "Nat. Immunol.",
+            "pubMedIdentifier": 23222971,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23222971",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 3134829,
+            "displayName": "The helicase DDX41 recognizes the bacterial secondary messengers cyclic di-GMP and cyclic di-AMP to activate a type I interferon immune response",
+            "title": "The helicase DDX41 recognizes the bacterial secondary messengers cyclic di-GMP and cyclic di-AMP to activate a type I interferon immune response",
+            "journal": "Nat. Immunol.",
+            "pages": "1155-61",
+            "pubMedIdentifier": 23142775,
+            "volume": 13,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23142775",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 3134822,
+        "displayName": "DDX41 binds viral dsDNA ",
+        "stId": "R-HSA-3134822",
+        "stIdVersion": "R-HSA-3134822.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "DDX41 binds viral dsDNA "
+        ],
+        "releaseDate": "2013-06-11",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1834941
+        ],
+        "literatureReference": [
+          2408491,
+          3134825,
+          3134829
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "regulatedBy": [
+          {
+            "dbId": 3134854,
+            "displayName": "Negative regulation by 'TRIM21 [cytosol]'",
+            "stId": "R-HSA-3134854",
+            "stIdVersion": "R-HSA-3134854.2",
+            "regulatedEntity": [
+              3134822
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 3134800,
+        "displayName": "STING dimerization",
+        "stId": "R-HSA-3134800",
+        "stIdVersion": "R-HSA-3134800.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "STING dimerization"
+        ],
+        "releaseDate": "2013-06-11",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1834941
+        ],
+        "literatureReference": [
+          {
+            "dbId": 2408472,
+            "displayName": "Structure of STING bound to cyclic di-GMP reveals the mechanism of cyclic dinucleotide recognition by the immune system",
+            "title": "Structure of STING bound to cyclic di-GMP reveals the mechanism of cyclic dinucleotide recognition by the immune system",
+            "journal": "Nat. Struct. Mol. Biol.",
+            "pages": "722-4",
+            "pubMedIdentifier": 22728658,
+            "volume": 19,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22728658",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2395975,
+            "displayName": "Structural Analysis of the STING Adaptor Protein Reveals a Hydrophobic Dimer Interface and Mode of Cyclic di-GMP Binding",
+            "title": "Structural Analysis of the STING Adaptor Protein Reveals a Hydrophobic Dimer Interface and Mode of Cyclic di-GMP Binding",
+            "journal": "Immunity",
+            "pages": "1073-86",
+            "pubMedIdentifier": 22579474,
+            "volume": 36,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22579474",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "regulatedBy": [
+          {
+            "dbId": 9711023,
+            "displayName": "Positive regulation by 'K63polyUb-STING [endoplasmic reticulum membrane]'",
+            "regulatedEntity": [
+              3134800
+            ],
+            "schemaClass": "PositiveRegulation",
+            "className": "PositiveRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 2396009,
+        "displayName": "STING binds c-di-GMP",
+        "stId": "R-HSA-2396009",
+        "stIdVersion": "R-HSA-2396009.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "STING binds c-di-GMP"
+        ],
+        "releaseDate": "2012-03-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1834941
+        ],
+        "literatureReference": [
+          2396006,
+          2396011,
+          2408415,
+          {
+            "dbId": 2453947,
+            "displayName": "The PilZ domain is a receptor for the second messenger c-di-GMP: the PilZ domain protein YcgR controls motility in enterobacteria",
+            "title": "The PilZ domain is a receptor for the second messenger c-di-GMP: the PilZ domain protein YcgR controls motility in enterobacteria",
+            "journal": "J. Biol. Chem.",
+            "pages": "30310-4",
+            "pubMedIdentifier": 16920715,
+            "volume": 281,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16920715",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          2408472,
+          {
+            "dbId": 2453950,
+            "displayName": "The N-ethyl-N-nitrosourea-induced Goldenticket mouse mutant reveals an essential function of Sting in the in vivo interferon response to Listeria monocytogenes and cyclic dinucleotides",
+            "title": "The N-ethyl-N-nitrosourea-induced Goldenticket mouse mutant reveals an essential function of Sting in the in vivo interferon response to Listeria monocytogenes and cyclic dinucleotides",
+            "journal": "Infect. Immun.",
+            "pages": "688-94",
+            "pubMedIdentifier": 21098106,
+            "volume": 79,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21098106",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2408399,
+            "displayName": "Cyclic di-GMP Sensing via the Innate Immune Signaling Protein STING",
+            "title": "Cyclic di-GMP Sensing via the Innate Immune Signaling Protein STING",
+            "journal": "Mol. Cell",
+            "pages": "735-45",
+            "pubMedIdentifier": 22705373,
+            "volume": 46,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22705373",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2453922,
+            "displayName": "Cellular reactive oxygen species inhibit MPYS induction of IFN?",
+            "title": "Cellular reactive oxygen species inhibit MPYS induction of IFN?",
+            "journal": "PLoS ONE",
+            "pages": "e15142",
+            "pubMedIdentifier": 21170271,
+            "volume": 5,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21170271",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          2395975,
+          {
+            "dbId": 2453940,
+            "displayName": "MPYS, a novel membrane tetraspanner, is associated with major histocompatibility complex class II and mediates transduction of apoptotic signals",
+            "title": "MPYS, a novel membrane tetraspanner, is associated with major histocompatibility complex class II and mediates transduction of apoptotic signals",
+            "journal": "Mol. Cell. Biol.",
+            "pages": "5014-26",
+            "pubMedIdentifier": 18559423,
+            "volume": 28,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18559423",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2453941,
+            "displayName": "MPYS is required for IFN response factor 3 activation and type I IFN production in the response of cultured phagocytes to bacterial second messengers cyclic-di-AMP and cyclic-di-GMP",
+            "title": "MPYS is required for IFN response factor 3 activation and type I IFN production in the response of cultured phagocytes to bacterial second messengers cyclic-di-AMP and cyclic-di-GMP",
+            "journal": "J. Immunol.",
+            "pages": "2595-601",
+            "pubMedIdentifier": 21813776,
+            "volume": 187,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21813776",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 3244643,
+        "displayName": "STING binds cyclic GMP-AMP",
+        "stId": "R-HSA-3244643",
+        "stIdVersion": "R-HSA-3244643.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "STING binds cyclic GMP-AMP"
+        ],
+        "releaseDate": "2013-06-11",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1834941
+        ],
+        "literatureReference": [
+          3244591,
+          3244594
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 3270619,
+        "displayName": "IRF3-mediated induction of type I IFN",
+        "stId": "R-HSA-3270619",
+        "stIdVersion": "R-HSA-3270619.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "IRF3-mediated induction of type I IFN"
+        ],
+        "releaseDate": "2013-06-11",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1834941
+        ],
+        "literatureReference": [
+          2396006
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2022-04-07",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 3249367,
+        "displayName": "STAT6-mediated induction of chemokines",
+        "stId": "R-HSA-3249367",
+        "stIdVersion": "R-HSA-3249367.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "STAT6-mediated induction of chemokines"
+        ],
+        "releaseDate": "2013-06-11",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12838948,
+            "displayName": "BioModels Database:BIOMD0000001060",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000001060",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000001060",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          1834941
+        ],
+        "literatureReference": [
+          {
+            "dbId": 3249356,
+            "displayName": "Activation of STAT6 by STING is critical for antiviral innate immunity",
+            "title": "Activation of STAT6 by STING is critical for antiviral innate immunity",
+            "journal": "Cell",
+            "pages": "436-46",
+            "pubMedIdentifier": 22000020,
+            "volume": 147,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22000020",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": [
+    {
+      "dbId": 3134800,
+      "displayName": "STING dimerization",
+      "stId": "R-HSA-3134800",
+      "stIdVersion": "R-HSA-3134800.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "STING dimerization"
+      ],
+      "releaseDate": "2013-06-11",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 1834941,
+          "displayName": "STING mediated induction of host immune responses",
+          "stId": "R-HSA-1834941",
+          "stIdVersion": "R-HSA-1834941.5",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 3,
+          "name": [
+            "STING mediated induction of host immune responses"
+          ],
+          "releaseDate": "2012-09-18",
+          "speciesName": "Homo sapiens",
+          "doi": "10.3180/REACT_147841.1",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2022-04-07",
+          "hasEvent": [
+            {
+              "dbId": 3244647,
+              "displayName": "cGAS binds cytosolic DNA",
+              "stId": "R-HSA-3244647",
+              "stIdVersion": "R-HSA-3244647.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "cGAS binds cytosolic DNA"
+              ],
+              "releaseDate": "2013-06-11",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1834941
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 3244614,
+              "displayName": "cGAS produces cyclic GMP-AMP",
+              "stId": "R-HSA-3244614",
+              "stIdVersion": "R-HSA-3244614.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "cGAS produces cyclic GMP-AMP"
+              ],
+              "releaseDate": "2013-06-11",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1834941
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 1834951,
+              "displayName": "IFI16 binds cytosolic dsDNA",
+              "stId": "R-HSA-1834951",
+              "stIdVersion": "R-HSA-1834951.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "IFI16 binds cytosolic dsDNA"
+              ],
+              "releaseDate": "2012-09-18",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1834941
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9013869,
+              "displayName": "DDX41 binds bacterial c-di-AMP, c-di-GMP  ",
+              "stId": "R-HSA-9013869",
+              "stIdVersion": "R-HSA-9013869.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "DDX41 binds bacterial c-di-AMP, c-di-GMP  "
+              ],
+              "releaseDate": "2013-06-11",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1834941
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 3134822,
+              "displayName": "DDX41 binds viral dsDNA ",
+              "stId": "R-HSA-3134822",
+              "stIdVersion": "R-HSA-3134822.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "DDX41 binds viral dsDNA "
+              ],
+              "releaseDate": "2013-06-11",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1834941
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            3134800,
+            {
+              "dbId": 2396009,
+              "displayName": "STING binds c-di-GMP",
+              "stId": "R-HSA-2396009",
+              "stIdVersion": "R-HSA-2396009.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "STING binds c-di-GMP"
+              ],
+              "releaseDate": "2012-03-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1834941
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 3244643,
+              "displayName": "STING binds cyclic GMP-AMP",
+              "stId": "R-HSA-3244643",
+              "stIdVersion": "R-HSA-3244643.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "STING binds cyclic GMP-AMP"
+              ],
+              "releaseDate": "2013-06-11",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1834941
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 3270619,
+              "displayName": "IRF3-mediated induction of type I IFN",
+              "stId": "R-HSA-3270619",
+              "stIdVersion": "R-HSA-3270619.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "IRF3-mediated induction of type I IFN"
+              ],
+              "releaseDate": "2013-06-11",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1834941
+              ],
+              "hasDiagram": false,
+              "hasEHLD": false,
+              "lastUpdatedDate": "2022-04-07",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            },
+            {
+              "dbId": 3249367,
+              "displayName": "STAT6-mediated induction of chemokines",
+              "stId": "R-HSA-3249367",
+              "stIdVersion": "R-HSA-3249367.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "STAT6-mediated induction of chemokines"
+              ],
+              "releaseDate": "2013-06-11",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1834941
+              ],
+              "hasDiagram": false,
+              "hasEHLD": false,
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    2396009,
+    1834951,
+    3270619,
+    {
+      "dbId": 1834939,
+      "displayName": "STING recruits TBK1 and IRF3",
+      "stId": "R-HSA-1834939",
+      "stIdVersion": "R-HSA-1834939.7",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "STING recruits TBK1 and IRF3"
+      ],
+      "releaseDate": "2013-06-11",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 2396007,
+      "displayName": "IRF3 is phosphorylated by TBK1",
+      "stId": "R-HSA-2396007",
+      "stIdVersion": "R-HSA-2396007.6",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "IRF3 is phosphorylated by TBK1"
+      ],
+      "releaseDate": "2012-09-18",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 2032396,
+      "displayName": "Dimerized phospho-IRF3 migrates to the nucleus",
+      "stId": "R-HSA-2032396",
+      "stIdVersion": "R-HSA-2032396.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Dimerized phospho-IRF3 migrates to the nucleus"
+      ],
+      "releaseDate": "2012-03-13",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 2396002,
+      "displayName": "TBK1 is phosphorylated within STING:TBK1:IRF3 complex",
+      "stId": "R-HSA-2396002",
+      "stIdVersion": "R-HSA-2396002.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "TBK1 is phosphorylated within STING:TBK1:IRF3 complex"
+      ],
+      "releaseDate": "2012-09-18",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 2395992,
+      "displayName": "p-T,4S-IRF3 is dimerized",
+      "stId": "R-HSA-2395992",
+      "stIdVersion": "R-HSA-2395992.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "p-T,4S-IRF3 is dimerized"
+      ],
+      "releaseDate": "2012-09-18",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    3134822,
+    3244614,
+    3249367,
+    {
+      "dbId": 3249379,
+      "displayName": "p-S407-STAT6 is phosphorylated at Tyr641",
+      "stId": "R-HSA-3249379",
+      "stIdVersion": "R-HSA-3249379.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "p-S407-STAT6 is phosphorylated at Tyr641"
+      ],
+      "releaseDate": "2013-06-11",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 3249378,
+      "displayName": "STING recruits TBK1 and STAT6",
+      "stId": "R-HSA-3249378",
+      "stIdVersion": "R-HSA-3249378.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "STING recruits TBK1 and STAT6"
+      ],
+      "releaseDate": "2013-06-11",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 3249371,
+      "displayName": "TBK1 phosphorylates STAT6 at Ser407",
+      "stId": "R-HSA-3249371",
+      "stIdVersion": "R-HSA-3249371.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "TBK1 phosphorylates STAT6 at Ser407"
+      ],
+      "releaseDate": "2013-06-11",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 3249370,
+      "displayName": "p-S407,Y641-STAT6 dimer migrates to the nucleus",
+      "stId": "R-HSA-3249370",
+      "stIdVersion": "R-HSA-3249370.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "p-S407,Y641-STAT6 dimer migrates to the nucleus"
+      ],
+      "releaseDate": "2013-06-11",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 3249372,
+      "displayName": "p-S407,Y641-STAT6 is dimerized",
+      "stId": "R-HSA-3249372",
+      "stIdVersion": "R-HSA-3249372.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "p-S407,Y641-STAT6 is dimerized"
+      ],
+      "releaseDate": "2013-06-11",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 3249390,
+      "displayName": "TBK1 is phosphorylated within STING:TBK1:STAT6 complex",
+      "stId": "R-HSA-3249390",
+      "stIdVersion": "R-HSA-3249390.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "TBK1 is phosphorylated within STING:TBK1:STAT6 complex"
+      ],
+      "releaseDate": "2013-06-11",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    3244647,
+    9013869,
+    3244643
+  ]
+}

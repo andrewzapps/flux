@@ -980,5 +980,355 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 9622579,
+      "displayName": "FOXO1,FOXO3,(FOXO4) bind BCL2L11 gene promoter",
+      "stId": "R-HSA-9622579",
+      "stIdVersion": "R-HSA-9622579.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "FOXO1,FOXO3,(FOXO4) bind BCL2L11 gene promoter"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 9614657,
+          "displayName": "FOXO-mediated transcription of cell death genes",
+          "stId": "R-HSA-9614657",
+          "stIdVersion": "R-HSA-9614657.2",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "FOXO-mediated transcription of cell death genes"
+          ],
+          "releaseDate": "2018-12-13",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": true,
+          "hasEHLD": false,
+          "hasEvent": [
+            {
+              "dbId": 9614662,
+              "displayName": "FOXO1,FOXO3,(FOXO4) bind FASLG gene promoter",
+              "stId": "R-HSA-9614662",
+              "stIdVersion": "R-HSA-9614662.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "FOXO1,FOXO3,(FOXO4) bind FASLG gene promoter"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9614657
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9614669,
+              "displayName": "FASLG gene expression is stimulated by FOXO1,FOXO3,(FOXO4)",
+              "stId": "R-HSA-9614669",
+              "stIdVersion": "R-HSA-9614669.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "FASLG gene expression is stimulated by FOXO1,FOXO3,(FOXO4)"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9614657
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9621116,
+              "displayName": "FOXO1,FOXO3 bind CITED2 gene promoter",
+              "stId": "R-HSA-9621116",
+              "stIdVersion": "R-HSA-9621116.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "FOXO1,FOXO3 bind CITED2 gene promoter"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9614657
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9621242,
+              "displayName": "CITED2 gene expression is stimulated by FOXO1,FOXO3",
+              "stId": "R-HSA-9621242",
+              "stIdVersion": "R-HSA-9621242.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "CITED2 gene expression is stimulated by FOXO1,FOXO3"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9614657
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9621270,
+              "displayName": "FOXO1,FOXO3 bind PINK1 gene promoter",
+              "stId": "R-HSA-9621270",
+              "stIdVersion": "R-HSA-9621270.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "FOXO1,FOXO3 bind PINK1 gene promoter"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9614657
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9621289,
+              "displayName": "PINK1 gene expression is stimulated by FOXO1,FOXO3",
+              "stId": "R-HSA-9621289",
+              "stIdVersion": "R-HSA-9621289.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "PINK1 gene expression is stimulated by FOXO1,FOXO3"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9614657
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9622572,
+              "displayName": "NF-Y and CREBBP,EP300 constitutively bind BCL2L11 gene promoter",
+              "stId": "R-HSA-9622572",
+              "stIdVersion": "R-HSA-9622572.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "NF-Y and CREBBP,EP300 constitutively bind BCL2L11 gene promoter"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9614657
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            9622579,
+            {
+              "dbId": 9622604,
+              "displayName": "BCL2L11 gene expression is stimulated by FOXO1,FOXO3,(FOXO4) and NF-Y",
+              "stId": "R-HSA-9622604",
+              "stIdVersion": "R-HSA-9622604.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "BCL2L11 gene expression is stimulated by FOXO1,FOXO3,(FOXO4) and NF-Y"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9614657
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9622630,
+              "displayName": "FOXO3,FOXO4,(FOXO1) bind BCL6 gene promoter",
+              "stId": "R-HSA-9622630",
+              "stIdVersion": "R-HSA-9622630.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "FOXO3,FOXO4,(FOXO1) bind BCL6 gene promoter"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9614657
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9622627,
+              "displayName": "BCL6 gene expression is stimulated by FOXO3,FOXO4,(FOXO1)",
+              "stId": "R-HSA-9622627",
+              "stIdVersion": "R-HSA-9622627.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "BCL6 gene expression is stimulated by FOXO3,FOXO4,(FOXO1)"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9614657
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9622668,
+              "displayName": "FOXO3,(FOXO1) bind BBC3 gene first intron",
+              "stId": "R-HSA-9622668",
+              "stIdVersion": "R-HSA-9622668.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "FOXO3,(FOXO1) bind BBC3 gene first intron"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9614657
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9622667,
+              "displayName": "BBC3 gene expression is stimulated by FOXO3,(FOXO1)",
+              "stId": "R-HSA-9622667",
+              "stIdVersion": "R-HSA-9622667.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "BBC3 gene expression is stimulated by FOXO3,(FOXO1)"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9614657
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9625375,
+              "displayName": "FOXO3,FOXO4 bind STK11 gene promoter",
+              "stId": "R-HSA-9625375",
+              "stIdVersion": "R-HSA-9625375.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "FOXO3,FOXO4 bind STK11 gene promoter"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9614657
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9625378,
+              "displayName": "STK11 gene transcription is stimulated by FOXO3,FOXO4",
+              "stId": "R-HSA-9625378",
+              "stIdVersion": "R-HSA-9625378.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "STK11 gene transcription is stimulated by FOXO3,FOXO4"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9614657
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    9621270,
+    9621242,
+    9625375,
+    9621116,
+    9625378,
+    9622627,
+    9614662,
+    9622630,
+    9622667,
+    9621289,
+    9622572,
+    9622604,
+    9622668,
+    9614669
+  ]
 }

@@ -1110,5 +1110,158 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 8864343,
+      "displayName": "KCTD1 binds TFAP2 homo- and heterodimers",
+      "stId": "R-HSA-8864343",
+      "stIdVersion": "R-HSA-8864343.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "KCTD1 binds TFAP2 homo- and heterodimers"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 8866904,
+          "displayName": "Negative regulation of activity of TFAP2 (AP-2) family transcription factors",
+          "stId": "R-HSA-8866904",
+          "stIdVersion": "R-HSA-8866904.4",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "Negative regulation of activity of TFAP2 (AP-2) family transcription factors"
+          ],
+          "releaseDate": "2016-06-15",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2016-10-05",
+          "hasEvent": [
+            {
+              "dbId": 8864569,
+              "displayName": "WWOX binds TFAP2C",
+              "stId": "R-HSA-8864569",
+              "stIdVersion": "R-HSA-8864569.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "WWOX binds TFAP2C"
+              ],
+              "releaseDate": "2016-06-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                8866904
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            8864343,
+            {
+              "dbId": 8864361,
+              "displayName": "KCTD15 binds TFAP2 homo- and heterodimers",
+              "stId": "R-HSA-8864361",
+              "stIdVersion": "R-HSA-8864361.3",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "KCTD15 binds TFAP2 homo- and heterodimers"
+              ],
+              "releaseDate": "2016-06-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                8866904
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 3234081,
+              "displayName": "SUMOylation of TFAP2A with SUMO1",
+              "stId": "R-HSA-3234081",
+              "stIdVersion": "R-HSA-3234081.6",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "SUMOylation of TFAP2A with SUMO1"
+              ],
+              "releaseDate": "2016-06-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                8866904
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 3234084,
+              "displayName": "SUMOylation of TFAP2B with SUMO1",
+              "stId": "R-HSA-3234084",
+              "stIdVersion": "R-HSA-3234084.5",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "SUMOylation of TFAP2B with SUMO1"
+              ],
+              "releaseDate": "2016-06-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                8866904
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 3234094,
+              "displayName": "SUMOylation of TFAP2C with SUMO1",
+              "stId": "R-HSA-3234094",
+              "stIdVersion": "R-HSA-3234094.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SUMOylation of TFAP2C with SUMO1"
+              ],
+              "releaseDate": "2016-06-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                8866904
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    3234081,
+    3234084,
+    8864569,
+    8864361,
+    3234094
+  ]
 }

@@ -1071,5 +1071,155 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 111925,
+      "displayName": "cAMP induces dissociation of inactive PKA tetramers",
+      "stId": "R-HSA-111925",
+      "stIdVersion": "R-HSA-111925.7",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "cAMP induces dissociation of inactive PKA tetramers"
+      ],
+      "releaseDate": "2008-12-17",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 442720,
+          "displayName": "CREB1 phosphorylation through the activation of Adenylate Cyclase",
+          "stId": "R-HSA-442720",
+          "stIdVersion": "R-HSA-442720.6",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "CREB1 phosphorylation through the activation of Adenylate Cyclase"
+          ],
+          "releaseDate": "2009-12-15",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2023-03-29",
+          "hasEvent": [
+            {
+              "dbId": 9617535,
+              "displayName": "Activated calmodulin binds ADCY1,ADCY8",
+              "stId": "R-HSA-9617535",
+              "stIdVersion": "R-HSA-9617535.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "Activated calmodulin binds ADCY1,ADCY8"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                442720
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 442715,
+              "displayName": "Calmodulin-activated adenylate cyclases ADCY1 and ADCY8 generate cAMP",
+              "stId": "R-HSA-442715",
+              "stIdVersion": "R-HSA-442715.3",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "Calmodulin-activated adenylate cyclases ADCY1 and ADCY8 generate cAMP"
+              ],
+              "releaseDate": "2009-12-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                442720
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 8951727,
+              "displayName": "cAMP binds PKA tetramer",
+              "stId": "R-HSA-8951727",
+              "stIdVersion": "R-HSA-8951727.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "cAMP binds PKA tetramer"
+              ],
+              "releaseDate": "2017-03-27",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                442720
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            111925,
+            {
+              "dbId": 111924,
+              "displayName": "PKA catalytic subunit translocates to the nucleus",
+              "stId": "R-HSA-111924",
+              "stIdVersion": "R-HSA-111924.5",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "PKA catalytic subunit translocates to the nucleus"
+              ],
+              "releaseDate": "2008-12-17",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                442720
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 111919,
+              "displayName": "PKA phosphorylates CREB1",
+              "stId": "R-HSA-111919",
+              "stIdVersion": "R-HSA-111919.6",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "PKA phosphorylates CREB1",
+                "PRKACA,(PRKACB,PRKACG,PRKX) phosphorylates CREB1"
+              ],
+              "releaseDate": "2020-03-17",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                442720
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    111924,
+    8951727,
+    9617535,
+    442715,
+    111919
+  ]
 }

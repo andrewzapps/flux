@@ -1,0 +1,1035 @@
+{
+  "pathway_id": "R-HSA-170822",
+  "details": {
+    "dbId": 170822,
+    "displayName": "Regulation of Glucokinase by Glucokinase Regulatory Protein",
+    "stId": "R-HSA-170822",
+    "stIdVersion": "R-HSA-170822.6",
+    "created": {
+      "dbId": 170815,
+      "displayName": "D'Eustachio, P, 2006-01-17 15:36:38",
+      "dateTime": "2006-01-17 20:36:38",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 11082479,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 09:17:55",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "Regulation of Glucokinase by Glucokinase Regulatory Protein"
+    ],
+    "releaseDate": "2005-06-13",
+    "releaseStatus": "UPDATED",
+    "speciesName": "Homo sapiens",
+    "edited": [
+      {
+        "dbId": 174827,
+        "displayName": "D'Eustachio, P, 2006-02-20 18:39:56",
+        "dateTime": "2006-02-20 23:39:56",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 70171,
+        "displayName": "Glycolysis",
+        "stId": "R-HSA-70171",
+        "stIdVersion": "R-HSA-70171.10",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "Glycolysis"
+        ],
+        "releaseDate": "2003-02-03",
+        "releaseStatus": "UPDATED",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12838882,
+            "displayName": "BioModels Database:BIOMD0000000579",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000579",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000579",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "literatureReference": [
+          {
+            "dbId": 1433249,
+            "displayName": "The energy-less red blood cell is lost: erythrocyte enzyme abnormalities of glycolysis",
+            "title": "The energy-less red blood cell is lost: erythrocyte enzyme abnormalities of glycolysis",
+            "journal": "Blood",
+            "pages": "4034-42",
+            "pubMedIdentifier": 16051738,
+            "volume": 106,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16051738",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2023-03-29",
+        "hasEvent": [
+          170822
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 15773,
+      "displayName": "regulation of glycolytic process",
+      "accession": "0006110",
+      "databaseName": "GO",
+      "definition": "Any process that modulates the frequency, rate or extent of glycolysis.",
+      "name": "regulation of glycolytic process",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0006110",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 170794,
+        "displayName": "Nuclear import of hepatic glucokinase depends upon glucokinase regulatory protein, whereas export is due to a nuclear export signal sequence in glucokinase",
+        "title": "Nuclear import of hepatic glucokinase depends upon glucokinase regulatory protein, whereas export is due to a nuclear export signal sequence in glucokinase",
+        "journal": "J Biol Chem",
+        "pages": "37125-30",
+        "pubMedIdentifier": 10601273,
+        "volume": 274,
+        "year": 1999,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/10601273",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 170817,
+        "displayName": "Differences in regulatory properties between human and rat glucokinase regulatory protein",
+        "title": "Differences in regulatory properties between human and rat glucokinase regulatory protein",
+        "journal": "Biochem J",
+        "pages": "693-7",
+        "pubMedIdentifier": 14627435,
+        "volume": 378,
+        "year": 2004,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/14627435",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10202313,
+        "displayName": "Regulation of Glucokinase by Glucokinase Regulatory Protein",
+        "stId": "R-RNO-170822",
+        "stIdVersion": "R-RNO-170822.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Regulation of Glucokinase by Glucokinase Regulatory Protein"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          170822
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11102165,
+        "displayName": "Regulation of Glucokinase by Glucokinase Regulatory Protein",
+        "stId": "R-PFA-170822",
+        "stIdVersion": "R-PFA-170822.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Regulation of Glucokinase by Glucokinase Regulatory Protein"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Plasmodium falciparum",
+        "inferredFrom": [
+          170822
+        ],
+        "species": [
+          {
+            "dbId": 170928,
+            "displayName": "Plasmodium falciparum",
+            "name": [
+              "Plasmodium falciparum",
+              "malaria parasite P. falciparum"
+            ],
+            "taxId": "5833",
+            "abbreviation": "PFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11080941,
+        "displayName": "Regulation of Glucokinase by Glucokinase Regulatory Protein",
+        "stId": "R-SCE-170822",
+        "stIdVersion": "R-SCE-170822.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Regulation of Glucokinase by Glucokinase Regulatory Protein"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          170822
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11052806,
+        "displayName": "Regulation of Glucokinase by Glucokinase Regulatory Protein",
+        "stId": "R-SPO-170822",
+        "stIdVersion": "R-SPO-170822.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Regulation of Glucokinase by Glucokinase Regulatory Protein"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          170822
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10968612,
+        "displayName": "Regulation of Glucokinase by Glucokinase Regulatory Protein",
+        "stId": "R-CEL-170822",
+        "stIdVersion": "R-CEL-170822.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Regulation of Glucokinase by Glucokinase Regulatory Protein"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          170822
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10886261,
+        "displayName": "Regulation of Glucokinase by Glucokinase Regulatory Protein",
+        "stId": "R-DME-170822",
+        "stIdVersion": "R-DME-170822.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Regulation of Glucokinase by Glucokinase Regulatory Protein"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          170822
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10801588,
+        "displayName": "Regulation of Glucokinase by Glucokinase Regulatory Protein",
+        "stId": "R-GGA-170822",
+        "stIdVersion": "R-GGA-170822.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Regulation of Glucokinase by Glucokinase Regulatory Protein"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          170822
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10705481,
+        "displayName": "Regulation of Glucokinase by Glucokinase Regulatory Protein",
+        "stId": "R-XTR-170822",
+        "stIdVersion": "R-XTR-170822.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Regulation of Glucokinase by Glucokinase Regulatory Protein"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          170822
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10625123,
+        "displayName": "Regulation of Glucokinase by Glucokinase Regulatory Protein",
+        "stId": "R-DRE-170822",
+        "stIdVersion": "R-DRE-170822.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Regulation of Glucokinase by Glucokinase Regulatory Protein"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          170822
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10421749,
+        "displayName": "Regulation of Glucokinase by Glucokinase Regulatory Protein",
+        "stId": "R-BTA-170822",
+        "stIdVersion": "R-BTA-170822.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Regulation of Glucokinase by Glucokinase Regulatory Protein"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          170822
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10308276,
+        "displayName": "Regulation of Glucokinase by Glucokinase Regulatory Protein",
+        "stId": "R-CFA-170822",
+        "stIdVersion": "R-CFA-170822.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Regulation of Glucokinase by Glucokinase Regulatory Protein"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          170822
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10086901,
+        "displayName": "Regulation of Glucokinase by Glucokinase Regulatory Protein",
+        "stId": "R-MMU-170822",
+        "stIdVersion": "R-MMU-170822.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Regulation of Glucokinase by Glucokinase Regulatory Protein"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          170822
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "revised": [
+      {
+        "dbId": 450087,
+        "displayName": "D'Eustachio, P, 2009-12-11",
+        "dateTime": "2009-12-12 00:51:57",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 170826,
+        "displayName": "Glucokinase (GCK1) is negatively regulated by glucokinase re...",
+        "text": "Glucokinase (GCK1) is negatively regulated by glucokinase regulatory protein (GKRP), which reversibly binds the enzyme to form an inactive complex. Binding is stimulated by fructose 6-phosphate and sorbitol 6-phosphate (hence high concentrations of these molecules tend to reduce GCK1 activity) and inhibited by fructose 1-phosphate (hence a high concentration of this molecule tends to increase GCK1 activity). Once formed, the complex is translocated to the nucleus. In the presence of high glucose concentrations, the nuclear GCK1:GKRP complex dissociates, freeing GCK1 to return to the cytosol. The free GKRP is thought also to return to the cytosol under these conditions, but this return has not been confirmed experimentally. Possible physiological roles for this sequestration process are to decrease futile cycling between glucose and glucose 6 phosphate in hepatocytes under low-glucose conditions, and to decrease the lag between a rise in intracellular glucose levels and the onset of glucose phosphorylation in both hepatocytes and pancreatic beta cells (Brocklehurst et al. 2004; Shiota et al. 1999).",
+        "literatureReference": [
+          170794,
+          170817
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9792250,
+        "displayName": "Update Tracker - [Pathway:170822] Regulation of Glucokinase by Glucokinase Regulatory Protein - v22:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          170822
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9790968,
+        "displayName": "Update Tracker - [Pathway:170822] Regulation of Glucokinase by Glucokinase Regulatory Protein - v32:[modifyText, updateContainedRLE]",
+        "action": [
+          "modifyText",
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          170822
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "doi": "10.3180/R-HSA-170822.6",
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2010-03-16",
+    "hasEvent": [
+      {
+        "dbId": 170824,
+        "displayName": "glucokinase (GCK1) + glucokinase regulatory protein (GKRP) <=> GCK1:GKRP complex",
+        "stId": "R-HSA-170824",
+        "stIdVersion": "R-HSA-170824.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "glucokinase (GCK1) + glucokinase regulatory protein (GKRP) <=> GCK1:GKRP complex"
+        ],
+        "releaseDate": "2005-06-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          170822
+        ],
+        "literatureReference": [
+          170817
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "regulatedBy": [
+          {
+            "dbId": 170808,
+            "displayName": "Positive regulation by 'Sor6P [cytosol]'",
+            "stId": "R-HSA-170808",
+            "stIdVersion": "R-HSA-170808.1",
+            "regulatedEntity": [
+              170824
+            ],
+            "schemaClass": "PositiveRegulation",
+            "className": "PositiveRegulation"
+          },
+          {
+            "dbId": 170801,
+            "displayName": "Positive regulation by 'Fru(6)P [cytosol]'",
+            "stId": "R-HSA-170801",
+            "stIdVersion": "R-HSA-170801.1",
+            "regulatedEntity": [
+              170824
+            ],
+            "schemaClass": "PositiveRegulation",
+            "className": "PositiveRegulation"
+          },
+          {
+            "dbId": 170816,
+            "displayName": "Negative regulation by 'Fru 1-P [cytosol]'",
+            "stId": "R-HSA-170816",
+            "stIdVersion": "R-HSA-170816.1",
+            "regulatedEntity": [
+              170824
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 170799,
+        "displayName": "cytosolic GCK1:GKRP complex <=> glucokinase (GCK1) + glucokinase regulatory protein (GKRP)",
+        "stId": "R-HSA-170799",
+        "stIdVersion": "R-HSA-170799.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "cytosolic GCK1:GKRP complex <=> glucokinase (GCK1) + glucokinase regulatory protein (GKRP)"
+        ],
+        "releaseDate": "2005-06-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          170822
+        ],
+        "literatureReference": [
+          170794,
+          170817
+        ],
+        "species": [
+          48887
+        ],
+        "category": "dissociation",
+        "regulatedBy": [
+          {
+            "dbId": 170795,
+            "displayName": "Negative regulation by 'Fru(6)P [cytosol]'",
+            "stId": "R-HSA-170795",
+            "stIdVersion": "R-HSA-170795.1",
+            "regulatedEntity": [
+              170799
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          },
+          {
+            "dbId": 170806,
+            "displayName": "Positive regulation by 'Fru 1-P [cytosol]'",
+            "stId": "R-HSA-170806",
+            "stIdVersion": "R-HSA-170806.1",
+            "regulatedEntity": [
+              170799
+            ],
+            "schemaClass": "PositiveRegulation",
+            "className": "PositiveRegulation"
+          },
+          {
+            "dbId": 170800,
+            "displayName": "Negative regulation by 'Sor6P [cytosol]'",
+            "stId": "R-HSA-170800",
+            "stIdVersion": "R-HSA-170800.1",
+            "regulatedEntity": [
+              170799
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 170796,
+        "displayName": "NPC transports GCK1:GCKR from cytosol to nucleoplasm",
+        "stId": "R-HSA-170796",
+        "stIdVersion": "R-HSA-170796.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "NPC transports GCK1:GCKR from cytosol to nucleoplasm",
+          "Transport of glucokinase (GCK1):GCKR complex to the nucleus"
+        ],
+        "releaseDate": "2006-04-24",
+        "releaseStatus": "UPDATED",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          170822
+        ],
+        "literatureReference": [
+          170794
+        ],
+        "species": [
+          48887
+        ],
+        "category": "omitted",
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 170810,
+        "displayName": "nucleoplasmic GCK1:GCKR complex => glucokinase (GCK1) + glucokinase regulatory protein (GCKR)",
+        "stId": "R-HSA-170810",
+        "stIdVersion": "R-HSA-170810.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "nucleoplasmic GCK1:GCKR complex => glucokinase (GCK1) + glucokinase regulatory protein (GCKR)",
+          "Dissociation of the nucleoplasmic GCK1:GCKR complex"
+        ],
+        "releaseDate": "2005-06-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          170822
+        ],
+        "literatureReference": [
+          170794
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "regulatedBy": [
+          {
+            "dbId": 170807,
+            "displayName": "Positive regulation by 'Glc [nucleoplasm]'",
+            "stId": "R-HSA-170807",
+            "stIdVersion": "R-HSA-170807.1",
+            "regulatedEntity": [
+              170810
+            ],
+            "schemaClass": "PositiveRegulation",
+            "className": "PositiveRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 170825,
+        "displayName": "NPC exports GCK1 from nucleus",
+        "stId": "R-HSA-170825",
+        "stIdVersion": "R-HSA-170825.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "NPC exports GCK1 from nucleus",
+          "glucokinase [nucleoplasm] => glucokinase [cytosol]"
+        ],
+        "releaseDate": "2005-06-13",
+        "releaseStatus": "UPDATED",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          170822
+        ],
+        "literatureReference": [
+          170794
+        ],
+        "species": [
+          48887
+        ],
+        "category": "omitted",
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": [
+    {
+      "dbId": 170810,
+      "displayName": "nucleoplasmic GCK1:GCKR complex => glucokinase (GCK1) + glucokinase regulatory protein (GCKR)",
+      "stId": "R-HSA-170810",
+      "stIdVersion": "R-HSA-170810.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "nucleoplasmic GCK1:GCKR complex => glucokinase (GCK1) + glucokinase regulatory protein (GCKR)",
+        "Dissociation of the nucleoplasmic GCK1:GCKR complex"
+      ],
+      "releaseDate": "2005-06-13",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 170822,
+          "displayName": "Regulation of Glucokinase by Glucokinase Regulatory Protein",
+          "stId": "R-HSA-170822",
+          "stIdVersion": "R-HSA-170822.6",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "Regulation of Glucokinase by Glucokinase Regulatory Protein"
+          ],
+          "releaseDate": "2005-06-13",
+          "releaseStatus": "UPDATED",
+          "speciesName": "Homo sapiens",
+          "doi": "10.3180/R-HSA-170822.6",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2010-03-16",
+          "hasEvent": [
+            {
+              "dbId": 170824,
+              "displayName": "glucokinase (GCK1) + glucokinase regulatory protein (GKRP) <=> GCK1:GKRP complex",
+              "stId": "R-HSA-170824",
+              "stIdVersion": "R-HSA-170824.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "glucokinase (GCK1) + glucokinase regulatory protein (GKRP) <=> GCK1:GKRP complex"
+              ],
+              "releaseDate": "2005-06-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                170822
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 170799,
+              "displayName": "cytosolic GCK1:GKRP complex <=> glucokinase (GCK1) + glucokinase regulatory protein (GKRP)",
+              "stId": "R-HSA-170799",
+              "stIdVersion": "R-HSA-170799.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "cytosolic GCK1:GKRP complex <=> glucokinase (GCK1) + glucokinase regulatory protein (GKRP)"
+              ],
+              "releaseDate": "2005-06-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                170822
+              ],
+              "category": "dissociation",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 170796,
+              "displayName": "NPC transports GCK1:GCKR from cytosol to nucleoplasm",
+              "stId": "R-HSA-170796",
+              "stIdVersion": "R-HSA-170796.7",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "NPC transports GCK1:GCKR from cytosol to nucleoplasm",
+                "Transport of glucokinase (GCK1):GCKR complex to the nucleus"
+              ],
+              "releaseDate": "2006-04-24",
+              "releaseStatus": "UPDATED",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                170822
+              ],
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            170810,
+            {
+              "dbId": 170825,
+              "displayName": "NPC exports GCK1 from nucleus",
+              "stId": "R-HSA-170825",
+              "stIdVersion": "R-HSA-170825.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "NPC exports GCK1 from nucleus",
+                "glucokinase [nucleoplasm] => glucokinase [cytosol]"
+              ],
+              "releaseDate": "2005-06-13",
+              "releaseStatus": "UPDATED",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                170822
+              ],
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    170824,
+    170825,
+    170799,
+    170796
+  ]
+}

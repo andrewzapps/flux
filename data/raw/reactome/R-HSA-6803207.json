@@ -1903,5 +1903,399 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 6801415,
+      "displayName": "TP53 stimulates NLRC4 expression",
+      "stId": "R-HSA-6801415",
+      "stIdVersion": "R-HSA-6801415.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "TP53 stimulates NLRC4 expression"
+      ],
+      "releaseDate": "2016-03-23",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 6803207,
+          "displayName": "TP53 Regulates Transcription of Caspase Activators and Caspases",
+          "stId": "R-HSA-6803207",
+          "stIdVersion": "R-HSA-6803207.2",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "TP53 Regulates Transcription of Caspase Activators and Caspases"
+          ],
+          "releaseDate": "2016-03-23",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "hasEvent": [
+            {
+              "dbId": 6791349,
+              "displayName": "TP53 binds the APAF1 gene promoter",
+              "stId": "R-HSA-6791349",
+              "stIdVersion": "R-HSA-6791349.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "TP53 binds the APAF1 gene promoter"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6803207
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 6791348,
+              "displayName": "TP53 stimulates APAF1 gene expression",
+              "stId": "R-HSA-6791348",
+              "stIdVersion": "R-HSA-6791348.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "TP53 stimulates APAF1 gene expression"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6803207
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 6800279,
+              "displayName": "TP53 binds the PIDD1 gene",
+              "stId": "R-HSA-6800279",
+              "stIdVersion": "R-HSA-6800279.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "TP53 binds the PIDD1 gene"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6803207
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 6800396,
+              "displayName": "TP53 stimulates PIDD1 expression",
+              "stId": "R-HSA-6800396",
+              "stIdVersion": "R-HSA-6800396.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "TP53 stimulates PIDD1 expression"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6803207
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 6800490,
+              "displayName": "ATM phosphorylates PIDD1",
+              "stId": "R-HSA-6800490",
+              "stIdVersion": "R-HSA-6800490.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "ATM phosphorylates PIDD1"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6803207
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 6800793,
+              "displayName": "PIDD1 translocates to the cytosol",
+              "stId": "R-HSA-6800793",
+              "stIdVersion": "R-HSA-6800793.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "PIDD1 translocates to the cytosol"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6803207
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 6800794,
+              "displayName": "PIDD1 associates with CRADD",
+              "stId": "R-HSA-6800794",
+              "stIdVersion": "R-HSA-6800794.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "PIDD1 associates with CRADD"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6803207
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 6800798,
+              "displayName": "The PIDDosome binds CASP2",
+              "stId": "R-HSA-6800798",
+              "stIdVersion": "R-HSA-6800798.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "The PIDDosome binds CASP2"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6803207
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 6800797,
+              "displayName": "The PIDDosome activates CASP2",
+              "stId": "R-HSA-6800797",
+              "stIdVersion": "R-HSA-6800797.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "The PIDDosome activates CASP2"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6803207
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 6801355,
+              "displayName": "TP53 binds the NLRC4 gene",
+              "stId": "R-HSA-6801355",
+              "stIdVersion": "R-HSA-6801355.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "TP53 binds the NLRC4 gene"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6803207
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            6801415,
+            {
+              "dbId": 6798082,
+              "displayName": "TP53 family members bind the CASP1 gene",
+              "stId": "R-HSA-6798082",
+              "stIdVersion": "R-HSA-6798082.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "TP53 family members bind the CASP1 gene"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6803207
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 6798081,
+              "displayName": "TP53 family members stimulate CASP1 expression",
+              "stId": "R-HSA-6798081",
+              "stIdVersion": "R-HSA-6798081.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "TP53 family members stimulate CASP1 expression"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6803207
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 6798129,
+              "displayName": "TP53 binds the CASP6 gene",
+              "stId": "R-HSA-6798129",
+              "stIdVersion": "R-HSA-6798129.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "TP53 binds the CASP6 gene"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6803207
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 6798126,
+              "displayName": "TP53 stimulates CASP6 expression",
+              "stId": "R-HSA-6798126",
+              "stIdVersion": "R-HSA-6798126.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "TP53 stimulates CASP6 expression"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6803207
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 6798138,
+              "displayName": "TP53 binds the CASP10 gene",
+              "stId": "R-HSA-6798138",
+              "stIdVersion": "R-HSA-6798138.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "TP53 binds the CASP10 gene"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6803207
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 6798139,
+              "displayName": "TP53 stimulates CASP10 expression",
+              "stId": "R-HSA-6798139",
+              "stIdVersion": "R-HSA-6798139.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "TP53 stimulates CASP10 expression"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6803207
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    6798082,
+    6798081,
+    6798126,
+    6800396,
+    6801355,
+    6800490,
+    6800279,
+    6791349,
+    6791348,
+    6798129,
+    6800798,
+    6800797,
+    6798139,
+    6800794,
+    6798138,
+    6800793
+  ]
 }

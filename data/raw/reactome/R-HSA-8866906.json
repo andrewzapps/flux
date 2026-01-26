@@ -640,5 +640,69 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 8864718,
+      "displayName": "TFAP2A,TFAP2C homodimers:CITED2 binds PITX2 gene promoter",
+      "stId": "R-HSA-8864718",
+      "stIdVersion": "R-HSA-8864718.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "TFAP2A,TFAP2C homodimers:CITED2 binds PITX2 gene promoter"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 8866906,
+          "displayName": "TFAP2 (AP-2) family regulates transcription of other transcription factors",
+          "stId": "R-HSA-8866906",
+          "stIdVersion": "R-HSA-8866906.3",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "TFAP2 (AP-2) family regulates transcription of other transcription factors"
+          ],
+          "releaseDate": "2016-06-15",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "hasEvent": [
+            8864718,
+            {
+              "dbId": 8864729,
+              "displayName": "PITX2 gene expression is stimulated by TFAP2A,TFAP2C homodimers:CITED2",
+              "stId": "R-HSA-8864729",
+              "stIdVersion": "R-HSA-8864729.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "PITX2 gene expression is stimulated by TFAP2A,TFAP2C homodimers:CITED2"
+              ],
+              "releaseDate": "2016-06-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                8866906
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    8864729
+  ]
 }

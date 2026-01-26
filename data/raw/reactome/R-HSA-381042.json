@@ -1,0 +1,1451 @@
+{
+  "pathway_id": "R-HSA-381042",
+  "details": {
+    "dbId": 381042,
+    "displayName": "PERK regulates gene expression",
+    "stId": "R-HSA-381042",
+    "stIdVersion": "R-HSA-381042.3",
+    "created": {
+      "dbId": 381159,
+      "displayName": "May, B, 2008-11-19 16:17:44",
+      "dateTime": "2008-11-19 21:17:44",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 11082479,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 09:17:55",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 3,
+    "name": [
+      "PERK regulates gene expression"
+    ],
+    "releaseDate": "2009-06-24",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 422550,
+        "displayName": "May, B, 2009-06-02 00:51:49",
+        "dateTime": "2009-06-02 04:51:49",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 70101,
+        "displayName": "cytosol",
+        "accession": "0005829",
+        "databaseName": "GO",
+        "definition": "The part of the cytoplasm that does not contain organelles but which does contain other particulate matter, such as protein complexes.",
+        "name": "cytosol",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005829",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      },
+      {
+        "dbId": 17957,
+        "displayName": "endoplasmic reticulum lumen",
+        "accession": "0005788",
+        "databaseName": "GO",
+        "definition": "The volume enclosed by the membranes of the endoplasmic reticulum.",
+        "name": "endoplasmic reticulum lumen",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005788",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      },
+      {
+        "dbId": 12045,
+        "displayName": "endoplasmic reticulum membrane",
+        "accession": "0005789",
+        "databaseName": "GO",
+        "definition": "The lipid bilayer surrounding the endoplasmic reticulum.",
+        "name": "endoplasmic reticulum membrane",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005789",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      },
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 381396,
+        "displayName": "May, B, Gopinathrao, G, 2008-11-19 19:22:37",
+        "dateTime": "2008-11-20 00:22:37",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 381119,
+        "displayName": "Unfolded Protein Response (UPR)",
+        "stId": "R-HSA-381119",
+        "stIdVersion": "R-HSA-381119.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "Unfolded Protein Response (UPR)"
+        ],
+        "releaseDate": "2009-06-24",
+        "releaseStatus": "UPDATED",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 381103,
+            "displayName": "The role for endoplasmic reticulum stress in diabetes mellitus",
+            "title": "The role for endoplasmic reticulum stress in diabetes mellitus",
+            "journal": "Endocr Rev",
+            "pages": "42-61",
+            "pubMedIdentifier": 18048764,
+            "volume": 29,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18048764",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 381027,
+            "displayName": "Endoplasmic reticulum stress responses",
+            "title": "Endoplasmic reticulum stress responses",
+            "journal": "Cell Mol Life Sci",
+            "pages": "862-94",
+            "pubMedIdentifier": 18038217,
+            "volume": 65,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18038217",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 380997,
+            "displayName": "The unfolded protein response: a pathway that links insulin demand with beta-cell failure and diabetes",
+            "title": "The unfolded protein response: a pathway that links insulin demand with beta-cell failure and diabetes",
+            "journal": "Endocr Rev",
+            "pages": "317-33",
+            "pubMedIdentifier": 18436705,
+            "volume": 29,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18436705",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 381191,
+            "displayName": "On the mechanism of sensing unfolded protein in the endoplasmic reticulum",
+            "title": "On the mechanism of sensing unfolded protein in the endoplasmic reticulum",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "18773-84",
+            "pubMedIdentifier": 16365312,
+            "volume": 102,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16365312",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8936331,
+            "displayName": "Endoplasmic reticulum stress and the unfolded protein response in pancreatic islet inflammation",
+            "title": "Endoplasmic reticulum stress and the unfolded protein response in pancreatic islet inflammation",
+            "journal": "J. Mol. Endocrinol.",
+            "pages": "R1-R17",
+            "pubMedIdentifier": 27067637,
+            "volume": 57,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27067637",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 381139,
+            "displayName": "The mammalian unfolded protein response",
+            "title": "The mammalian unfolded protein response",
+            "journal": "Annu Rev Biochem",
+            "pages": "739-89",
+            "pubMedIdentifier": 15952902,
+            "volume": 74,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15952902",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2023-06-07",
+        "hasEvent": [
+          381042
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "figure": [
+      {
+        "dbId": 387457,
+        "displayName": "/figures/Kaufman2002-PERK.jpg",
+        "url": "/figures/Kaufman2002-PERK.jpg",
+        "className": "Figure",
+        "schemaClass": "Figure"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 5673196,
+      "displayName": "PERK-mediated unfolded protein response",
+      "accession": "0036499",
+      "databaseName": "GO",
+      "definition": "The series of molecular signals mediated by the endoplasmic reticulum membrane stress sensor PERK (PKR-like ER kinase). Begins with activation of PERK in response to endoplasmic reticulum (ER) stress and ends with regulation of a downstream cellular process, e.g. transcription. The main substrate of PERK is the translation initiation factor eIF2alpha. Serine-phosphorylation of eIF2alpha by PERK inactivates eIF2alpha and inhibits general protein translation. In addition, eIF2alpha phosphorylation preferentially increases the translation of selective mRNAs such as ATF4 (activating transcription factor 4), which up regulates a subset of UPR genes required to restore folding capacity.",
+      "name": "PERK-mediated unfolded protein response",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0036499",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 381145,
+        "displayName": "PERK in the life and death of the pancreatic beta-cell",
+        "title": "PERK in the life and death of the pancreatic beta-cell",
+        "journal": "Biochem Soc Trans",
+        "pages": "1205-7",
+        "pubMedIdentifier": 17956313,
+        "volume": 35,
+        "year": 2007,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/17956313",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      381103,
+      381027,
+      380997
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 11102337,
+        "displayName": "PERK regulates gene expression",
+        "stId": "R-PFA-381042",
+        "stIdVersion": "R-PFA-381042.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "PERK regulates gene expression"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Plasmodium falciparum",
+        "inferredFrom": [
+          381042
+        ],
+        "species": [
+          {
+            "dbId": 170928,
+            "displayName": "Plasmodium falciparum",
+            "name": [
+              "Plasmodium falciparum",
+              "malaria parasite P. falciparum"
+            ],
+            "taxId": "5833",
+            "abbreviation": "PFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11024074,
+        "displayName": "PERK regulates gene expression",
+        "stId": "R-DDI-381042",
+        "stIdVersion": "R-DDI-381042.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "PERK regulates gene expression"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          381042
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10969074,
+        "displayName": "PERK regulates gene expression",
+        "stId": "R-CEL-381042",
+        "stIdVersion": "R-CEL-381042.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "PERK regulates gene expression"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          381042
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10886795,
+        "displayName": "PERK regulates gene expression",
+        "stId": "R-DME-381042",
+        "stIdVersion": "R-DME-381042.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "PERK regulates gene expression"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          381042
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10802254,
+        "displayName": "PERK regulates gene expression",
+        "stId": "R-GGA-381042",
+        "stIdVersion": "R-GGA-381042.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "PERK regulates gene expression"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          381042
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10706049,
+        "displayName": "PERK regulates gene expression",
+        "stId": "R-XTR-381042",
+        "stIdVersion": "R-XTR-381042.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "PERK regulates gene expression"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          381042
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10625715,
+        "displayName": "PERK regulates gene expression",
+        "stId": "R-DRE-381042",
+        "stIdVersion": "R-DRE-381042.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "PERK regulates gene expression"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          381042
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10534464,
+        "displayName": "PERK regulates gene expression",
+        "stId": "R-SSC-381042",
+        "stIdVersion": "R-SSC-381042.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "PERK regulates gene expression"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          381042
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10422407,
+        "displayName": "PERK regulates gene expression",
+        "stId": "R-BTA-381042",
+        "stIdVersion": "R-BTA-381042.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "PERK regulates gene expression"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          381042
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10308924,
+        "displayName": "PERK regulates gene expression",
+        "stId": "R-CFA-381042",
+        "stIdVersion": "R-CFA-381042.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "PERK regulates gene expression"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          381042
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10202997,
+        "displayName": "PERK regulates gene expression",
+        "stId": "R-RNO-381042",
+        "stIdVersion": "R-RNO-381042.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "PERK regulates gene expression"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          381042
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10087589,
+        "displayName": "PERK regulates gene expression",
+        "stId": "R-MMU-381042",
+        "stIdVersion": "R-MMU-381042.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "PERK regulates gene expression"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          381042
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 387470,
+        "displayName": "D'Eustachio, P, Matthews, L, Gillespie, ME, 2008-12-02 16:25:31",
+        "dateTime": "2008-12-02 21:25:31",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 638652,
+        "displayName": "Urano, F, 2010-04-30",
+        "dateTime": "2010-04-30 12:36:41",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 381073,
+        "displayName": "PERK (EIF2AK3) is a single-pass transmembrane protein locate...",
+        "text": "PERK (EIF2AK3) is a single-pass transmembrane protein located in the endoplasmic reticulum (ER) membrane such that the N-terminus of PERK is luminal and the C-terminus is cytosolic. PERK is maintained in an inactive form by interaction of its luminal domain with BiP, an ER chaperone. BiP also binds unfolded proteins and so BiP dissociates from PERK when unfolded proteins accumulate in the ER. Dissociated PERK monomers spontaneously form homodimers and the homodimeric form of PERK possesses kinase activity in its cytosolic C-terminal domain. The kinase specifically phosphorylates the translation factor eIF2alpha at Ser52, resulting in an arrest of translation. Thus translation of proteins targeted to the ER is downregulated. The translation arrest also causes depletion of Cyclin D1, a rapidly turned over protein. The depletion of Cyclin D1 in turn causes arrest of the cell cycle in G1 phase.",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9787079,
+        "displayName": "Update Tracker - [Pathway:381042] PERK regulates gene expression - v46:[modifyText, updateContainedRLE]",
+        "action": [
+          "modifyText",
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          381042
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9777786,
+        "displayName": "Update Tracker - [Pathway:381042] PERK regulates gene expression - v69:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          381042
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9785832,
+        "displayName": "Update Tracker - [Pathway:381042] PERK regulates gene expression - v51:[updateContainedRLE, updateIndirectRLE]",
+        "action": [
+          "updateContainedRLE",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          381042
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9777645,
+        "displayName": "Update Tracker - [Pathway:381042] PERK regulates gene expression - v70:[updateContainedRLE, updateIndirectRLE]",
+        "action": [
+          "updateContainedRLE",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          381042
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9777467,
+        "displayName": "Update Tracker - [Pathway:381042] PERK regulates gene expression - v71:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          381042
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9778455,
+        "displayName": "Update Tracker - [Pathway:381042] PERK regulates gene expression - v68:[updateContainedRLE, updateIndirectRLE]",
+        "action": [
+          "updateContainedRLE",
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          381042
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9790446,
+        "displayName": "Update Tracker - [Pathway:381042] PERK regulates gene expression - v33:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          381042
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9776075,
+        "displayName": "Update Tracker - [Pathway:381042] PERK regulates gene expression - v78:[updateIndirectRLE]",
+        "action": [
+          "updateIndirectRLE"
+        ],
+        "updatedInstance": [
+          381042
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2021-09-15",
+    "hasEvent": [
+      {
+        "dbId": 381086,
+        "displayName": "Dissociation of PERK:BiP Heterodimer",
+        "stId": "R-HSA-381086",
+        "stIdVersion": "R-HSA-381086.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Dissociation of PERK:BiP Heterodimer"
+        ],
+        "releaseDate": "2009-06-24",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          381042
+        ],
+        "literatureReference": [
+          381145,
+          {
+            "dbId": 535547,
+            "displayName": "Dimerization and release of molecular chaperone inhibition facilitate activation of eukaryotic initiation factor-2 kinase in response to endoplasmic reticulum stress",
+            "title": "Dimerization and release of molecular chaperone inhibition facilitate activation of eukaryotic initiation factor-2 kinase in response to endoplasmic reticulum stress",
+            "journal": "J Biol Chem",
+            "pages": "18728-35",
+            "pubMedIdentifier": 11907036,
+            "volume": 277,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11907036",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 381087,
+        "displayName": "Dimerization of PERK",
+        "stId": "R-HSA-381087",
+        "stIdVersion": "R-HSA-381087.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Dimerization of PERK"
+        ],
+        "releaseDate": "2009-06-24",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          381042
+        ],
+        "literatureReference": [
+          381145,
+          535547
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 381111,
+        "displayName": "EIF2AK3 (PERK) phosphorylates EIF2S1 (eIF2-alpha)Phosphorylation of eIF2-alpha by PERK",
+        "stId": "R-HSA-381111",
+        "stIdVersion": "R-HSA-381111.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "EIF2AK3 (PERK) phosphorylates EIF2S1 (eIF2-alpha)Phosphorylation of eIF2-alpha by PERK"
+        ],
+        "releaseDate": "2009-06-24",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          381042
+        ],
+        "literatureReference": [
+          381145,
+          535547,
+          {
+            "dbId": 381208,
+            "displayName": "Characterization of a mutant pancreatic eIF-2alpha kinase, PEK, and co-localization with somatostatin in islet delta cells",
+            "title": "Characterization of a mutant pancreatic eIF-2alpha kinase, PEK, and co-localization with somatostatin in islet delta cells",
+            "journal": "J Biol Chem",
+            "pages": "5723-30",
+            "pubMedIdentifier": 10026192,
+            "volume": 274,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10026192",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 535585,
+            "displayName": "Interaction of recombinant human eIF2 subunits with eIF2B and eIF2alpha kinases",
+            "title": "Interaction of recombinant human eIF2 subunits with eIF2B and eIF2alpha kinases",
+            "journal": "Biochem Biophys Res Commun",
+            "pages": "1766-72",
+            "pubMedIdentifier": 16288713,
+            "volume": 338,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16288713",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 535531,
+            "displayName": "Polycystin-2 down-regulates cell proliferation via promoting PERK-dependent phosphorylation of eIF2alpha",
+            "title": "Polycystin-2 down-regulates cell proliferation via promoting PERK-dependent phosphorylation of eIF2alpha",
+            "journal": "Hum Mol Genet",
+            "pages": "3254-62",
+            "pubMedIdentifier": 18664456,
+            "volume": 17,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18664456",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 535497,
+            "displayName": "Regulation of protein synthesis by hypoxia via activation of the endoplasmic reticulum kinase PERK and phosphorylation of the translation initiation factor eIF2alpha",
+            "title": "Regulation of protein synthesis by hypoxia via activation of the endoplasmic reticulum kinase PERK and phosphorylation of the translation initiation factor eIF2alpha",
+            "journal": "Mol Cell Biol",
+            "pages": "7405-16",
+            "pubMedIdentifier": 12370288,
+            "volume": 22,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12370288",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 381128,
+        "displayName": "Translation of ATF4 ",
+        "stId": "R-HSA-381128",
+        "stIdVersion": "R-HSA-381128.8",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "Translation of ATF4 "
+        ],
+        "releaseDate": "2009-06-24",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          381042
+        ],
+        "literatureReference": [
+          {
+            "dbId": 535582,
+            "displayName": "Activating transcription factor 4 is translationally regulated by hypoxic stress",
+            "title": "Activating transcription factor 4 is translationally regulated by hypoxic stress",
+            "journal": "Mol Cell Biol",
+            "pages": "7469-82",
+            "pubMedIdentifier": 15314157,
+            "volume": 24,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15314157",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9635376,
+            "displayName": "Eukaryotic Initiation Factor 5B (eIF5B) Cooperates with eIF1A and eIF5 to Facilitate uORF2-Mediated Repression of ATF4 Translation",
+            "title": "Eukaryotic Initiation Factor 5B (eIF5B) Cooperates with eIF1A and eIF5 to Facilitate uORF2-Mediated Repression of ATF4 Translation",
+            "journal": "Int J Mol Sci",
+            "pubMedIdentifier": 30551605,
+            "volume": 19,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/30551605",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 420845,
+            "displayName": "Positive regulation by 'p-S52-EIF2S1:EIF2S2:EIF2S3 [cytosol]'",
+            "stId": "R-HSA-420845",
+            "stIdVersion": "R-HSA-420845.1",
+            "regulatedEntity": [
+              381128
+            ],
+            "schemaClass": "PositiveRegulation",
+            "className": "PositiveRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 380994,
+        "displayName": "ATF4 activates genes in response to endoplasmic reticulum  stress",
+        "stId": "R-HSA-380994",
+        "stIdVersion": "R-HSA-380994.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "ATF4 activates genes in response to endoplasmic reticulum  stress"
+        ],
+        "releaseDate": "2009-06-24",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          381042
+        ],
+        "literatureReference": [
+          {
+            "dbId": 535558,
+            "displayName": "Endoplasmic reticulum (ER) chaperone regulation and survival of cells compensating for deficiency in the ER stress response kinase, PERK",
+            "title": "Endoplasmic reticulum (ER) chaperone regulation and survival of cells compensating for deficiency in the ER stress response kinase, PERK",
+            "journal": "J Biol Chem",
+            "pages": "17020-9",
+            "pubMedIdentifier": 18426796,
+            "volume": 283,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18426796",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 535509,
+            "displayName": "Herp is dually regulated by both the endoplasmic reticulum stress-specific branch of the unfolded protein response and a branch that is shared with other cellular stress pathways",
+            "title": "Herp is dually regulated by both the endoplasmic reticulum stress-specific branch of the unfolded protein response and a branch that is shared with other cellular stress pathways",
+            "journal": "J Biol Chem",
+            "pages": "13792-9",
+            "pubMedIdentifier": 14742429,
+            "volume": 279,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14742429",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 535605,
+            "displayName": "Endoplasmic reticulum stress induction of insulin-like growth factor-binding protein-1 involves ATF4",
+            "title": "Endoplasmic reticulum stress induction of insulin-like growth factor-binding protein-1 involves ATF4",
+            "journal": "J Biol Chem",
+            "pages": "19124-33",
+            "pubMedIdentifier": 16687408,
+            "volume": 281,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16687408",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 535556,
+            "displayName": "Induction of CHOP expression by amino acid limitation requires both ATF4 expression and ATF2 phosphorylation",
+            "title": "Induction of CHOP expression by amino acid limitation requires both ATF4 expression and ATF2 phosphorylation",
+            "journal": "J Biol Chem",
+            "pages": "5288-97",
+            "pubMedIdentifier": 14630918,
+            "volume": 279,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14630918",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 535539,
+            "displayName": "Regulation of Endoplasmic Reticulum Stress-induced Cell Death by ATF4 in Neuroectodermal Tumor Cells",
+            "title": "Regulation of Endoplasmic Reticulum Stress-induced Cell Death by ATF4 in Neuroectodermal Tumor Cells",
+            "journal": "J Biol Chem",
+            "pages": "6091-100",
+            "pubMedIdentifier": 20022965,
+            "volume": 285,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20022965",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 535562,
+            "displayName": "The unfolded protein response is an important regulator of inflammatory genes in endothelial cells",
+            "title": "The unfolded protein response is an important regulator of inflammatory genes in endothelial cells",
+            "journal": "Arterioscler Thromb Vasc Biol",
+            "pages": "2490-6",
+            "pubMedIdentifier": 16931790,
+            "volume": 26,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16931790",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 535513,
+            "displayName": "Identification of inflammatory gene modules based on variations of human endothelial cell responses to oxidized lipids",
+            "title": "Identification of inflammatory gene modules based on variations of human endothelial cell responses to oxidized lipids",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "12741-6",
+            "pubMedIdentifier": 16912112,
+            "volume": 103,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16912112",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 535560,
+            "displayName": "Transcriptional induction of the human asparagine synthetase gene during the unfolded protein response does not require the ATF6 and IRE1/XBP1 arms of the pathway",
+            "title": "Transcriptional induction of the human asparagine synthetase gene during the unfolded protein response does not require the ATF6 and IRE1/XBP1 arms of the pathway",
+            "journal": "Biochem J",
+            "pages": "695-703",
+            "pubMedIdentifier": 18840095,
+            "volume": 417,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18840095",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-09-15",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": [
+    {
+      "dbId": 381111,
+      "displayName": "EIF2AK3 (PERK) phosphorylates EIF2S1 (eIF2-alpha)Phosphorylation of eIF2-alpha by PERK",
+      "stId": "R-HSA-381111",
+      "stIdVersion": "R-HSA-381111.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "EIF2AK3 (PERK) phosphorylates EIF2S1 (eIF2-alpha)Phosphorylation of eIF2-alpha by PERK"
+      ],
+      "releaseDate": "2009-06-24",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 381042,
+          "displayName": "PERK regulates gene expression",
+          "stId": "R-HSA-381042",
+          "stIdVersion": "R-HSA-381042.3",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 3,
+          "name": [
+            "PERK regulates gene expression"
+          ],
+          "releaseDate": "2009-06-24",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2021-09-15",
+          "hasEvent": [
+            {
+              "dbId": 381086,
+              "displayName": "Dissociation of PERK:BiP Heterodimer",
+              "stId": "R-HSA-381086",
+              "stIdVersion": "R-HSA-381086.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Dissociation of PERK:BiP Heterodimer"
+              ],
+              "releaseDate": "2009-06-24",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                381042
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 381087,
+              "displayName": "Dimerization of PERK",
+              "stId": "R-HSA-381087",
+              "stIdVersion": "R-HSA-381087.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Dimerization of PERK"
+              ],
+              "releaseDate": "2009-06-24",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                381042
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            381111,
+            {
+              "dbId": 381128,
+              "displayName": "Translation of ATF4 ",
+              "stId": "R-HSA-381128",
+              "stIdVersion": "R-HSA-381128.8",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "Translation of ATF4 "
+              ],
+              "releaseDate": "2009-06-24",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                381042
+              ],
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 380994,
+              "displayName": "ATF4 activates genes in response to endoplasmic reticulum  stress",
+              "stId": "R-HSA-380994",
+              "stIdVersion": "R-HSA-380994.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "ATF4 activates genes in response to endoplasmic reticulum  stress"
+              ],
+              "releaseDate": "2009-06-24",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                381042
+              ],
+              "hasDiagram": true,
+              "hasEHLD": false,
+              "lastUpdatedDate": "2021-09-15",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    380994,
+    {
+      "dbId": 517731,
+      "displayName": "Expression of IL-8",
+      "stId": "R-HSA-517731",
+      "stIdVersion": "R-HSA-517731.6",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Expression of IL-8"
+      ],
+      "releaseDate": "2011-12-06",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 1791118,
+      "displayName": "Expression of ASNS (Asparagine Synthetase)",
+      "stId": "R-HSA-1791118",
+      "stIdVersion": "R-HSA-1791118.8",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Expression of ASNS (Asparagine Synthetase)"
+      ],
+      "releaseDate": "2011-12-06",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 1791180,
+      "displayName": "Expression of IGFBP1",
+      "stId": "R-HSA-1791180",
+      "stIdVersion": "R-HSA-1791180.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Expression of IGFBP1"
+      ],
+      "releaseDate": "2011-12-06",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 1791107,
+      "displayName": "Expression of DDIT3 (CHOP, GADD153) in response to unfolded protein",
+      "stId": "R-HSA-1791107",
+      "stIdVersion": "R-HSA-1791107.6",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Expression of DDIT3 (CHOP, GADD153) in response to unfolded protein"
+      ],
+      "releaseDate": "2011-12-06",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 1791056,
+      "displayName": "Expression of CCL2",
+      "stId": "R-HSA-1791056",
+      "stIdVersion": "R-HSA-1791056.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Expression of CCL2"
+      ],
+      "releaseDate": "2011-12-06",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 1791095,
+      "displayName": "Expression of HERPUD",
+      "stId": "R-HSA-1791095",
+      "stIdVersion": "R-HSA-1791095.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Expression of HERPUD"
+      ],
+      "releaseDate": "2011-12-06",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 1791173,
+      "displayName": "Expression of ATF3",
+      "stId": "R-HSA-1791173",
+      "stIdVersion": "R-HSA-1791173.8",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Expression of ATF3"
+      ],
+      "releaseDate": "2011-12-06",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    381087,
+    381086,
+    381128
+  ]
+}

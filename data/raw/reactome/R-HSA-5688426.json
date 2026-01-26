@@ -1117,5 +1117,1528 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 5689877,
+      "displayName": "Josephin domain DUBs",
+      "stId": "R-HSA-5689877",
+      "stIdVersion": "R-HSA-5689877.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "Josephin domain DUBs"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 5688426,
+          "displayName": "Deubiquitination",
+          "stId": "R-HSA-5688426",
+          "stIdVersion": "R-HSA-5688426.5",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 3,
+          "name": [
+            "Deubiquitination"
+          ],
+          "releaseDate": "2016-06-15",
+          "speciesName": "Homo sapiens",
+          "doi": "10.3180/R-HSA-5688426.1",
+          "hasDiagram": true,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2022-09-14",
+          "hasEvent": [
+            {
+              "dbId": 5689603,
+              "displayName": "UCH proteinases",
+              "stId": "R-HSA-5689603",
+              "stIdVersion": "R-HSA-5689603.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "UCH proteinases"
+              ],
+              "releaseDate": "2016-06-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5688426
+              ],
+              "hasDiagram": false,
+              "hasEHLD": false,
+              "lastUpdatedDate": "2019-03-25",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            },
+            {
+              "dbId": 5689880,
+              "displayName": "Ub-specific processing proteases",
+              "stId": "R-HSA-5689880",
+              "stIdVersion": "R-HSA-5689880.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "Ub-specific processing proteases"
+              ],
+              "releaseDate": "2016-06-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5688426
+              ],
+              "hasDiagram": false,
+              "hasEHLD": false,
+              "lastUpdatedDate": "2022-06-09",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            },
+            {
+              "dbId": 5689896,
+              "displayName": "Ovarian tumor domain proteases",
+              "stId": "R-HSA-5689896",
+              "stIdVersion": "R-HSA-5689896.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "Ovarian tumor domain proteases"
+              ],
+              "releaseDate": "2016-06-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5688426
+              ],
+              "hasDiagram": false,
+              "hasEHLD": false,
+              "lastUpdatedDate": "2019-09-09",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            },
+            5689877,
+            {
+              "dbId": 5689901,
+              "displayName": "Metalloprotease DUBs",
+              "stId": "R-HSA-5689901",
+              "stIdVersion": "R-HSA-5689901.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "Metalloprotease DUBs"
+              ],
+              "releaseDate": "2016-06-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5688426
+              ],
+              "hasDiagram": false,
+              "hasEHLD": false,
+              "lastUpdatedDate": "2022-09-14",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 5689111,
+      "displayName": "PARK2 autoubiquitinates",
+      "stId": "R-HSA-5689111",
+      "stIdVersion": "R-HSA-5689111.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "PARK2 autoubiquitinates"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5688837,
+      "displayName": "ATXN3 deubiquitinates polyUb-PARK2",
+      "stId": "R-HSA-5688837",
+      "stIdVersion": "R-HSA-5688837.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ATXN3 deubiquitinates polyUb-PARK2"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5688786,
+      "displayName": "ATXN3 binds RAD23",
+      "stId": "R-HSA-5688786",
+      "stIdVersion": "R-HSA-5688786.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ATXN3 binds RAD23"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5688834,
+      "displayName": "ATXN3 binds VCP",
+      "stId": "R-HSA-5688834",
+      "stIdVersion": "R-HSA-5688834.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ATXN3 binds VCP"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5688797,
+      "displayName": "ATXN3 family cleave Ub chains",
+      "stId": "R-HSA-5688797",
+      "stIdVersion": "R-HSA-5688797.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ATXN3 family cleave Ub chains"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5689085,
+      "displayName": "ATXN3 binds polyUb-PARK2",
+      "stId": "R-HSA-5689085",
+      "stIdVersion": "R-HSA-5689085.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ATXN3 binds polyUb-PARK2"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    5689603,
+    {
+      "dbId": 5690790,
+      "displayName": "Histone H2A is dubiquitinated by the PR-DUB complex",
+      "stId": "R-HSA-5690790",
+      "stIdVersion": "R-HSA-5690790.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Histone H2A is dubiquitinated by the PR-DUB complex"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5690759,
+      "displayName": "BAP1:Ub-HCFC1 deubiquitinates BAP1:Ub-HCFC1",
+      "stId": "R-HSA-5690759",
+      "stIdVersion": "R-HSA-5690759.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "BAP1:Ub-HCFC1 deubiquitinates BAP1:Ub-HCFC1"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5689649,
+      "displayName": "BAP1 binds BRCA1:BARD1",
+      "stId": "R-HSA-5689649",
+      "stIdVersion": "R-HSA-5689649.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "BAP1 binds BRCA1:BARD1"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5690785,
+      "displayName": "BAP1 binds Ub-HCFC1",
+      "stId": "R-HSA-5690785",
+      "stIdVersion": "R-HSA-5690785.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "BAP1 binds Ub-HCFC1"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5665854,
+      "displayName": "ADRM1:26S proteaseome binds UCHL5",
+      "stId": "R-HSA-5665854",
+      "stIdVersion": "R-HSA-5665854.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ADRM1:26S proteaseome binds UCHL5"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5689630,
+      "displayName": "BAP1 binds BAP1-interacting complex",
+      "stId": "R-HSA-5689630",
+      "stIdVersion": "R-HSA-5689630.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "BAP1 binds BAP1-interacting complex"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5665871,
+      "displayName": "ADRM1 binds 26S proteasome",
+      "stId": "R-HSA-5665871",
+      "stIdVersion": "R-HSA-5665871.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ADRM1 binds 26S proteasome"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5690319,
+      "displayName": "UCHL1, UCHL3 cleave ubiquitin adducts",
+      "stId": "R-HSA-5690319",
+      "stIdVersion": "R-HSA-5690319.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "UCHL1, UCHL3 cleave ubiquitin adducts"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 2179291,
+      "displayName": "UCHL5, USP15 deubiquitinate TGFBR1",
+      "stId": "R-HSA-2179291",
+      "stIdVersion": "R-HSA-2179291.4",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "UCHL5, USP15 deubiquitinate TGFBR1"
+      ],
+      "releaseDate": "2012-06-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5689544,
+      "displayName": "UCHL5 binds INO80 complex",
+      "stId": "R-HSA-5689544",
+      "stIdVersion": "R-HSA-5689544.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "UCHL5 binds INO80 complex"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5690808,
+      "displayName": "UCHL3, SENP8 cleave NEDD8",
+      "stId": "R-HSA-5690808",
+      "stIdVersion": "R-HSA-5690808.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "UCHL3, SENP8 cleave NEDD8"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    5689901,
+    {
+      "dbId": 5691431,
+      "displayName": "PSMD14 cleaves K63-linked ubiquitin",
+      "stId": "R-HSA-5691431",
+      "stIdVersion": "R-HSA-5691431.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "PSMD14 cleaves K63-linked ubiquitin"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5691381,
+      "displayName": "MYSM1 deubiquitinates Histone H2A",
+      "stId": "R-HSA-5691381",
+      "stIdVersion": "R-HSA-5691381.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "MYSM1 deubiquitinates Histone H2A"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5693061,
+      "displayName": "STAMBP binds STAM",
+      "stId": "R-HSA-5693061",
+      "stIdVersion": "R-HSA-5693061.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "STAMBP binds STAM"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5691411,
+      "displayName": "BRCA1-A complex deubiquitinates K63polyUb-histone H2A",
+      "stId": "R-HSA-5691411",
+      "stIdVersion": "R-HSA-5691411.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "BRCA1-A complex deubiquitinates K63polyUb-histone H2A"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5696547,
+      "displayName": "STAMBPL1 is a deubiquitinase",
+      "stId": "R-HSA-5696547",
+      "stIdVersion": "R-HSA-5696547.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "STAMBPL1 is a deubiquitinase"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 5691439,
+      "displayName": "BRISC complex deubiquitinates NLRP3",
+      "stId": "R-HSA-5691439",
+      "stIdVersion": "R-HSA-5691439.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "BRISC complex deubiquitinates NLRP3"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    5689880,
+    {
+      "dbId": 5696872,
+      "displayName": "USP30 deubiquitinates Ub-MOM proteins",
+      "stId": "R-HSA-5696872",
+      "stIdVersion": "R-HSA-5696872.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP30 deubiquitinates Ub-MOM proteins"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5690152,
+      "displayName": "USP5 cleaves polyubiquitin",
+      "stId": "R-HSA-5690152",
+      "stIdVersion": "R-HSA-5690152.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP5 cleaves polyubiquitin"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 6782106,
+      "displayName": "USP10 deubiquitinates SNX3, CFTR",
+      "stId": "R-HSA-6782106",
+      "stIdVersion": "R-HSA-6782106.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP10 deubiquitinates SNX3, CFTR"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5690157,
+      "displayName": "USP16,USP21 deubiquitinate Histone H2A",
+      "stId": "R-HSA-5690157",
+      "stIdVersion": "R-HSA-5690157.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP16,USP21 deubiquitinate Histone H2A"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5690159,
+      "displayName": "USP21 deubiquitinates RIPK1,DDX58",
+      "stId": "R-HSA-5690159",
+      "stIdVersion": "R-HSA-5690159.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP21 deubiquitinates RIPK1,DDX58"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5690080,
+      "displayName": "USP3,SAGA deubiquitinate Histone H2A,H2B",
+      "stId": "R-HSA-5690080",
+      "stIdVersion": "R-HSA-5690080.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP3,SAGA deubiquitinate Histone H2A,H2B"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 6781779,
+      "displayName": "USP13 deubiquitinates BECN1,USP10",
+      "stId": "R-HSA-6781779",
+      "stIdVersion": "R-HSA-6781779.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP13 deubiquitinates BECN1,USP10"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5696997,
+      "displayName": "USP24 deubiquitinates DDB2",
+      "stId": "R-HSA-5696997",
+      "stIdVersion": "R-HSA-5696997.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP24 deubiquitinates DDB2"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 8862184,
+      "displayName": "USP48 cleaves polyubiquitin",
+      "stId": "R-HSA-8862184",
+      "stIdVersion": "R-HSA-8862184.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP48 cleaves polyubiquitin"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 6783177,
+      "displayName": "USP21 deubiquitinates GATA3,IL33",
+      "stId": "R-HSA-6783177",
+      "stIdVersion": "R-HSA-6783177.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP21 deubiquitinates GATA3,IL33"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 6781897,
+      "displayName": "USP11 deubiquitinates NFKBIA",
+      "stId": "R-HSA-6781897",
+      "stIdVersion": "R-HSA-6781897.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP11 deubiquitinates NFKBIA"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 6781899,
+      "displayName": "USP13 binds SIAH2",
+      "stId": "R-HSA-6781899",
+      "stIdVersion": "R-HSA-6781899.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP13 binds SIAH2"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5696958,
+      "displayName": "USP44 deubiquitinates CDC20",
+      "stId": "R-HSA-5696958",
+      "stIdVersion": "R-HSA-5696958.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP44 deubiquitinates CDC20"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 870437,
+      "displayName": "USP9X (FAM) deubiquitinates SMAD4",
+      "stId": "R-HSA-870437",
+      "stIdVersion": "R-HSA-870437.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP9X (FAM) deubiquitinates SMAD4"
+      ],
+      "releaseDate": "2012-06-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5697009,
+      "displayName": "USP37:RUVLB1:PSMC5 deubiquitinates CCNA1,CCNA2",
+      "stId": "R-HSA-5697009",
+      "stIdVersion": "R-HSA-5697009.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP37:RUVLB1:PSMC5 deubiquitinates CCNA1,CCNA2"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5696945,
+      "displayName": "USP33 deubiquitinates CCP110,ARRB",
+      "stId": "R-HSA-5696945",
+      "stIdVersion": "R-HSA-5696945.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP33 deubiquitinates CCP110,ARRB"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5696947,
+      "displayName": "USP47 deubiquitinates POLB",
+      "stId": "R-HSA-5696947",
+      "stIdVersion": "R-HSA-5696947.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP47 deubiquitinates POLB"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5696627,
+      "displayName": "CYLD deubiquitinates K63polyUb-TRAF2,K63polyUb-TRAF6,K63polyUb-RIPK1,K63polyUb-IKBKG",
+      "stId": "R-HSA-5696627",
+      "stIdVersion": "R-HSA-5696627.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "CYLD deubiquitinates K63polyUb-TRAF2,K63polyUb-TRAF6,K63polyUb-RIPK1,K63polyUb-IKBKG"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 6781764,
+      "displayName": "USP15 deubiquitinates SMAD1,SMAD2,SMAD3, SMAD7:SMURF,KEAP1",
+      "stId": "R-HSA-6781764",
+      "stIdVersion": "R-HSA-6781764.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP15 deubiquitinates SMAD1,SMAD2,SMAD3, SMAD7:SMURF,KEAP1"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5689973,
+      "displayName": "USP10,USP24,USP42 deubiquitinate TP53",
+      "stId": "R-HSA-5689973",
+      "stIdVersion": "R-HSA-5689973.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP10,USP24,USP42 deubiquitinate TP53"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5696564,
+      "displayName": "USP25 deubiquitinates DDX58",
+      "stId": "R-HSA-5696564",
+      "stIdVersion": "R-HSA-5696564.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP25 deubiquitinates DDX58"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5689972,
+      "displayName": "USP2 deubiquitinates MDM2,MDM4",
+      "stId": "R-HSA-5689972",
+      "stIdVersion": "R-HSA-5689972.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP2 deubiquitinates MDM2,MDM4"
+      ],
+      "releaseDate": "2016-03-23",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 3640872,
+      "displayName": "USP34 deubiquitinates AXIN1,AXIN2",
+      "stId": "R-HSA-3640872",
+      "stIdVersion": "R-HSA-3640872.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP34 deubiquitinates AXIN1,AXIN2"
+      ],
+      "releaseDate": "2014-03-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5696968,
+      "displayName": "USP20, USP33 deubiquitinate ADRB2",
+      "stId": "R-HSA-5696968",
+      "stIdVersion": "R-HSA-5696968.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP20, USP33 deubiquitinate ADRB2"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 8869456,
+      "displayName": "USP4 deubiquitinate TRAF2,TRAF6",
+      "stId": "R-HSA-8869456",
+      "stIdVersion": "R-HSA-8869456.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP4 deubiquitinate TRAF2,TRAF6"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5696960,
+      "displayName": "USP49 deubiquitinates H2B",
+      "stId": "R-HSA-5696960",
+      "stIdVersion": "R-HSA-5696960.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP49 deubiquitinates H2B"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5689539,
+      "displayName": "ADRM1:26S proteaseome binds USP14",
+      "stId": "R-HSA-5689539",
+      "stIdVersion": "R-HSA-5689539.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ADRM1:26S proteaseome binds USP14"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 6781814,
+      "displayName": "USP19 deubiquitinates RNF123",
+      "stId": "R-HSA-6781814",
+      "stIdVersion": "R-HSA-6781814.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP19 deubiquitinates RNF123"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5696600,
+      "displayName": "USP17 deubiquitinates RCE1, CDC25A, DDX58, IFIH1",
+      "stId": "R-HSA-5696600",
+      "stIdVersion": "R-HSA-5696600.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP17 deubiquitinates RCE1, CDC25A, DDX58, IFIH1"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5696605,
+      "displayName": "USP12, USP26 deubiquitinate AR",
+      "stId": "R-HSA-5696605",
+      "stIdVersion": "R-HSA-5696605.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP12, USP26 deubiquitinate AR"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 936390,
+      "displayName": "CYLD mediated deubiquitination of DDX58 (RIG-I)",
+      "stId": "R-HSA-936390",
+      "stIdVersion": "R-HSA-936390.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "CYLD mediated deubiquitination of DDX58 (RIG-I)"
+      ],
+      "releaseDate": "2010-12-14",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 5689950,
+      "displayName": "USP7 deubiquitinates TP53,MDM2,MDM4,FOXO4, PTEN",
+      "stId": "R-HSA-5689950",
+      "stIdVersion": "R-HSA-5689950.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP7 deubiquitinates TP53,MDM2,MDM4,FOXO4, PTEN"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 6781922,
+      "displayName": "USP13 binds UFD1L:SKP2",
+      "stId": "R-HSA-6781922",
+      "stIdVersion": "R-HSA-6781922.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP13 binds UFD1L:SKP2"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5696914,
+      "displayName": "USP28 deubiquitinates CLSPN and MYC",
+      "stId": "R-HSA-5696914",
+      "stIdVersion": "R-HSA-5696914.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP28 deubiquitinates CLSPN and MYC"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 6782820,
+      "displayName": "USP17 deubiquitinates SUDS3",
+      "stId": "R-HSA-6782820",
+      "stIdVersion": "R-HSA-6782820.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP17 deubiquitinates SUDS3"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 6782628,
+      "displayName": "USP8 deubiquitinates STAM2:HGS",
+      "stId": "R-HSA-6782628",
+      "stIdVersion": "R-HSA-6782628.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP8 deubiquitinates STAM2:HGS"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 6781797,
+      "displayName": "USP19 binds HIF1A,BIRC2,BIRC3",
+      "stId": "R-HSA-6781797",
+      "stIdVersion": "R-HSA-6781797.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP19 binds HIF1A,BIRC2,BIRC3"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 870479,
+      "displayName": "USP9X (FAM) binds to ubiquitinated SMAD4",
+      "stId": "R-HSA-870479",
+      "stIdVersion": "R-HSA-870479.6",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP9X (FAM) binds to ubiquitinated SMAD4"
+      ],
+      "releaseDate": "2012-06-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5690196,
+      "displayName": "USP8 deubiquitinates RNF128",
+      "stId": "R-HSA-5690196",
+      "stIdVersion": "R-HSA-5690196.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP8 deubiquitinates RNF128"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5696534,
+      "displayName": "USP18 deubiquitinates TAK1:TAB1",
+      "stId": "R-HSA-5696534",
+      "stIdVersion": "R-HSA-5696534.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP18 deubiquitinates TAK1:TAB1"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    5689896,
+    {
+      "dbId": 5690870,
+      "displayName": "OTUD7B,TNFAIP3 deubiquitinate TRAF6",
+      "stId": "R-HSA-5690870",
+      "stIdVersion": "R-HSA-5690870.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "OTUD7B,TNFAIP3 deubiquitinate TRAF6"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 6783238,
+      "displayName": "OTUB1,(OTUB2) binds TP53, UBE2D1, ESR1",
+      "stId": "R-HSA-6783238",
+      "stIdVersion": "R-HSA-6783238.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "OTUB1,(OTUB2) binds TP53, UBE2D1, ESR1"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 688136,
+      "displayName": "TNFAIP3 (A20) deubiquitinates RIP2",
+      "stId": "R-HSA-688136",
+      "stIdVersion": "R-HSA-688136.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "TNFAIP3 (A20) deubiquitinates RIP2"
+      ],
+      "releaseDate": "2011-06-14",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 8869506,
+      "displayName": "TNFAIP3 in OTUD7B:TNFAIP3:ZRANB1 deubiquitinates K63polyUb-TRAF6",
+      "stId": "R-HSA-8869506",
+      "stIdVersion": "R-HSA-8869506.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "TNFAIP3 in OTUD7B:TNFAIP3:ZRANB1 deubiquitinates K63polyUb-TRAF6"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 6781953,
+      "displayName": "YOD1 binds VCP",
+      "stId": "R-HSA-6781953",
+      "stIdVersion": "R-HSA-6781953.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "YOD1 binds VCP"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5690845,
+      "displayName": "TNIPs bind TNFAIP3 (A20)",
+      "stId": "R-HSA-5690845",
+      "stIdVersion": "R-HSA-5690845.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "TNIPs bind TNFAIP3 (A20)"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 8940100,
+      "displayName": "CDK1 phosphorylates VCPIP1",
+      "stId": "R-HSA-8940100",
+      "stIdVersion": "R-HSA-8940100.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "CDK1 phosphorylates VCPIP1"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5690843,
+      "displayName": "OTUB1, (OTUB2) binds RNF128, TRAF3, TRAF6, RHOA",
+      "stId": "R-HSA-5690843",
+      "stIdVersion": "R-HSA-5690843.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "OTUB1, (OTUB2) binds RNF128, TRAF3, TRAF6, RHOA"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 936381,
+      "displayName": "OTUD5 deubiquitinates TRAF3",
+      "stId": "R-HSA-936381",
+      "stIdVersion": "R-HSA-936381.8",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "OTUD5 deubiquitinates TRAF3",
+        "Negative regulation of RIG-I/MDA5 signaling by DUBA"
+      ],
+      "releaseDate": "2010-12-14",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 6781905,
+      "displayName": "ZRANB1 binds APC",
+      "stId": "R-HSA-6781905",
+      "stIdVersion": "R-HSA-6781905.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ZRANB1 binds APC"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 8865182,
+      "displayName": "OTUD7A hydrolyses K11diUb",
+      "stId": "R-HSA-8865182",
+      "stIdVersion": "R-HSA-8865182.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "OTUD7A hydrolyses K11diUb"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5690827,
+      "displayName": "TNFAIP3 (A20) ubiquitinates RIPK1",
+      "stId": "R-HSA-5690827",
+      "stIdVersion": "R-HSA-5690827.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "TNFAIP3 (A20) ubiquitinates RIPK1"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 8873946,
+      "displayName": "OTUD3 deubiquitinates PTEN",
+      "stId": "R-HSA-8873946",
+      "stIdVersion": "R-HSA-8873946.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "OTUD3 deubiquitinates PTEN"
+      ],
+      "releaseDate": "2016-09-19",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5690856,
+      "displayName": "TNFAIP3 (A20) deubiquitinates K63polyUb-RIPK1",
+      "stId": "R-HSA-5690856",
+      "stIdVersion": "R-HSA-5690856.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "TNFAIP3 (A20) deubiquitinates K63polyUb-RIPK1"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    }
+  ]
 }

@@ -1511,5 +1511,555 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 9921544,
+      "displayName": "NS1 binds MBL",
+      "stId": "R-HSA-9921544",
+      "stIdVersion": "R-HSA-9921544.1",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "NS1 binds MBL"
+      ],
+      "releaseDate": "2025-12-08",
+      "releaseStatus": "NEW",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 9920588,
+          "displayName": "Dengue virus activates/modulates innate and adaptive immune responses",
+          "stId": "R-HSA-9920588",
+          "stIdVersion": "R-HSA-9920588.1",
+          "isInDisease": true,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "Dengue virus activates/modulates innate and adaptive immune responses"
+          ],
+          "releaseDate": "2025-12-08",
+          "releaseStatus": "NEW",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": true,
+          "hasEHLD": false,
+          "hasEvent": [
+            {
+              "dbId": 9947771,
+              "displayName": "Dengue virion binds CLEC5A",
+              "stId": "R-HSA-9947771",
+              "stIdVersion": "R-HSA-9947771.1",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Dengue virion binds CLEC5A"
+              ],
+              "releaseDate": "2025-12-08",
+              "releaseStatus": "NEW",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9920588
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9920638,
+              "displayName": "NS1 binds C1QA",
+              "stId": "R-HSA-9920638",
+              "stIdVersion": "R-HSA-9920638.1",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "NS1 binds C1QA"
+              ],
+              "releaseDate": "2025-12-08",
+              "releaseStatus": "NEW",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9920588
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9920628,
+              "displayName": "NS1 binds C4A/B and C1S",
+              "stId": "R-HSA-9920628",
+              "stIdVersion": "R-HSA-9920628.1",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "NS1 binds C4A/B and C1S"
+              ],
+              "releaseDate": "2025-12-08",
+              "releaseStatus": "NEW",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9920588
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9920623,
+              "displayName": "NS1 binds C4BP",
+              "stId": "R-HSA-9920623",
+              "stIdVersion": "R-HSA-9920623.1",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "NS1 binds C4BP"
+              ],
+              "releaseDate": "2025-12-08",
+              "releaseStatus": "NEW",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9920588
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9920796,
+              "displayName": "NS1 binds VTN",
+              "stId": "R-HSA-9920796",
+              "stIdVersion": "R-HSA-9920796.1",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "NS1 binds VTN"
+              ],
+              "releaseDate": "2025-12-08",
+              "releaseStatus": "NEW",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9920588
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9920793,
+              "displayName": "NS4A binds MAVS",
+              "stId": "R-HSA-9920793",
+              "stIdVersion": "R-HSA-9920793.1",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "NS4A binds MAVS"
+              ],
+              "releaseDate": "2025-12-08",
+              "releaseStatus": "NEW",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9920588
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9920772,
+              "displayName": "prM binds IFIH1",
+              "stId": "R-HSA-9920772",
+              "stIdVersion": "R-HSA-9920772.1",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "prM binds IFIH1"
+              ],
+              "releaseDate": "2025-12-08",
+              "releaseStatus": "NEW",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9920588
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9920882,
+              "displayName": "NS2B binds CGAS",
+              "stId": "R-HSA-9920882",
+              "stIdVersion": "R-HSA-9920882.1",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "NS2B binds CGAS"
+              ],
+              "releaseDate": "2025-12-08",
+              "releaseStatus": "NEW",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9920588
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9946935,
+              "displayName": "DENV sfRNA binds TRIM25",
+              "stId": "R-HSA-9946935",
+              "stIdVersion": "R-HSA-9946935.1",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "DENV sfRNA binds TRIM25"
+              ],
+              "releaseDate": "2025-12-08",
+              "releaseStatus": "NEW",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9920588
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9920843,
+              "displayName": "C binds TRIM25",
+              "stId": "R-HSA-9920843",
+              "stIdVersion": "R-HSA-9920843.1",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "C binds TRIM25"
+              ],
+              "releaseDate": "2025-12-08",
+              "releaseStatus": "NEW",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9920588
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9921319,
+              "displayName": "C binds EXOC1",
+              "stId": "R-HSA-9921319",
+              "stIdVersion": "R-HSA-9921319.1",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "C binds EXOC1"
+              ],
+              "releaseDate": "2025-12-08",
+              "releaseStatus": "NEW",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9920588
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9921600,
+              "displayName": "C binds DDX3X",
+              "stId": "R-HSA-9921600",
+              "stIdVersion": "R-HSA-9921600.1",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "C binds DDX3X"
+              ],
+              "releaseDate": "2025-12-08",
+              "releaseStatus": "NEW",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9920588
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9920829,
+              "displayName": "NS5 binds HSP90",
+              "stId": "R-HSA-9920829",
+              "stIdVersion": "R-HSA-9920829.1",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "NS5 binds HSP90"
+              ],
+              "releaseDate": "2025-12-08",
+              "releaseStatus": "NEW",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9920588
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9920878,
+              "displayName": "NS5 binds STAT2",
+              "stId": "R-HSA-9920878",
+              "stIdVersion": "R-HSA-9920878.1",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "NS5 binds STAT2"
+              ],
+              "releaseDate": "2025-12-08",
+              "releaseStatus": "NEW",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9920588
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9921693,
+              "displayName": "NS5 binds PML-3/4",
+              "stId": "R-HSA-9921693",
+              "stIdVersion": "R-HSA-9921693.1",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "NS5 binds PML-3/4"
+              ],
+              "releaseDate": "2025-12-08",
+              "releaseStatus": "NEW",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9920588
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9921721,
+              "displayName": "NS5 binds RBM10",
+              "stId": "R-HSA-9921721",
+              "stIdVersion": "R-HSA-9921721.1",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "NS5 binds RBM10"
+              ],
+              "releaseDate": "2025-12-08",
+              "releaseStatus": "NEW",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9920588
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9921879,
+              "displayName": "NS5 binds PAF1C",
+              "stId": "R-HSA-9921879",
+              "stIdVersion": "R-HSA-9921879.1",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "NS5 binds PAF1C"
+              ],
+              "releaseDate": "2025-12-08",
+              "releaseStatus": "NEW",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9920588
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 3244618,
+              "displayName": "DENV protease NS2B3 binds STING",
+              "stId": "R-HSA-3244618",
+              "stIdVersion": "R-HSA-3244618.1",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "DENV protease NS2B3 binds STING"
+              ],
+              "releaseDate": "2025-12-08",
+              "releaseStatus": "NEW",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9920588
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 3244626,
+              "displayName": "DENV protease NS2B3 cleaves STING",
+              "stId": "R-HSA-3244626",
+              "stIdVersion": "R-HSA-3244626.1",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "DENV protease NS2B3 cleaves STING"
+              ],
+              "releaseDate": "2025-12-08",
+              "releaseStatus": "NEW",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9920588
+              ],
+              "isChimeric": false,
+              "category": "uncertain",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9920957,
+              "displayName": "NS5 binds UBR4",
+              "stId": "R-HSA-9920957",
+              "stIdVersion": "R-HSA-9920957.1",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "NS5 binds UBR4"
+              ],
+              "releaseDate": "2025-12-08",
+              "releaseStatus": "NEW",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9920588
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9920952,
+              "displayName": "NS2B3 binds IKBKE",
+              "stId": "R-HSA-9920952",
+              "stIdVersion": "R-HSA-9920952.1",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "NS2B3 binds IKBKE"
+              ],
+              "releaseDate": "2025-12-08",
+              "releaseStatus": "NEW",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9920588
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9921217,
+              "displayName": "NS1 binds CLU",
+              "stId": "R-HSA-9921217",
+              "stIdVersion": "R-HSA-9921217.1",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "NS1 binds CLU"
+              ],
+              "releaseDate": "2025-12-08",
+              "releaseStatus": "NEW",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9920588
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            9921544
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    9920843,
+    3244618,
+    9920878,
+    9920623,
+    9921600,
+    9921217,
+    9920772,
+    9921319,
+    9920952,
+    9921721,
+    9920793,
+    9947771,
+    9920796,
+    9920957,
+    9921693,
+    9920829,
+    9920638,
+    9920882,
+    3244626,
+    9920628,
+    9921879,
+    9946935
+  ]
 }

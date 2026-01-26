@@ -1,0 +1,951 @@
+{
+  "pathway_id": "R-HSA-73779",
+  "details": {
+    "dbId": 73779,
+    "displayName": "RNA Polymerase II Transcription Pre-Initiation And Promoter Opening",
+    "stId": "R-HSA-73779",
+    "stIdVersion": "R-HSA-73779.4",
+    "created": {
+      "dbId": 75946,
+      "displayName": "Reinberg, D, 2003-09-11 07:42:30",
+      "dateTime": "2003-09-11 11:42:30",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 11054342,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 08:41:05",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "RNA Polymerase II Transcription Pre-Initiation And Promoter Opening"
+    ],
+    "releaseDate": "2004-07-06",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      75946
+    ],
+    "compartment": [
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 165073,
+        "displayName": "Joshi-Tope, G, 0000-00-00 00:00:00",
+        "dateTime": "2025-11-12 02:04:42",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 73857,
+        "displayName": "RNA Polymerase II Transcription",
+        "stId": "R-HSA-73857",
+        "stIdVersion": "R-HSA-73857.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 7,
+        "name": [
+          "RNA Polymerase II Transcription"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 9027356,
+            "displayName": "Structure and function of RNA polymerase II",
+            "title": "Structure and function of RNA polymerase II",
+            "journal": "Adv. Protein Chem.",
+            "pages": "1-42",
+            "pubMedIdentifier": 14969722,
+            "volume": 67,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14969722",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/REACT_1366.1",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2023-03-29",
+        "hasEvent": [
+          73779
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 17841,
+      "displayName": "transcription initiation at RNA polymerase II promoter",
+      "accession": "0006367",
+      "databaseName": "GO",
+      "definition": "A transcription initiation process that takes place at a RNA polymerase II gene promoter. Messenger RNAs (mRNA) genes, as well as some non-coding RNAs, are transcribed by RNA polymerase II.",
+      "name": "transcription initiation at RNA polymerase II promoter",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0006367",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 110385,
+        "displayName": "The general transcription factors of RNA polymerase II.",
+        "title": "The general transcription factors of RNA polymerase II.",
+        "journal": "Genes Dev",
+        "pages": "2657-83",
+        "pubMedIdentifier": 8946909,
+        "volume": 10,
+        "year": 1997,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/8946909",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 11080655,
+        "displayName": "RNA Polymerase II Transcription Pre-Initiation And Promoter Opening",
+        "stId": "R-SCE-73779",
+        "stIdVersion": "R-SCE-73779.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Transcription Pre-Initiation And Promoter Opening"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          73779
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11052476,
+        "displayName": "RNA Polymerase II Transcription Pre-Initiation And Promoter Opening",
+        "stId": "R-SPO-73779",
+        "stIdVersion": "R-SPO-73779.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Transcription Pre-Initiation And Promoter Opening"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          73779
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11023346,
+        "displayName": "RNA Polymerase II Transcription Pre-Initiation And Promoter Opening",
+        "stId": "R-DDI-73779",
+        "stIdVersion": "R-DDI-73779.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Transcription Pre-Initiation And Promoter Opening"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          73779
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10968162,
+        "displayName": "RNA Polymerase II Transcription Pre-Initiation And Promoter Opening",
+        "stId": "R-CEL-73779",
+        "stIdVersion": "R-CEL-73779.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Transcription Pre-Initiation And Promoter Opening"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          73779
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10885765,
+        "displayName": "RNA Polymerase II Transcription Pre-Initiation And Promoter Opening",
+        "stId": "R-DME-73779",
+        "stIdVersion": "R-DME-73779.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Transcription Pre-Initiation And Promoter Opening"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          73779
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10801026,
+        "displayName": "RNA Polymerase II Transcription Pre-Initiation And Promoter Opening",
+        "stId": "R-GGA-73779",
+        "stIdVersion": "R-GGA-73779.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Transcription Pre-Initiation And Promoter Opening"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          73779
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10704943,
+        "displayName": "RNA Polymerase II Transcription Pre-Initiation And Promoter Opening",
+        "stId": "R-XTR-73779",
+        "stIdVersion": "R-XTR-73779.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Transcription Pre-Initiation And Promoter Opening"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          73779
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10624545,
+        "displayName": "RNA Polymerase II Transcription Pre-Initiation And Promoter Opening",
+        "stId": "R-DRE-73779",
+        "stIdVersion": "R-DRE-73779.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Transcription Pre-Initiation And Promoter Opening"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          73779
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10533214,
+        "displayName": "RNA Polymerase II Transcription Pre-Initiation And Promoter Opening",
+        "stId": "R-SSC-73779",
+        "stIdVersion": "R-SSC-73779.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Transcription Pre-Initiation And Promoter Opening"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          73779
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10421121,
+        "displayName": "RNA Polymerase II Transcription Pre-Initiation And Promoter Opening",
+        "stId": "R-BTA-73779",
+        "stIdVersion": "R-BTA-73779.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Transcription Pre-Initiation And Promoter Opening"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          73779
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10307690,
+        "displayName": "RNA Polymerase II Transcription Pre-Initiation And Promoter Opening",
+        "stId": "R-CFA-73779",
+        "stIdVersion": "R-CFA-73779.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Transcription Pre-Initiation And Promoter Opening"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          73779
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10201673,
+        "displayName": "RNA Polymerase II Transcription Pre-Initiation And Promoter Opening",
+        "stId": "R-RNO-73779",
+        "stIdVersion": "R-RNO-73779.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Transcription Pre-Initiation And Promoter Opening"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          73779
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10086261,
+        "displayName": "RNA Polymerase II Transcription Pre-Initiation And Promoter Opening",
+        "stId": "R-MMU-73779",
+        "stIdVersion": "R-MMU-73779.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Transcription Pre-Initiation And Promoter Opening"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          73779
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 75945,
+        "displayName": "Formation of the pre-initiation complex proceeds in five ste...",
+        "text": "Formation of the pre-initiation complex proceeds in five steps, recognition and binding of core promoter elements by TFIID, binding of TFIIA and TFIIB to the pol II promoter:TFIID complex, recruitment of RNA Polymerase II Holoenzyme by TFIIF to the pol II promoter:TFIID:TFIIA:TFIIB complex, binding of TFIIE to the growing preinitiation complex, and formation of the closed pre-initiation complex (Orphanides et al. 1997).",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9778994,
+        "displayName": "Update Tracker - [Pathway:73779] RNA Polymerase II Transcription Pre-Initiation And Promoter Opening - v66:[modifyText]",
+        "action": [
+          "modifyText"
+        ],
+        "updatedInstance": [
+          73779
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2018-09-30",
+    "hasEvent": [
+      {
+        "dbId": 109636,
+        "displayName": "Recognition and Binding of Core Promoter Elements by TFIID",
+        "stId": "R-HSA-109636",
+        "stIdVersion": "R-HSA-109636.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Recognition and Binding of Core Promoter Elements by TFIID"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          73779
+        ],
+        "literatureReference": [
+          110385,
+          {
+            "dbId": 110386,
+            "displayName": "TBP, a universal eukaryotic transcription factor?",
+            "title": "TBP, a universal eukaryotic transcription factor?",
+            "journal": "Genes Dev",
+            "pages": "1291-308",
+            "pubMedIdentifier": 8330735,
+            "volume": 7,
+            "year": 1993,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8330735",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 109637,
+        "displayName": "Binding of TFIIA and TFIIB to the pol II promoter:TFIID complex",
+        "stId": "R-HSA-109637",
+        "stIdVersion": "R-HSA-109637.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Binding of TFIIA and TFIIB to the pol II promoter:TFIID complex"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          73779
+        ],
+        "literatureReference": [
+          110385
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 109638,
+        "displayName": "Recruitment of RNA Polymerase II Holoenzyme by TFIIF to the pol II promoter:TFIID:TFIIA:TFIIB complex",
+        "stId": "R-HSA-109638",
+        "stIdVersion": "R-HSA-109638.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Recruitment of RNA Polymerase II Holoenzyme by TFIIF to the pol II promoter:TFIID:TFIIA:TFIIB complex"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          73779
+        ],
+        "literatureReference": [
+          110385
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 75095,
+        "displayName": "Binding of TFIIE to the growing preinitiation complex",
+        "stId": "R-HSA-75095",
+        "stIdVersion": "R-HSA-75095.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Binding of TFIIE to the growing preinitiation complex"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          73779
+        ],
+        "literatureReference": [
+          110385
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 109639,
+        "displayName": "Formation of the closed pre-initiation complex",
+        "stId": "R-HSA-109639",
+        "stIdVersion": "R-HSA-109639.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Formation of the closed pre-initiation complex"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          73779
+        ],
+        "literatureReference": [
+          110385
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": [
+    {
+      "dbId": 109637,
+      "displayName": "Binding of TFIIA and TFIIB to the pol II promoter:TFIID complex",
+      "stId": "R-HSA-109637",
+      "stIdVersion": "R-HSA-109637.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Binding of TFIIA and TFIIB to the pol II promoter:TFIID complex"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 73779,
+          "displayName": "RNA Polymerase II Transcription Pre-Initiation And Promoter Opening",
+          "stId": "R-HSA-73779",
+          "stIdVersion": "R-HSA-73779.4",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "RNA Polymerase II Transcription Pre-Initiation And Promoter Opening"
+          ],
+          "releaseDate": "2004-07-06",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2018-09-30",
+          "hasEvent": [
+            {
+              "dbId": 109636,
+              "displayName": "Recognition and Binding of Core Promoter Elements by TFIID",
+              "stId": "R-HSA-109636",
+              "stIdVersion": "R-HSA-109636.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Recognition and Binding of Core Promoter Elements by TFIID"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                73779
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            109637,
+            {
+              "dbId": 109638,
+              "displayName": "Recruitment of RNA Polymerase II Holoenzyme by TFIIF to the pol II promoter:TFIID:TFIIA:TFIIB complex",
+              "stId": "R-HSA-109638",
+              "stIdVersion": "R-HSA-109638.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Recruitment of RNA Polymerase II Holoenzyme by TFIIF to the pol II promoter:TFIID:TFIIA:TFIIB complex"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                73779
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 75095,
+              "displayName": "Binding of TFIIE to the growing preinitiation complex",
+              "stId": "R-HSA-75095",
+              "stIdVersion": "R-HSA-75095.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Binding of TFIIE to the growing preinitiation complex"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                73779
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 109639,
+              "displayName": "Formation of the closed pre-initiation complex",
+              "stId": "R-HSA-109639",
+              "stIdVersion": "R-HSA-109639.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Formation of the closed pre-initiation complex"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                73779
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    109636,
+    75095,
+    109639,
+    109638
+  ]
+}

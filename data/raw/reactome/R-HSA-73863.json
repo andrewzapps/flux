@@ -1,0 +1,737 @@
+{
+  "pathway_id": "R-HSA-73863",
+  "details": {
+    "dbId": 73863,
+    "displayName": "RNA Polymerase I Transcription Termination",
+    "stId": "R-HSA-73863",
+    "stIdVersion": "R-HSA-73863.6",
+    "created": {
+      "dbId": 73861,
+      "displayName": "Comai, L, 2003-07-03 17:28:24",
+      "dateTime": "2003-07-03 21:28:24",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 10708456,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 02:57:26",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "RNA Polymerase I Transcription Termination"
+    ],
+    "releaseDate": "2004-07-06",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      73861
+    ],
+    "compartment": [
+      {
+        "dbId": 350,
+        "displayName": "nucleolus",
+        "accession": "0005730",
+        "databaseName": "GO",
+        "definition": "A small, dense body one or more of which are present in the nucleus of eukaryotic cells. It is rich in RNA and protein, is not bounded by a limiting membrane, and is not seen during mitosis. Its prime function is the transcription of the nucleolar DNA into 45S ribosomal-precursor RNA, the processing of this RNA into 5.8S, 18S, and 28S components of ribosomal RNA, and the association of these components with 5S RNA and proteins synthesized outside the nucleolus. This association results in the formation of ribonucleoprotein precursors; these pass into the cytoplasm and mature into the 40S and 60S subunits of the ribosome.",
+        "name": "nucleolus",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005730",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 165085,
+        "displayName": "Gillespie, ME, 0000-00-00 00:00:00",
+        "dateTime": "2025-11-12 02:04:42",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 73864,
+        "displayName": "RNA Polymerase I Transcription",
+        "stId": "R-HSA-73864",
+        "stIdVersion": "R-HSA-73864.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "RNA Polymerase I Transcription"
+        ],
+        "releaseDate": "2003-09-05",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 9006682,
+            "displayName": "Mechanism of RNA polymerase I transcription",
+            "title": "Mechanism of RNA polymerase I transcription",
+            "journal": "Adv. Protein Chem.",
+            "pages": "123-55",
+            "pubMedIdentifier": 14969726,
+            "volume": 67,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14969726",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/REACT_1309.1",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2019-03-25",
+        "hasEvent": [
+          73863
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "figure": [
+      {
+        "dbId": 75835,
+        "displayName": "/figures/PolI_txn_term_0verview.jpg",
+        "url": "/figures/PolI_txn_term_0verview.jpg",
+        "className": "Figure",
+        "schemaClass": "Figure"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 17836,
+      "displayName": "termination of RNA polymerase I transcription",
+      "accession": "0006363",
+      "databaseName": "GO",
+      "definition": "A transcription termination process that completes the production of a ribosomal RNA transcript. RNAP I termination requires binding of a terminator protein to specific sequences downstream of the transcription unit.",
+      "name": "termination of RNA polymerase I transcription",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0006363",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      9006682
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10801010,
+        "displayName": "RNA Polymerase I Transcription Termination",
+        "stId": "R-GGA-73863",
+        "stIdVersion": "R-GGA-73863.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase I Transcription Termination"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          73863
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10624519,
+        "displayName": "RNA Polymerase I Transcription Termination",
+        "stId": "R-DRE-73863",
+        "stIdVersion": "R-DRE-73863.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase I Transcription Termination"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          73863
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10533192,
+        "displayName": "RNA Polymerase I Transcription Termination",
+        "stId": "R-SSC-73863",
+        "stIdVersion": "R-SSC-73863.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase I Transcription Termination"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          73863
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10421099,
+        "displayName": "RNA Polymerase I Transcription Termination",
+        "stId": "R-BTA-73863",
+        "stIdVersion": "R-BTA-73863.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase I Transcription Termination"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          73863
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10307668,
+        "displayName": "RNA Polymerase I Transcription Termination",
+        "stId": "R-CFA-73863",
+        "stIdVersion": "R-CFA-73863.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase I Transcription Termination"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          73863
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10201651,
+        "displayName": "RNA Polymerase I Transcription Termination",
+        "stId": "R-RNO-73863",
+        "stIdVersion": "R-RNO-73863.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase I Transcription Termination"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          73863
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10086239,
+        "displayName": "RNA Polymerase I Transcription Termination",
+        "stId": "R-MMU-73863",
+        "stIdVersion": "R-MMU-73863.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase I Transcription Termination"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          73863
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 74996,
+        "displayName": "Termination of transcription by RNA polymerase I  is a 4 ste...",
+        "text": "Termination of transcription by RNA polymerase I  is a 4 step process. Initially TTF-1 binds the template rDNA. This complex pauses polymerase I allowing PTRF to interact with the quaternary complex releasing both pre-rRNA and Pol I from the template and TTF-1.",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9786719,
+        "displayName": "Update Tracker - [Pathway:73863] RNA Polymerase I Transcription Termination - v48:[addHasEvent]",
+        "action": [
+          "addHasEvent"
+        ],
+        "updatedInstance": [
+          73863
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9786861,
+        "displayName": "Update Tracker - [Pathway:73863] RNA Polymerase I Transcription Termination - v47:[removeHasEvent]",
+        "action": [
+          "removeHasEvent"
+        ],
+        "updatedInstance": [
+          73863
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9781292,
+        "displayName": "Update Tracker - [Pathway:73863] RNA Polymerase I Transcription Termination - v61:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          73863
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9780195,
+        "displayName": "Update Tracker - [Pathway:73863] RNA Polymerase I Transcription Termination - v63:[addLiteratureReference]",
+        "action": [
+          "addLiteratureReference"
+        ],
+        "updatedInstance": [
+          73863
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2017-12-18",
+    "hasEvent": [
+      {
+        "dbId": 74987,
+        "displayName": "TTF-I binds to the Sal Box",
+        "stId": "R-HSA-74987",
+        "stIdVersion": "R-HSA-74987.4",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "TTF-I binds to the Sal Box"
+        ],
+        "releaseDate": "2014-03-12",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          73863
+        ],
+        "literatureReference": [
+          {
+            "dbId": 74988,
+            "displayName": "Molecular coevolution of mammalian ribosomal gene terminator sequences and the transcription termination factor TTF-I.",
+            "title": "Molecular coevolution of mammalian ribosomal gene terminator sequences and the transcription termination factor TTF-I.",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "5827-31",
+            "pubMedIdentifier": 7597036,
+            "volume": 92,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7597036",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 74994,
+        "displayName": "Polymerase I Transcription Complex/Nascent Pre rRNA Complex pauses at the TTF-I:Sal Box",
+        "stId": "R-HSA-74994",
+        "stIdVersion": "R-HSA-74994.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Polymerase I Transcription Complex/Nascent Pre rRNA Complex pauses at the TTF-I:Sal Box"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          73863
+        ],
+        "literatureReference": [
+          {
+            "dbId": 8984284,
+            "displayName": "The Reb1-homologue Ydr026c/Nsi1 is required for efficient RNA polymerase I termination in yeast",
+            "title": "The Reb1-homologue Ydr026c/Nsi1 is required for efficient RNA polymerase I termination in yeast",
+            "journal": "EMBO J.",
+            "pages": "3480-93",
+            "pubMedIdentifier": 22805593,
+            "volume": 31,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22805593",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 74993,
+        "displayName": "PTRF Binds the Polymerase I Transcription Complex/Nascent Pre rRNA Complex paused at the TTF-I:Sal Box",
+        "stId": "R-HSA-74993",
+        "stIdVersion": "R-HSA-74993.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "PTRF Binds the Polymerase I Transcription Complex/Nascent Pre rRNA Complex paused at the TTF-I:Sal Box"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          73863
+        ],
+        "literatureReference": [
+          {
+            "dbId": 74998,
+            "displayName": "Cloning and functional characterization of PTRF, a novel protein which induces dissociation of paused ternary transcription complexes.",
+            "title": "Cloning and functional characterization of PTRF, a novel protein which induces dissociation of paused ternary transcription complexes.",
+            "journal": "EMBO J",
+            "pages": "2855-64",
+            "pubMedIdentifier": 9582279,
+            "volume": 17,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9582279",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 74992,
+        "displayName": "Dissociation of PTRF:Polymerase I/Nascent Pre rRNA Complex:TTF-I:Sal Box",
+        "stId": "R-HSA-74992",
+        "stIdVersion": "R-HSA-74992.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Dissociation of PTRF:Polymerase I/Nascent Pre rRNA Complex:TTF-I:Sal Box"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          73863
+        ],
+        "literatureReference": [
+          74998
+        ],
+        "species": [
+          48887
+        ],
+        "category": "dissociation",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": [
+    {
+      "dbId": 74993,
+      "displayName": "PTRF Binds the Polymerase I Transcription Complex/Nascent Pre rRNA Complex paused at the TTF-I:Sal Box",
+      "stId": "R-HSA-74993",
+      "stIdVersion": "R-HSA-74993.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "PTRF Binds the Polymerase I Transcription Complex/Nascent Pre rRNA Complex paused at the TTF-I:Sal Box"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 73863,
+          "displayName": "RNA Polymerase I Transcription Termination",
+          "stId": "R-HSA-73863",
+          "stIdVersion": "R-HSA-73863.6",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "RNA Polymerase I Transcription Termination"
+          ],
+          "releaseDate": "2004-07-06",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2017-12-18",
+          "hasEvent": [
+            {
+              "dbId": 74987,
+              "displayName": "TTF-I binds to the Sal Box",
+              "stId": "R-HSA-74987",
+              "stIdVersion": "R-HSA-74987.4",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "TTF-I binds to the Sal Box"
+              ],
+              "releaseDate": "2014-03-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                73863
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 74994,
+              "displayName": "Polymerase I Transcription Complex/Nascent Pre rRNA Complex pauses at the TTF-I:Sal Box",
+              "stId": "R-HSA-74994",
+              "stIdVersion": "R-HSA-74994.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Polymerase I Transcription Complex/Nascent Pre rRNA Complex pauses at the TTF-I:Sal Box"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                73863
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            74993,
+            {
+              "dbId": 74992,
+              "displayName": "Dissociation of PTRF:Polymerase I/Nascent Pre rRNA Complex:TTF-I:Sal Box",
+              "stId": "R-HSA-74992",
+              "stIdVersion": "R-HSA-74992.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Dissociation of PTRF:Polymerase I/Nascent Pre rRNA Complex:TTF-I:Sal Box"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                73863
+              ],
+              "category": "dissociation",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    74992,
+    74994,
+    74987
+  ]
+}

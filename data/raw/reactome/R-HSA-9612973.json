@@ -876,5 +876,2341 @@
     "schemaClass": "TopLevelPathway",
     "className": "TopLevelPathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 9613829,
+      "displayName": "Chaperone Mediated Autophagy",
+      "stId": "R-HSA-9613829",
+      "stIdVersion": "R-HSA-9613829.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "Chaperone Mediated Autophagy"
+      ],
+      "releaseDate": "2019-06-12",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 9612973,
+          "displayName": "Autophagy",
+          "stId": "R-HSA-9612973",
+          "stIdVersion": "R-HSA-9612973.4",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 6,
+          "name": [
+            "Autophagy"
+          ],
+          "releaseDate": "2019-06-12",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": true,
+          "hasEHLD": true,
+          "lastUpdatedDate": "2022-12-07",
+          "hasEvent": [
+            {
+              "dbId": 1632852,
+              "displayName": "Macroautophagy",
+              "stId": "R-HSA-1632852",
+              "stIdVersion": "R-HSA-1632852.12",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 5,
+              "name": [
+                "Macroautophagy"
+              ],
+              "releaseDate": "2015-06-17",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9612973
+              ],
+              "doi": "10.3180/R-HSA-1632852.11",
+              "hasDiagram": true,
+              "hasEHLD": false,
+              "lastUpdatedDate": "2022-12-07",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            },
+            9613829,
+            {
+              "dbId": 9615710,
+              "displayName": "Late endosomal microautophagy",
+              "stId": "R-HSA-9615710",
+              "stIdVersion": "R-HSA-9615710.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "Late endosomal microautophagy"
+              ],
+              "releaseDate": "2019-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9612973
+              ],
+              "doi": "10.3180/R-HSA-9615710.1",
+              "hasDiagram": true,
+              "hasEHLD": false,
+              "lastUpdatedDate": "2019-09-09",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            }
+          ],
+          "schemaClass": "TopLevelPathway",
+          "className": "TopLevelPathway"
+        }
+      ],
+      "doi": "10.3180/R-HSA-9613829.1",
+      "hasDiagram": true,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2020-03-16",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 9626034,
+      "displayName": "EEF1A1 dissociates from p-GFAP",
+      "stId": "R-HSA-9626034",
+      "stIdVersion": "R-HSA-9626034.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "EEF1A1 dissociates from p-GFAP"
+      ],
+      "releaseDate": "2019-06-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "dissociation",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9626067,
+      "displayName": "EEF1A1:GTP translocates from lysosomal membrane to cytosol",
+      "stId": "R-HSA-9626067",
+      "stIdVersion": "R-HSA-9626067.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "EEF1A1:GTP translocates from lysosomal membrane to cytosol"
+      ],
+      "releaseDate": "2019-06-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9626256,
+      "displayName": "HSPA8:LAMP2a multimers depolymerizes to monomers",
+      "stId": "R-HSA-9626256",
+      "stIdVersion": "R-HSA-9626256.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "HSPA8:LAMP2a multimers depolymerizes to monomers"
+      ],
+      "releaseDate": "2019-06-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "dissociation",
+      "className": "Reaction",
+      "schemaClass": "Depolymerisation"
+    },
+    {
+      "dbId": 9626038,
+      "displayName": "EEF1A1 binds GTP",
+      "stId": "R-HSA-9626038",
+      "stIdVersion": "R-HSA-9626038.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "EEF1A1 binds GTP"
+      ],
+      "releaseDate": "2019-06-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9626039,
+      "displayName": "pGFAP binds GFAP in LAMP2a multimer",
+      "stId": "R-HSA-9626039",
+      "stIdVersion": "R-HSA-9626039.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "pGFAP binds GFAP in LAMP2a multimer"
+      ],
+      "releaseDate": "2019-06-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9626235,
+      "displayName": "HSPA8 dissociates from LAMP2a",
+      "stId": "R-HSA-9626235",
+      "stIdVersion": "R-HSA-9626235.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "HSPA8 dissociates from LAMP2a"
+      ],
+      "releaseDate": "2019-06-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "dissociation",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9622840,
+      "displayName": "HSPA8 dissociates from LAMP2A-bound substrate",
+      "stId": "R-HSA-9622840",
+      "stIdVersion": "R-HSA-9622840.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "HSPA8 dissociates from LAMP2A-bound substrate"
+      ],
+      "releaseDate": "2019-06-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "dissociation",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9624158,
+      "displayName": "Substrate:LAMP2a:HSP90 polymerizes",
+      "stId": "R-HSA-9624158",
+      "stIdVersion": "R-HSA-9624158.4",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Substrate:LAMP2a:HSP90 polymerizes"
+      ],
+      "releaseDate": "2019-06-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Polymerisation"
+    },
+    {
+      "dbId": 9626046,
+      "displayName": "p-GFAP binds EEF1A1",
+      "stId": "R-HSA-9626046",
+      "stIdVersion": "R-HSA-9626046.4",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "p-GFAP binds EEF1A1"
+      ],
+      "releaseDate": "2019-06-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9626242,
+      "displayName": "p-GFAP:GFAP dissociates from LAMP2a multimer",
+      "stId": "R-HSA-9626242",
+      "stIdVersion": "R-HSA-9626242.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "p-GFAP:GFAP dissociates from LAMP2a multimer"
+      ],
+      "releaseDate": "2019-06-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "dissociation",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9625188,
+      "displayName": "HSPA8 transports unfolded substrate to lysosomal lumen for degradation",
+      "stId": "R-HSA-9625188",
+      "stIdVersion": "R-HSA-9625188.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "HSPA8 transports unfolded substrate to lysosomal lumen for degradation"
+      ],
+      "releaseDate": "2019-06-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9626276,
+      "displayName": "HSP90 dissociates from LAMP2a",
+      "stId": "R-HSA-9626276",
+      "stIdVersion": "R-HSA-9626276.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "HSP90 dissociates from LAMP2a"
+      ],
+      "releaseDate": "2019-06-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "dissociation",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9620197,
+      "displayName": "HSPA8:Substrate binds LAMP2a",
+      "stId": "R-HSA-9620197",
+      "stIdVersion": "R-HSA-9620197.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "HSPA8:Substrate binds LAMP2a"
+      ],
+      "releaseDate": "2019-06-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9615721,
+      "displayName": "HSPA8 binds substrate",
+      "stId": "R-HSA-9615721",
+      "stIdVersion": "R-HSA-9615721.5",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "HSPA8 binds substrate"
+      ],
+      "releaseDate": "2019-06-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9622831,
+      "displayName": "Substrate:LAMP2a binds HSP90",
+      "stId": "R-HSA-9622831",
+      "stIdVersion": "R-HSA-9622831.4",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Substrate:LAMP2a binds HSP90"
+      ],
+      "releaseDate": "2019-06-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9625196,
+      "displayName": "Unfolded substrate in LAMP2a multimeric complex binds HSPA8",
+      "stId": "R-HSA-9625196",
+      "stIdVersion": "R-HSA-9625196.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Unfolded substrate in LAMP2a multimeric complex binds HSPA8"
+      ],
+      "releaseDate": "2019-06-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9626060,
+      "displayName": "HSPA8:Substrate dissociates from LAMP2a multimer",
+      "stId": "R-HSA-9626060",
+      "stIdVersion": "R-HSA-9626060.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "HSPA8:Substrate dissociates from LAMP2a multimer"
+      ],
+      "releaseDate": "2019-06-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "dissociation",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9625197,
+      "displayName": "GFAP binds LAMP2a multimer",
+      "stId": "R-HSA-9625197",
+      "stIdVersion": "R-HSA-9625197.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "GFAP binds LAMP2a multimer"
+      ],
+      "releaseDate": "2019-06-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9626253,
+      "displayName": "HSPA8 binds LAMP2a multimers",
+      "stId": "R-HSA-9626253",
+      "stIdVersion": "R-HSA-9626253.4",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "HSPA8 binds LAMP2a multimers"
+      ],
+      "releaseDate": "2019-06-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    1632852,
+    {
+      "dbId": 5678313,
+      "displayName": "AMBRA1:DYNLL1,DYNLL2 binds BECN1 complex",
+      "stId": "R-HSA-5678313",
+      "stIdVersion": "R-HSA-5678313.6",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "AMBRA1:DYNLL1,DYNLL2 binds BECN1 complex"
+      ],
+      "releaseDate": "2015-06-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5673768,
+      "displayName": "p-AMPK:AMP phosphorylates Raptor in the MTORC1 complex",
+      "stId": "R-HSA-5673768",
+      "stIdVersion": "R-HSA-5673768.7",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "p-AMPK:AMP phosphorylates Raptor in the MTORC1 complex"
+      ],
+      "releaseDate": "2015-06-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5678315,
+      "displayName": "BECN1 complex, p-AMBRA1 dissociate from DYNLL1,DYNLL2",
+      "stId": "R-HSA-5678315",
+      "stIdVersion": "R-HSA-5678315.6",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "BECN1 complex, p-AMBRA1 dissociate from DYNLL1,DYNLL2"
+      ],
+      "releaseDate": "2015-06-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "dissociation",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9936620,
+      "displayName": "ATG5:ATG12 binds ATG16L2",
+      "stId": "R-HSA-9936620",
+      "stIdVersion": "R-HSA-9936620.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ATG5:ATG12 binds ATG16L2"
+      ],
+      "releaseDate": "2025-03-26",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5679266,
+      "displayName": "Beclin-1 complex translocates to the ER",
+      "stId": "R-HSA-5679266",
+      "stIdVersion": "R-HSA-5679266.6",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Beclin-1 complex translocates to the ER"
+      ],
+      "releaseDate": "2015-06-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5679205,
+      "displayName": "ULK1 phosphorylates Beclin-1",
+      "stId": "R-HSA-5679205",
+      "stIdVersion": "R-HSA-5679205.6",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ULK1 phosphorylates Beclin-1"
+      ],
+      "releaseDate": "2015-06-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5679206,
+      "displayName": "MTMR14, MTMR3 dephosphorylate PI3P",
+      "stId": "R-HSA-5679206",
+      "stIdVersion": "R-HSA-5679206.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "MTMR14, MTMR3 dephosphorylate PI3P"
+      ],
+      "releaseDate": "2015-06-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5681981,
+      "displayName": "ATG3 transfers LC3 from ATG7 to ATG3",
+      "stId": "R-HSA-5681981",
+      "stIdVersion": "R-HSA-5681981.7",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ATG3 transfers LC3 from ATG7 to ATG3"
+      ],
+      "releaseDate": "2015-06-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5681980,
+      "displayName": "ATG12 binds ATG7 dimer",
+      "stId": "R-HSA-5681980",
+      "stIdVersion": "R-HSA-5681980.6",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ATG12 binds ATG7 dimer"
+      ],
+      "releaseDate": "2015-06-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5683583,
+      "displayName": "ATG10:ATG12:ATG7 dimer dissociates",
+      "stId": "R-HSA-5683583",
+      "stIdVersion": "R-HSA-5683583.6",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "ATG10:ATG12:ATG7 dimer dissociates"
+      ],
+      "releaseDate": "2015-06-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "dissociation",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5672817,
+      "displayName": "Active MTORC1 binds the ULK1 complex",
+      "stId": "R-HSA-5672817",
+      "stIdVersion": "R-HSA-5672817.6",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Active MTORC1 binds the ULK1 complex"
+      ],
+      "releaseDate": "2015-06-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5682377,
+      "displayName": "LC3 de-lipidation by ATG4",
+      "stId": "R-HSA-5682377",
+      "stIdVersion": "R-HSA-5682377.6",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "LC3 de-lipidation by ATG4"
+      ],
+      "releaseDate": "2015-06-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5683593,
+      "displayName": "ATG7:ATG3:LC3 dissociates",
+      "stId": "R-HSA-5683593",
+      "stIdVersion": "R-HSA-5683593.7",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ATG7:ATG3:LC3 dissociates"
+      ],
+      "releaseDate": "2015-06-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "dissociation",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5672008,
+      "displayName": "Thr-180 of ULK1 is phosphorylated",
+      "stId": "R-HSA-5672008",
+      "stIdVersion": "R-HSA-5672008.7",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Thr-180 of ULK1 is phosphorylated"
+      ],
+      "releaseDate": "2015-06-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 5672011,
+      "displayName": "p-AMPK:AMP binds the ULK complex",
+      "stId": "R-HSA-5672011",
+      "stIdVersion": "R-HSA-5672011.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "p-AMPK:AMP binds the ULK complex"
+      ],
+      "releaseDate": "2015-06-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5672010,
+      "displayName": "Active MTORC1 phosphorylates ULK1",
+      "stId": "R-HSA-5672010",
+      "stIdVersion": "R-HSA-5672010.7",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Active MTORC1 phosphorylates ULK1"
+      ],
+      "releaseDate": "2015-06-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5682893,
+      "displayName": "ATG12:ATG7:CysO572-ATG7 binds ATG10",
+      "stId": "R-HSA-5682893",
+      "stIdVersion": "R-HSA-5682893.6",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "ATG12:ATG7:CysO572-ATG7 binds ATG10"
+      ],
+      "releaseDate": "2015-06-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5672012,
+      "displayName": "Beclin-1 complex phosphorylates PtdIns",
+      "stId": "R-HSA-5672012",
+      "stIdVersion": "R-HSA-5672012.6",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Beclin-1 complex phosphorylates PtdIns"
+      ],
+      "releaseDate": "2015-06-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5665868,
+      "displayName": "AMPK (complex) phosphorylates ULK1 (complex)",
+      "stId": "R-HSA-5665868",
+      "stIdVersion": "R-HSA-5665868.6",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "AMPK (complex) phosphorylates ULK1 (complex)"
+      ],
+      "releaseDate": "2015-06-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5681999,
+      "displayName": "ATG10 transfers ATG12 from ATG7 to ATG10",
+      "stId": "R-HSA-5681999",
+      "stIdVersion": "R-HSA-5681999.6",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "ATG10 transfers ATG12 from ATG7 to ATG10"
+      ],
+      "releaseDate": "2015-06-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5675790,
+      "displayName": "MTORC1 dissociates from ULK complex",
+      "stId": "R-HSA-5675790",
+      "stIdVersion": "R-HSA-5675790.7",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "MTORC1 dissociates from ULK complex"
+      ],
+      "releaseDate": "2015-06-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "dissociation",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5681987,
+      "displayName": "LC3 is cleaved by ATG4",
+      "stId": "R-HSA-5681987",
+      "stIdVersion": "R-HSA-5681987.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "LC3 is cleaved by ATG4"
+      ],
+      "releaseDate": "2015-06-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5682690,
+      "displayName": "ATG10 dissociates from ATG12:ATG5",
+      "stId": "R-HSA-5682690",
+      "stIdVersion": "R-HSA-5682690.6",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ATG10 dissociates from ATG12:ATG5"
+      ],
+      "releaseDate": "2015-06-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "dissociation",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5676229,
+      "displayName": "WIPIs bind PI3P",
+      "stId": "R-HSA-5676229",
+      "stIdVersion": "R-HSA-5676229.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "WIPIs bind PI3P"
+      ],
+      "releaseDate": "2015-06-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 1632843,
+      "displayName": "AMBRA1 binds DYNLL1,DYNLL2",
+      "stId": "R-HSA-1632843",
+      "stIdVersion": "R-HSA-1632843.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "AMBRA1 binds DYNLL1,DYNLL2"
+      ],
+      "releaseDate": "2015-06-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5683588,
+      "displayName": "ATG10 transfers ATG12 from ATG10 to ATG5",
+      "stId": "R-HSA-5683588",
+      "stIdVersion": "R-HSA-5683588.6",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ATG10 transfers ATG12 from ATG10 to ATG5"
+      ],
+      "releaseDate": "2015-06-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5679239,
+      "displayName": "ULK complex translocates to the ER",
+      "stId": "R-HSA-5679239",
+      "stIdVersion": "R-HSA-5679239.6",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ULK complex translocates to the ER"
+      ],
+      "releaseDate": "2015-06-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5682011,
+      "displayName": "LC3 binds ATG7 dimer",
+      "stId": "R-HSA-5682011",
+      "stIdVersion": "R-HSA-5682011.8",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "LC3 binds ATG7 dimer"
+      ],
+      "releaseDate": "2015-06-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 5678490,
+      "displayName": "ATG16L1 complex transfers LC3 from ATG3 to PE",
+      "stId": "R-HSA-5678490",
+      "stIdVersion": "R-HSA-5678490.7",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ATG16L1 complex transfers LC3 from ATG3 to PE"
+      ],
+      "releaseDate": "2015-06-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5682010,
+      "displayName": "ATG10:ATG12 binds ATG5",
+      "stId": "R-HSA-5682010",
+      "stIdVersion": "R-HSA-5682010.6",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ATG10:ATG12 binds ATG5"
+      ],
+      "releaseDate": "2015-06-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5682012,
+      "displayName": "ATG5:ATG12 binds ATG16L1",
+      "stId": "R-HSA-5682012",
+      "stIdVersion": "R-HSA-5682012.7",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ATG5:ATG12 binds ATG16L1"
+      ],
+      "releaseDate": "2015-06-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5675868,
+      "displayName": "ULK1 phosphorylates ATG13 and RB1CC1",
+      "stId": "R-HSA-5675868",
+      "stIdVersion": "R-HSA-5675868.6",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ULK1 phosphorylates ATG13 and RB1CC1"
+      ],
+      "releaseDate": "2015-06-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5682385,
+      "displayName": "The phagophore extends from the PIP3-enriched structure",
+      "stId": "R-HSA-5682385",
+      "stIdVersion": "R-HSA-5682385.7",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "The phagophore extends from the PIP3-enriched structure"
+      ],
+      "releaseDate": "2015-06-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "uncertain",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 5672017,
+      "displayName": "Rheb in the MTORC1 complex hydrolyses GTP",
+      "stId": "R-HSA-5672017",
+      "stIdVersion": "R-HSA-5672017.7",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Rheb in the MTORC1 complex hydrolyses GTP"
+      ],
+      "releaseDate": "2015-06-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5682896,
+      "displayName": "LC3:ATG7 dimer binds ATG3",
+      "stId": "R-HSA-5682896",
+      "stIdVersion": "R-HSA-5682896.7",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "LC3:ATG7 dimer binds ATG3"
+      ],
+      "releaseDate": "2015-06-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5683925,
+      "displayName": "ULK1 is dephosphorylated",
+      "stId": "R-HSA-5683925",
+      "stIdVersion": "R-HSA-5683925.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ULK1 is dephosphorylated"
+      ],
+      "releaseDate": "2015-06-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "uncertain",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 5682388,
+      "displayName": "Autophagosome maturation",
+      "stId": "R-HSA-5682388",
+      "stIdVersion": "R-HSA-5682388.9",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Autophagosome maturation"
+      ],
+      "releaseDate": "2015-06-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "uncertain",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 5679255,
+      "displayName": "WIPI2 binds ATG12:ATG5:ATG16L",
+      "stId": "R-HSA-5679255",
+      "stIdVersion": "R-HSA-5679255.6",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "WIPI2 binds ATG12:ATG5:ATG16L"
+      ],
+      "releaseDate": "2015-06-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9020616,
+      "displayName": "ATG12 forms a thioester bond with ATG7 dimer",
+      "stId": "R-HSA-9020616",
+      "stIdVersion": "R-HSA-9020616.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ATG12 forms a thioester bond with ATG7 dimer"
+      ],
+      "releaseDate": "2017-12-13",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 1632857,
+      "displayName": "ULK1 phosphorylates AMBRA1:BECN1 complex",
+      "stId": "R-HSA-1632857",
+      "stIdVersion": "R-HSA-1632857.6",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ULK1 phosphorylates AMBRA1:BECN1 complex"
+      ],
+      "releaseDate": "2015-06-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9663891,
+      "displayName": "Selective autophagy",
+      "stId": "R-HSA-9663891",
+      "stIdVersion": "R-HSA-9663891.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 4,
+      "name": [
+        "Selective autophagy"
+      ],
+      "releaseDate": "2019-12-10",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": true,
+      "hasEHLD": true,
+      "lastUpdatedDate": "2023-09-13",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 5205647,
+      "displayName": "Mitophagy",
+      "stId": "R-HSA-5205647",
+      "stIdVersion": "R-HSA-5205647.7",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 3,
+      "name": [
+        "Mitophagy"
+      ],
+      "releaseDate": "2015-09-22",
+      "speciesName": "Homo sapiens",
+      "doi": "10.3180/r-hsa-5205647",
+      "hasDiagram": true,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2023-09-13",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 5205685,
+      "displayName": "PINK1-PRKN Mediated Mitophagy",
+      "stId": "R-HSA-5205685",
+      "stIdVersion": "R-HSA-5205685.9",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "PINK1-PRKN Mediated Mitophagy"
+      ],
+      "releaseDate": "2015-09-22",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2023-09-13",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 5205649,
+      "displayName": "p62 links damaged mitochondria to LC3",
+      "stId": "R-HSA-5205649",
+      "stIdVersion": "R-HSA-5205649.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "p62 links damaged mitochondria to LC3"
+      ],
+      "releaseDate": "2015-09-22",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5205681,
+      "displayName": "Pink1 is cleaved on healthy mitochondria",
+      "stId": "R-HSA-5205681",
+      "stIdVersion": "R-HSA-5205681.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Pink1 is cleaved on healthy mitochondria"
+      ],
+      "releaseDate": "2015-09-22",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9835009,
+      "displayName": "PRKN binds p-S-Ub:MOM proteins",
+      "stId": "R-HSA-9835009",
+      "stIdVersion": "R-HSA-9835009.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "PRKN binds p-S-Ub:MOM proteins"
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9834945,
+      "displayName": "PINK1 phosphorylates Ub on MOM proteins",
+      "stId": "R-HSA-9834945",
+      "stIdVersion": "R-HSA-9834945.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "PINK1 phosphorylates Ub on MOM proteins",
+        "PINK1 phosphorylates Ub on mitochondrial proteins"
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9835011,
+      "displayName": "PINK1 phosphorylates PRKN at S65",
+      "stId": "R-HSA-9835011",
+      "stIdVersion": "R-HSA-9835011.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "PINK1 phosphorylates PRKN at S65"
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9824897,
+      "displayName": "p-S-TBK1 phosphorylates OPTN",
+      "stId": "R-HSA-9824897",
+      "stIdVersion": "R-HSA-9824897.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "p-S-TBK1 phosphorylates OPTN"
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5205661,
+      "displayName": "Pink1 is recruited from the cytoplasm to the mitochondria",
+      "stId": "R-HSA-5205661",
+      "stIdVersion": "R-HSA-5205661.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Pink1 is recruited from the cytoplasm to the mitochondria"
+      ],
+      "releaseDate": "2015-09-22",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9840807,
+      "displayName": "OPTN binds ATG9A",
+      "stId": "R-HSA-9840807",
+      "stIdVersion": "R-HSA-9840807.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "OPTN binds ATG9A"
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5205663,
+      "displayName": "LC3 binds the autophagosome membrane Atg5-Atg12 complex",
+      "stId": "R-HSA-5205663",
+      "stIdVersion": "R-HSA-5205663.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "LC3 binds the autophagosome membrane Atg5-Atg12 complex"
+      ],
+      "releaseDate": "2015-09-22",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9824888,
+      "displayName": "OPTN, TBK1 bind ubiquitinated MOM proteins",
+      "stId": "R-HSA-9824888",
+      "stIdVersion": "R-HSA-9824888.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "OPTN, TBK1 bind ubiquitinated MOM proteins"
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9824894,
+      "displayName": "TBK1 is phosphorylated within TBK1:OPTN:Ub-mitochondrial proteins",
+      "stId": "R-HSA-9824894",
+      "stIdVersion": "R-HSA-9824894.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "TBK1 is phosphorylated within TBK1:OPTN:Ub-mitochondrial proteins"
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9834076,
+      "displayName": "PINK1 is autophosphorylated",
+      "stId": "R-HSA-9834076",
+      "stIdVersion": "R-HSA-9834076.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "PINK1 is autophosphorylated"
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9824892,
+      "displayName": "MAP1LC3B binds p-S-OPTN bound to Ub-mitochondria ",
+      "stId": "R-HSA-9824892",
+      "stIdVersion": "R-HSA-9824892.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "MAP1LC3B binds p-S-OPTN bound to Ub-mitochondria "
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5205672,
+      "displayName": "Uncleaved Pink1 accumulates in damaged mitochondria",
+      "stId": "R-HSA-5205672",
+      "stIdVersion": "R-HSA-5205672.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Uncleaved Pink1 accumulates in damaged mitochondria"
+      ],
+      "releaseDate": "2015-09-22",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5205673,
+      "displayName": "p62 binds ubiquitinated mitochondrial substrates",
+      "stId": "R-HSA-5205673",
+      "stIdVersion": "R-HSA-5205673.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "p62 binds ubiquitinated mitochondrial substrates"
+      ],
+      "releaseDate": "2015-09-22",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9834070,
+      "displayName": "PRKN ubiquitinates MOM substrates",
+      "stId": "R-HSA-9834070",
+      "stIdVersion": "R-HSA-9834070.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "PRKN ubiquitinates MOM substrates",
+        "Parkin promotes K48, K63-linked ubiquitination of mitochondrial substrates"
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 8934903,
+      "displayName": "Receptor Mediated Mitophagy",
+      "stId": "R-HSA-8934903",
+      "stIdVersion": "R-HSA-8934903.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "Receptor Mediated Mitophagy"
+      ],
+      "releaseDate": "2017-03-27",
+      "speciesName": "Homo sapiens",
+      "doi": "10.3180/R-HSA-8934903.1",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2018-09-30",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 8948136,
+      "displayName": "ULK1 Translocates to the mitochondria",
+      "stId": "R-HSA-8948136",
+      "stIdVersion": "R-HSA-8948136.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ULK1 Translocates to the mitochondria"
+      ],
+      "releaseDate": "2017-03-27",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 8948139,
+      "displayName": "p-S13-FUNDC1 is dephosphorylated by PGAM5",
+      "stId": "R-HSA-8948139",
+      "stIdVersion": "R-HSA-8948139.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "p-S13-FUNDC1 is dephosphorylated by PGAM5"
+      ],
+      "releaseDate": "2017-03-27",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 8948143,
+      "displayName": "p-S13, FUNDC1 is phosphorylated by CK2 at Tyr18",
+      "stId": "R-HSA-8948143",
+      "stIdVersion": "R-HSA-8948143.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "p-S13, FUNDC1 is phosphorylated by CK2 at Tyr18"
+      ],
+      "releaseDate": "2017-03-27",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 8948146,
+      "displayName": "FUNDC1 is phosphorylated by ULK1 at Ser17",
+      "stId": "R-HSA-8948146",
+      "stIdVersion": "R-HSA-8948146.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "FUNDC1 is phosphorylated by ULK1 at Ser17"
+      ],
+      "releaseDate": "2017-03-27",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 8959571,
+      "displayName": "LC3 binds the autophagosome membrane Atg5-Atg12 complex",
+      "stId": "R-HSA-8959571",
+      "stIdVersion": "R-HSA-8959571.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "LC3 binds the autophagosome membrane Atg5-Atg12 complex"
+      ],
+      "releaseDate": "2015-09-22",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 8959573,
+      "displayName": "Phosphorylated FUNDC1 links damaged mitochondria to LC3",
+      "stId": "R-HSA-8959573",
+      "stIdVersion": "R-HSA-8959573.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Phosphorylated FUNDC1 links damaged mitochondria to LC3"
+      ],
+      "releaseDate": "2017-03-27",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 8948039,
+      "displayName": "FUNDC1 is phosphorylated by CK2",
+      "stId": "R-HSA-8948039",
+      "stIdVersion": "R-HSA-8948039.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "FUNDC1 is phosphorylated by CK2"
+      ],
+      "releaseDate": "2017-03-27",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9613354,
+      "displayName": "Lipophagy",
+      "stId": "R-HSA-9613354",
+      "stIdVersion": "R-HSA-9613354.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "Lipophagy"
+      ],
+      "releaseDate": "2019-06-12",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": true,
+      "hasEHLD": false,
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 9613666,
+      "displayName": "p-PLINs translocate from lipid droplet surface to cytosol",
+      "stId": "R-HSA-9613666",
+      "stIdVersion": "R-HSA-9613666.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "p-PLINs translocate from lipid droplet surface to cytosol"
+      ],
+      "releaseDate": "2019-06-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9613530,
+      "displayName": "PRKAA2 phosphorylates PLINs",
+      "stId": "R-HSA-9613530",
+      "stIdVersion": "R-HSA-9613530.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PRKAA2 phosphorylates PLINs"
+      ],
+      "releaseDate": "2019-06-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9613352,
+      "displayName": "PLINs bind HSPA8",
+      "stId": "R-HSA-9613352",
+      "stIdVersion": "R-HSA-9613352.4",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PLINs bind HSPA8"
+      ],
+      "releaseDate": "2019-06-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9613513,
+      "displayName": "PLINs:HSPA8 binds PRKAA2",
+      "stId": "R-HSA-9613513",
+      "stIdVersion": "R-HSA-9613513.4",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PLINs:HSPA8 binds PRKAA2"
+      ],
+      "releaseDate": "2019-06-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9613565,
+      "displayName": "PRKAA2 dissociate from p-PLINs:HSPA8",
+      "stId": "R-HSA-9613565",
+      "stIdVersion": "R-HSA-9613565.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PRKAA2 dissociate from p-PLINs:HSPA8"
+      ],
+      "releaseDate": "2019-06-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9664873,
+      "displayName": "Pexophagy",
+      "stId": "R-HSA-9664873",
+      "stIdVersion": "R-HSA-9664873.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "Pexophagy"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "doi": "10.3180/R-HSA-9664873.1",
+      "hasDiagram": true,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2022-04-07",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 9664883,
+      "displayName": "ATM:PEX5 translocates from cytosol to peroxisomal membrane",
+      "stId": "R-HSA-9664883",
+      "stIdVersion": "R-HSA-9664883.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ATM:PEX5 translocates from cytosol to peroxisomal membrane"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9674131,
+      "displayName": "USP30 binds ATM dimer:Ub-p-PEX5",
+      "stId": "R-HSA-9674131",
+      "stIdVersion": "R-HSA-9674131.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP30 binds ATM dimer:Ub-p-PEX5"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9664850,
+      "displayName": "ATM binds PEX5",
+      "stId": "R-HSA-9664850",
+      "stIdVersion": "R-HSA-9664850.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ATM binds PEX5"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9664881,
+      "displayName": "NBR1 binds ATM:Ub-p-PEX5:SQSTM1",
+      "stId": "R-HSA-9664881",
+      "stIdVersion": "R-HSA-9664881.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "NBR1 binds ATM:Ub-p-PEX5:SQSTM1"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9664880,
+      "displayName": "MAP1LC3B binds ATM dimer:Ub-p-PEX5:SQSTM1:NBR1",
+      "stId": "R-HSA-9664880",
+      "stIdVersion": "R-HSA-9664880.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "MAP1LC3B binds ATM dimer:Ub-p-PEX5:SQSTM1:NBR1"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9664855,
+      "displayName": "MAP1LC3B binds ATM dimer:Ub-p-PEX5:SQSTM1",
+      "stId": "R-HSA-9664855",
+      "stIdVersion": "R-HSA-9664855.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "MAP1LC3B binds ATM dimer:Ub-p-PEX5:SQSTM1"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9664888,
+      "displayName": "ATM dimer:p-PEX5 ubiquitinates to form ATM dimer:Ub-p-PEX5",
+      "stId": "R-HSA-9664888",
+      "stIdVersion": "R-HSA-9664888.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ATM dimer:p-PEX5 ubiquitinates to form ATM dimer:Ub-p-PEX5"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9664862,
+      "displayName": "ATM dimer:PEX5 phosphorylates PEX5",
+      "stId": "R-HSA-9664862",
+      "stIdVersion": "R-HSA-9664862.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ATM dimer:PEX5 phosphorylates PEX5"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9664892,
+      "displayName": "SQSTM1 binds ATM dimer:Ub-p-PEX5",
+      "stId": "R-HSA-9664892",
+      "stIdVersion": "R-HSA-9664892.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "SQSTM1 binds ATM dimer:Ub-p-PEX5"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9664867,
+      "displayName": "NBR1 binds MAP1LC3B",
+      "stId": "R-HSA-9664867",
+      "stIdVersion": "R-HSA-9664867.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "NBR1 binds MAP1LC3B"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9664871,
+      "displayName": "NBR1 translocates from cytosol to perixosomal membrane",
+      "stId": "R-HSA-9664871",
+      "stIdVersion": "R-HSA-9664871.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "NBR1 translocates from cytosol to perixosomal membrane"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "uncertain",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9664879,
+      "displayName": "ATM:PEX5 binds ATM",
+      "stId": "R-HSA-9664879",
+      "stIdVersion": "R-HSA-9664879.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ATM:PEX5 binds ATM"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9674127,
+      "displayName": "USP30 deubiquitinates ATM dimer:Ub-p-PEX5",
+      "stId": "R-HSA-9674127",
+      "stIdVersion": "R-HSA-9674127.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "USP30 deubiquitinates ATM dimer:Ub-p-PEX5"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9646399,
+      "displayName": "Aggrephagy",
+      "stId": "R-HSA-9646399",
+      "stIdVersion": "R-HSA-9646399.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "Aggrephagy"
+      ],
+      "releaseDate": "2019-12-10",
+      "speciesName": "Homo sapiens",
+      "doi": "10.3180/R-HSA-9646399.1",
+      "hasDiagram": true,
+      "hasEHLD": false,
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 9639698,
+      "displayName": "ROS positively regulates misfolding of cilia proteins",
+      "stId": "R-HSA-9639698",
+      "stIdVersion": "R-HSA-9639698.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "ROS positively regulates misfolding of cilia proteins"
+      ],
+      "releaseDate": "2019-12-10",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9640114,
+      "displayName": "Misfolded proteins translocate from cilium to cytosol",
+      "stId": "R-HSA-9640114",
+      "stIdVersion": "R-HSA-9640114.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Misfolded proteins translocate from cilium to cytosol"
+      ],
+      "releaseDate": "2019-12-10",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9646354,
+      "displayName": "PolyUb-Misfolded Proteins:HDAC6 dissociate from complex",
+      "stId": "R-HSA-9646354",
+      "stIdVersion": "R-HSA-9646354.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PolyUb-Misfolded Proteins:HDAC6 dissociate from complex"
+      ],
+      "releaseDate": "2019-12-10",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "dissociation",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9641111,
+      "displayName": "Parkin transfers Ub to misfolded proteins",
+      "stId": "R-HSA-9641111",
+      "stIdVersion": "R-HSA-9641111.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Parkin transfers Ub to misfolded proteins"
+      ],
+      "releaseDate": "2019-12-10",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9646679,
+      "displayName": "PolyUb-Misfolded proteins bind vimentin to form aggresome",
+      "stId": "R-HSA-9646679",
+      "stIdVersion": "R-HSA-9646679.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "PolyUb-Misfolded proteins bind vimentin to form aggresome"
+      ],
+      "releaseDate": "2019-12-10",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9646390,
+      "displayName": "Misfolded proteins:HDAC6:Dynein motor binds microtubule",
+      "stId": "R-HSA-9646390",
+      "stIdVersion": "R-HSA-9646390.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Misfolded proteins:HDAC6:Dynein motor binds microtubule"
+      ],
+      "releaseDate": "2019-12-10",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9641109,
+      "displayName": "PolyUb:misfolded proteins dissociate from PRKN:UBE2N:UBE2V1",
+      "stId": "R-HSA-9641109",
+      "stIdVersion": "R-HSA-9641109.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "PolyUb:misfolded proteins dissociate from PRKN:UBE2N:UBE2V1"
+      ],
+      "releaseDate": "2019-12-10",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "dissociation",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9646685,
+      "displayName": "Aggresome dissociates from dynein and microtubule",
+      "stId": "R-HSA-9646685",
+      "stIdVersion": "R-HSA-9646685.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Aggresome dissociates from dynein and microtubule"
+      ],
+      "releaseDate": "2019-12-10",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "dissociation",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9641089,
+      "displayName": "Parkin binds Ub:UBE2N:UBE2V1",
+      "stId": "R-HSA-9641089",
+      "stIdVersion": "R-HSA-9641089.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Parkin binds Ub:UBE2N:UBE2V1"
+      ],
+      "releaseDate": "2019-12-10",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9640480,
+      "displayName": "E2 enzyme UBE2N:UBE2V1 binds ubiquitin",
+      "stId": "R-HSA-9640480",
+      "stIdVersion": "R-HSA-9640480.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "E2 enzyme UBE2N:UBE2V1 binds ubiquitin"
+      ],
+      "releaseDate": "2019-12-10",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9641127,
+      "displayName": "Ub:misfolded proteins polymerize to PolyUb:misfolded proteins",
+      "stId": "R-HSA-9641127",
+      "stIdVersion": "R-HSA-9641127.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Ub:misfolded proteins polymerize to PolyUb:misfolded proteins"
+      ],
+      "releaseDate": "2019-12-10",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Polymerisation"
+    },
+    {
+      "dbId": 9646347,
+      "displayName": "PolyUb-misfolded proteins bind VCP:HDAC6:HSP90:HSF1",
+      "stId": "R-HSA-9646347",
+      "stIdVersion": "R-HSA-9646347.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PolyUb-misfolded proteins bind VCP:HDAC6:HSP90:HSF1"
+      ],
+      "releaseDate": "2019-12-10",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9641096,
+      "displayName": "Misfolded proteins bind PRKN:UBE2N:UBE2V1:Ub",
+      "stId": "R-HSA-9641096",
+      "stIdVersion": "R-HSA-9641096.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Misfolded proteins bind PRKN:UBE2N:UBE2V1:Ub"
+      ],
+      "releaseDate": "2019-12-10",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9646383,
+      "displayName": "Dynein motors transport misfolded proteins",
+      "stId": "R-HSA-9646383",
+      "stIdVersion": "R-HSA-9646383.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Dynein motors transport misfolded proteins"
+      ],
+      "releaseDate": "2019-12-10",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9646348,
+      "displayName": "PolyUb-Misfolded Proteins:HDAC6 bind dynein motor",
+      "stId": "R-HSA-9646348",
+      "stIdVersion": "R-HSA-9646348.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "PolyUb-Misfolded Proteins:HDAC6 bind dynein motor"
+      ],
+      "releaseDate": "2019-12-10",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    9615710,
+    {
+      "dbId": 9631065,
+      "displayName": "Substrate translocates into late endosomal lumen",
+      "stId": "R-HSA-9631065",
+      "stIdVersion": "R-HSA-9631065.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Substrate translocates into late endosomal lumen"
+      ],
+      "releaseDate": "2019-06-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9631068,
+      "displayName": "HSPA8:substrate binds late endosomal phospholipids",
+      "stId": "R-HSA-9631068",
+      "stIdVersion": "R-HSA-9631068.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "HSPA8:substrate binds late endosomal phospholipids"
+      ],
+      "releaseDate": "2019-06-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    }
+  ]
 }

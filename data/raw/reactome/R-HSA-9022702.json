@@ -1234,5 +1234,201 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 9006122,
+      "displayName": "BDNF gene transcription",
+      "stId": "R-HSA-9006122",
+      "stIdVersion": "R-HSA-9006122.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "BDNF gene transcription"
+      ],
+      "releaseDate": "2018-09-12",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 9022702,
+          "displayName": "MECP2 regulates transcription of neuronal ligands",
+          "stId": "R-HSA-9022702",
+          "stIdVersion": "R-HSA-9022702.2",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "MECP2 regulates transcription of neuronal ligands"
+          ],
+          "releaseDate": "2018-09-12",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "hasEvent": [
+            {
+              "dbId": 9006050,
+              "displayName": "MECP2:SIN3A complex binds the promoter of the BDNF gene",
+              "stId": "R-HSA-9006050",
+              "stIdVersion": "R-HSA-9006050.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "MECP2:SIN3A complex binds the promoter of the BDNF gene"
+              ],
+              "releaseDate": "2018-09-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9022702
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            9006122,
+            {
+              "dbId": 9017983,
+              "displayName": "MECP2 binds CRH gene promoter",
+              "stId": "R-HSA-9017983",
+              "stIdVersion": "R-HSA-9017983.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "MECP2 binds CRH gene promoter"
+              ],
+              "releaseDate": "2018-09-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9022702
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9017988,
+              "displayName": "CRH gene expression is repressed by MECP2",
+              "stId": "R-HSA-9017988",
+              "stIdVersion": "R-HSA-9017988.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "CRH gene expression is repressed by MECP2"
+              ],
+              "releaseDate": "2018-09-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9022702
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9021919,
+              "displayName": "MECP2:CREB1 binds SST gene promoter",
+              "stId": "R-HSA-9021919",
+              "stIdVersion": "R-HSA-9021919.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "MECP2:CREB1 binds SST gene promoter"
+              ],
+              "releaseDate": "2018-09-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9022702
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9021935,
+              "displayName": "SST gene expression is stimulated by MECP2 and CREB1",
+              "stId": "R-HSA-9021935",
+              "stIdVersion": "R-HSA-9021935.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "SST gene expression is stimulated by MECP2 and CREB1"
+              ],
+              "releaseDate": "2018-09-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9022702
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9023348,
+              "displayName": "MECP2 binds DLL1 gene promoter",
+              "stId": "R-HSA-9023348",
+              "stIdVersion": "R-HSA-9023348.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "MECP2 binds DLL1 gene promoter"
+              ],
+              "releaseDate": "2018-09-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9022702
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9023351,
+              "displayName": "DLL1 gene expression is inhibited by MECP2",
+              "stId": "R-HSA-9023351",
+              "stIdVersion": "R-HSA-9023351.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "DLL1 gene expression is inhibited by MECP2"
+              ],
+              "releaseDate": "2018-09-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9022702
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    9017983,
+    9021919,
+    9021935,
+    9006050,
+    9017988,
+    9023348,
+    9023351
+  ]
 }

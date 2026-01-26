@@ -1,0 +1,2579 @@
+{
+  "pathway_id": "R-HSA-9692916",
+  "details": {
+    "dbId": 9692916,
+    "displayName": "SARS-CoV-1 activates/modulates innate immune responses",
+    "stId": "R-HSA-9692916",
+    "stIdVersion": "R-HSA-9692916.2",
+    "created": {
+      "dbId": 9692915,
+      "displayName": "Shamovsky, Veronica, 2020-06-26",
+      "dateTime": "2020-06-26 15:41:01",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 9830342,
+      "displayName": "Matthews, Lisa, 2023-03-08",
+      "dateTime": "2023-03-08 14:40:28",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": true,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "SARS-CoV-1 activates/modulates innate immune responses"
+    ],
+    "releaseDate": "2022-09-14",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 9692648,
+        "displayName": "Shamovsky, Veronica, 2020-06-25",
+        "dateTime": "2020-06-25 00:56:56",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 9731037,
+        "displayName": "Stephan, Ralf, 2021-05-12",
+        "dateTime": "2021-05-12 20:24:39",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "crossReference": [
+      {
+        "dbId": 12000647,
+        "displayName": "Mondo:0005091",
+        "databaseName": "Mondo",
+        "identifier": "0005091",
+        "url": "https://monarchinitiative.org/MONDO:0005091",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "disease": [
+      {
+        "dbId": 9678120,
+        "displayName": "severe acute respiratory syndrome",
+        "databaseName": "DOID",
+        "definition": "A Coronavirus infection that results_in infection located_in respiratory tract, has_material_basis_in SARS coronavirus (SARS-CoV), which is transmitted_by droplet spread of respiratory secretions, transmitted_by ingestion of contaminated food, or transmitted_by fomites. The infection has_symptom fever, has_symptom headache, has_symptom body aches, has_symptom dry cough, and has_symptom hypoxia.",
+        "identifier": "2945",
+        "name": [
+          "severe acute respiratory syndrome"
+        ],
+        "synonym": [
+          "SARS-CoV infection",
+          "SARS"
+        ],
+        "url": "https://www.ebi.ac.uk/ols/ontologies/doid/terms?obo_id=DOID:2945",
+        "className": "Disease",
+        "schemaClass": "Disease"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 9796650,
+        "displayName": "Shamovsky, Veronica, 2022-08-11",
+        "dateTime": "2022-08-11 01:28:57",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 9692914,
+        "displayName": "SARS-CoV-1-host interactions",
+        "stId": "R-HSA-9692914",
+        "stIdVersion": "R-HSA-9692914.3",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "SARS-CoV-1-host interactions"
+        ],
+        "releaseDate": "2022-09-14",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9679510,
+            "displayName": "Human Coronavirus: Host-Pathogen Interaction",
+            "title": "Human Coronavirus: Host-Pathogen Interaction",
+            "journal": "Annu. Rev. Microbiol.",
+            "pages": "529-557",
+            "pubMedIdentifier": 31226023,
+            "volume": 73,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/31226023",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9709690,
+            "displayName": "Comparative host-coronavirus protein interaction networks reveal pan-viral disease mechanisms",
+            "title": "Comparative host-coronavirus protein interaction networks reveal pan-viral disease mechanisms",
+            "journal": "Science",
+            "pubMedIdentifier": 33060197,
+            "volume": 370,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33060197",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "hasEvent": [
+          9692916
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "literatureReference": [
+      {
+        "dbId": 9710616,
+        "displayName": "Pathogenic human coronavirus infections: causes and consequences of cytokine storm and immunopathology",
+        "title": "Pathogenic human coronavirus infections: causes and consequences of cytokine storm and immunopathology",
+        "journal": "Semin Immunopathol",
+        "pages": "529-539",
+        "pubMedIdentifier": 28466096,
+        "volume": 39,
+        "year": 2017,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/28466096",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9710686,
+        "displayName": "SARS coronavirus pathogenesis: host innate immune responses and viral antagonism of interferon",
+        "title": "SARS coronavirus pathogenesis: host innate immune responses and viral antagonism of interferon",
+        "journal": "Curr Opin Virol",
+        "pages": "264-75",
+        "pubMedIdentifier": 22572391,
+        "volume": 2,
+        "year": 2012,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/22572391",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9710691,
+        "displayName": "Interaction of SARS and MERS Coronaviruses with the Antiviral Interferon Response",
+        "title": "Interaction of SARS and MERS Coronaviruses with the Antiviral Interferon Response",
+        "journal": "Adv Virus Res",
+        "pages": "219-243",
+        "pubMedIdentifier": 27712625,
+        "volume": 96,
+        "year": 2016,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/27712625",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      9679510
+    ],
+    "relatedSpecies": [
+      {
+        "dbId": 9678119,
+        "displayName": "Human SARS coronavirus",
+        "name": [
+          "Human SARS coronavirus",
+          "Severe acute respiratory syndrome-related coronavirus",
+          "SARSr-CoV",
+          "SARS-CoV-1",
+          "HCoV-SARS",
+          "Severe acute respiratory syndrome coronavirus"
+        ],
+        "taxId": "694009",
+        "crossReference": [
+          {
+            "dbId": 9678112,
+            "displayName": "NCBI Taxonomy:694009",
+            "databaseName": "NCBI Taxonomy",
+            "identifier": "694009",
+            "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=694009",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "abbreviation": "COV",
+        "className": "Species",
+        "schemaClass": "Species"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 9713624,
+        "displayName": "D'Eustachio, Peter, 2021-01-27",
+        "dateTime": "2021-01-27 02:56:05",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 9705692,
+        "displayName": "Coronaviruses (CoVs) are positive-sense RNA viruses that rep...",
+        "text": "Coronaviruses (CoVs) are positive-sense RNA viruses that replicate in the interior of double membrane vesicles (DMV) in the cytoplasm of infected cells (Stertz S et al. 2007; Knoops K et al. 2008). The viral replication and transcription are facilitated by virus-encoded non-structural proteins (SARS-CoV-1 nsp1–nsp16) that assemble to form a DMV-bound replication-transcription complex (RTC). The replication strategy of CoVs can generate both single-stranded RNA (ssRNA) and double-stranded RNA (dsRNA) species, that may act as pathogen-associated molecular patterns (PAMPs) recognized by pattern recognition receptor (PRR) such as toll-like receptor 7 (TLR7) and TLR8, antiviral innate immune response receptor RIG-I (also known as DEAD box protein 58, DDX58) and interferon-induced helicase C domain-containing protein 1 (IFIH1, also known as MDA5) (Cervantes-Barragan L et al. 2007; Chen Y et al. 2009, 2011; Daffis S et al. 2010; Li Y et al. 2013). The activated PRRs trigger signaling pathways to produce type I and type III interferons IFNs and proinflammatory mediators that perform antiviral functions. This Reactome module describes the mechanisms underlying PRR-mediated sensing of the severe acute respiratory syndrome coronavirus type 1 (SARS-CoV-1) infection. First, endosomal recognition of viral ssRNA occurs by means of TLR7 and TLR8 which detect GU-rich ssRNA sequences. Specifically, GU-rich ssRNA oligonucleotides derived from SARS-CoV-1 stimulated mononuclear phagocytes to release considerable levels of pro‑inflammatory cytokines TNF‑a, IL‑6 and IL‑12 via TLR7 and TLR8 (Li Y et al. 2013). Second, SARS-CoV-1 dsRNA replication intermediates can be recognized by cytoplasmic receptors DDX58 and IFIH1 which bind to mitochondrial antiviral-signaling protein (MAVS, IPS-1) to induce the IFN-mediated antiviral response. In addition, the module shows an antiviral function of interferon-induced protein with tetratricopeptide repeats 1 (IFIT1) that directly binds and sequesters viral single-stranded uncapped 5′-ppp RNA and cap-0 RNA (Daffis S et al. 2010). This module also describes several strategies developed by SARS-CoV-1 to evade or alter host immunity, including escaping innate immune sensors, inhibiting IFN production and signaling, and evading antiviral function of IFN stimulated gene (ISG) products. For example, viral dsRNA replication intermediates derived from SARS‑CoV‑1 were shown to associate with RTC bound to double membrane vesicles, which protected viral RNA from sensing by DDX58 or IFIH1 (Stertz S et al. 2007; Knoops K et al. 2008). Further, SARS-CoV-1 encodes nsp14 and nsp16 which possess guanine-N7-methyltransferase activity and 2’-O-methyl-transferase activity respectively (Chen Y et al. 2009, 2011). SARS-CoV-1 nsp14 generates 5' cap-0 viral RNA (m7GpppN, guanine N7-methylated) and nsp16 further methylates cap-0 viral RNA. These viral RNA modifications mimic the 5'-cap structure of host mRNAs allowing the virus to efficiently evade recognition by cytosolic DDX58 and IFIH1 (Chen Y et al. 2009, 2011; Daffis S et al. 2010). The nsp16-mediated ribose 2′-O-methylation of viral RNA also blocks the antiviral function of IFIT1 complexes (Menachery VD et al. 2014). Further, the uridylate‐specific endoribonuclease (EndoU) activity of viral nsp15 degrades viral RNA to hide it from innate immune sensors (Bhardwaj K et al. 2006; Ricagno S et al. 2006). Moreover, SARS-CoV-1 encodes several proteins that directly bind to host targets associated with SARS‑CoV‑1 infection and cytokine production (Frieman M et al. 2009; Hu Y et al. 2017; Kopecky-Bromberg SA et al. 2007; Lindner H et al. 2005; Siu KL et al. 2009). This Reactome module describes several such binding events and their consequences. For example, as a de-ubiquitinating enzyme, viral nsp3 binds to and removes polyubiquitin chains of signaling proteins such as TRAF3, TRAF6, STING, IkBA, and IRF3 thereby modulating the formation of signaling complexes and the activation of IRF3/7 and NFkappaB (Sun L et al. 2012; Chen X et al. 2014; Li SW et al. 2016). This inhibits IFN production downstream of TLR7/8, DDX58, IFIH1, MAVS and STING signaling pathways. Binding of SARS-CoV-1 nucleocapsid (N) protein to E3 ubiquitin ligase TRIM25 inhibits TRIM25-mediated DDX58 ubiquitination and DDX58-mediated signaling pathway (Hu Y et al. 2017). Next, SARS‑CoV‑1 membrane (M) protein targets IBK1/IKBKE and TRAF3 to prevent the formation of the TRAF3:TANK:TBK1/IKBKE complex and thereby inhibits TBK1/IKBKE‑dependent activation of IRF3/IRF7 transcription factors downstream of DDX58, IFIH1 and adaptor MAVS (Siu KL et al. 2009; 2014). The ion channel activities of open reading frame 3a (orf3a or 3a) and E contribute to activation of the NLRP3 inflammasome leading to highly inflammatory pyroptotic cell death (Nieto‑Torres JL et al. 2015; Chen IY et al. 2019; Yue Y et al. 2018). Viral 3a promoted the NLRP3-mediated formation of PYCARD (ASC) speck by interaction with both TRAF3 and PYCARD (ASC) (Siu KL et al. 2019). Binding of 3a to caspase-1 (CASP1) enhanced CASP1-mediated cleavage of interleukin 1 beta (IL‑1β) downstream of the NLRP3 inflammasome pathway (Yue Y et al. 2018). Like 3a, SARS-CoV-1 8b was found to bind to NLRP3 activating the NLRP3 inflammasome and triggering IL‑1β release (Shi CS et al. 2019). 8b was also shown to bind IRF3, inhibiting subsequent IRF3 dimerization (Wong et al. 2018). At the plasma membrane, binding of SARS-CoV-1 7a to host BST2 disrupts the antiviral tethering function of BST2 which restricts the release of diverse mammalian enveloped viruses (Taylor JK et al. 2015). SARS-CoV-1 9b (orf9b) inhibits the MAVS-mediated production of type I IFNs by targeting TOMM70 on the mitochondria (Jiang HW et al. 2020). SARS-CoV-1 6 (orf6) inhibits the IFN signaling pathway by tethering karyopherins KPNA2 and KPNB1 to the endoplasmic reticulum (ER)/Golgi intermediate compartment (ERGIC) and thus blocking the KPNA1:KPNB1-dependent nuclear import of STAT1 (Frieman M et al. 2007). Binding of SARS-CoV-1 nsp1 to peptidyl-prolyl isomerases (PPIases) and calcipressin-3 (RCAN3) significantly activates the cyclophilin A/NFAT pathway, ultimately enhancing the induction of the IL-2 promoter (Pfefferle et al, 2011; Law et al, 2007). At last, SARS‑CoV‑1 3b, after translocating to the nucleus, binds to transcription factor RUNX1 and increases its promoting activity (Varshney et al, 2012). ",
+        "literatureReference": [
+          {
+            "dbId": 9685164,
+            "displayName": "Severe acute respiratory syndrome coronavirus M protein inhibits type I interferon production by impeding the formation of TRAF3.TANK.TBK1/IKKepsilon complex",
+            "title": "Severe acute respiratory syndrome coronavirus M protein inhibits type I interferon production by impeding the formation of TRAF3.TANK.TBK1/IKKepsilon complex",
+            "journal": "J. Biol. Chem.",
+            "pages": "16202-9",
+            "pubMedIdentifier": 19380580,
+            "volume": 284,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19380580",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9685165,
+            "displayName": "Suppression of innate antiviral response by severe acute respiratory syndrome coronavirus M protein is mediated through the first transmembrane domain",
+            "title": "Suppression of innate antiviral response by severe acute respiratory syndrome coronavirus M protein is mediated through the first transmembrane domain",
+            "journal": "Cell. Mol. Immunol.",
+            "pages": "141-9",
+            "pubMedIdentifier": 24509444,
+            "volume": 11,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24509444",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9684462,
+            "displayName": "Attenuation and restoration of severe acute respiratory syndrome coronavirus mutant lacking 2'-o-methyltransferase activity",
+            "title": "Attenuation and restoration of severe acute respiratory syndrome coronavirus mutant lacking 2'-o-methyltransferase activity",
+            "journal": "J. Virol.",
+            "pages": "4251-64",
+            "pubMedIdentifier": 24478444,
+            "volume": 88,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24478444",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9685225,
+            "displayName": "SARS Coronavirus Papain-Like Protease Inhibits the TLR7 Signaling Pathway through Removing Lys63-Linked Polyubiquitination of TRAF3 and TRAF6",
+            "title": "SARS Coronavirus Papain-Like Protease Inhibits the TLR7 Signaling Pathway through Removing Lys63-Linked Polyubiquitination of TRAF3 and TRAF6",
+            "journal": "Int J Mol Sci",
+            "pubMedIdentifier": 27164085,
+            "volume": 17,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27164085",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9711010,
+            "displayName": "Coronavirus papain-like proteases negatively regulate antiviral innate immune response through disruption of STING-mediated signaling",
+            "title": "Coronavirus papain-like proteases negatively regulate antiviral innate immune response through disruption of STING-mediated signaling",
+            "journal": "PLoS One",
+            "pages": "e30802",
+            "pubMedIdentifier": 22312431,
+            "volume": 7,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22312431",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9683430,
+            "displayName": "Biochemical and structural insights into the mechanisms of SARS coronavirus RNA ribose 2'-O-methylation by nsp16/nsp10 protein complex",
+            "title": "Biochemical and structural insights into the mechanisms of SARS coronavirus RNA ribose 2'-O-methylation by nsp16/nsp10 protein complex",
+            "journal": "PLoS Pathog.",
+            "pages": "e1002294",
+            "pubMedIdentifier": 22022266,
+            "volume": 7,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22022266",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9735846,
+            "displayName": "Severe Acute Respiratory Syndrome Coronavirus ORF7a Inhibits Bone Marrow Stromal Antigen 2 Virion Tethering through a Novel Mechanism of Glycosylation Interference",
+            "title": "Severe Acute Respiratory Syndrome Coronavirus ORF7a Inhibits Bone Marrow Stromal Antigen 2 Virion Tethering through a Novel Mechanism of Glycosylation Interference",
+            "journal": "J Virol",
+            "pages": "11820-33",
+            "pubMedIdentifier": 26378163,
+            "volume": 89,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/26378163",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9711012,
+            "displayName": "SARS coronavirus papain-like protease inhibits the type I interferon signaling pathway through interaction with the STING-TRAF3-TBK1 complex",
+            "title": "SARS coronavirus papain-like protease inhibits the type I interferon signaling pathway through interaction with the STING-TRAF3-TBK1 complex",
+            "journal": "Protein Cell",
+            "pages": "369-81",
+            "pubMedIdentifier": 24622840,
+            "volume": 5,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24622840",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9682915,
+            "displayName": "The intracellular sites of early replication and budding of SARS-coronavirus",
+            "title": "The intracellular sites of early replication and budding of SARS-coronavirus",
+            "journal": "Virology",
+            "pages": "304-15",
+            "pubMedIdentifier": 17210170,
+            "volume": 361,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17210170",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9709759,
+            "displayName": "SARS-CoV-2 Orf9b suppresses type I interferon responses by targeting TOM70",
+            "title": "SARS-CoV-2 Orf9b suppresses type I interferon responses by targeting TOM70",
+            "journal": "Cell Mol Immunol",
+            "pages": "998-1000",
+            "pubMedIdentifier": 32728199,
+            "volume": 17,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/32728199",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9684025,
+            "displayName": "Functional screen reveals SARS coronavirus nonstructural protein nsp14 as a novel cap N7 methyltransferase",
+            "title": "Functional screen reveals SARS coronavirus nonstructural protein nsp14 as a novel cap N7 methyltransferase",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "3484-9",
+            "pubMedIdentifier": 19208801,
+            "volume": 106,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19208801",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9683386,
+            "displayName": "RNA recognition and cleavage by the SARS coronavirus endoribonuclease",
+            "title": "RNA recognition and cleavage by the SARS coronavirus endoribonuclease",
+            "journal": "J. Mol. Biol.",
+            "pages": "243-56",
+            "pubMedIdentifier": 16828802,
+            "volume": 361,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16828802",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9731068,
+            "displayName": "Accessory proteins 8b and 8ab of severe acute respiratory syndrome coronavirus suppress the interferon signaling pathway by mediating ubiquitin-dependent rapid degradation of interferon regulatory factor 3",
+            "title": "Accessory proteins 8b and 8ab of severe acute respiratory syndrome coronavirus suppress the interferon signaling pathway by mediating ubiquitin-dependent rapid degradation of interferon regulatory factor 3",
+            "journal": "Virology",
+            "pages": "165-175",
+            "pubMedIdentifier": 29294448,
+            "volume": 515,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29294448",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9686326,
+            "displayName": "SARS-Coronavirus Open Reading Frame-3a drives multimodal necrotic cell death",
+            "title": "SARS-Coronavirus Open Reading Frame-3a drives multimodal necrotic cell death",
+            "journal": "Cell Death Dis",
+            "pages": "904",
+            "pubMedIdentifier": 30185776,
+            "volume": 9,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/30185776",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9710580,
+            "displayName": "Control of coronavirus infection through plasmacytoid dendritic-cell-derived type I interferon",
+            "title": "Control of coronavirus infection through plasmacytoid dendritic-cell-derived type I interferon",
+            "journal": "Blood",
+            "pages": "1131-7",
+            "pubMedIdentifier": 16985170,
+            "volume": 109,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16985170",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9683023,
+            "displayName": "Severe Acute Respiratory Syndrome Coronavirus Viroporin 3a Activates the NLRP3 Inflammasome",
+            "title": "Severe Acute Respiratory Syndrome Coronavirus Viroporin 3a Activates the NLRP3 Inflammasome",
+            "journal": "Front Microbiol",
+            "pages": "50",
+            "pubMedIdentifier": 30761102,
+            "volume": 10,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/30761102",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9690575,
+            "displayName": "2'-O methylation of the viral mRNA cap evades host restriction by IFIT family members",
+            "title": "2'-O methylation of the viral mRNA cap evades host restriction by IFIT family members",
+            "journal": "Nature",
+            "pages": "452-6",
+            "pubMedIdentifier": 21085181,
+            "volume": 468,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21085181",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9705294,
+            "displayName": "Severe acute respiratory syndrome coronavirus open reading frame (ORF) 3b, ORF 6, and nucleocapsid proteins function as interferon antagonists",
+            "title": "Severe acute respiratory syndrome coronavirus open reading frame (ORF) 3b, ORF 6, and nucleocapsid proteins function as interferon antagonists",
+            "journal": "J Virol",
+            "pages": "548-57",
+            "pubMedIdentifier": 17108024,
+            "volume": 81,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17108024",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9731084,
+            "displayName": "SARS coronavirus 3b accessory protein modulates transcriptional activity of RUNX1b",
+            "title": "SARS coronavirus 3b accessory protein modulates transcriptional activity of RUNX1b",
+            "journal": "PLoS One",
+            "pages": "e29542",
+            "pubMedIdentifier": 22253733,
+            "volume": 7,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22253733",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9685188,
+            "displayName": "The Severe Acute Respiratory Syndrome Coronavirus Nucleocapsid Inhibits Type I Interferon Production by Interfering with TRIM25-Mediated RIG-I Ubiquitination",
+            "title": "The Severe Acute Respiratory Syndrome Coronavirus Nucleocapsid Inhibits Type I Interferon Production by Interfering with TRIM25-Mediated RIG-I Ubiquitination",
+            "journal": "J. Virol.",
+            "pubMedIdentifier": 28148787,
+            "volume": 91,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28148787",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9684933,
+            "displayName": "Extraordinary GU-rich single-strand RNA identified from SARS coronavirus contributes an excessive innate immune response",
+            "title": "Extraordinary GU-rich single-strand RNA identified from SARS coronavirus contributes an excessive innate immune response",
+            "journal": "Microbes Infect.",
+            "pages": "88-95",
+            "pubMedIdentifier": 23123977,
+            "volume": 15,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23123977",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9685249,
+            "displayName": "SARS-Coronavirus Open Reading Frame-8b triggers intracellular stress pathways and activates NLRP3 inflammasomes",
+            "title": "SARS-Coronavirus Open Reading Frame-8b triggers intracellular stress pathways and activates NLRP3 inflammasomes",
+            "journal": "Cell Death Discov",
+            "pages": "101",
+            "pubMedIdentifier": 31231549,
+            "volume": 5,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/31231549",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9728773,
+            "displayName": "The SARS-coronavirus-host interactome: identification of cyclophilins as target for pan-coronavirus inhibitors",
+            "title": "The SARS-coronavirus-host interactome: identification of cyclophilins as target for pan-coronavirus inhibitors",
+            "journal": "PLoS Pathog",
+            "pages": "e1002331",
+            "pubMedIdentifier": 22046132,
+            "volume": 7,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22046132",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9705179,
+            "displayName": "SARS-coronavirus replication is supported by a reticulovesicular network of modified endoplasmic reticulum",
+            "title": "SARS-coronavirus replication is supported by a reticulovesicular network of modified endoplasmic reticulum",
+            "journal": "PLoS Biol",
+            "pages": "e226",
+            "pubMedIdentifier": 18798692,
+            "volume": 6,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18798692",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9685215,
+            "displayName": "The papain-like protease from the severe acute respiratory syndrome coronavirus is a deubiquitinating enzyme",
+            "title": "The papain-like protease from the severe acute respiratory syndrome coronavirus is a deubiquitinating enzyme",
+            "journal": "J. Virol.",
+            "pages": "15199-208",
+            "pubMedIdentifier": 16306591,
+            "volume": 79,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16306591",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9706718,
+            "displayName": "Severe acute respiratory syndrome coronavirus E protein transports calcium ions and activates the NLRP3 inflammasome",
+            "title": "Severe acute respiratory syndrome coronavirus E protein transports calcium ions and activates the NLRP3 inflammasome",
+            "journal": "Virology",
+            "pages": "330-9",
+            "pubMedIdentifier": 26331680,
+            "volume": 485,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/26331680",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9710684,
+            "displayName": "Severe acute respiratory syndrome coronavirus papain-like protease ubiquitin-like domain and catalytic domain regulate antagonism of IRF3 and NF-kappaB signaling",
+            "title": "Severe acute respiratory syndrome coronavirus papain-like protease ubiquitin-like domain and catalytic domain regulate antagonism of IRF3 and NF-kappaB signaling",
+            "journal": "J Virol",
+            "pages": "6689-705",
+            "pubMedIdentifier": 19369340,
+            "volume": 83,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19369340",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9728787,
+            "displayName": "Role for nonstructural protein 1 of severe acute respiratory syndrome coronavirus in chemokine dysregulation",
+            "title": "Role for nonstructural protein 1 of severe acute respiratory syndrome coronavirus in chemokine dysregulation",
+            "journal": "J Virol",
+            "pages": "416-22",
+            "pubMedIdentifier": 17035307,
+            "volume": 81,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17035307",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9683220,
+            "displayName": "Crystal structure and mechanistic determinants of SARS coronavirus nonstructural protein 15 define an endoribonuclease family",
+            "title": "Crystal structure and mechanistic determinants of SARS coronavirus nonstructural protein 15 define an endoribonuclease family",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "11892-7",
+            "pubMedIdentifier": 16882730,
+            "volume": 103,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16882730",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9685267,
+            "displayName": "Severe acute respiratory syndrome coronavirus ORF3a protein activates the NLRP3 inflammasome by promoting TRAF3-dependent ubiquitination of ASC",
+            "title": "Severe acute respiratory syndrome coronavirus ORF3a protein activates the NLRP3 inflammasome by promoting TRAF3-dependent ubiquitination of ASC",
+            "journal": "FASEB J.",
+            "pages": "8865-8877",
+            "pubMedIdentifier": 31034780,
+            "volume": 33,
+            "year": 2019,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/31034780",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "hasEvent": [
+      {
+        "dbId": 167983,
+        "displayName": "C-ter TLR7 dimer binds TLR7, TLR8 ligands",
+        "stId": "R-HSA-167983",
+        "stIdVersion": "R-HSA-167983.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "C-ter TLR7 dimer binds TLR7, TLR8 ligands"
+        ],
+        "releaseDate": "2010-12-14",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9692916
+        ],
+        "literatureReference": [
+          9684933,
+          {
+            "dbId": 188159,
+            "displayName": "Human TLR7 or TLR8 independently confer responsiveness to the antiviral compound R-848",
+            "title": "Human TLR7 or TLR8 independently confer responsiveness to the antiviral compound R-848",
+            "journal": "Nat Immunol",
+            "pages": "499",
+            "pubMedIdentifier": 12032557,
+            "volume": 3,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12032557",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 188142,
+            "displayName": "Innate antiviral responses by means of TLR7-mediated recognition of single-stranded RNA",
+            "title": "Innate antiviral responses by means of TLR7-mediated recognition of single-stranded RNA",
+            "journal": "Science",
+            "pages": "1529-31",
+            "pubMedIdentifier": 14976261,
+            "volume": 303,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14976261",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 188148,
+            "displayName": "Small anti-viral compounds activate immune cells via the TLR7 MyD88-dependent signaling pathway",
+            "title": "Small anti-viral compounds activate immune cells via the TLR7 MyD88-dependent signaling pathway",
+            "journal": "Nat Immunol",
+            "pages": "196-200",
+            "pubMedIdentifier": 11812998,
+            "volume": 3,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11812998",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 188144,
+            "displayName": "Species-specific recognition of single-stranded RNA via toll-like receptor 7 and 8",
+            "title": "Species-specific recognition of single-stranded RNA via toll-like receptor 7 and 8",
+            "journal": "Science",
+            "pages": "1526-9",
+            "pubMedIdentifier": 14976262,
+            "volume": 303,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14976262",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "regulatedBy": [
+          {
+            "dbId": 9691206,
+            "displayName": "Negative regulation by 'C-ter TLR7 dimer:HCQ [endosome membrane]'",
+            "regulatedEntity": [
+              167983
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9693589,
+        "displayName": "SARS-CoV-1 dsRNA intermediates bind DDX58",
+        "stId": "R-HSA-9693589",
+        "stIdVersion": "R-HSA-9693589.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-1 dsRNA intermediates bind DDX58",
+          "SARS-CoV-1 dsRNA binds to RIG-I"
+        ],
+        "releaseDate": "2022-09-14",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9692916
+        ],
+        "literatureReference": [
+          {
+            "dbId": 168671,
+            "displayName": "The RNA helicase RIG-I has an essential function in double-stranded RNA-induced innate antiviral responses",
+            "title": "The RNA helicase RIG-I has an essential function in double-stranded RNA-induced innate antiviral responses",
+            "journal": "Nat Immunol",
+            "pages": "730-7",
+            "pubMedIdentifier": 15208624,
+            "volume": 5,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15208624",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "regulatedBy": [
+          {
+            "dbId": 9691375,
+            "displayName": "Negative regulation by 'RTC [double membrane vesicle viral factory outer membrane]'",
+            "regulatedEntity": [
+              9693589
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9693590,
+        "displayName": "SARS-CoV-1 dsRNA intermediates bind IFIH1:TKFC",
+        "stId": "R-HSA-9693590",
+        "stIdVersion": "R-HSA-9693590.2",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-1 dsRNA intermediates bind IFIH1:TKFC",
+          "dsRNA binds to MDA5"
+        ],
+        "releaseDate": "2022-09-14",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9692916
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "regulatedBy": [
+          {
+            "dbId": 9693594,
+            "displayName": "Negative regulation by 'RTC [double membrane vesicle viral factory outer membrane]'",
+            "regulatedEntity": [
+              9693590
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9705961,
+        "displayName": "nsp15 cleaves viral poly(U)-RNA",
+        "stId": "R-HSA-9705961",
+        "stIdVersion": "R-HSA-9705961.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "nsp15 cleaves viral poly(U)-RNA"
+        ],
+        "releaseDate": "2022-09-14",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647
+        ],
+        "eventOf": [
+          9692916
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9683389,
+            "displayName": "Mutational analysis of the SARS virus Nsp15 endoribonuclease: identification of residues affecting hexamer formation",
+            "title": "Mutational analysis of the SARS virus Nsp15 endoribonuclease: identification of residues affecting hexamer formation",
+            "journal": "J. Mol. Biol.",
+            "pages": "1106-17",
+            "pubMedIdentifier": 16216269,
+            "volume": 353,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16216269",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9683204,
+            "displayName": "Structural and functional analyses of the severe acute respiratory syndrome coronavirus endoribonuclease Nsp15",
+            "title": "Structural and functional analyses of the severe acute respiratory syndrome coronavirus endoribonuclease Nsp15",
+            "journal": "J. Biol. Chem.",
+            "pages": "3655-64",
+            "pubMedIdentifier": 18045871,
+            "volume": 283,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18045871",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 9731009,
+        "displayName": "SARS-CoV-1 nsp3 binds to IRF3",
+        "stId": "R-HSA-9731009",
+        "stIdVersion": "R-HSA-9731009.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-1 nsp3 binds to IRF3"
+        ],
+        "releaseDate": "2022-09-14",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647
+        ],
+        "eventOf": [
+          9692916
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9731043,
+            "displayName": "Regulation of IRF-3-dependent innate immunity by the papain-like protease domain of the severe acute respiratory syndrome coronavirus",
+            "title": "Regulation of IRF-3-dependent innate immunity by the papain-like protease domain of the severe acute respiratory syndrome coronavirus",
+            "journal": "J Biol Chem",
+            "pages": "32208-21",
+            "pubMedIdentifier": 17761676,
+            "volume": 282,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17761676",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9685219,
+        "displayName": "SARS-CoV-1 nsp3 deubiquinates K63-linked pUb oligo-TRAF6 (TLR7/8 signaling)",
+        "stId": "R-HSA-9685219",
+        "stIdVersion": "R-HSA-9685219.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-1 nsp3 deubiquinates K63-linked pUb oligo-TRAF6 (TLR7/8 signaling)"
+        ],
+        "releaseDate": "2022-09-14",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647
+        ],
+        "eventOf": [
+          9692916
+        ],
+        "literatureReference": [
+          9685225
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 9711016,
+        "displayName": "SARS-CoV-1 nsp3 deubiquinates K63-linked pUb-STING",
+        "stId": "R-HSA-9711016",
+        "stIdVersion": "R-HSA-9711016.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-1 nsp3 deubiquinates K63-linked pUb-STING"
+        ],
+        "releaseDate": "2022-09-14",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647
+        ],
+        "eventOf": [
+          9692916
+        ],
+        "literatureReference": [
+          9711010,
+          9711012
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 9711058,
+        "displayName": "SARS-CoV-1 nsp3 deubiquinates K48-linked pUb IkBA",
+        "stId": "R-HSA-9711058",
+        "stIdVersion": "R-HSA-9711058.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-1 nsp3 deubiquinates K48-linked pUb IkBA"
+        ],
+        "releaseDate": "2022-09-14",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647
+        ],
+        "eventOf": [
+          9692916
+        ],
+        "literatureReference": [
+          9685225,
+          {
+            "dbId": 9711051,
+            "displayName": "Recognition of Lys48-Linked Di-ubiquitin and Deubiquitinating Activities of the SARS Coronavirus Papain-like Protease",
+            "title": "Recognition of Lys48-Linked Di-ubiquitin and Deubiquitinating Activities of the SARS Coronavirus Papain-like Protease",
+            "journal": "Mol Cell",
+            "pages": "572-85",
+            "pubMedIdentifier": 27203180,
+            "volume": 62,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27203180",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9711056,
+            "displayName": "Structural Basis for the Ubiquitin-Linkage Specificity and deISGylating activity of SARS-CoV papain-like protease",
+            "title": "Structural Basis for the Ubiquitin-Linkage Specificity and deISGylating activity of SARS-CoV papain-like protease",
+            "journal": "PLoS Pathog",
+            "pages": "e1004113",
+            "pubMedIdentifier": 24854014,
+            "volume": 10,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24854014",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9730998,
+            "displayName": "SARS hCoV papain-like protease is a unique Lys48 linkage-specific di-distributive deubiquitinating enzyme",
+            "title": "SARS hCoV papain-like protease is a unique Lys48 linkage-specific di-distributive deubiquitinating enzyme",
+            "journal": "Biochem J",
+            "pages": "215-26",
+            "pubMedIdentifier": 25764917,
+            "volume": 468,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25764917",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 9685179,
+        "displayName": "SARS-CoV-1 N protein binds TRIM25",
+        "stId": "R-HSA-9685179",
+        "stIdVersion": "R-HSA-9685179.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-1 N protein binds TRIM25"
+        ],
+        "releaseDate": "2022-09-14",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647
+        ],
+        "eventOf": [
+          9692916
+        ],
+        "literatureReference": [
+          9685188
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9685162,
+        "displayName": "SARS-CoV-1 M protein interacts with TRAF3",
+        "stId": "R-HSA-9685162",
+        "stIdVersion": "R-HSA-9685162.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-1 M protein interacts with TRAF3"
+        ],
+        "releaseDate": "2022-09-14",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647
+        ],
+        "eventOf": [
+          9692916
+        ],
+        "literatureReference": [
+          9685164,
+          9685165
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9710988,
+        "displayName": "SARS-CoV-1 M protein interacts with TBK1/IKBKE ",
+        "stId": "R-HSA-9710988",
+        "stIdVersion": "R-HSA-9710988.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-1 M protein interacts with TBK1/IKBKE "
+        ],
+        "releaseDate": "2022-09-14",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647
+        ],
+        "eventOf": [
+          9692916
+        ],
+        "literatureReference": [
+          9685164,
+          9685165
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9706720,
+        "displayName": "SARS-CoV-1 E transports Ca2+ ",
+        "stId": "R-HSA-9706720",
+        "stIdVersion": "R-HSA-9706720.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-1 E transports Ca2+ "
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647,
+          {
+            "dbId": 12686435,
+            "displayName": "RHEA:29671",
+            "databaseName": "RHEA",
+            "identifier": "29671",
+            "url": "https://www.rhea-db.org/rhea/29671",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          9692916
+        ],
+        "literatureReference": [
+          9706718,
+          {
+            "dbId": 9730991,
+            "displayName": "Structure and inhibition of the SARS coronavirus envelope protein ion channel",
+            "title": "Structure and inhibition of the SARS coronavirus envelope protein ion channel",
+            "journal": "PLoS Pathog",
+            "pages": "e1000511",
+            "pubMedIdentifier": 19593379,
+            "volume": 5,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19593379",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9730993,
+            "displayName": "Coronavirus E protein forms ion channels with functionally and structurally-involved membrane lipids",
+            "title": "Coronavirus E protein forms ion channels with functionally and structurally-involved membrane lipids",
+            "journal": "Virology",
+            "pages": "485-94",
+            "pubMedIdentifier": 22832120,
+            "volume": 432,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22832120",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9685281,
+        "displayName": "SARS-CoV-1 3a binds TRAF3 within NLRP3 inflammasome",
+        "stId": "R-HSA-9685281",
+        "stIdVersion": "R-HSA-9685281.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-1 3a binds TRAF3 within NLRP3 inflammasome"
+        ],
+        "releaseDate": "2022-09-14",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647
+        ],
+        "eventOf": [
+          9692916
+        ],
+        "literatureReference": [
+          9685267
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9731057,
+        "displayName": "SARS-CoV-1 3a binds to caspase-1",
+        "stId": "R-HSA-9731057",
+        "stIdVersion": "R-HSA-9731057.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-1 3a binds to caspase-1"
+        ],
+        "releaseDate": "2022-09-14",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647
+        ],
+        "eventOf": [
+          9692916
+        ],
+        "literatureReference": [
+          9686326,
+          {
+            "dbId": 9685946,
+            "displayName": "The ion channel activity of the SARS-coronavirus 3a protein is linked to its pro-apoptotic function",
+            "title": "The ion channel activity of the SARS-coronavirus 3a protein is linked to its pro-apoptotic function",
+            "journal": "Int. J. Biochem. Cell Biol.",
+            "pages": "2232-9",
+            "pubMedIdentifier": 19398035,
+            "volume": 41,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19398035",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9731012,
+        "displayName": "SARS-CoV-1 3a tetramerizes",
+        "stId": "R-HSA-9731012",
+        "stIdVersion": "R-HSA-9731012.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-1 3a tetramerizes"
+        ],
+        "releaseDate": "2022-09-14",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647
+        ],
+        "eventOf": [
+          9692916
+        ],
+        "literatureReference": [
+          9686326,
+          {
+            "dbId": 9731075,
+            "displayName": "Assembling an ion channel: ORF 3a from SARS-CoV",
+            "title": "Assembling an ion channel: ORF 3a from SARS-CoV",
+            "journal": "Biopolymers",
+            "pages": "628-35",
+            "pubMedIdentifier": 23483519,
+            "volume": 99,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23483519",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "regulatedBy": [
+          {
+            "dbId": 9731020,
+            "displayName": "Positive regulation by 'RIPK3:O-glycosyl 3a [plasma membrane]'",
+            "regulatedEntity": [
+              9731012
+            ],
+            "schemaClass": "PositiveRegulation",
+            "className": "PositiveRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9731072,
+        "displayName": "SARS-CoV-1 3a tetramer induces potassium efflux",
+        "stId": "R-HSA-9731072",
+        "stIdVersion": "R-HSA-9731072.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-1 3a tetramer induces potassium efflux"
+        ],
+        "releaseDate": "2022-09-14",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647,
+          {
+            "dbId": 12686490,
+            "displayName": "RHEA:29463",
+            "databaseName": "RHEA",
+            "identifier": "29463",
+            "url": "https://www.rhea-db.org/rhea/29463",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          9692916
+        ],
+        "literatureReference": [
+          9685946,
+          9731075
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9735840,
+        "displayName": "SARS-CoV-1 7a binds BST2",
+        "stId": "R-HSA-9735840",
+        "stIdVersion": "R-HSA-9735840.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-1 7a binds BST2"
+        ],
+        "releaseDate": "2022-09-14",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647
+        ],
+        "eventOf": [
+          9692916
+        ],
+        "literatureReference": [
+          9735846
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9685268,
+        "displayName": "SARS-CoV-1 8b binds NLRP3",
+        "stId": "R-HSA-9685268",
+        "stIdVersion": "R-HSA-9685268.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-1 8b binds NLRP3"
+        ],
+        "releaseDate": "2022-09-14",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647
+        ],
+        "eventOf": [
+          9692916
+        ],
+        "literatureReference": [
+          9685249
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9731077,
+        "displayName": "SARS-CoV-1 8b binds to IRF3",
+        "stId": "R-HSA-9731077",
+        "stIdVersion": "R-HSA-9731077.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-1 8b binds to IRF3"
+        ],
+        "releaseDate": "2022-09-14",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647
+        ],
+        "eventOf": [
+          9692916
+        ],
+        "literatureReference": [
+          9731068
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9685189,
+        "displayName": "SARS-CoV-1 9b binds MAVS and PCBP2",
+        "stId": "R-HSA-9685189",
+        "stIdVersion": "R-HSA-9685189.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-1 9b binds MAVS and PCBP2"
+        ],
+        "releaseDate": "2022-09-14",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647
+        ],
+        "eventOf": [
+          9692916
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9685176,
+            "displayName": "SARS-coronavirus open reading frame-9b suppresses innate immunity by targeting mitochondria and the MAVS/TRAF3/TRAF6 signalosome",
+            "title": "SARS-coronavirus open reading frame-9b suppresses innate immunity by targeting mitochondria and the MAVS/TRAF3/TRAF6 signalosome",
+            "journal": "J. Immunol.",
+            "pages": "3080-9",
+            "pubMedIdentifier": 25135833,
+            "volume": 193,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25135833",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9685195,
+        "displayName": "SARS-CoV-1 9b recruits ITCH to MAVS ",
+        "stId": "R-HSA-9685195",
+        "stIdVersion": "R-HSA-9685195.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-1 9b recruits ITCH to MAVS "
+        ],
+        "releaseDate": "2022-09-14",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647
+        ],
+        "eventOf": [
+          9692916
+        ],
+        "literatureReference": [
+          9685176
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 9709787,
+        "displayName": "SARS-CoV-1 9b binds TOMM70",
+        "stId": "R-HSA-9709787",
+        "stIdVersion": "R-HSA-9709787.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-1 9b binds TOMM70"
+        ],
+        "releaseDate": "2022-09-14",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647
+        ],
+        "eventOf": [
+          9692916
+        ],
+        "literatureReference": [
+          9709690,
+          9709759
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9705959,
+        "displayName": "SARS-CoV-1 6 binds KPNA2",
+        "stId": "R-HSA-9705959",
+        "stIdVersion": "R-HSA-9705959.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-1 6 binds KPNA2"
+        ],
+        "releaseDate": "2022-09-14",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647
+        ],
+        "eventOf": [
+          9692916
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9705298,
+            "displayName": "Severe acute respiratory syndrome coronavirus ORF6 antagonizes STAT1 function by sequestering nuclear import factors on the rough endoplasmic reticulum/Golgi membrane",
+            "title": "Severe acute respiratory syndrome coronavirus ORF6 antagonizes STAT1 function by sequestering nuclear import factors on the rough endoplasmic reticulum/Golgi membrane",
+            "journal": "J Virol",
+            "pages": "9812-24",
+            "pubMedIdentifier": 17596301,
+            "volume": 81,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17596301",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9706977,
+        "displayName": "6:KPNA2 binds KPNB1",
+        "stId": "R-HSA-9706977",
+        "stIdVersion": "R-HSA-9706977.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "6:KPNA2 binds KPNB1"
+        ],
+        "releaseDate": "2022-09-14",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647
+        ],
+        "eventOf": [
+          9692916
+        ],
+        "literatureReference": [
+          9705298
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9731047,
+        "displayName": "SARS-CoV-1 6 binds to NMI",
+        "stId": "R-HSA-9731047",
+        "stIdVersion": "R-HSA-9731047.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-1 6 binds to NMI"
+        ],
+        "releaseDate": "2022-09-14",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647
+        ],
+        "eventOf": [
+          9692916
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9731070,
+            "displayName": "Functional association of Nmi with Stat5 and Stat1 in IL-2- and IFNgamma-mediated signaling",
+            "title": "Functional association of Nmi with Stat5 and Stat1 in IL-2- and IFNgamma-mediated signaling",
+            "journal": "Cell",
+            "pages": "121-30",
+            "pubMedIdentifier": 9989503,
+            "volume": 96,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9989503",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9731010,
+            "displayName": "Severe acute respiratory syndrome coronavirus protein 6 mediates ubiquitin-dependent proteosomal degradation of N-Myc (and STAT) interactor",
+            "title": "Severe acute respiratory syndrome coronavirus protein 6 mediates ubiquitin-dependent proteosomal degradation of N-Myc (and STAT) interactor",
+            "journal": "Virol Sin",
+            "pages": "153-61",
+            "pubMedIdentifier": 25907116,
+            "volume": 30,
+            "year": 2015,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25907116",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9731031,
+        "displayName": "SARS-CoV-1 6 binds to NPIPB3",
+        "stId": "R-HSA-9731031",
+        "stIdVersion": "R-HSA-9731031.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-1 6 binds to NPIPB3"
+        ],
+        "releaseDate": "2022-09-14",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647
+        ],
+        "eventOf": [
+          9692916
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9731061,
+            "displayName": "Phage display technique identifies the interaction of severe acute respiratory syndrome coronavirus open reading frame 6 protein with nuclear pore complex interacting protein NPIPB3 in modulating Type I interferon antagonism",
+            "title": "Phage display technique identifies the interaction of severe acute respiratory syndrome coronavirus open reading frame 6 protein with nuclear pore complex interacting protein NPIPB3 in modulating Type I interferon antagonism",
+            "journal": "J Microbiol Immunol Infect",
+            "pages": "277-285",
+            "pubMedIdentifier": 26320399,
+            "volume": 50,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/26320399",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9728804,
+        "displayName": "SARS-CoV-1 nsp1 binds to PPIase",
+        "stId": "R-HSA-9728804",
+        "stIdVersion": "R-HSA-9728804.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-1 nsp1 binds to PPIase"
+        ],
+        "releaseDate": "2022-09-14",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647
+        ],
+        "eventOf": [
+          9692916
+        ],
+        "literatureReference": [
+          9728773,
+          9728787
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9728776,
+        "displayName": "SARS-CoV-1 nsp1 binds to RCAN3",
+        "stId": "R-HSA-9728776",
+        "stIdVersion": "R-HSA-9728776.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-1 nsp1 binds to RCAN3"
+        ],
+        "releaseDate": "2022-09-14",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647
+        ],
+        "eventOf": [
+          9692916
+        ],
+        "literatureReference": [
+          9728773,
+          9728787,
+          {
+            "dbId": 9728795,
+            "displayName": "RCAN3, a novel calcineurin inhibitor that down-regulates NFAT-dependent cytokine gene expression",
+            "title": "RCAN3, a novel calcineurin inhibitor that down-regulates NFAT-dependent cytokine gene expression",
+            "journal": "Biochim Biophys Acta",
+            "pages": "330-41",
+            "pubMedIdentifier": 17270291,
+            "volume": 1773,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17270291",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9731051,
+        "displayName": "SARS-CoV-1 3b binds to RUNX1",
+        "stId": "R-HSA-9731051",
+        "stIdVersion": "R-HSA-9731051.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-1 3b binds to RUNX1"
+        ],
+        "releaseDate": "2022-09-14",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647
+        ],
+        "eventOf": [
+          9692916
+        ],
+        "literatureReference": [
+          9731084
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9756603,
+        "displayName": "SARS-CoV-1 S binds SFTPD 12mer",
+        "stId": "R-HSA-9756603",
+        "stIdVersion": "R-HSA-9756603.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SARS-CoV-1 S binds SFTPD 12mer"
+        ],
+        "releaseDate": "2022-09-14",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000647
+        ],
+        "eventOf": [
+          9692916
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9756591,
+            "displayName": "The SARS coronavirus spike glycoprotein is selectively recognized by lung surfactant protein D and activates macrophages",
+            "title": "The SARS coronavirus spike glycoprotein is selectively recognized by lung surfactant protein D and activates macrophages",
+            "journal": "Immunobiology",
+            "pages": "201-11",
+            "pubMedIdentifier": 17412287,
+            "volume": 212,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17412287",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": [
+    {
+      "dbId": 9731031,
+      "displayName": "SARS-CoV-1 6 binds to NPIPB3",
+      "stId": "R-HSA-9731031",
+      "stIdVersion": "R-HSA-9731031.2",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "SARS-CoV-1 6 binds to NPIPB3"
+      ],
+      "releaseDate": "2022-09-14",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 9692916,
+          "displayName": "SARS-CoV-1 activates/modulates innate immune responses",
+          "stId": "R-HSA-9692916",
+          "stIdVersion": "R-HSA-9692916.2",
+          "isInDisease": true,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "SARS-CoV-1 activates/modulates innate immune responses"
+          ],
+          "releaseDate": "2022-09-14",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "hasEvent": [
+            {
+              "dbId": 167983,
+              "displayName": "C-ter TLR7 dimer binds TLR7, TLR8 ligands",
+              "stId": "R-HSA-167983",
+              "stIdVersion": "R-HSA-167983.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "C-ter TLR7 dimer binds TLR7, TLR8 ligands"
+              ],
+              "releaseDate": "2010-12-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9692916
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9693589,
+              "displayName": "SARS-CoV-1 dsRNA intermediates bind DDX58",
+              "stId": "R-HSA-9693589",
+              "stIdVersion": "R-HSA-9693589.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-1 dsRNA intermediates bind DDX58",
+                "SARS-CoV-1 dsRNA binds to RIG-I"
+              ],
+              "releaseDate": "2022-09-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9692916
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9693590,
+              "displayName": "SARS-CoV-1 dsRNA intermediates bind IFIH1:TKFC",
+              "stId": "R-HSA-9693590",
+              "stIdVersion": "R-HSA-9693590.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-1 dsRNA intermediates bind IFIH1:TKFC",
+                "dsRNA binds to MDA5"
+              ],
+              "releaseDate": "2022-09-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9692916
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9705961,
+              "displayName": "nsp15 cleaves viral poly(U)-RNA",
+              "stId": "R-HSA-9705961",
+              "stIdVersion": "R-HSA-9705961.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "nsp15 cleaves viral poly(U)-RNA"
+              ],
+              "releaseDate": "2022-09-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9692916
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9731009,
+              "displayName": "SARS-CoV-1 nsp3 binds to IRF3",
+              "stId": "R-HSA-9731009",
+              "stIdVersion": "R-HSA-9731009.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-1 nsp3 binds to IRF3"
+              ],
+              "releaseDate": "2022-09-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9692916
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9685219,
+              "displayName": "SARS-CoV-1 nsp3 deubiquinates K63-linked pUb oligo-TRAF6 (TLR7/8 signaling)",
+              "stId": "R-HSA-9685219",
+              "stIdVersion": "R-HSA-9685219.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-1 nsp3 deubiquinates K63-linked pUb oligo-TRAF6 (TLR7/8 signaling)"
+              ],
+              "releaseDate": "2022-09-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9692916
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9711016,
+              "displayName": "SARS-CoV-1 nsp3 deubiquinates K63-linked pUb-STING",
+              "stId": "R-HSA-9711016",
+              "stIdVersion": "R-HSA-9711016.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-1 nsp3 deubiquinates K63-linked pUb-STING"
+              ],
+              "releaseDate": "2022-09-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9692916
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9711058,
+              "displayName": "SARS-CoV-1 nsp3 deubiquinates K48-linked pUb IkBA",
+              "stId": "R-HSA-9711058",
+              "stIdVersion": "R-HSA-9711058.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-1 nsp3 deubiquinates K48-linked pUb IkBA"
+              ],
+              "releaseDate": "2022-09-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9692916
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9685179,
+              "displayName": "SARS-CoV-1 N protein binds TRIM25",
+              "stId": "R-HSA-9685179",
+              "stIdVersion": "R-HSA-9685179.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-1 N protein binds TRIM25"
+              ],
+              "releaseDate": "2022-09-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9692916
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9685162,
+              "displayName": "SARS-CoV-1 M protein interacts with TRAF3",
+              "stId": "R-HSA-9685162",
+              "stIdVersion": "R-HSA-9685162.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-1 M protein interacts with TRAF3"
+              ],
+              "releaseDate": "2022-09-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9692916
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9710988,
+              "displayName": "SARS-CoV-1 M protein interacts with TBK1/IKBKE ",
+              "stId": "R-HSA-9710988",
+              "stIdVersion": "R-HSA-9710988.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-1 M protein interacts with TBK1/IKBKE "
+              ],
+              "releaseDate": "2022-09-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9692916
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9706720,
+              "displayName": "SARS-CoV-1 E transports Ca2+ ",
+              "stId": "R-HSA-9706720",
+              "stIdVersion": "R-HSA-9706720.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-1 E transports Ca2+ "
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9692916
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9685281,
+              "displayName": "SARS-CoV-1 3a binds TRAF3 within NLRP3 inflammasome",
+              "stId": "R-HSA-9685281",
+              "stIdVersion": "R-HSA-9685281.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-1 3a binds TRAF3 within NLRP3 inflammasome"
+              ],
+              "releaseDate": "2022-09-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9692916
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9731057,
+              "displayName": "SARS-CoV-1 3a binds to caspase-1",
+              "stId": "R-HSA-9731057",
+              "stIdVersion": "R-HSA-9731057.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-1 3a binds to caspase-1"
+              ],
+              "releaseDate": "2022-09-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9692916
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9731012,
+              "displayName": "SARS-CoV-1 3a tetramerizes",
+              "stId": "R-HSA-9731012",
+              "stIdVersion": "R-HSA-9731012.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-1 3a tetramerizes"
+              ],
+              "releaseDate": "2022-09-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9692916
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9731072,
+              "displayName": "SARS-CoV-1 3a tetramer induces potassium efflux",
+              "stId": "R-HSA-9731072",
+              "stIdVersion": "R-HSA-9731072.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-1 3a tetramer induces potassium efflux"
+              ],
+              "releaseDate": "2022-09-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9692916
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9735840,
+              "displayName": "SARS-CoV-1 7a binds BST2",
+              "stId": "R-HSA-9735840",
+              "stIdVersion": "R-HSA-9735840.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-1 7a binds BST2"
+              ],
+              "releaseDate": "2022-09-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9692916
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9685268,
+              "displayName": "SARS-CoV-1 8b binds NLRP3",
+              "stId": "R-HSA-9685268",
+              "stIdVersion": "R-HSA-9685268.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-1 8b binds NLRP3"
+              ],
+              "releaseDate": "2022-09-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9692916
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9731077,
+              "displayName": "SARS-CoV-1 8b binds to IRF3",
+              "stId": "R-HSA-9731077",
+              "stIdVersion": "R-HSA-9731077.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-1 8b binds to IRF3"
+              ],
+              "releaseDate": "2022-09-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9692916
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9685189,
+              "displayName": "SARS-CoV-1 9b binds MAVS and PCBP2",
+              "stId": "R-HSA-9685189",
+              "stIdVersion": "R-HSA-9685189.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-1 9b binds MAVS and PCBP2"
+              ],
+              "releaseDate": "2022-09-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9692916
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9685195,
+              "displayName": "SARS-CoV-1 9b recruits ITCH to MAVS ",
+              "stId": "R-HSA-9685195",
+              "stIdVersion": "R-HSA-9685195.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-1 9b recruits ITCH to MAVS "
+              ],
+              "releaseDate": "2022-09-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9692916
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9709787,
+              "displayName": "SARS-CoV-1 9b binds TOMM70",
+              "stId": "R-HSA-9709787",
+              "stIdVersion": "R-HSA-9709787.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-1 9b binds TOMM70"
+              ],
+              "releaseDate": "2022-09-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9692916
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9705959,
+              "displayName": "SARS-CoV-1 6 binds KPNA2",
+              "stId": "R-HSA-9705959",
+              "stIdVersion": "R-HSA-9705959.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-1 6 binds KPNA2"
+              ],
+              "releaseDate": "2022-09-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9692916
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9706977,
+              "displayName": "6:KPNA2 binds KPNB1",
+              "stId": "R-HSA-9706977",
+              "stIdVersion": "R-HSA-9706977.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "6:KPNA2 binds KPNB1"
+              ],
+              "releaseDate": "2022-09-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9692916
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9731047,
+              "displayName": "SARS-CoV-1 6 binds to NMI",
+              "stId": "R-HSA-9731047",
+              "stIdVersion": "R-HSA-9731047.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-1 6 binds to NMI"
+              ],
+              "releaseDate": "2022-09-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9692916
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            9731031,
+            {
+              "dbId": 9728804,
+              "displayName": "SARS-CoV-1 nsp1 binds to PPIase",
+              "stId": "R-HSA-9728804",
+              "stIdVersion": "R-HSA-9728804.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-1 nsp1 binds to PPIase"
+              ],
+              "releaseDate": "2022-09-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9692916
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9728776,
+              "displayName": "SARS-CoV-1 nsp1 binds to RCAN3",
+              "stId": "R-HSA-9728776",
+              "stIdVersion": "R-HSA-9728776.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-1 nsp1 binds to RCAN3"
+              ],
+              "releaseDate": "2022-09-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9692916
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9731051,
+              "displayName": "SARS-CoV-1 3b binds to RUNX1",
+              "stId": "R-HSA-9731051",
+              "stIdVersion": "R-HSA-9731051.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-1 3b binds to RUNX1"
+              ],
+              "releaseDate": "2022-09-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9692916
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9756603,
+              "displayName": "SARS-CoV-1 S binds SFTPD 12mer",
+              "stId": "R-HSA-9756603",
+              "stIdVersion": "R-HSA-9756603.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SARS-CoV-1 S binds SFTPD 12mer"
+              ],
+              "releaseDate": "2022-09-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9692916
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    9693590,
+    9693589,
+    9711058,
+    9685268,
+    9709787,
+    9731012,
+    9731077,
+    9731072,
+    9731009,
+    9685189,
+    9710988,
+    9685195,
+    9728776,
+    9731057,
+    9685179,
+    167983,
+    9756603,
+    9685219,
+    9728804,
+    9685281,
+    9705959,
+    9731047,
+    9706720,
+    9735840,
+    9706977,
+    9685162,
+    9711016,
+    9705961,
+    9731051
+  ]
+}

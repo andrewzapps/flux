@@ -1,0 +1,720 @@
+{
+  "pathway_id": "R-HSA-9818749",
+  "details": {
+    "dbId": 9818749,
+    "displayName": "Regulation of NFE2L2 gene expression",
+    "stId": "R-HSA-9818749",
+    "stIdVersion": "R-HSA-9818749.3",
+    "created": {
+      "dbId": 9818736,
+      "displayName": "Tiwari, Krishna, 2022-10-20",
+      "dateTime": "2022-10-20 22:19:26",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 9847082,
+      "displayName": "Weiser, Joel, 2023-10-12",
+      "dateTime": "2023-10-12 00:40:25",
+      "note": "Pathway updated date",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "Regulation of NFE2L2 gene expression"
+    ],
+    "releaseDate": "2022-12-07",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 9818037,
+        "displayName": "Tiwari, Krishna, 2022-10-10",
+        "dateTime": "2022-10-10 13:54:24",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "edited": [
+      9818037
+    ],
+    "eventOf": [
+      {
+        "dbId": 9759194,
+        "displayName": "Nuclear events mediated by NFE2L2",
+        "stId": "R-HSA-9759194",
+        "stIdVersion": "R-HSA-9759194.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "Nuclear events mediated by NFE2L2"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 9708494,
+            "displayName": "The Molecular Mechanisms Regulating the KEAP1-NRF2 Pathway",
+            "title": "The Molecular Mechanisms Regulating the KEAP1-NRF2 Pathway",
+            "journal": "Mol Cell Biol",
+            "pubMedIdentifier": 32284348,
+            "volume": 40,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/32284348",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2023-09-13",
+        "hasEvent": [
+          9818749
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 9818716,
+        "displayName": "Sub-pathway represents a collection of events involved in th...",
+        "text": "Sub-pathway represents a collection of events involved in the expression of the NFE2L2 gene. The NFE2L2 gene is transcriptionally regulated by multiple transcription factors like Myc, NFKB, NFE2L2 itself and many more.  This diverse regulation of NFE2L2 connects its regulation with other signalling pathways (He et al, 2020)",
+        "literatureReference": [
+          {
+            "dbId": 9761957,
+            "displayName": "NRF2, a Transcription Factor for Stress Response and Beyond",
+            "title": "NRF2, a Transcription Factor for Stress Response and Beyond",
+            "journal": "Int J Mol Sci",
+            "pubMedIdentifier": 32640524,
+            "volume": 21,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/32640524",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9842361,
+        "displayName": "Update Tracker - [Pathway:9818749] Regulation of NFE2L2 gene expression - v86:[addHasEvent]",
+        "action": [
+          "addHasEvent"
+        ],
+        "updatedInstance": [
+          9818749
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": true,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2023-09-13",
+    "hasEvent": [
+      {
+        "dbId": 9762097,
+        "displayName": "MYC binds the NFE2L2 promoter",
+        "stId": "R-HSA-9762097",
+        "stIdVersion": "R-HSA-9762097.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "MYC binds the NFE2L2 promoter"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9818749
+        ],
+        "literatureReference": [
+          9761957,
+          {
+            "dbId": 9761951,
+            "displayName": "NRF2 addiction in cancer cells",
+            "title": "NRF2 addiction in cancer cells",
+            "journal": "Cancer Sci",
+            "pages": "900-911",
+            "pubMedIdentifier": 29450944,
+            "volume": 109,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29450944",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9761694,
+            "displayName": "c-MYC-directed NRF2 drives malignant progression of head and neck cancer via glucose-6-phosphate dehydrogenase and transketolase activation",
+            "title": "c-MYC-directed NRF2 drives malignant progression of head and neck cancer via glucose-6-phosphate dehydrogenase and transketolase activation",
+            "journal": "Theranostics",
+            "pages": "5232-5247",
+            "pubMedIdentifier": 33859744,
+            "volume": 11,
+            "year": 2021,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/33859744",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9762102,
+        "displayName": "NICD1 binds the NFE2L2 promoter",
+        "stId": "R-HSA-9762102",
+        "stIdVersion": "R-HSA-9762102.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "NICD1 binds the NFE2L2 promoter"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9818749
+        ],
+        "literatureReference": [
+          9761957,
+          9761951,
+          {
+            "dbId": 9761968,
+            "displayName": "Notch-Nrf2 axis: regulation of Nrf2 gene expression and cytoprotection by notch signaling",
+            "title": "Notch-Nrf2 axis: regulation of Nrf2 gene expression and cytoprotection by notch signaling",
+            "journal": "Mol Cell Biol",
+            "pages": "653-63",
+            "pubMedIdentifier": 24298019,
+            "volume": 34,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24298019",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9762100,
+        "displayName": "MYC- and NICD1-dependent NFE2L2 gene expression",
+        "stId": "R-HSA-9762100",
+        "stIdVersion": "R-HSA-9762100.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "MYC- and NICD1-dependent NFE2L2 gene expression"
+        ],
+        "releaseDate": "2022-03-23",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9818749
+        ],
+        "literatureReference": [
+          9761957,
+          9761951,
+          9761694,
+          9761968,
+          {
+            "dbId": 9761640,
+            "displayName": "Oxidative Stress in Cancer",
+            "title": "Oxidative Stress in Cancer",
+            "journal": "Cancer Cell",
+            "pages": "167-197",
+            "pubMedIdentifier": 32649885,
+            "volume": 38,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/32649885",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9761983,
+            "displayName": "Oncogene-induced Nrf2 transcription promotes ROS detoxification and tumorigenesis",
+            "title": "Oncogene-induced Nrf2 transcription promotes ROS detoxification and tumorigenesis",
+            "journal": "Nature",
+            "pages": "106-9",
+            "pubMedIdentifier": 21734707,
+            "volume": 475,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21734707",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9761603,
+            "displayName": "Nrf2 redirects glucose and glutamine into anabolic pathways in metabolic reprogramming",
+            "title": "Nrf2 redirects glucose and glutamine into anabolic pathways in metabolic reprogramming",
+            "journal": "Cancer Cell",
+            "pages": "66-79",
+            "pubMedIdentifier": 22789539,
+            "volume": 22,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22789539",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9761654,
+            "displayName": "The Role of the Pentose Phosphate Pathway in Diabetes and Cancer",
+            "title": "The Role of the Pentose Phosphate Pathway in Diabetes and Cancer",
+            "journal": "Front Endocrinol (Lausanne)",
+            "pages": "365",
+            "pubMedIdentifier": 32582032,
+            "volume": 11,
+            "year": 2020,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/32582032",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9762020,
+            "displayName": "Synergy between the KEAP1/NRF2 and PI3K Pathways Drives Non-Small-Cell Lung Cancer with an Altered Immune Microenvironment",
+            "title": "Synergy between the KEAP1/NRF2 and PI3K Pathways Drives Non-Small-Cell Lung Cancer with an Altered Immune Microenvironment",
+            "journal": "Cell Metab",
+            "pages": "935-943.e4",
+            "pubMedIdentifier": 29526543,
+            "volume": 27,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29526543",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 9762090,
+            "displayName": "Positive gene expression regulation by 'NFE2L2 gene:NICD1 [nucleoplasm]'",
+            "regulatedEntity": [
+              9762100
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          },
+          {
+            "dbId": 9762098,
+            "displayName": "Positive gene expression regulation by 'NFE2L2 gene:MYC [nucleoplasm]'",
+            "regulatedEntity": [
+              9762100
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 9796056,
+        "displayName": "NFkB binds the NFE2L2 gene",
+        "stId": "R-HSA-9796056",
+        "stIdVersion": "R-HSA-9796056.1",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "NFkB binds the NFE2L2 gene"
+        ],
+        "releaseDate": "2023-09-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9818749
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9795364,
+            "displayName": "The high Nrf2 expression in human acute myeloid leukemia is driven by NF-κB and underlies its chemo-resistance",
+            "title": "The high Nrf2 expression in human acute myeloid leukemia is driven by NF-κB and underlies its chemo-resistance",
+            "journal": "Blood",
+            "pages": "5188-98",
+            "pubMedIdentifier": 23077289,
+            "volume": 120,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23077289",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9796046,
+        "displayName": "NFkB dependent NFE2L2 expression",
+        "stId": "R-HSA-9796046",
+        "stIdVersion": "R-HSA-9796046.1",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "NFkB dependent NFE2L2 expression"
+        ],
+        "releaseDate": "2023-09-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9818749
+        ],
+        "literatureReference": [
+          9795364
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 9795938,
+            "displayName": "Positive gene expression regulation by 'NFE2L2 gene:NFkB complex [nucleoplasm]'",
+            "regulatedEntity": [
+              9796046
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 9796080,
+        "displayName": "AcK-NFE2L2 binds the NFE2L2 gene",
+        "stId": "R-HSA-9796080",
+        "stIdVersion": "R-HSA-9796080.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "AcK-NFE2L2 binds the NFE2L2 gene"
+        ],
+        "releaseDate": "2023-09-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9818749
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9818738,
+            "displayName": "Identification of novel NRF2-regulated genes by ChIP-Seq: influence on retinoid X receptor alpha",
+            "title": "Identification of novel NRF2-regulated genes by ChIP-Seq: influence on retinoid X receptor alpha",
+            "journal": "Nucleic Acids Res",
+            "pages": "7416-29",
+            "pubMedIdentifier": 22581777,
+            "volume": 40,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22581777",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9795363,
+            "displayName": "Enhanced expression of the transcription factor Nrf2 by cancer chemopreventive agents: role of antioxidant response element-like sequences in the nrf2 promoter",
+            "title": "Enhanced expression of the transcription factor Nrf2 by cancer chemopreventive agents: role of antioxidant response element-like sequences in the nrf2 promoter",
+            "journal": "Mol Cell Biol",
+            "pages": "2883-92",
+            "pubMedIdentifier": 11940647,
+            "volume": 22,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11940647",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9796060,
+        "displayName": "NFE2L2 dependent NFE2L2 expression",
+        "stId": "R-HSA-9796060",
+        "stIdVersion": "R-HSA-9796060.1",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "NFE2L2 dependent NFE2L2 expression"
+        ],
+        "releaseDate": "2023-09-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9818749
+        ],
+        "literatureReference": [
+          9818738,
+          9795363
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 9795934,
+            "displayName": "Positive gene expression regulation by 'NFE2L2 gene:p-AcK-NFE2L2:CREBBP,EP300:MAFK [nucleoplasm]'",
+            "regulatedEntity": [
+              9796060
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": [
+    {
+      "dbId": 9762100,
+      "displayName": "MYC- and NICD1-dependent NFE2L2 gene expression",
+      "stId": "R-HSA-9762100",
+      "stIdVersion": "R-HSA-9762100.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "MYC- and NICD1-dependent NFE2L2 gene expression"
+      ],
+      "releaseDate": "2022-03-23",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 9818749,
+          "displayName": "Regulation of NFE2L2 gene expression",
+          "stId": "R-HSA-9818749",
+          "stIdVersion": "R-HSA-9818749.3",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "Regulation of NFE2L2 gene expression"
+          ],
+          "releaseDate": "2022-12-07",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": true,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2023-09-13",
+          "hasEvent": [
+            {
+              "dbId": 9762097,
+              "displayName": "MYC binds the NFE2L2 promoter",
+              "stId": "R-HSA-9762097",
+              "stIdVersion": "R-HSA-9762097.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "MYC binds the NFE2L2 promoter"
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9818749
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9762102,
+              "displayName": "NICD1 binds the NFE2L2 promoter",
+              "stId": "R-HSA-9762102",
+              "stIdVersion": "R-HSA-9762102.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "NICD1 binds the NFE2L2 promoter"
+              ],
+              "releaseDate": "2022-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9818749
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            9762100,
+            {
+              "dbId": 9796056,
+              "displayName": "NFkB binds the NFE2L2 gene",
+              "stId": "R-HSA-9796056",
+              "stIdVersion": "R-HSA-9796056.1",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "NFkB binds the NFE2L2 gene"
+              ],
+              "releaseDate": "2023-09-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9818749
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9796046,
+              "displayName": "NFkB dependent NFE2L2 expression",
+              "stId": "R-HSA-9796046",
+              "stIdVersion": "R-HSA-9796046.1",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "NFkB dependent NFE2L2 expression"
+              ],
+              "releaseDate": "2023-09-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9818749
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9796080,
+              "displayName": "AcK-NFE2L2 binds the NFE2L2 gene",
+              "stId": "R-HSA-9796080",
+              "stIdVersion": "R-HSA-9796080.1",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "AcK-NFE2L2 binds the NFE2L2 gene"
+              ],
+              "releaseDate": "2023-09-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9818749
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9796060,
+              "displayName": "NFE2L2 dependent NFE2L2 expression",
+              "stId": "R-HSA-9796060",
+              "stIdVersion": "R-HSA-9796060.1",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "NFE2L2 dependent NFE2L2 expression"
+              ],
+              "releaseDate": "2023-09-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9818749
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    9762102,
+    9762097,
+    9796080,
+    9796060,
+    9796046,
+    9796056
+  ]
+}

@@ -1,0 +1,967 @@
+{
+  "pathway_id": "R-HSA-75953",
+  "details": {
+    "dbId": 75953,
+    "displayName": "RNA Polymerase II Transcription Initiation",
+    "stId": "R-HSA-75953",
+    "stIdVersion": "R-HSA-75953.4",
+    "created": {
+      "dbId": 75951,
+      "displayName": "Timmers, H. T. M., 2003-09-11 07:42:30",
+      "dateTime": "2003-09-11 11:42:30",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 11054342,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 08:41:05",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "RNA Polymerase II Transcription Initiation"
+    ],
+    "releaseDate": "2004-07-06",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      75951
+    ],
+    "compartment": [
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 165073,
+        "displayName": "Joshi-Tope, G, 0000-00-00 00:00:00",
+        "dateTime": "2025-11-12 02:04:42",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 76042,
+        "displayName": "RNA Polymerase II Transcription Initiation And Promoter Clearance",
+        "stId": "R-HSA-76042",
+        "stIdVersion": "R-HSA-76042.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "RNA Polymerase II Transcription Initiation And Promoter Clearance"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 9027350,
+            "displayName": "Promoter clearance by RNA polymerase II",
+            "title": "Promoter clearance by RNA polymerase II",
+            "journal": "Biochim. Biophys. Acta",
+            "pages": "63-8",
+            "pubMedIdentifier": 22982364,
+            "volume": 1829,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22982364",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-12-08",
+        "hasEvent": [
+          75953
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 17841,
+      "displayName": "transcription initiation at RNA polymerase II promoter",
+      "accession": "0006367",
+      "databaseName": "GO",
+      "definition": "A transcription initiation process that takes place at a RNA polymerase II gene promoter. Messenger RNAs (mRNA) genes, as well as some non-coding RNAs, are transcribed by RNA polymerase II.",
+      "name": "transcription initiation at RNA polymerase II promoter",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0006367",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 111262,
+        "displayName": "Translocation after synthesis of a four-nucleotide RNA commits RNA polymerase II to promoter escape.",
+        "title": "Translocation after synthesis of a four-nucleotide RNA commits RNA polymerase II to promoter escape.",
+        "journal": "Mol Cell Biol",
+        "pages": "762-73",
+        "pubMedIdentifier": 11784853,
+        "volume": 22,
+        "year": 2002,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/11784853",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 110394,
+        "displayName": "Abortive initiation by RNA polymerase II in vitro at the adenovirus 2 major late promoter.",
+        "title": "Abortive initiation by RNA polymerase II in vitro at the adenovirus 2 major late promoter.",
+        "journal": "J Biol Chem",
+        "pages": "14990-7",
+        "pubMedIdentifier": 3667620,
+        "volume": 262,
+        "year": 1987,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/3667620",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 110389,
+        "displayName": "Recycling of the general transcription factors during RNA polymerase II transcription.",
+        "title": "Recycling of the general transcription factors during RNA polymerase II transcription.",
+        "journal": "Genes Dev",
+        "pages": "1479-90",
+        "pubMedIdentifier": 7601352,
+        "volume": 9,
+        "year": 1995,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/7601352",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 110387,
+        "displayName": "Three transitions in the RNA polymerase II transcription complex during initiation.",
+        "title": "Three transitions in the RNA polymerase II transcription complex during initiation.",
+        "journal": "EMBO J",
+        "pages": "7468-80",
+        "pubMedIdentifier": 9405375,
+        "volume": 16,
+        "year": 1998,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/9405375",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 110384,
+        "displayName": "Opening of an RNA polymerase II promoter occurs in two distinct steps and requires the basal transcription factors IIE and IIH.",
+        "title": "Opening of an RNA polymerase II promoter occurs in two distinct steps and requires the basal transcription factors IIE and IIH.",
+        "journal": "EMBO J",
+        "pages": "1666-77",
+        "pubMedIdentifier": 8612591,
+        "volume": 15,
+        "year": 1996,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/8612591",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 167161,
+        "displayName": "HIV Transcription Initiation",
+        "stId": "R-HSA-167161",
+        "stIdVersion": "R-HSA-167161.4",
+        "isInDisease": true,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "HIV Transcription Initiation"
+        ],
+        "releaseDate": "2005-06-13",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          {
+            "dbId": 12000648,
+            "displayName": "Mondo:0005109",
+            "databaseName": "Mondo",
+            "identifier": "0005109",
+            "url": "https://monarchinitiative.org/MONDO:0005109",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "inferredFrom": [
+          75953
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-12-08",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11080681,
+        "displayName": "RNA Polymerase II Transcription Initiation",
+        "stId": "R-SCE-75953",
+        "stIdVersion": "R-SCE-75953.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Transcription Initiation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          75953
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11052510,
+        "displayName": "RNA Polymerase II Transcription Initiation",
+        "stId": "R-SPO-75953",
+        "stIdVersion": "R-SPO-75953.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Transcription Initiation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          75953
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11023364,
+        "displayName": "RNA Polymerase II Transcription Initiation",
+        "stId": "R-DDI-75953",
+        "stIdVersion": "R-DDI-75953.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Transcription Initiation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          75953
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10968194,
+        "displayName": "RNA Polymerase II Transcription Initiation",
+        "stId": "R-CEL-75953",
+        "stIdVersion": "R-CEL-75953.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Transcription Initiation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          75953
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10885799,
+        "displayName": "RNA Polymerase II Transcription Initiation",
+        "stId": "R-DME-75953",
+        "stIdVersion": "R-DME-75953.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Transcription Initiation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          75953
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10801050,
+        "displayName": "RNA Polymerase II Transcription Initiation",
+        "stId": "R-GGA-75953",
+        "stIdVersion": "R-GGA-75953.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Transcription Initiation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          75953
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10704973,
+        "displayName": "RNA Polymerase II Transcription Initiation",
+        "stId": "R-XTR-75953",
+        "stIdVersion": "R-XTR-75953.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Transcription Initiation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          75953
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10624577,
+        "displayName": "RNA Polymerase II Transcription Initiation",
+        "stId": "R-DRE-75953",
+        "stIdVersion": "R-DRE-75953.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Transcription Initiation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          75953
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10533240,
+        "displayName": "RNA Polymerase II Transcription Initiation",
+        "stId": "R-SSC-75953",
+        "stIdVersion": "R-SSC-75953.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Transcription Initiation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          75953
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10421147,
+        "displayName": "RNA Polymerase II Transcription Initiation",
+        "stId": "R-BTA-75953",
+        "stIdVersion": "R-BTA-75953.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Transcription Initiation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          75953
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10307716,
+        "displayName": "RNA Polymerase II Transcription Initiation",
+        "stId": "R-CFA-75953",
+        "stIdVersion": "R-CFA-75953.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Transcription Initiation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          75953
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10201701,
+        "displayName": "RNA Polymerase II Transcription Initiation",
+        "stId": "R-RNO-75953",
+        "stIdVersion": "R-RNO-75953.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Transcription Initiation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          75953
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10086289,
+        "displayName": "RNA Polymerase II Transcription Initiation",
+        "stId": "R-MMU-75953",
+        "stIdVersion": "R-MMU-75953.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "RNA Polymerase II Transcription Initiation"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          75953
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 109880,
+        "displayName": "Formation of the open  complex exposes the template strand t...",
+        "text": "Formation of the open  complex exposes the template strand to the catalytic center of the RNA polymerase II enzyme. This facilitates formation of the first phosphodiester bond, which marks transcription initiation. As a result of this, the TFIIB basal transcription factor dissociates from the initiation complex.<p>The open transcription initiation complex is unstable and can revert to the closed state. Initiation at this stage requires continued (d)ATP-hydrolysis by TFIIH. Dinucleotide transcripts are not stably associated with the transcription complex. Upon dissociation they form abortive products. The transcription complex is also sensitive to inhibition by small oligo-nucleotides. <p>Dinucleotides complementary to position -1 and +1 in the template can also direct first phosphodiester bond formation. This reaction is independent on the basal transcription factors TFIIE  and TFIIH and does not involve open complex formation.  This reaction is sensitive to inhibition by single-stranded oligonucleotides.",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9775414,
+        "displayName": "Update Tracker - [Pathway:75953] RNA Polymerase II Transcription Initiation - v79:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          75953
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9789627,
+        "displayName": "Update Tracker - [Pathway:75953] RNA Polymerase II Transcription Initiation - v37:[modifyText]",
+        "action": [
+          "modifyText"
+        ],
+        "updatedInstance": [
+          75953
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9784309,
+        "displayName": "Update Tracker - [Pathway:75953] RNA Polymerase II Transcription Initiation - v54:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          75953
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9786436,
+        "displayName": "Update Tracker - [Pathway:75953] RNA Polymerase II Transcription Initiation - v49:[modifyText]",
+        "action": [
+          "modifyText"
+        ],
+        "updatedInstance": [
+          75953
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2021-12-08",
+    "hasEvent": [
+      {
+        "dbId": 75861,
+        "displayName": "NTP Binds Active Site of RNA Polymerase II",
+        "stId": "R-HSA-75861",
+        "stIdVersion": "R-HSA-75861.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "NTP Binds Active Site of RNA Polymerase II"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          75953
+        ],
+        "literatureReference": [
+          110387
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 75866,
+        "displayName": "Nucleophillic Attack by 3'-hydroxyl Oxygen of nascent transcript on the Alpha Phosphate of NTP",
+        "stId": "R-HSA-75866",
+        "stIdVersion": "R-HSA-75866.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Nucleophillic Attack by 3'-hydroxyl Oxygen of nascent transcript on the Alpha Phosphate of NTP"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          75953
+        ],
+        "literatureReference": [
+          110387
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 75864,
+        "displayName": "Newly Formed Phosphodiester Bond Stabilized and PPi Released",
+        "stId": "R-HSA-75864",
+        "stIdVersion": "R-HSA-75864.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Newly Formed Phosphodiester Bond Stabilized and PPi Released"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          75953
+        ],
+        "literatureReference": [
+          110387
+        ],
+        "species": [
+          48887
+        ],
+        "category": "dissociation",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": [
+    {
+      "dbId": 75861,
+      "displayName": "NTP Binds Active Site of RNA Polymerase II",
+      "stId": "R-HSA-75861",
+      "stIdVersion": "R-HSA-75861.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "NTP Binds Active Site of RNA Polymerase II"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 75953,
+          "displayName": "RNA Polymerase II Transcription Initiation",
+          "stId": "R-HSA-75953",
+          "stIdVersion": "R-HSA-75953.4",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "RNA Polymerase II Transcription Initiation"
+          ],
+          "releaseDate": "2004-07-06",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2021-12-08",
+          "hasEvent": [
+            75861,
+            {
+              "dbId": 75866,
+              "displayName": "Nucleophillic Attack by 3'-hydroxyl Oxygen of nascent transcript on the Alpha Phosphate of NTP",
+              "stId": "R-HSA-75866",
+              "stIdVersion": "R-HSA-75866.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Nucleophillic Attack by 3'-hydroxyl Oxygen of nascent transcript on the Alpha Phosphate of NTP"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                75953
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 75864,
+              "displayName": "Newly Formed Phosphodiester Bond Stabilized and PPi Released",
+              "stId": "R-HSA-75864",
+              "stIdVersion": "R-HSA-75864.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Newly Formed Phosphodiester Bond Stabilized and PPi Released"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                75953
+              ],
+              "category": "dissociation",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    75864,
+    75866
+  ]
+}

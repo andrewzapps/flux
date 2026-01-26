@@ -1,0 +1,853 @@
+{
+  "pathway_id": "R-HSA-2562578",
+  "details": {
+    "dbId": 2562578,
+    "displayName": "TRIF-mediated programmed cell death",
+    "stId": "R-HSA-2562578",
+    "stIdVersion": "R-HSA-2562578.3",
+    "created": {
+      "dbId": 2562589,
+      "displayName": "Shamovsky, V, 2012-11-06",
+      "dateTime": "2012-11-06 13:08:18",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 12838712,
+      "displayName": "Weiser, Joel, 2025-10-24",
+      "dateTime": "2025-10-24 18:04:13",
+      "note": "BioModels reference database creation",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "TRIF-mediated programmed cell death"
+    ],
+    "releaseDate": "2012-12-04",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 2248861,
+        "displayName": "Shamovsky, V, 2012-05-15",
+        "dateTime": "2012-05-15 10:42:04",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "crossReference": [
+      {
+        "dbId": 12838860,
+        "displayName": "BioModels Database:BIOMD0000000243",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000243",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000243",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838862,
+        "displayName": "BioModels Database:BIOMD0000000526",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000526",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000526",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838858,
+        "displayName": "BioModels Database:BIOMD0000000524",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000524",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000524",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838752,
+        "displayName": "BioModels Database:BIOMD0000000477",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000477",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000477",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838856,
+        "displayName": "BioModels Database:BIOMD0000000523",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000523",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000523",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838854,
+        "displayName": "BioModels Database:BIOMD0000000525",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000525",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000525",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838760,
+        "displayName": "BioModels Database:BIOMD0000000407",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000407",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000407",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 74700,
+        "displayName": "endosome membrane",
+        "accession": "0010008",
+        "databaseName": "GO",
+        "definition": "The lipid bilayer surrounding an endosome.",
+        "name": "endosome membrane",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0010008",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      },
+      {
+        "dbId": 70101,
+        "displayName": "cytosol",
+        "accession": "0005829",
+        "databaseName": "GO",
+        "definition": "The part of the cytoplasm that does not contain organelles but which does contain other particulate matter, such as protein complexes.",
+        "name": "cytosol",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005829",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 2603274,
+        "displayName": "Shamovsky, V, 2012-11-19",
+        "dateTime": "2012-11-19 22:29:17",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 937061,
+        "displayName": "TRIF (TICAM1)-mediated TLR4 signaling ",
+        "stId": "R-HSA-937061",
+        "stIdVersion": "R-HSA-937061.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 6,
+        "name": [
+          "TRIF (TICAM1)-mediated TLR4 signaling "
+        ],
+        "releaseDate": "2010-12-14",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 936978,
+            "displayName": "Apoptosis induced by the toll-like receptor adaptor TRIF is dependent on its receptor interacting protein homotypic interaction motif",
+            "title": "Apoptosis induced by the toll-like receptor adaptor TRIF is dependent on its receptor interacting protein homotypic interaction motif",
+            "journal": "J Immunol",
+            "pages": "4942-52",
+            "pubMedIdentifier": 15814722,
+            "volume": 174,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15814722",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2423825,
+            "displayName": "Mechanisms of the TRIF-induced interferon-stimulated response element and NF-kappaB activation and apoptosis pathways",
+            "title": "Mechanisms of the TRIF-induced interferon-stimulated response element and NF-kappaB activation and apoptosis pathways",
+            "journal": "J. Biol. Chem.",
+            "pages": "15652-61",
+            "pubMedIdentifier": 14739303,
+            "volume": 279,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14739303",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 177881,
+            "displayName": "Role of adaptor TRIF in the MyD88-independent toll-like receptor signaling pathway",
+            "title": "Role of adaptor TRIF in the MyD88-independent toll-like receptor signaling pathway",
+            "journal": "Science",
+            "pages": "640-3",
+            "pubMedIdentifier": 12855817,
+            "volume": 301,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12855817",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2023-09-13",
+        "hasEvent": [
+          2562578
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "literatureReference": [
+      {
+        "dbId": 2562571,
+        "displayName": "dsRNA induces apoptosis through an atypical death complex associating TLR3 to caspase-8",
+        "title": "dsRNA induces apoptosis through an atypical death complex associating TLR3 to caspase-8",
+        "journal": "Cell Death Differ.",
+        "pages": "1482-94",
+        "pubMedIdentifier": 22421964,
+        "volume": 19,
+        "year": 2012,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/22421964",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      936978,
+      {
+        "dbId": 2584541,
+        "displayName": "Proapoptotic signalling through Toll-like receptor-3 involves TRIF-dependent activation of caspase-8 and is under the control of inhibitor of apoptosis proteins in melanoma cells",
+        "title": "Proapoptotic signalling through Toll-like receptor-3 involves TRIF-dependent activation of caspase-8 and is under the control of inhibitor of apoptosis proteins in melanoma cells",
+        "journal": "Cell Death Differ.",
+        "pages": "942-51",
+        "pubMedIdentifier": 20019748,
+        "volume": 17,
+        "year": 2010,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/20019748",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 2584562,
+        "displayName": "The Ripoptosome, a signaling platform that assembles in response to genotoxic stress and loss of IAPs",
+        "title": "The Ripoptosome, a signaling platform that assembles in response to genotoxic stress and loss of IAPs",
+        "journal": "Mol. Cell",
+        "pages": "432-48",
+        "pubMedIdentifier": 21737329,
+        "volume": 43,
+        "year": 2011,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/21737329",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      2423825,
+      {
+        "dbId": 2584548,
+        "displayName": "Tipping the balance between necrosis and apoptosis in human and murine cells treated with interferon and dsRNA",
+        "title": "Tipping the balance between necrosis and apoptosis in human and murine cells treated with interferon and dsRNA",
+        "journal": "Cell Death Differ.",
+        "pages": "981-94",
+        "pubMedIdentifier": 12181749,
+        "volume": 9,
+        "year": 2002,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/12181749",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 2562551,
+        "displayName": "cIAPs block Ripoptosome formation, a RIP1/caspase-8 containing intracellular cell death complex differentially regulated by cFLIP isoforms",
+        "title": "cIAPs block Ripoptosome formation, a RIP1/caspase-8 containing intracellular cell death complex differentially regulated by cFLIP isoforms",
+        "journal": "Mol. Cell",
+        "pages": "449-63",
+        "pubMedIdentifier": 21737330,
+        "volume": 43,
+        "year": 2011,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/21737330",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10803100,
+        "displayName": "TRIF-mediated programmed cell death",
+        "stId": "R-GGA-2562578",
+        "stIdVersion": "R-GGA-2562578.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "TRIF-mediated programmed cell death"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          2562578
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10535322,
+        "displayName": "TRIF-mediated programmed cell death",
+        "stId": "R-SSC-2562578",
+        "stIdVersion": "R-SSC-2562578.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "TRIF-mediated programmed cell death"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          2562578
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10423281,
+        "displayName": "TRIF-mediated programmed cell death",
+        "stId": "R-BTA-2562578",
+        "stIdVersion": "R-BTA-2562578.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "TRIF-mediated programmed cell death"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          2562578
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10309788,
+        "displayName": "TRIF-mediated programmed cell death",
+        "stId": "R-CFA-2562578",
+        "stIdVersion": "R-CFA-2562578.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "TRIF-mediated programmed cell death"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          2562578
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10203861,
+        "displayName": "TRIF-mediated programmed cell death",
+        "stId": "R-RNO-2562578",
+        "stIdVersion": "R-RNO-2562578.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "TRIF-mediated programmed cell death"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          2562578
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10088457,
+        "displayName": "TRIF-mediated programmed cell death",
+        "stId": "R-MMU-2562578",
+        "stIdVersion": "R-MMU-2562578.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "TRIF-mediated programmed cell death"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          2562578
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 2582977,
+        "displayName": "Fitzgerald, Katherine A, 2012-11-13",
+        "dateTime": "2012-11-13 23:46:08",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 2584546,
+        "displayName": "TLR3 and -4 trigger TRIF-dependent programmed cell death in ...",
+        "text": "TLR3 and -4 trigger TRIF-dependent programmed cell death in various human and mouse cells (Kalai M et al. 2002; Han KJ et al. 2004; Kaiser WJ and Offermann MK 2005; Estornes Y et al. 2012; He S et al. 2011). Apoptosis is a prevalent form of programmed cell death and is mediated by the activation of a set of caspases. In addition to apoptosis, TLR3/TLR4 activation induces RIP3-dependent necroptosis. These two programmed cell-death pathways may suppress each other. When the caspase activity is impaired or inhibited, certain cell types switch the apoptotic death program to necroptosis in response to various stimuli (TNF, Fas, viral infection and other stress stimuli) (Kalai M et al. 2002; Weber A et al. 2010; Feoktistova M et al. 2011, Tenev et al 2011).",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9780853,
+        "displayName": "Update Tracker - [Pathway:2562578] TRIF-mediated programmed cell death - v62:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          2562578
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9785294,
+        "displayName": "Update Tracker - [Pathway:2562578] TRIF-mediated programmed cell death - v52:[modifyText]",
+        "action": [
+          "modifyText"
+        ],
+        "updatedInstance": [
+          2562578
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9786062,
+        "displayName": "Update Tracker - [Pathway:2562578] TRIF-mediated programmed cell death - v50:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          2562578
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2017-09-27",
+    "hasEvent": [
+      {
+        "dbId": 2562541,
+        "displayName": "TLR4-induced ripoptosome assembly",
+        "stId": "R-HSA-2562541",
+        "stIdVersion": "R-HSA-2562541.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "TLR4-induced ripoptosome assembly"
+        ],
+        "releaseDate": "2012-12-04",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          2562578
+        ],
+        "literatureReference": [
+          936978,
+          2584562,
+          2423825,
+          2562551,
+          {
+            "dbId": 448684,
+            "displayName": "Caspase-activation pathways in apoptosis and immunity",
+            "title": "Caspase-activation pathways in apoptosis and immunity",
+            "journal": "Immunol Rev",
+            "pages": "10-21",
+            "pubMedIdentifier": 12752666,
+            "volume": 193,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12752666",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "regulatedBy": [
+          {
+            "dbId": 2569044,
+            "displayName": "Negative regulation by 'K63pUb-RIP1:TICAM1:TRAM:TLR4:LY96:LPS:CD14 [endosome membrane]'",
+            "stId": "R-HSA-2569044",
+            "stIdVersion": "R-HSA-2569044.1",
+            "regulatedEntity": [
+              2562541
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 2562564,
+        "displayName": "Caspase-8 processing within TLR4 complex",
+        "stId": "R-HSA-2562564",
+        "stIdVersion": "R-HSA-2562564.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Caspase-8 processing within TLR4 complex"
+        ],
+        "releaseDate": "2012-12-04",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          2562578
+        ],
+        "literatureReference": [
+          936978,
+          2584548,
+          2562551,
+          {
+            "dbId": 1267836,
+            "displayName": "Structural and biochemical studies on procaspase-8: new insights on initiator caspase activation",
+            "title": "Structural and biochemical studies on procaspase-8: new insights on initiator caspase activation",
+            "journal": "Structure",
+            "pages": "438-48",
+            "pubMedIdentifier": 19278658,
+            "volume": 17,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19278658",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1267800,
+            "displayName": "Inducible dimerization and inducible cleavage reveal a requirement for both processes in caspase-8 activation",
+            "title": "Inducible dimerization and inducible cleavage reveal a requirement for both processes in caspase-8 activation",
+            "journal": "J Biol Chem",
+            "pages": "16632-42",
+            "pubMedIdentifier": 20308068,
+            "volume": 285,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20308068",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2584573,
+            "displayName": "Insights into the regulatory mechanism for caspase-8 activation",
+            "title": "Insights into the regulatory mechanism for caspase-8 activation",
+            "journal": "Mol. Cell",
+            "pages": "543-9",
+            "pubMedIdentifier": 12620240,
+            "volume": 11,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12620240",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 2569057,
+        "displayName": "RIP3 binds TRIF to mediate necroptosis",
+        "stId": "R-HSA-2569057",
+        "stIdVersion": "R-HSA-2569057.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "RIP3 binds TRIF to mediate necroptosis"
+        ],
+        "releaseDate": "2012-12-04",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          2562578
+        ],
+        "literatureReference": [
+          936978,
+          2584548,
+          2562551,
+          {
+            "dbId": 2584557,
+            "displayName": "Toll-like receptors activate programmed necrosis in macrophages through a receptor-interacting kinase-3-mediated pathway",
+            "title": "Toll-like receptors activate programmed necrosis in macrophages through a receptor-interacting kinase-3-mediated pathway",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "20054-9",
+            "pubMedIdentifier": 22123964,
+            "volume": 108,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22123964",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": [
+    {
+      "dbId": 2562564,
+      "displayName": "Caspase-8 processing within TLR4 complex",
+      "stId": "R-HSA-2562564",
+      "stIdVersion": "R-HSA-2562564.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Caspase-8 processing within TLR4 complex"
+      ],
+      "releaseDate": "2012-12-04",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 2562578,
+          "displayName": "TRIF-mediated programmed cell death",
+          "stId": "R-HSA-2562578",
+          "stIdVersion": "R-HSA-2562578.3",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "TRIF-mediated programmed cell death"
+          ],
+          "releaseDate": "2012-12-04",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2017-09-27",
+          "hasEvent": [
+            {
+              "dbId": 2562541,
+              "displayName": "TLR4-induced ripoptosome assembly",
+              "stId": "R-HSA-2562541",
+              "stIdVersion": "R-HSA-2562541.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "TLR4-induced ripoptosome assembly"
+              ],
+              "releaseDate": "2012-12-04",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                2562578
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            2562564,
+            {
+              "dbId": 2569057,
+              "displayName": "RIP3 binds TRIF to mediate necroptosis",
+              "stId": "R-HSA-2569057",
+              "stIdVersion": "R-HSA-2569057.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "RIP3 binds TRIF to mediate necroptosis"
+              ],
+              "releaseDate": "2012-12-04",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                2562578
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    2569057,
+    2562541
+  ]
+}

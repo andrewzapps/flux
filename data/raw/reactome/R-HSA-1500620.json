@@ -686,5 +686,367 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 1221632,
+      "displayName": "Meiotic synapsis",
+      "stId": "R-HSA-1221632",
+      "stIdVersion": "R-HSA-1221632.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "Meiotic synapsis"
+      ],
+      "releaseDate": "2011-06-14",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 1500620,
+          "displayName": "Meiosis",
+          "stId": "R-HSA-1500620",
+          "stIdVersion": "R-HSA-1500620.4",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 3,
+          "name": [
+            "Meiosis"
+          ],
+          "releaseDate": "2011-09-20",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": true,
+          "hasEHLD": true,
+          "lastUpdatedDate": "2021-09-15",
+          "hasEvent": [
+            {
+              "dbId": 912446,
+              "displayName": "Meiotic recombination",
+              "stId": "R-HSA-912446",
+              "stIdVersion": "R-HSA-912446.7",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "Meiotic recombination"
+              ],
+              "releaseDate": "2011-03-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1500620
+              ],
+              "doi": "10.3180/R-HSA-912446.6",
+              "hasDiagram": true,
+              "hasEHLD": false,
+              "lastUpdatedDate": "2021-09-15",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            },
+            1221632
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "hasDiagram": true,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2016-06-27",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 912505,
+      "displayName": "Synapsis",
+      "stId": "R-HSA-912505",
+      "stIdVersion": "R-HSA-912505.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Synapsis",
+        "Formation of Central Elements of the Synaptonemal Complex"
+      ],
+      "releaseDate": "2011-06-14",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 912408,
+      "displayName": "Telomeres cluster at the nuclear membrane",
+      "stId": "R-HSA-912408",
+      "stIdVersion": "R-HSA-912408.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Telomeres cluster at the nuclear membrane",
+        "Formation of the telomere bouquet"
+      ],
+      "releaseDate": "2011-06-14",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 912389,
+      "displayName": "Formation of axial/lateral elements of Synaptonemal Complex",
+      "stId": "R-HSA-912389",
+      "stIdVersion": "R-HSA-912389.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Formation of axial/lateral elements of Synaptonemal Complex"
+      ],
+      "releaseDate": "2011-06-14",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 912470,
+      "displayName": "ATR phosphorylates Histone H2A.X at unsynapsed regions",
+      "stId": "R-HSA-912470",
+      "stIdVersion": "R-HSA-912470.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "ATR phosphorylates Histone H2A.X at unsynapsed regions"
+      ],
+      "releaseDate": "2011-06-14",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 912467,
+      "displayName": "BRCA1 is recruited to unsynapsed regions",
+      "stId": "R-HSA-912467",
+      "stIdVersion": "R-HSA-912467.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "BRCA1 is recruited to unsynapsed regions"
+      ],
+      "releaseDate": "2011-06-14",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 912450,
+      "displayName": "ATR Kinase is recruited to unsynapsed regions",
+      "stId": "R-HSA-912450",
+      "stIdVersion": "R-HSA-912450.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "ATR Kinase is recruited to unsynapsed regions"
+      ],
+      "releaseDate": "2011-06-14",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    912446,
+    {
+      "dbId": 912429,
+      "displayName": "Resolution of meiotic holliday junction",
+      "stId": "R-HSA-912429",
+      "stIdVersion": "R-HSA-912429.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Resolution of meiotic holliday junction"
+      ],
+      "releaseDate": "2011-03-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9853878,
+      "displayName": "FIGNL1 binds DMC1, RAD51",
+      "stId": "R-HSA-9853878",
+      "stIdVersion": "R-HSA-9853878.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "FIGNL1 binds DMC1, RAD51"
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 912363,
+      "displayName": "PRDM9 binds recombination hotspot motifs in DNA",
+      "stId": "R-HSA-912363",
+      "stIdVersion": "R-HSA-912363.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PRDM9 binds recombination hotspot motifs in DNA"
+      ],
+      "releaseDate": "2011-03-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 912458,
+      "displayName": "Formation of meiotic heteroduplex",
+      "stId": "R-HSA-912458",
+      "stIdVersion": "R-HSA-912458.5",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Formation of meiotic heteroduplex",
+        "Meiotic Strand Invasion"
+      ],
+      "releaseDate": "2011-03-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 912503,
+      "displayName": "Formation of meiotic single-stranded DNA invasion complex",
+      "stId": "R-HSA-912503",
+      "stIdVersion": "R-HSA-912503.6",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Formation of meiotic single-stranded DNA invasion complex",
+        "Formation of Early Recombination Nodule"
+      ],
+      "releaseDate": "2011-03-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9023941,
+      "displayName": "MRN:CtIP endonucleolytically cleaves single-strand DNA 3' to SPO11",
+      "stId": "R-HSA-9023941",
+      "stIdVersion": "R-HSA-9023941.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "MRN:CtIP endonucleolytically cleaves single-strand DNA 3' to SPO11"
+      ],
+      "releaseDate": "2011-03-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "uncertain",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 912368,
+      "displayName": "SPO11 hydrolyzes DNA forming double-strand breaks",
+      "stId": "R-HSA-912368",
+      "stIdVersion": "R-HSA-912368.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "SPO11 hydrolyzes DNA forming double-strand breaks"
+      ],
+      "releaseDate": "2011-03-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 912496,
+      "displayName": "Formation of meiotic holliday junction",
+      "stId": "R-HSA-912496",
+      "stIdVersion": "R-HSA-912496.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Formation of meiotic holliday junction",
+        "Formation of Meiotic Recombination Intermediate"
+      ],
+      "releaseDate": "2011-03-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 1214188,
+      "displayName": "PRDM9 trimethylates histone H3",
+      "stId": "R-HSA-1214188",
+      "stIdVersion": "R-HSA-1214188.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PRDM9 trimethylates histone H3"
+      ],
+      "releaseDate": "2011-03-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9023943,
+      "displayName": "MRN:CtIP exonucleolytically hydrolyzes DNA 3' to SPO11 and SPO11:double-strand break dissociates to SPO11:oligonucleotide and resected 5' end",
+      "stId": "R-HSA-9023943",
+      "stIdVersion": "R-HSA-9023943.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "MRN:CtIP exonucleolytically hydrolyzes DNA 3' to SPO11 and SPO11:double-strand break dissociates to SPO11:oligonucleotide and resected 5' end",
+        "Removal of SPO11 and Resection of 5' Ends of DNA"
+      ],
+      "releaseDate": "2011-03-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "uncertain",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    }
+  ]
 }

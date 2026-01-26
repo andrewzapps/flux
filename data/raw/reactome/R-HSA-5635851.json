@@ -461,5 +461,113 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 5635846,
+      "displayName": "GLI proteins bind GLI1 gene",
+      "stId": "R-HSA-5635846",
+      "stIdVersion": "R-HSA-5635846.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "GLI proteins bind GLI1 gene"
+      ],
+      "releaseDate": "2014-12-11",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 5635851,
+          "displayName": "GLI proteins bind promoters of Hh responsive genes to promote transcription",
+          "stId": "R-HSA-5635851",
+          "stIdVersion": "R-HSA-5635851.3",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "GLI proteins bind promoters of Hh responsive genes to promote transcription"
+          ],
+          "releaseDate": "2014-12-11",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "hasEvent": [
+            {
+              "dbId": 5635848,
+              "displayName": "GLI proteins bind PTCH1 gene",
+              "stId": "R-HSA-5635848",
+              "stIdVersion": "R-HSA-5635848.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "GLI proteins bind PTCH1 gene"
+              ],
+              "releaseDate": "2014-12-11",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5635851
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            5635846,
+            {
+              "dbId": 5635853,
+              "displayName": "Hh-dependent expression of GLI1 gene",
+              "stId": "R-HSA-5635853",
+              "stIdVersion": "R-HSA-5635853.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Hh-dependent expression of GLI1 gene"
+              ],
+              "releaseDate": "2014-12-11",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5635851
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 5635850,
+              "displayName": "GLI1 binds HHIP gene, PTCH2 gene and BOC gene promoters",
+              "stId": "R-HSA-5635850",
+              "stIdVersion": "R-HSA-5635850.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "GLI1 binds HHIP gene, PTCH2 gene and BOC gene promoters"
+              ],
+              "releaseDate": "2013-12-04",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5635851
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    5635853,
+    5635848,
+    5635850
+  ]
 }

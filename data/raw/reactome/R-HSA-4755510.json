@@ -1,0 +1,1121 @@
+{
+  "pathway_id": "R-HSA-4755510",
+  "details": {
+    "dbId": 4755510,
+    "displayName": "SUMOylation of immune response proteins",
+    "stId": "R-HSA-4755510",
+    "stIdVersion": "R-HSA-4755510.6",
+    "created": {
+      "dbId": 4755482,
+      "displayName": "May, B, 2013-10-25",
+      "dateTime": "2013-10-25 11:16:55",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 10804804,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 03:56:12",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "SUMOylation of immune response proteins"
+    ],
+    "releaseDate": "2018-06-12",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 4720452,
+        "displayName": "May, B, 2013-10-20",
+        "dateTime": "2013-10-20 12:09:16",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      },
+      {
+        "dbId": 70101,
+        "displayName": "cytosol",
+        "accession": "0005829",
+        "databaseName": "GO",
+        "definition": "The part of the cytoplasm that does not contain organelles but which does contain other particulate matter, such as protein complexes.",
+        "name": "cytosol",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005829",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      4720452
+    ],
+    "eventOf": [
+      {
+        "dbId": 3108232,
+        "displayName": "SUMO E3 ligases SUMOylate target proteins",
+        "stId": "R-HSA-3108232",
+        "stIdVersion": "R-HSA-3108232.8",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "SUMO E3 ligases SUMOylate target proteins"
+        ],
+        "releaseDate": "2015-03-19",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 3214928,
+            "displayName": "Distinct and overlapping sets of SUMO-1 and SUMO-2 target proteins revealed by quantitative proteomics",
+            "title": "Distinct and overlapping sets of SUMO-1 and SUMO-2 target proteins revealed by quantitative proteomics",
+            "journal": "Mol. Cell Proteomics",
+            "pages": "2298-310",
+            "pubMedIdentifier": 17000644,
+            "volume": 5,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17000644",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 3214930,
+            "displayName": "Sumoylation regulates diverse biological processes",
+            "title": "Sumoylation regulates diverse biological processes",
+            "journal": "Cell. Mol. Life Sci.",
+            "pages": "3017-33",
+            "pubMedIdentifier": 17763827,
+            "volume": 64,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17763827",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 3448689,
+            "displayName": "Purification and identification of endogenous polySUMO conjugates",
+            "title": "Purification and identification of endogenous polySUMO conjugates",
+            "journal": "EMBO Rep.",
+            "pages": "142-8",
+            "pubMedIdentifier": 21252943,
+            "volume": 12,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21252943",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 3448668,
+            "displayName": "Comparative proteomic analysis identifies a role for SUMO in protein quality control",
+            "title": "Comparative proteomic analysis identifies a role for SUMO in protein quality control",
+            "journal": "Sci Signal",
+            "pages": "rs4",
+            "pubMedIdentifier": 21693764,
+            "volume": 4,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21693764",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 3448670,
+            "displayName": "Detecting endogenous SUMO targets in mammalian cells and tissues",
+            "title": "Detecting endogenous SUMO targets in mammalian cells and tissues",
+            "journal": "Nat. Struct. Mol. Biol.",
+            "pages": "525-31",
+            "pubMedIdentifier": 23503365,
+            "volume": 20,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23503365",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5215905,
+            "displayName": "Sumoylation: a regulatory protein modification in health and disease",
+            "title": "Sumoylation: a regulatory protein modification in health and disease",
+            "journal": "Annu. Rev. Biochem.",
+            "pages": "357-85",
+            "pubMedIdentifier": 23746258,
+            "volume": 82,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23746258",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 3448667,
+            "displayName": "System-wide changes to SUMO modifications in response to heat shock",
+            "title": "System-wide changes to SUMO modifications in response to heat shock",
+            "journal": "Sci Signal",
+            "pages": "ra24",
+            "pubMedIdentifier": 19471022,
+            "volume": 2,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19471022",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 3214977,
+            "displayName": "The SUMO pathway: emerging mechanisms that shape specificity, conjugation and recognition",
+            "title": "The SUMO pathway: emerging mechanisms that shape specificity, conjugation and recognition",
+            "journal": "Nat. Rev. Mol. Cell Biol.",
+            "pages": "861-71",
+            "pubMedIdentifier": 21102611,
+            "volume": 11,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21102611",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5225689,
+            "displayName": "Control of Nuclear Activities by Substrate-Selective and Protein-Group SUMOylation",
+            "title": "Control of Nuclear Activities by Substrate-Selective and Protein-Group SUMOylation",
+            "journal": "Annu. Rev. Genet.",
+            "pages": "167-86",
+            "pubMedIdentifier": 24016193,
+            "volume": 47,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24016193",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 4663807,
+            "displayName": "Sumo paralogs: redundancy and divergencies",
+            "title": "Sumo paralogs: redundancy and divergencies",
+            "journal": "Front Biosci (Schol Ed)",
+            "pages": "544-53",
+            "pubMedIdentifier": 23277067,
+            "volume": 5,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23277067",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5225685,
+            "displayName": "Sumoylation in gene regulation, human disease, and therapeutic action",
+            "title": "Sumoylation in gene regulation, human disease, and therapeutic action",
+            "journal": "F1000Prime Rep",
+            "pages": "45",
+            "pubMedIdentifier": 24273646,
+            "volume": 5,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24273646",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 3214989,
+            "displayName": "Post-translational modification by SUMO",
+            "title": "Post-translational modification by SUMO",
+            "journal": "Toxicology",
+            "pages": "288-93",
+            "pubMedIdentifier": 20674646,
+            "volume": 278,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20674646",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 3215021,
+            "displayName": "Strategies to Identify Recognition Signals and Targets of SUMOylation",
+            "title": "Strategies to Identify Recognition Signals and Targets of SUMOylation",
+            "journal": "Biochem Res Int",
+            "pages": "875148",
+            "pubMedIdentifier": 22811915,
+            "volume": 2012,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22811915",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "lastUpdatedDate": "2023-09-13",
+        "hasEvent": [
+          4755510
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "literatureReference": [
+      {
+        "dbId": 5228439,
+        "displayName": "At the crossroads of SUMO and NF-kappaB",
+        "title": "At the crossroads of SUMO and NF-kappaB",
+        "journal": "Mol. Cancer",
+        "pages": "39",
+        "pubMedIdentifier": 14613580,
+        "volume": 2,
+        "year": 2003,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/14613580",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5228425,
+        "displayName": "Dynamic regulation of innate immunity by ubiquitin and ubiquitin-like proteins",
+        "title": "Dynamic regulation of innate immunity by ubiquitin and ubiquitin-like proteins",
+        "journal": "Cytokine Growth Factor Rev.",
+        "pages": "559-70",
+        "pubMedIdentifier": 23953672,
+        "volume": 24,
+        "year": 2013,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/23953672",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10204009,
+        "displayName": "SUMOylation of immune response proteins",
+        "stId": "R-RNO-4755510",
+        "stIdVersion": "R-RNO-4755510.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "SUMOylation of immune response proteins"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          4755510
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10423429,
+        "displayName": "SUMOylation of immune response proteins",
+        "stId": "R-BTA-4755510",
+        "stIdVersion": "R-BTA-4755510.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "SUMOylation of immune response proteins"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          4755510
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10887645,
+        "displayName": "SUMOylation of immune response proteins",
+        "stId": "R-DME-4755510",
+        "stIdVersion": "R-DME-4755510.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "SUMOylation of immune response proteins"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          4755510
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10803238,
+        "displayName": "SUMOylation of immune response proteins",
+        "stId": "R-GGA-4755510",
+        "stIdVersion": "R-GGA-4755510.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "SUMOylation of immune response proteins"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          4755510
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10626645,
+        "displayName": "SUMOylation of immune response proteins",
+        "stId": "R-DRE-4755510",
+        "stIdVersion": "R-DRE-4755510.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "SUMOylation of immune response proteins"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          4755510
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10535470,
+        "displayName": "SUMOylation of immune response proteins",
+        "stId": "R-SSC-4755510",
+        "stIdVersion": "R-SSC-4755510.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "SUMOylation of immune response proteins"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          4755510
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10088599,
+        "displayName": "SUMOylation of immune response proteins",
+        "stId": "R-MMU-4755510",
+        "stIdVersion": "R-MMU-4755510.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "SUMOylation of immune response proteins"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          4755510
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 9608076,
+        "displayName": "Niskanen, Einari, 2018-05-09",
+        "dateTime": "2018-05-09 17:50:08",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 9615865,
+        "displayName": "Niskanen, Einari, 2018-08-08",
+        "dateTime": "2018-08-08 23:21:47",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 5228450,
+        "displayName": "NF-kappaB transcription factors are sequestered in the cytos...",
+        "text": "NF-kappaB transcription factors are sequestered in the cytosol due to their association with IkappaB. During activation of NF-kappaB, IKK phosphorylates IkappaB, releasing NF-kappaB for importation into the nucleus. NF-kappaB transcription factors, the NFKBIA component of IkappaB, and subunits of the IKK complex can be SUMOylated (reviewed in Kracklauer and Schmidt 2003, Liu et al. 2013). SUMOylations of IkappaB, NFKBIA, and RELA inhibit NF-kappaB signaling; SUMOylation of NFKB2 is required for proteolytic processing.",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821385,
+      "displayName": "four stars",
+      "definition": "structure upated after externally reviewed and then internally reviewed",
+      "name": [
+        "four stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "previousReviewStatus": {
+      "dbId": 9821384,
+      "displayName": "two stars",
+      "definition": "structure updated after externally and internally reviewed",
+      "name": [
+        "two stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9775188,
+        "displayName": "Update Tracker - [Pathway:4755510] SUMOylation of immune response proteins - v80:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          4755510
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9842339,
+        "displayName": "Update Tracker - [Pathway:4755510] SUMOylation of immune response proteins - v86:[addHasEvent]",
+        "action": [
+          "addHasEvent"
+        ],
+        "updatedInstance": [
+          4755510
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "doi": "10.3180/R-HSA-4755510.2",
+    "hasDiagram": true,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2023-09-13",
+    "hasEvent": [
+      {
+        "dbId": 4755478,
+        "displayName": "TOPORS SUMOylates IKBKE with SUMO1",
+        "stId": "R-HSA-4755478",
+        "stIdVersion": "R-HSA-4755478.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "TOPORS SUMOylates IKBKE with SUMO1"
+        ],
+        "releaseDate": "2018-06-12",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          4755510
+        ],
+        "literatureReference": [
+          {
+            "dbId": 4755432,
+            "displayName": "SUMOylation-dependent localization of IKKepsilon in PML nuclear bodies is essential for protection against DNA-damage-triggered cell death",
+            "title": "SUMOylation-dependent localization of IKKepsilon in PML nuclear bodies is essential for protection against DNA-damage-triggered cell death",
+            "journal": "Mol. Cell",
+            "pages": "503-15",
+            "pubMedIdentifier": 20188669,
+            "volume": 37,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20188669",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 4755411,
+        "displayName": "PIAS4 SUMOylates IKBKG with SUMO1",
+        "stId": "R-HSA-4755411",
+        "stIdVersion": "R-HSA-4755411.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "PIAS4 SUMOylates IKBKG with SUMO1"
+        ],
+        "releaseDate": "2018-06-12",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          4755510
+        ],
+        "literatureReference": [
+          {
+            "dbId": 4755470,
+            "displayName": "PIASy mediates NEMO sumoylation and NF-kappaB activation in response to genotoxic stress",
+            "title": "PIASy mediates NEMO sumoylation and NF-kappaB activation in response to genotoxic stress",
+            "journal": "Nat. Cell Biol.",
+            "pages": "986-93",
+            "pubMedIdentifier": 16906147,
+            "volume": 8,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16906147",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 4755451,
+            "displayName": "Sequential modification of NEMO/IKKgamma by SUMO-1 and ubiquitin mediates NF-kappaB activation by genotoxic stress",
+            "title": "Sequential modification of NEMO/IKKgamma by SUMO-1 and ubiquitin mediates NF-kappaB activation by genotoxic stress",
+            "journal": "Cell",
+            "pages": "565-76",
+            "pubMedIdentifier": 14651848,
+            "volume": 115,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14651848",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 4656914,
+        "displayName": "SUMOylation of NFKBIA with SUMO1",
+        "stId": "R-HSA-4656914",
+        "stIdVersion": "R-HSA-4656914.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SUMOylation of NFKBIA with SUMO1"
+        ],
+        "releaseDate": "2018-06-12",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          4755510
+        ],
+        "literatureReference": [
+          {
+            "dbId": 4656969,
+            "displayName": "Adenosine signaling mediates SUMO-1 modification of IkappaBalpha during hypoxia and reoxygenation",
+            "title": "Adenosine signaling mediates SUMO-1 modification of IkappaBalpha during hypoxia and reoxygenation",
+            "journal": "J. Biol. Chem.",
+            "pages": "13686-95",
+            "pubMedIdentifier": 19297320,
+            "volume": 284,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19297320",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 4656994,
+            "displayName": "SUMO-1 conjugation in vivo requires both a consensus modification motif and nuclear targeting",
+            "title": "SUMO-1 conjugation in vivo requires both a consensus modification motif and nuclear targeting",
+            "journal": "J. Biol. Chem.",
+            "pages": "12654-9",
+            "pubMedIdentifier": 11124955,
+            "volume": 276,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11124955",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 4656932,
+            "displayName": "SUMO-1 modification of IkappaBalpha inhibits NF-kappaB activation",
+            "title": "SUMO-1 modification of IkappaBalpha inhibits NF-kappaB activation",
+            "journal": "Mol. Cell",
+            "pages": "233-9",
+            "pubMedIdentifier": 9734360,
+            "volume": 2,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9734360",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 4755479,
+        "displayName": "SUMOylation of NFKB2 with SUMO1",
+        "stId": "R-HSA-4755479",
+        "stIdVersion": "R-HSA-4755479.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SUMOylation of NFKB2 with SUMO1"
+        ],
+        "releaseDate": "2018-06-12",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          4755510
+        ],
+        "literatureReference": [
+          {
+            "dbId": 4755496,
+            "displayName": "SUMO1 modification of NF-kappaB2/p100 is essential for stimuli-induced p100 phosphorylation and processing",
+            "title": "SUMO1 modification of NF-kappaB2/p100 is essential for stimuli-induced p100 phosphorylation and processing",
+            "journal": "EMBO Rep.",
+            "pages": "885-90",
+            "pubMedIdentifier": 18617892,
+            "volume": 9,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18617892",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 4755536,
+        "displayName": "PIAS3 SUMOylates RELA with SUMO3",
+        "stId": "R-HSA-4755536",
+        "stIdVersion": "R-HSA-4755536.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "PIAS3 SUMOylates RELA with SUMO3"
+        ],
+        "releaseDate": "2018-06-12",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          4755510
+        ],
+        "literatureReference": [
+          {
+            "dbId": 4755415,
+            "displayName": "NF-?B repression by PIAS3 mediated RelA SUMOylation",
+            "title": "NF-?B repression by PIAS3 mediated RelA SUMOylation",
+            "journal": "PLoS ONE",
+            "pages": "e37636",
+            "pubMedIdentifier": 22649547,
+            "volume": 7,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22649547",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5626896,
+            "displayName": "Uncovering global SUMOylation signaling networks in a site-specific manner",
+            "title": "Uncovering global SUMOylation signaling networks in a site-specific manner",
+            "journal": "Nat. Struct. Mol. Biol.",
+            "pages": "927-36",
+            "pubMedIdentifier": 25218447,
+            "volume": 21,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25218447",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9834809,
+        "displayName": "SUMOylation of PKR",
+        "stId": "R-HSA-9834809",
+        "stIdVersion": "R-HSA-9834809.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SUMOylation of PKR"
+        ],
+        "releaseDate": "2023-09-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          4755510
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9834840,
+            "displayName": "Activation of the double-stranded RNA-dependent protein kinase PKR by small ubiquitin-like modifier (SUMO)",
+            "title": "Activation of the double-stranded RNA-dependent protein kinase PKR by small ubiquitin-like modifier (SUMO)",
+            "journal": "J Biol Chem",
+            "pages": "26357-26367",
+            "pubMedIdentifier": 25074923,
+            "volume": 289,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25074923",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9834784,
+            "displayName": "Phosphorylable tyrosine residue 162 in the double-stranded RNA-dependent kinase PKR modulates its interaction with SUMO",
+            "title": "Phosphorylable tyrosine residue 162 in the double-stranded RNA-dependent kinase PKR modulates its interaction with SUMO",
+            "journal": "Sci Rep",
+            "pages": "14055",
+            "pubMedIdentifier": 29070839,
+            "volume": 7,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29070839",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": [
+    {
+      "dbId": 4656914,
+      "displayName": "SUMOylation of NFKBIA with SUMO1",
+      "stId": "R-HSA-4656914",
+      "stIdVersion": "R-HSA-4656914.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "SUMOylation of NFKBIA with SUMO1"
+      ],
+      "releaseDate": "2018-06-12",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 4755510,
+          "displayName": "SUMOylation of immune response proteins",
+          "stId": "R-HSA-4755510",
+          "stIdVersion": "R-HSA-4755510.6",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "SUMOylation of immune response proteins"
+          ],
+          "releaseDate": "2018-06-12",
+          "speciesName": "Homo sapiens",
+          "doi": "10.3180/R-HSA-4755510.2",
+          "hasDiagram": true,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2023-09-13",
+          "hasEvent": [
+            {
+              "dbId": 4755478,
+              "displayName": "TOPORS SUMOylates IKBKE with SUMO1",
+              "stId": "R-HSA-4755478",
+              "stIdVersion": "R-HSA-4755478.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "TOPORS SUMOylates IKBKE with SUMO1"
+              ],
+              "releaseDate": "2018-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                4755510
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 4755411,
+              "displayName": "PIAS4 SUMOylates IKBKG with SUMO1",
+              "stId": "R-HSA-4755411",
+              "stIdVersion": "R-HSA-4755411.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "PIAS4 SUMOylates IKBKG with SUMO1"
+              ],
+              "releaseDate": "2018-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                4755510
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            4656914,
+            {
+              "dbId": 4755479,
+              "displayName": "SUMOylation of NFKB2 with SUMO1",
+              "stId": "R-HSA-4755479",
+              "stIdVersion": "R-HSA-4755479.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SUMOylation of NFKB2 with SUMO1"
+              ],
+              "releaseDate": "2018-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                4755510
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 4755536,
+              "displayName": "PIAS3 SUMOylates RELA with SUMO3",
+              "stId": "R-HSA-4755536",
+              "stIdVersion": "R-HSA-4755536.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "PIAS3 SUMOylates RELA with SUMO3"
+              ],
+              "releaseDate": "2018-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                4755510
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9834809,
+              "displayName": "SUMOylation of PKR",
+              "stId": "R-HSA-9834809",
+              "stIdVersion": "R-HSA-9834809.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SUMOylation of PKR"
+              ],
+              "releaseDate": "2023-09-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                4755510
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    4755536,
+    4755411,
+    4755478,
+    4755479,
+    9834809
+  ]
+}

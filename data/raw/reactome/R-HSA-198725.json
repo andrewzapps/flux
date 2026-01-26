@@ -1006,5 +1006,968 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 198753,
+      "displayName": "ERK/MAPK targets",
+      "stId": "R-HSA-198753",
+      "stIdVersion": "R-HSA-198753.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 3,
+      "name": [
+        "ERK/MAPK targets"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 198725,
+          "displayName": "Nuclear Events (kinase and transcription factor activation)",
+          "stId": "R-HSA-198725",
+          "stIdVersion": "R-HSA-198725.4",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 4,
+          "name": [
+            "Nuclear Events (kinase and transcription factor activation)"
+          ],
+          "releaseDate": "2008-03-12",
+          "speciesName": "Homo sapiens",
+          "doi": "10.3180/REACT_12433.1",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2023-03-29",
+          "hasEvent": [
+            198753,
+            {
+              "dbId": 199920,
+              "displayName": "CREB phosphorylation",
+              "stId": "R-HSA-199920",
+              "stIdVersion": "R-HSA-199920.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "CREB phosphorylation"
+              ],
+              "releaseDate": "2008-03-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                198725
+              ],
+              "hasDiagram": false,
+              "hasEHLD": false,
+              "lastUpdatedDate": "2023-03-29",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            },
+            {
+              "dbId": 9031628,
+              "displayName": "NGF-stimulated transcription",
+              "stId": "R-HSA-9031628",
+              "stIdVersion": "R-HSA-9031628.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "NGF-stimulated transcription"
+              ],
+              "releaseDate": "2020-03-17",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                198725
+              ],
+              "doi": "10.3180/R-HSA-9031628.1",
+              "hasDiagram": true,
+              "hasEHLD": false,
+              "lastUpdatedDate": "2023-03-29",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2019-03-25",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 199959,
+      "displayName": "ERKs are inactivated by protein phosphatase 2A",
+      "stId": "R-HSA-199959",
+      "stIdVersion": "R-HSA-199959.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ERKs are inactivated by protein phosphatase 2A"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 198756,
+      "displayName": "ERK1/2 phosphorylates MSK1",
+      "stId": "R-HSA-198756",
+      "stIdVersion": "R-HSA-198756.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ERK1/2 phosphorylates MSK1"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 198731,
+      "displayName": "ERK1/2 activates ELK1",
+      "stId": "R-HSA-198731",
+      "stIdVersion": "R-HSA-198731.5",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "ERK1/2 activates ELK1"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 198746,
+      "displayName": "ERK1/2/5 activate RSK1/2/3",
+      "stId": "R-HSA-198746",
+      "stIdVersion": "R-HSA-198746.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ERK1/2/5 activate RSK1/2/3"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 199929,
+      "displayName": "ERK5 activates the transcription factor MEF2",
+      "stId": "R-HSA-199929",
+      "stIdVersion": "R-HSA-199929.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "ERK5 activates the transcription factor MEF2"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 202670,
+      "displayName": "ERKs are inactivated",
+      "stId": "R-HSA-202670",
+      "stIdVersion": "R-HSA-202670.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "ERKs are inactivated"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2016-12-21",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 203797,
+      "displayName": "ERKs are inactivated by dual-specific phosphatases (DUSPs)",
+      "stId": "R-HSA-203797",
+      "stIdVersion": "R-HSA-203797.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ERKs are inactivated by dual-specific phosphatases (DUSPs)"
+      ],
+      "releaseDate": "2010-12-14",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 198669,
+      "displayName": "p38MAPK phosphorylates MSK1",
+      "stId": "R-HSA-198669",
+      "stIdVersion": "R-HSA-198669.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "p38MAPK phosphorylates MSK1"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    199920,
+    {
+      "dbId": 199895,
+      "displayName": "RSK1/2/3 phosphorylates CREB at Serine 119",
+      "stId": "R-HSA-199895",
+      "stIdVersion": "R-HSA-199895.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "RSK1/2/3 phosphorylates CREB at Serine 119"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 199910,
+      "displayName": "MSK1 activates ATF1",
+      "stId": "R-HSA-199910",
+      "stIdVersion": "R-HSA-199910.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "MSK1 activates ATF1"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 199935,
+      "displayName": "MSK1 activates CREB",
+      "stId": "R-HSA-199935",
+      "stIdVersion": "R-HSA-199935.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "MSK1 activates CREB"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 199917,
+      "displayName": "MAPKAPK2 phosphorylates CREB at Serine 133",
+      "stId": "R-HSA-199917",
+      "stIdVersion": "R-HSA-199917.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "MAPKAPK2 phosphorylates CREB at Serine 133"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    9031628,
+    {
+      "dbId": 9620717,
+      "displayName": "p-CREB, ASCL1, TCF12, ATFs and p300 bind the VGF promoter",
+      "stId": "R-HSA-9620717",
+      "stIdVersion": "R-HSA-9620717.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "p-CREB, ASCL1, TCF12, ATFs and p300 bind the VGF promoter"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9612076,
+      "displayName": "p-4S, T366 ELK1:SRF bind EGR1 and EGR2 gene promoters",
+      "stId": "R-HSA-9612076",
+      "stIdVersion": "R-HSA-9612076.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "p-4S, T366 ELK1:SRF bind EGR1 and EGR2 gene promoters"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9616367,
+      "displayName": "NAB2 binds EGR1 to repress CDK5R1 gene expression",
+      "stId": "R-HSA-9616367",
+      "stIdVersion": "R-HSA-9616367.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "NAB2 binds EGR1 to repress CDK5R1 gene expression"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9616110,
+      "displayName": "EGR1-dependent CDK5R1 gene expression",
+      "stId": "R-HSA-9616110",
+      "stIdVersion": "R-HSA-9616110.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "EGR1-dependent CDK5R1 gene expression"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9616105,
+      "displayName": "EGR1 binds CDK5R1 gene",
+      "stId": "R-HSA-9616105",
+      "stIdVersion": "R-HSA-9616105.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "EGR1 binds CDK5R1 gene"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9612073,
+      "displayName": "NGF- and MAPK-dependent EGR1, EGR2 and EGR4 expression",
+      "stId": "R-HSA-9612073",
+      "stIdVersion": "R-HSA-9612073.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "NGF- and MAPK-dependent EGR1, EGR2 and EGR4 expression"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9621032,
+      "displayName": "EGR1 binds the TPH1 promoter",
+      "stId": "R-HSA-9621032",
+      "stIdVersion": "R-HSA-9621032.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "EGR1 binds the TPH1 promoter"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9621035,
+      "displayName": "EGR1 binds the TF gene",
+      "stId": "R-HSA-9621035",
+      "stIdVersion": "R-HSA-9621035.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "EGR1 binds the TF gene"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9613476,
+      "displayName": "EGR2:NAB2 and CHD4 bind the ID2 and ID4 promoter regions",
+      "stId": "R-HSA-9613476",
+      "stIdVersion": "R-HSA-9613476.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "EGR2:NAB2 and CHD4 bind the ID2 and ID4 promoter regions"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9612516,
+      "displayName": "EGR1 gene expression",
+      "stId": "R-HSA-9612516",
+      "stIdVersion": "R-HSA-9612516.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "EGR1 gene expression"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9031610,
+      "displayName": "p-S133 CREB1, MEF2D and SRF  bind the ARC gene",
+      "stId": "R-HSA-9031610",
+      "stIdVersion": "R-HSA-9031610.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "p-S133 CREB1, MEF2D and SRF  bind the ARC gene"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9613219,
+      "displayName": "RRAD gene expression",
+      "stId": "R-HSA-9613219",
+      "stIdVersion": "R-HSA-9613219.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "RRAD gene expression"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9612514,
+      "displayName": "p-S133 CREB and p-S103 SRF bind the EGR1 promoter",
+      "stId": "R-HSA-9612514",
+      "stIdVersion": "R-HSA-9612514.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "p-S133 CREB and p-S103 SRF bind the EGR1 promoter"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 111916,
+      "displayName": "Dimerization of p-S133-CREB1",
+      "stId": "R-HSA-111916",
+      "stIdVersion": "R-HSA-111916.7",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Dimerization of p-S133-CREB1"
+      ],
+      "releaseDate": "2008-12-17",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9621054,
+      "displayName": "REST binds the VGF promoter",
+      "stId": "R-HSA-9621054",
+      "stIdVersion": "R-HSA-9621054.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "REST binds the VGF promoter"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9619838,
+      "displayName": "ARC binds DNM2 and SH3GL3",
+      "stId": "R-HSA-9619838",
+      "stIdVersion": "R-HSA-9619838.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "ARC binds DNM2 and SH3GL3"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9621048,
+      "displayName": "TPH1 gene expression",
+      "stId": "R-HSA-9621048",
+      "stIdVersion": "R-HSA-9621048.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "TPH1 gene expression"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9620663,
+      "displayName": "EGR1 binds the VGF gene",
+      "stId": "R-HSA-9620663",
+      "stIdVersion": "R-HSA-9620663.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "EGR1 binds the VGF gene"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9612534,
+      "displayName": "Expression of ID2 and ID4 is repressed by EGR2:NAB",
+      "stId": "R-HSA-9612534",
+      "stIdVersion": "R-HSA-9612534.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Expression of ID2 and ID4 is repressed by EGR2:NAB"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9616368,
+      "displayName": "MyrG-CDK5R1,2 bind CDK5",
+      "stId": "R-HSA-9616368",
+      "stIdVersion": "R-HSA-9616368.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "MyrG-CDK5R1,2 bind CDK5"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9620723,
+      "displayName": "VGF gene expression",
+      "stId": "R-HSA-9620723",
+      "stIdVersion": "R-HSA-9620723.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "VGF gene expression"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9621042,
+      "displayName": "TF gene expression",
+      "stId": "R-HSA-9621042",
+      "stIdVersion": "R-HSA-9621042.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "TF gene expression"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9612493,
+      "displayName": "EGR-dependent NAB2 gene expression",
+      "stId": "R-HSA-9612493",
+      "stIdVersion": "R-HSA-9612493.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "EGR-dependent NAB2 gene expression"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9031575,
+      "displayName": "AP-1 binds ARC gene",
+      "stId": "R-HSA-9031575",
+      "stIdVersion": "R-HSA-9031575.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "AP-1 binds ARC gene"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9621385,
+      "displayName": "EGR1 binds TRIB1 gene",
+      "stId": "R-HSA-9621385",
+      "stIdVersion": "R-HSA-9621385.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "EGR1 binds TRIB1 gene"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9613451,
+      "displayName": "p-S133 CREB1, LYL1 and EP300 bind the ID1 and ID3 genes",
+      "stId": "R-HSA-9613451",
+      "stIdVersion": "R-HSA-9613451.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "p-S133 CREB1, LYL1 and EP300 bind the ID1 and ID3 genes"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9621386,
+      "displayName": "TRIB1 gene expression",
+      "stId": "R-HSA-9621386",
+      "stIdVersion": "R-HSA-9621386.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "TRIB1 gene expression"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9612483,
+      "displayName": "EGR1,2,3 bind the NAB2 promoter",
+      "stId": "R-HSA-9612483",
+      "stIdVersion": "R-HSA-9612483.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "EGR1,2,3 bind the NAB2 promoter"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9613213,
+      "displayName": "NAB2 and CHD4 bind and repress EGR-mediated RRAD gene expression",
+      "stId": "R-HSA-9613213",
+      "stIdVersion": "R-HSA-9613213.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "NAB2 and CHD4 bind and repress EGR-mediated RRAD gene expression"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9612509,
+      "displayName": "SGK phosphorylates SRF",
+      "stId": "R-HSA-9612509",
+      "stIdVersion": "R-HSA-9612509.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "SGK phosphorylates SRF"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9031616,
+      "displayName": "EGR binds ARC gene",
+      "stId": "R-HSA-9031616",
+      "stIdVersion": "R-HSA-9031616.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "EGR binds ARC gene"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9613210,
+      "displayName": "EGR1, EGR2 bind the RRAD promoter",
+      "stId": "R-HSA-9613210",
+      "stIdVersion": "R-HSA-9613210.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "EGR1, EGR2 bind the RRAD promoter"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9612501,
+      "displayName": "SGK phosphorylates CREB1",
+      "stId": "R-HSA-9612501",
+      "stIdVersion": "R-HSA-9612501.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "SGK phosphorylates CREB1"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9613460,
+      "displayName": "ID1 and ID3 gene expression",
+      "stId": "R-HSA-9613460",
+      "stIdVersion": "R-HSA-9613460.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ID1 and ID3 gene expression"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9613207,
+      "displayName": "EGR1 binds to the EGR1 promoter",
+      "stId": "R-HSA-9613207",
+      "stIdVersion": "R-HSA-9613207.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "EGR1 binds to the EGR1 promoter"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9031624,
+      "displayName": "ARC gene expression",
+      "stId": "R-HSA-9031624",
+      "stIdVersion": "R-HSA-9031624.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ARC gene expression"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9613202,
+      "displayName": "EGR1 and NAB co-repressors bind EGR1 gene",
+      "stId": "R-HSA-9613202",
+      "stIdVersion": "R-HSA-9613202.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "EGR1 and NAB co-repressors bind EGR1 gene"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    }
+  ]
 }

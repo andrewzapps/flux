@@ -1,0 +1,1767 @@
+{
+  "pathway_id": "R-HSA-156711",
+  "details": {
+    "dbId": 156711,
+    "displayName": "Polo-like kinase mediated events",
+    "stId": "R-HSA-156711",
+    "stIdVersion": "R-HSA-156711.4",
+    "created": {
+      "dbId": 156670,
+      "displayName": "Gillespie, ME, 2004-12-09 02:18:13",
+      "dateTime": "2004-12-09 07:18:13",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 11054342,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 08:41:05",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "Polo-like kinase mediated events"
+    ],
+    "releaseDate": "2005-04-11",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 156701,
+        "displayName": "Lee, KS, 2004-12-08 21:18:23",
+        "dateTime": "2004-12-09 02:18:23",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "crossReference": [
+      {
+        "dbId": 12838788,
+        "displayName": "BioModels Database:BIOMD0000000939",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000939",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000939",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 165085,
+        "displayName": "Gillespie, ME, 0000-00-00 00:00:00",
+        "dateTime": "2025-11-12 02:04:42",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 69275,
+        "displayName": "G2/M Transition",
+        "stId": "R-HSA-69275",
+        "stIdVersion": "R-HSA-69275.7",
+        "definition": "Progression from G2 phase to M phase of the standard mitotic cell cycle.",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 5,
+        "name": [
+          "G2/M Transition"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 8983561,
+            "displayName": "Phosphorylation network dynamics in the control of cell cycle transitions",
+            "title": "Phosphorylation network dynamics in the control of cell cycle transitions",
+            "journal": "J. Cell. Sci.",
+            "pages": "4703-11",
+            "pubMedIdentifier": 23223895,
+            "volume": 125,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23223895",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8983553,
+            "displayName": "Cell cycle regulation by the Cdc25 phosphatase family",
+            "title": "Cell cycle regulation by the Cdc25 phosphatase family",
+            "journal": "Prog Cell Cycle Res",
+            "pages": "107-14",
+            "pubMedIdentifier": 10740819,
+            "volume": 4,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10740819",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8983552,
+            "displayName": "Cdk1, Plks, Auroras, and Neks: the mitotic bodyguards",
+            "title": "Cdk1, Plks, Auroras, and Neks: the mitotic bodyguards",
+            "journal": "Adv. Exp. Med. Biol.",
+            "pages": "41-56",
+            "pubMedIdentifier": 18497029,
+            "volume": 617,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18497029",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8983556,
+            "displayName": "Polo-like kinases: positive regulators of cell division from start to finish",
+            "title": "Polo-like kinases: positive regulators of cell division from start to finish",
+            "journal": "Curr. Opin. Cell Biol.",
+            "pages": "776-83",
+            "pubMedIdentifier": 9914175,
+            "volume": 10,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9914175",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/REACT_2203.2",
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2019-03-25",
+        "hasEvent": [
+          156711
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "figure": [
+      {
+        "dbId": 162921,
+        "displayName": "/figures/polokinases_overview1.jpg",
+        "url": "/figures/polokinases_overview1.jpg",
+        "className": "Figure",
+        "schemaClass": "Figure"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 171508,
+      "displayName": "regulation of cell cycle",
+      "accession": "0051726",
+      "databaseName": "GO",
+      "definition": "Any process that modulates the rate or extent of progression through the cell cycle.",
+      "name": "regulation of cell cycle",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0051726",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 4088046,
+        "displayName": "Plk1-dependent phosphorylation of FoxM1 regulates a transcriptional programme required for mitotic progression",
+        "title": "Plk1-dependent phosphorylation of FoxM1 regulates a transcriptional programme required for mitotic progression",
+        "journal": "Nat. Cell Biol.",
+        "pages": "1076-82",
+        "pubMedIdentifier": 19160488,
+        "volume": 10,
+        "year": 2008,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/19160488",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 4088315,
+        "displayName": "The forkhead transcription factor FOXM1 controls cell cycle-dependent gene expression through an atypical chromatin binding mechanism",
+        "title": "The forkhead transcription factor FOXM1 controls cell cycle-dependent gene expression through an atypical chromatin binding mechanism",
+        "journal": "Mol. Cell. Biol.",
+        "pages": "227-36",
+        "pubMedIdentifier": 23109430,
+        "volume": 33,
+        "year": 2013,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/23109430",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 156676,
+        "displayName": "M-phase kinases induce phospho-dependent ubiquitination of somatic Wee1 by SCFbeta-TrCP",
+        "title": "M-phase kinases induce phospho-dependent ubiquitination of somatic Wee1 by SCFbeta-TrCP",
+        "journal": "Proc Natl Acad Sci U S A",
+        "pages": "4419-24",
+        "pubMedIdentifier": 15070733,
+        "volume": 101,
+        "year": 2004,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/15070733",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 162654,
+        "displayName": "The Polo-like kinase Plx1 interacts with and inhibits Myt1 after fertilization of Xenopus eggs",
+        "title": "The Polo-like kinase Plx1 interacts with and inhibits Myt1 after fertilization of Xenopus eggs",
+        "journal": "EMBO J",
+        "pages": "1057-67",
+        "pubMedIdentifier": 15692562,
+        "volume": 24,
+        "year": 2005,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/15692562",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 4088304,
+        "displayName": "The MuvB complex sequentially recruits B-Myb and FoxM1 to promote mitotic gene expression",
+        "title": "The MuvB complex sequentially recruits B-Myb and FoxM1 to promote mitotic gene expression",
+        "journal": "Genes Dev.",
+        "pages": "474-89",
+        "pubMedIdentifier": 22391450,
+        "volume": 26,
+        "year": 2012,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/22391450",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 4088417,
+        "displayName": "FoxM1 is required for execution of the mitotic programme and chromosome stability",
+        "title": "FoxM1 is required for execution of the mitotic programme and chromosome stability",
+        "journal": "Nat. Cell Biol.",
+        "pages": "126-36",
+        "pubMedIdentifier": 15654331,
+        "volume": 7,
+        "year": 2005,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/15654331",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10202061,
+        "displayName": "Polo-like kinase mediated events",
+        "stId": "R-RNO-156711",
+        "stIdVersion": "R-RNO-156711.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Polo-like kinase mediated events"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          156711
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10308038,
+        "displayName": "Polo-like kinase mediated events",
+        "stId": "R-CFA-156711",
+        "stIdVersion": "R-CFA-156711.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Polo-like kinase mediated events"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          156711
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10421505,
+        "displayName": "Polo-like kinase mediated events",
+        "stId": "R-BTA-156711",
+        "stIdVersion": "R-BTA-156711.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Polo-like kinase mediated events"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          156711
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10533598,
+        "displayName": "Polo-like kinase mediated events",
+        "stId": "R-SSC-156711",
+        "stIdVersion": "R-SSC-156711.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Polo-like kinase mediated events"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          156711
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10624895,
+        "displayName": "Polo-like kinase mediated events",
+        "stId": "R-DRE-156711",
+        "stIdVersion": "R-DRE-156711.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Polo-like kinase mediated events"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          156711
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10705273,
+        "displayName": "Polo-like kinase mediated events",
+        "stId": "R-XTR-156711",
+        "stIdVersion": "R-XTR-156711.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Polo-like kinase mediated events"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          156711
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10801374,
+        "displayName": "Polo-like kinase mediated events",
+        "stId": "R-GGA-156711",
+        "stIdVersion": "R-GGA-156711.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Polo-like kinase mediated events"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          156711
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10886095,
+        "displayName": "Polo-like kinase mediated events",
+        "stId": "R-DME-156711",
+        "stIdVersion": "R-DME-156711.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Polo-like kinase mediated events"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          156711
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10968474,
+        "displayName": "Polo-like kinase mediated events",
+        "stId": "R-CEL-156711",
+        "stIdVersion": "R-CEL-156711.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Polo-like kinase mediated events"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          156711
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11023634,
+        "displayName": "Polo-like kinase mediated events",
+        "stId": "R-DDI-156711",
+        "stIdVersion": "R-DDI-156711.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Polo-like kinase mediated events"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          156711
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11052706,
+        "displayName": "Polo-like kinase mediated events",
+        "stId": "R-SPO-156711",
+        "stIdVersion": "R-SPO-156711.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Polo-like kinase mediated events"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          156711
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11080855,
+        "displayName": "Polo-like kinase mediated events",
+        "stId": "R-SCE-156711",
+        "stIdVersion": "R-SCE-156711.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Polo-like kinase mediated events"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          156711
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10086653,
+        "displayName": "Polo-like kinase mediated events",
+        "stId": "R-MMU-156711",
+        "stIdVersion": "R-MMU-156711.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Polo-like kinase mediated events"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          156711
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 4410473,
+        "displayName": "Bruinsma, Wytse, 2013-08-21",
+        "dateTime": "2013-08-21 04:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 162662,
+        "displayName": "At mitotic entry, Plk1 phosphorylates and activates Cdc25C p...",
+        "text": "At mitotic entry, Plk1 phosphorylates and activates Cdc25C phosphatase, whereas it phosphorylates and down-regulates  Wee1A (Watanabe et al. 2004).  Plk1 also phosphorylates and inhibits Myt1 activity (Sagata 2005). Cyclin B1-bound Cdc2, which is the target of Cdc25C, Wee1A,  and Myt1, functions in a feedback loop and phosphorylates the latter components (Cdc25C, Wee1A, Myt1). The Cdc2- dependent phosphorylation provides docking sites for the polo-box domain of Plk1, thus promoting the Plk1-dependent  regulation of these components and, as a result, activation of Cdc2-Cyclin B1.<p>PLK1 phosphorylates and activates the transcription factor FOXM1 which stimulates the expression of a number of genes needed for G2/M transition, including PLK1, thereby creating a positive feedback loop (Laoukili et al. 2005, Fu et al. 2008, Sadasivam et al. 2012, Chen et al. 2013). ",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9781100,
+        "displayName": "Update Tracker - [Pathway:156711] Polo-like kinase mediated events - v61:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          156711
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9791666,
+        "displayName": "Update Tracker - [Pathway:156711] Polo-like kinase mediated events - v27:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          156711
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9791812,
+        "displayName": "Update Tracker - [Pathway:156711] Polo-like kinase mediated events - v25:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          156711
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9779133,
+        "displayName": "Update Tracker - [Pathway:156711] Polo-like kinase mediated events - v66:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          156711
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9789454,
+        "displayName": "Update Tracker - [Pathway:156711] Polo-like kinase mediated events - v38:[addLiteratureReference, updateContainedRLE]",
+        "action": [
+          "addLiteratureReference",
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          156711
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9787081,
+        "displayName": "Update Tracker - [Pathway:156711] Polo-like kinase mediated events - v46:[addHasEvent, addLiteratureReference, modifyText, updateContainedRLE]",
+        "action": [
+          "addHasEvent",
+          "addLiteratureReference",
+          "modifyText",
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          156711
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2018-09-30",
+    "hasEvent": [
+      {
+        "dbId": 156699,
+        "displayName": "Inactivation of Wee1 kinase",
+        "stId": "R-HSA-156699",
+        "stIdVersion": "R-HSA-156699.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Inactivation of Wee1 kinase"
+        ],
+        "releaseDate": "2004-10-27",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          156711
+        ],
+        "literatureReference": [
+          156676,
+          {
+            "dbId": 156674,
+            "displayName": "Coupling morphogenesis to mitotic entry",
+            "title": "Coupling morphogenesis to mitotic entry",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "4124-9",
+            "pubMedIdentifier": 15037762,
+            "volume": 101,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15037762",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 156678,
+        "displayName": "Activation of Cdc25C",
+        "stId": "R-HSA-156678",
+        "stIdVersion": "R-HSA-156678.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Activation of Cdc25C"
+        ],
+        "releaseDate": "2005-04-11",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          156711
+        ],
+        "literatureReference": [
+          {
+            "dbId": 156692,
+            "displayName": "Purification and molecular cloning of Plx1, a Cdc25-regulatory kinase from Xenopus egg extracts",
+            "title": "Purification and molecular cloning of Plx1, a Cdc25-regulatory kinase from Xenopus egg extracts",
+            "journal": "Science",
+            "pages": "1377-80",
+            "pubMedIdentifier": 8703070,
+            "volume": 273,
+            "year": 1996,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8703070",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 162964,
+            "displayName": "Plk1 promotes nuclear translocation of human Cdc25C during prophase",
+            "title": "Plk1 promotes nuclear translocation of human Cdc25C during prophase",
+            "journal": "EMBO Rep",
+            "pages": "341-8",
+            "pubMedIdentifier": 11897663,
+            "volume": 3,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11897663",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 162657,
+        "displayName": "Inactivation of Myt1 kinase",
+        "stId": "R-HSA-162657",
+        "stIdVersion": "R-HSA-162657.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Inactivation of Myt1 kinase"
+        ],
+        "releaseDate": "2005-04-11",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          156711
+        ],
+        "literatureReference": [
+          {
+            "dbId": 162982,
+            "displayName": "Identification of a consensus motif for Plk (Polo-like kinase) phosphorylation reveals Myt1 as a Plk1 substrate",
+            "title": "Identification of a consensus motif for Plk (Polo-like kinase) phosphorylation reveals Myt1 as a Plk1 substrate",
+            "journal": "J Biol Chem",
+            "pages": "25277-80",
+            "pubMedIdentifier": 12738781,
+            "volume": 278,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12738781",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 4088130,
+        "displayName": "PLK1 binds FOXM1",
+        "stId": "R-HSA-4088130",
+        "stIdVersion": "R-HSA-4088130.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "PLK1 binds FOXM1"
+        ],
+        "releaseDate": "2013-09-18",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          156711
+        ],
+        "literatureReference": [
+          4088046
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 4088134,
+        "displayName": "PLK1 phosphorylates FOXM1",
+        "stId": "R-HSA-4088134",
+        "stIdVersion": "R-HSA-4088134.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "PLK1 phosphorylates FOXM1"
+        ],
+        "releaseDate": "2013-09-18",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          156711
+        ],
+        "literatureReference": [
+          4088046
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 4088162,
+        "displayName": "FOXM1 binds CDC25A promoter",
+        "stId": "R-HSA-4088162",
+        "stIdVersion": "R-HSA-4088162.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "FOXM1 binds CDC25A promoter"
+        ],
+        "releaseDate": "2013-09-18",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          156711
+        ],
+        "literatureReference": [
+          {
+            "dbId": 4088151,
+            "displayName": "Novel interactions between FOXM1 and CDC25A regulate the cell cycle",
+            "title": "Novel interactions between FOXM1 and CDC25A regulate the cell cycle",
+            "journal": "PLoS ONE",
+            "pages": "e51277",
+            "pubMedIdentifier": 23240008,
+            "volume": 7,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23240008",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 4088152,
+        "displayName": "FOXM1 stimulates CDC25A transcription",
+        "stId": "R-HSA-4088152",
+        "stIdVersion": "R-HSA-4088152.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "FOXM1 stimulates CDC25A transcription"
+        ],
+        "releaseDate": "2013-09-18",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          156711
+        ],
+        "literatureReference": [
+          4088151
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 4088166,
+            "displayName": "Positive gene expression regulation by 'p-T611,S730,S739-FOXM1:EP300:CDC25A Gene [nucleoplasm]'",
+            "stId": "R-HSA-4088166",
+            "stIdVersion": "R-HSA-4088166.1",
+            "regulatedEntity": [
+              4088152
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 4088306,
+        "displayName": "FOXM1 binds PLK1 promoter",
+        "stId": "R-HSA-4088306",
+        "stIdVersion": "R-HSA-4088306.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "FOXM1 binds PLK1 promoter"
+        ],
+        "releaseDate": "2013-09-18",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          156711
+        ],
+        "literatureReference": [
+          4088315,
+          4088304
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 4088305,
+        "displayName": "FOXM1 stimulates PLK1 transcription",
+        "stId": "R-HSA-4088305",
+        "stIdVersion": "R-HSA-4088305.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "FOXM1 stimulates PLK1 transcription"
+        ],
+        "releaseDate": "2013-09-18",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          156711
+        ],
+        "literatureReference": [
+          4088046,
+          4088304
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 4088302,
+            "displayName": "Positive gene expression regulation by 'p-T611,S730,S739-FOXM1:MuvB:MYBL2:PLK1 Gene [nucleoplasm]'",
+            "stId": "R-HSA-4088302",
+            "stIdVersion": "R-HSA-4088302.1",
+            "regulatedEntity": [
+              4088305
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 4088307,
+        "displayName": "FOXM1 binds CCNB1 promoter",
+        "stId": "R-HSA-4088307",
+        "stIdVersion": "R-HSA-4088307.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "FOXM1 binds CCNB1 promoter"
+        ],
+        "releaseDate": "2013-09-18",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          156711
+        ],
+        "literatureReference": [
+          4088315,
+          4088304
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 4088298,
+        "displayName": "FOXM1 stimulates CCNB1 transcription",
+        "stId": "R-HSA-4088298",
+        "stIdVersion": "R-HSA-4088298.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "FOXM1 stimulates CCNB1 transcription"
+        ],
+        "releaseDate": "2013-09-18",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          156711
+        ],
+        "literatureReference": [
+          4088304,
+          4088417
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 4088312,
+            "displayName": "Positive gene expression regulation by 'p-T611,S730,S739-FOXM1:MuvB:MYBL2:CCNB1 Gene [nucleoplasm]'",
+            "stId": "R-HSA-4088312",
+            "stIdVersion": "R-HSA-4088312.1",
+            "regulatedEntity": [
+              4088298
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 4088309,
+        "displayName": "FOXM1 binds CCNB2 promoter",
+        "stId": "R-HSA-4088309",
+        "stIdVersion": "R-HSA-4088309.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "FOXM1 binds CCNB2 promoter"
+        ],
+        "releaseDate": "2013-09-18",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          156711
+        ],
+        "literatureReference": [
+          4088315
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 4088299,
+        "displayName": "FOXM1 stimulates CCNB2 transcription",
+        "stId": "R-HSA-4088299",
+        "stIdVersion": "R-HSA-4088299.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "FOXM1 stimulates CCNB2 transcription"
+        ],
+        "releaseDate": "2013-09-18",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          156711
+        ],
+        "literatureReference": [
+          4088315
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 4088296,
+            "displayName": "Positive gene expression regulation by 'p-T611,S730,S739-FOXM1:MuvB:MYBL2:CCNB2 Gene [nucleoplasm]'",
+            "stId": "R-HSA-4088296",
+            "stIdVersion": "R-HSA-4088296.1",
+            "regulatedEntity": [
+              4088299
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 4088439,
+        "displayName": "FOXM1 binds CENPF promoter",
+        "stId": "R-HSA-4088439",
+        "stIdVersion": "R-HSA-4088439.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "FOXM1 binds CENPF promoter"
+        ],
+        "releaseDate": "2013-09-18",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          156711
+        ],
+        "literatureReference": [
+          4088417
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 4088441,
+        "displayName": "FOXM1 stimulates CENPF transcription",
+        "stId": "R-HSA-4088441",
+        "stIdVersion": "R-HSA-4088441.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "FOXM1 stimulates CENPF transcription"
+        ],
+        "releaseDate": "2013-09-18",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          156711
+        ],
+        "literatureReference": [
+          4088417
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 4088445,
+            "displayName": "Positive gene expression regulation by 'p-T611,S730,S739-FOXM1:CENPF Gene [nucleoplasm]'",
+            "stId": "R-HSA-4088445",
+            "stIdVersion": "R-HSA-4088445.1",
+            "regulatedEntity": [
+              4088441
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": [
+    {
+      "dbId": 4088162,
+      "displayName": "FOXM1 binds CDC25A promoter",
+      "stId": "R-HSA-4088162",
+      "stIdVersion": "R-HSA-4088162.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "FOXM1 binds CDC25A promoter"
+      ],
+      "releaseDate": "2013-09-18",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 156711,
+          "displayName": "Polo-like kinase mediated events",
+          "stId": "R-HSA-156711",
+          "stIdVersion": "R-HSA-156711.4",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "Polo-like kinase mediated events"
+          ],
+          "releaseDate": "2005-04-11",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2018-09-30",
+          "hasEvent": [
+            {
+              "dbId": 156699,
+              "displayName": "Inactivation of Wee1 kinase",
+              "stId": "R-HSA-156699",
+              "stIdVersion": "R-HSA-156699.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Inactivation of Wee1 kinase"
+              ],
+              "releaseDate": "2004-10-27",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                156711
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 156678,
+              "displayName": "Activation of Cdc25C",
+              "stId": "R-HSA-156678",
+              "stIdVersion": "R-HSA-156678.7",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Activation of Cdc25C"
+              ],
+              "releaseDate": "2005-04-11",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                156711
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 162657,
+              "displayName": "Inactivation of Myt1 kinase",
+              "stId": "R-HSA-162657",
+              "stIdVersion": "R-HSA-162657.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Inactivation of Myt1 kinase"
+              ],
+              "releaseDate": "2005-04-11",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                156711
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 4088130,
+              "displayName": "PLK1 binds FOXM1",
+              "stId": "R-HSA-4088130",
+              "stIdVersion": "R-HSA-4088130.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "PLK1 binds FOXM1"
+              ],
+              "releaseDate": "2013-09-18",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                156711
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 4088134,
+              "displayName": "PLK1 phosphorylates FOXM1",
+              "stId": "R-HSA-4088134",
+              "stIdVersion": "R-HSA-4088134.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "PLK1 phosphorylates FOXM1"
+              ],
+              "releaseDate": "2013-09-18",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                156711
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            4088162,
+            {
+              "dbId": 4088152,
+              "displayName": "FOXM1 stimulates CDC25A transcription",
+              "stId": "R-HSA-4088152",
+              "stIdVersion": "R-HSA-4088152.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "FOXM1 stimulates CDC25A transcription"
+              ],
+              "releaseDate": "2013-09-18",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                156711
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 4088306,
+              "displayName": "FOXM1 binds PLK1 promoter",
+              "stId": "R-HSA-4088306",
+              "stIdVersion": "R-HSA-4088306.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "FOXM1 binds PLK1 promoter"
+              ],
+              "releaseDate": "2013-09-18",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                156711
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 4088305,
+              "displayName": "FOXM1 stimulates PLK1 transcription",
+              "stId": "R-HSA-4088305",
+              "stIdVersion": "R-HSA-4088305.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "FOXM1 stimulates PLK1 transcription"
+              ],
+              "releaseDate": "2013-09-18",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                156711
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 4088307,
+              "displayName": "FOXM1 binds CCNB1 promoter",
+              "stId": "R-HSA-4088307",
+              "stIdVersion": "R-HSA-4088307.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "FOXM1 binds CCNB1 promoter"
+              ],
+              "releaseDate": "2013-09-18",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                156711
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 4088298,
+              "displayName": "FOXM1 stimulates CCNB1 transcription",
+              "stId": "R-HSA-4088298",
+              "stIdVersion": "R-HSA-4088298.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "FOXM1 stimulates CCNB1 transcription"
+              ],
+              "releaseDate": "2013-09-18",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                156711
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 4088309,
+              "displayName": "FOXM1 binds CCNB2 promoter",
+              "stId": "R-HSA-4088309",
+              "stIdVersion": "R-HSA-4088309.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "FOXM1 binds CCNB2 promoter"
+              ],
+              "releaseDate": "2013-09-18",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                156711
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 4088299,
+              "displayName": "FOXM1 stimulates CCNB2 transcription",
+              "stId": "R-HSA-4088299",
+              "stIdVersion": "R-HSA-4088299.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "FOXM1 stimulates CCNB2 transcription"
+              ],
+              "releaseDate": "2013-09-18",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                156711
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 4088439,
+              "displayName": "FOXM1 binds CENPF promoter",
+              "stId": "R-HSA-4088439",
+              "stIdVersion": "R-HSA-4088439.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "FOXM1 binds CENPF promoter"
+              ],
+              "releaseDate": "2013-09-18",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                156711
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 4088441,
+              "displayName": "FOXM1 stimulates CENPF transcription",
+              "stId": "R-HSA-4088441",
+              "stIdVersion": "R-HSA-4088441.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "FOXM1 stimulates CENPF transcription"
+              ],
+              "releaseDate": "2013-09-18",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                156711
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    4088130,
+    156699,
+    4088134,
+    4088299,
+    4088298,
+    4088305,
+    4088307,
+    4088306,
+    4088309,
+    4088439,
+    4088441,
+    4088152,
+    156678,
+    162657
+  ]
+}

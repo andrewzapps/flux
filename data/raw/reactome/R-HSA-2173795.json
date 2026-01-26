@@ -1883,5 +1883,617 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 2106591,
+      "displayName": "WWTR1:SMAD stimulates transcription of SMAD7",
+      "stId": "R-HSA-2106591",
+      "stIdVersion": "R-HSA-2106591.7",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "WWTR1:SMAD stimulates transcription of SMAD7"
+      ],
+      "releaseDate": "2012-06-12",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 2173795,
+          "displayName": "Downregulation of SMAD2/3:SMAD4 transcriptional activity",
+          "stId": "R-HSA-2173795",
+          "stIdVersion": "R-HSA-2173795.6",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "Downregulation of SMAD2/3:SMAD4 transcriptional activity"
+          ],
+          "releaseDate": "2012-06-12",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2022-06-09",
+          "hasEvent": [
+            {
+              "dbId": 173481,
+              "displayName": "SKI/SKIL binds SMAD complex, suppressing TGF-beta signaling",
+              "stId": "R-HSA-173481",
+              "stIdVersion": "R-HSA-173481.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SKI/SKIL binds SMAD complex, suppressing TGF-beta signaling"
+              ],
+              "releaseDate": "2006-04-24",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                2173795
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 2186741,
+              "displayName": "SMAD2/3 activation induces binding of RNF111/SMURF2 to SKI/SKIL",
+              "stId": "R-HSA-2186741",
+              "stIdVersion": "R-HSA-2186741.4",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "SMAD2/3 activation induces binding of RNF111/SMURF2 to SKI/SKIL"
+              ],
+              "releaseDate": "2012-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                2173795
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 2186747,
+              "displayName": "Ubiquitination of SKI/SKIL by RNF111/SMURF2",
+              "stId": "R-HSA-2186747",
+              "stIdVersion": "R-HSA-2186747.3",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "Ubiquitination of SKI/SKIL by RNF111/SMURF2"
+              ],
+              "releaseDate": "2012-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                2173795
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 2186767,
+              "displayName": "Degradation of ubiquitinated SKI/SKIL",
+              "stId": "R-HSA-2186767",
+              "stIdVersion": "R-HSA-2186767.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Degradation of ubiquitinated SKI/SKIL"
+              ],
+              "releaseDate": "2012-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                2173795
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 870538,
+              "displayName": "TRIM33 (Ectodermin) binds SMAD heterotrimer in the nucleus",
+              "stId": "R-HSA-870538",
+              "stIdVersion": "R-HSA-870538.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "TRIM33 (Ectodermin) binds SMAD heterotrimer in the nucleus"
+              ],
+              "releaseDate": "2012-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                2173795
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 870449,
+              "displayName": "TRIM33 monoubiquitinates SMAD4",
+              "stId": "R-HSA-870449",
+              "stIdVersion": "R-HSA-870449.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "TRIM33 monoubiquitinates SMAD4"
+              ],
+              "releaseDate": "2012-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                2173795
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 870477,
+              "displayName": "Ubiquitinated SMAD4 translocates from the nucleus to the cytosol",
+              "stId": "R-HSA-870477",
+              "stIdVersion": "R-HSA-870477.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Ubiquitinated SMAD4 translocates from the nucleus to the cytosol"
+              ],
+              "releaseDate": "2012-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                2173795
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 870479,
+              "displayName": "USP9X (FAM) binds to ubiquitinated SMAD4",
+              "stId": "R-HSA-870479",
+              "stIdVersion": "R-HSA-870479.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "USP9X (FAM) binds to ubiquitinated SMAD4"
+              ],
+              "releaseDate": "2012-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                2173795
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 870437,
+              "displayName": "USP9X (FAM) deubiquitinates SMAD4",
+              "stId": "R-HSA-870437",
+              "stIdVersion": "R-HSA-870437.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "USP9X (FAM) deubiquitinates SMAD4"
+              ],
+              "releaseDate": "2012-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                2173795
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 2176491,
+              "displayName": "NEDD4L binds phosphorylated linker region of SMAD2/3",
+              "stId": "R-HSA-2176491",
+              "stIdVersion": "R-HSA-2176491.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "NEDD4L binds phosphorylated linker region of SMAD2/3"
+              ],
+              "releaseDate": "2012-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                2173795
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 2176502,
+              "displayName": "NEDD4L ubiquitinates SMAD2/3",
+              "stId": "R-HSA-2176502",
+              "stIdVersion": "R-HSA-2176502.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "NEDD4L ubiquitinates SMAD2/3"
+              ],
+              "releaseDate": "2012-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                2173795
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 2176503,
+              "displayName": "Degradation of SMAD2/3:SMAD4 complex",
+              "stId": "R-HSA-2176503",
+              "stIdVersion": "R-HSA-2176503.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Degradation of SMAD2/3:SMAD4 complex"
+              ],
+              "releaseDate": "2012-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                2173795
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 2179274,
+              "displayName": "SMURF2 binds SMAD3 phosphorylated in the linker region",
+              "stId": "R-HSA-2179274",
+              "stIdVersion": "R-HSA-2179274.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SMURF2 binds SMAD3 phosphorylated in the linker region"
+              ],
+              "releaseDate": "2012-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                2173795
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 2179276,
+              "displayName": "SMURF2 monoubiquitinates SMAD3",
+              "stId": "R-HSA-2179276",
+              "stIdVersion": "R-HSA-2179276.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SMURF2 monoubiquitinates SMAD3"
+              ],
+              "releaseDate": "2012-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                2173795
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9736970,
+              "displayName": "WWTR1:p-2S-SMAD2,3:SMAD4 binds SMAD7 gene promoter",
+              "stId": "R-HSA-9736970",
+              "stIdVersion": "R-HSA-9736970.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "WWTR1:p-2S-SMAD2,3:SMAD4 binds SMAD7 gene promoter"
+              ],
+              "releaseDate": "2012-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                2173795
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            2106591,
+            {
+              "dbId": 9730967,
+              "displayName": "STAT1 stimulates SMAD7 gene transcription",
+              "stId": "R-HSA-9730967",
+              "stIdVersion": "R-HSA-9730967.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "STAT1 stimulates SMAD7 gene transcription"
+              ],
+              "releaseDate": "2022-06-09",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                2173795
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 5252001,
+              "displayName": "ATP1B4 binds SNW1",
+              "stId": "R-HSA-5252001",
+              "stIdVersion": "R-HSA-5252001.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "ATP1B4 binds SNW1"
+              ],
+              "releaseDate": "2015-03-19",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                2173795
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 2186607,
+              "displayName": "TGIF recruits HDAC1 to SMAD2/3:SMAD4 heterotrimer",
+              "stId": "R-HSA-2186607",
+              "stIdVersion": "R-HSA-2186607.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "TGIF recruits HDAC1 to SMAD2/3:SMAD4 heterotrimer"
+              ],
+              "releaseDate": "2012-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                2173795
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9736966,
+              "displayName": "SMAD7 binds SERPINE1 gene promoter",
+              "stId": "R-HSA-9736966",
+              "stIdVersion": "R-HSA-9736966.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SMAD7 binds SERPINE1 gene promoter"
+              ],
+              "releaseDate": "2012-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                2173795
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 2187330,
+              "displayName": "PARP1 binds SMAD2/3:SMAD4 heterotrimer",
+              "stId": "R-HSA-2187330",
+              "stIdVersion": "R-HSA-2187330.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "PARP1 binds SMAD2/3:SMAD4 heterotrimer"
+              ],
+              "releaseDate": "2012-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                2173795
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 2187325,
+              "displayName": "PARP1 ADP-ribosylates SMAD3 and SMAD4",
+              "stId": "R-HSA-2187325",
+              "stIdVersion": "R-HSA-2187325.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "PARP1 ADP-ribosylates SMAD3 and SMAD4"
+              ],
+              "releaseDate": "2012-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                2173795
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 2187388,
+              "displayName": "PPM1A protein phosphatase binds phosphorylated SMAD2/3",
+              "stId": "R-HSA-2187388",
+              "stIdVersion": "R-HSA-2187388.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "PPM1A protein phosphatase binds phosphorylated SMAD2/3"
+              ],
+              "releaseDate": "2012-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                2173795
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 209055,
+              "displayName": "PPM1A dephosphorylates nuclear SMAD2/3",
+              "stId": "R-HSA-209055",
+              "stIdVersion": "R-HSA-209055.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "PPM1A dephosphorylates nuclear SMAD2/3"
+              ],
+              "releaseDate": "2012-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                2173795
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 2187395,
+              "displayName": "Dephosphorylated SMAD2/3 translocates to the cytosol",
+              "stId": "R-HSA-2187395",
+              "stIdVersion": "R-HSA-2187395.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Dephosphorylated SMAD2/3 translocates to the cytosol"
+              ],
+              "releaseDate": "2012-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                2173795
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 173545,
+              "displayName": "Ubiquitin-dependent degradation of the SMAD complex terminates TGF-beta signaling",
+              "stId": "R-HSA-173545",
+              "stIdVersion": "R-HSA-173545.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Ubiquitin-dependent degradation of the SMAD complex terminates TGF-beta signaling"
+              ],
+              "releaseDate": "2006-04-24",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                2173795
+              ],
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9731111,
+              "displayName": "MAPK1 and MAPK3 phosphorylate SMAD2 and SMAD3",
+              "stId": "R-HSA-9731111",
+              "stIdVersion": "R-HSA-9731111.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "MAPK1 and MAPK3 phosphorylate SMAD2 and SMAD3"
+              ],
+              "releaseDate": "2022-06-09",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                2173795
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    870449,
+    9731111,
+    5252001,
+    2186767,
+    2179276,
+    173545,
+    2179274,
+    173481,
+    870437,
+    2187330,
+    2187395,
+    9736970,
+    2187388,
+    209055,
+    2187325,
+    2186747,
+    2176502,
+    2176503,
+    2186741,
+    9736966,
+    2186607,
+    2176491,
+    870538,
+    9730967,
+    870479,
+    870477
+  ]
 }

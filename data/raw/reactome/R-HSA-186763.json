@@ -1501,5 +1501,364 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 186780,
+      "displayName": "PI3-kinase binds to the active receptor",
+      "stId": "R-HSA-186780",
+      "stIdVersion": "R-HSA-186780.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "PI3-kinase binds to the active receptor"
+      ],
+      "releaseDate": "2009-04-01",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 186763,
+          "displayName": "Downstream signal transduction",
+          "stId": "R-HSA-186763",
+          "stIdVersion": "R-HSA-186763.4",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "Downstream signal transduction"
+          ],
+          "releaseDate": "2009-04-01",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2022-04-07",
+          "hasEvent": [
+            186780,
+            {
+              "dbId": 186800,
+              "displayName": "PI3K catalyses the phosphorylation of PIP2 to PIP3",
+              "stId": "R-HSA-186800",
+              "stIdVersion": "R-HSA-186800.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "PI3K catalyses the phosphorylation of PIP2 to PIP3"
+              ],
+              "releaseDate": "2009-04-01",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                186763
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 186765,
+              "displayName": "PLC-gamma binds to the active receptor",
+              "stId": "R-HSA-186765",
+              "stIdVersion": "R-HSA-186765.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "PLC-gamma binds to the active receptor"
+              ],
+              "releaseDate": "2009-04-01",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                186763
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 1524186,
+              "displayName": "Phosphorylation of PLCgamma by PDGFR",
+              "stId": "R-HSA-1524186",
+              "stIdVersion": "R-HSA-1524186.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Phosphorylation of PLCgamma by PDGFR"
+              ],
+              "releaseDate": "2011-09-20",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                186763
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 1524182,
+              "displayName": "Activated PLC gamma dissociates from the PDGF receptor",
+              "stId": "R-HSA-1524182",
+              "stIdVersion": "R-HSA-1524182.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Activated PLC gamma dissociates from the PDGF receptor"
+              ],
+              "releaseDate": "2011-09-20",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                186763
+              ],
+              "isChimeric": false,
+              "category": "dissociation",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 186819,
+              "displayName": "SH2 domain of Src binds to the active receptor",
+              "stId": "R-HSA-186819",
+              "stIdVersion": "R-HSA-186819.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SH2 domain of Src binds to the active receptor"
+              ],
+              "releaseDate": "2009-04-01",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                186763
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 380780,
+              "displayName": "Activation of Src",
+              "stId": "R-HSA-380780",
+              "stIdVersion": "R-HSA-380780.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Activation of Src"
+              ],
+              "releaseDate": "2009-04-01",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                186763
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 186778,
+              "displayName": "SHP2 binds to the active receptor",
+              "stId": "R-HSA-186778",
+              "stIdVersion": "R-HSA-186778.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SHP2 binds to the active receptor"
+              ],
+              "releaseDate": "2009-04-01",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                186763
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 186798,
+              "displayName": "GAP binds to PDGF-beta receptors only",
+              "stId": "R-HSA-186798",
+              "stIdVersion": "R-HSA-186798.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "GAP binds to PDGF-beta receptors only"
+              ],
+              "releaseDate": "2009-04-01",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                186763
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 186826,
+              "displayName": "GRB2:SOS1 complex binds to the active receptor",
+              "stId": "R-HSA-186826",
+              "stIdVersion": "R-HSA-186826.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "GRB2:SOS1 complex binds to the active receptor"
+              ],
+              "releaseDate": "2009-04-01",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                186763
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 186834,
+              "displayName": "SOS-mediated nucleotide exchange on RAS (PDGF receptor:GRB2:SOS)",
+              "stId": "R-HSA-186834",
+              "stIdVersion": "R-HSA-186834.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SOS-mediated nucleotide exchange on RAS (PDGF receptor:GRB2:SOS)"
+              ],
+              "releaseDate": "2009-04-01",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                186763
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 380782,
+              "displayName": "STAT binds to the active receptor",
+              "stId": "R-HSA-380782",
+              "stIdVersion": "R-HSA-380782.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "STAT binds to the active receptor"
+              ],
+              "releaseDate": "2009-04-01",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                186763
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 382056,
+              "displayName": "Crk binds to the active PDGF receptor",
+              "stId": "R-HSA-382056",
+              "stIdVersion": "R-HSA-382056.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Crk binds to the active PDGF receptor"
+              ],
+              "releaseDate": "2009-04-01",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                186763
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 382052,
+              "displayName": "p130Cas and C3G bind PDGFR bound Crk",
+              "stId": "R-HSA-382052",
+              "stIdVersion": "R-HSA-382052.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "p130Cas and C3G bind PDGFR bound Crk"
+              ],
+              "releaseDate": "2009-04-01",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                186763
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 382058,
+              "displayName": "Nck binds to the active PDGF receptor",
+              "stId": "R-HSA-382058",
+              "stIdVersion": "R-HSA-382058.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Nck binds to the active PDGF receptor"
+              ],
+              "releaseDate": "2009-04-01",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                186763
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 382055,
+              "displayName": "Grb7 binds to the active PDGF receptor",
+              "stId": "R-HSA-382055",
+              "stIdVersion": "R-HSA-382055.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Grb7 binds to the active PDGF receptor"
+              ],
+              "releaseDate": "2009-04-01",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                186763
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    186778,
+    186800,
+    186834,
+    382058,
+    186765,
+    382056,
+    1524186,
+    186798,
+    380782,
+    380780,
+    186826,
+    382055,
+    382052,
+    186819,
+    1524182
+  ]
 }

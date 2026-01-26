@@ -836,5 +836,110 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 195283,
+      "displayName": "Phosphorylation of phospho- (Ser45, Thr41) beta-catenin  at Ser37 by GSK-3",
+      "stId": "R-HSA-195283",
+      "stIdVersion": "R-HSA-195283.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Phosphorylation of phospho- (Ser45, Thr41) beta-catenin  at Ser37 by GSK-3"
+      ],
+      "releaseDate": "2007-05-15",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 196299,
+          "displayName": "Beta-catenin phosphorylation cascade",
+          "stId": "R-HSA-196299",
+          "stIdVersion": "R-HSA-196299.3",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "Beta-catenin phosphorylation cascade"
+          ],
+          "releaseDate": "2007-05-15",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2016-12-21",
+          "hasEvent": [
+            {
+              "dbId": 195318,
+              "displayName": "Phosphorylation of beta-catenin at Ser45 by CK1 alpha",
+              "stId": "R-HSA-195318",
+              "stIdVersion": "R-HSA-195318.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Phosphorylation of beta-catenin at Ser45 by CK1 alpha"
+              ],
+              "releaseDate": "2007-05-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                196299
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 195287,
+              "displayName": "Phosphorylation of phospho-(Ser45 ) at Thr 41 by GSK-3",
+              "stId": "R-HSA-195287",
+              "stIdVersion": "R-HSA-195287.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Phosphorylation of phospho-(Ser45 ) at Thr 41 by GSK-3"
+              ],
+              "releaseDate": "2007-05-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                196299
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            195283,
+            {
+              "dbId": 195300,
+              "displayName": "Phosphorylation of phospho-(Ser45,Thr41,Ser37) at Ser33 by GSK-3",
+              "stId": "R-HSA-195300",
+              "stIdVersion": "R-HSA-195300.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Phosphorylation of phospho-(Ser45,Thr41,Ser37) at Ser33 by GSK-3"
+              ],
+              "releaseDate": "2007-05-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                196299
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    195318,
+    195287,
+    195300
+  ]
 }

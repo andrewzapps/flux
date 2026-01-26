@@ -841,5 +841,379 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 192823,
+      "displayName": "Viral mRNA Translation",
+      "stId": "R-HSA-192823",
+      "stIdVersion": "R-HSA-192823.6",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "Viral mRNA Translation"
+      ],
+      "releaseDate": "2007-02-28",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 168273,
+          "displayName": "Influenza Viral RNA Transcription and Replication",
+          "stId": "R-HSA-168273",
+          "stIdVersion": "R-HSA-168273.5",
+          "isInDisease": true,
+          "isInferred": false,
+          "maxDepth": 3,
+          "name": [
+            "Influenza Viral RNA Transcription and Replication"
+          ],
+          "releaseDate": "2006-01-23",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2021-12-08",
+          "hasEvent": [
+            {
+              "dbId": 192905,
+              "displayName": "vRNP Assembly",
+              "stId": "R-HSA-192905",
+              "stIdVersion": "R-HSA-192905.5",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "vRNP Assembly"
+              ],
+              "releaseDate": "2007-02-28",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                168273
+              ],
+              "hasDiagram": false,
+              "hasEHLD": false,
+              "lastUpdatedDate": "2007-05-15",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            },
+            {
+              "dbId": 168325,
+              "displayName": "Viral Messenger RNA Synthesis",
+              "stId": "R-HSA-168325",
+              "stIdVersion": "R-HSA-168325.6",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "Viral Messenger RNA Synthesis"
+              ],
+              "releaseDate": "2005-04-11",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                168273
+              ],
+              "hasDiagram": false,
+              "hasEHLD": false,
+              "lastUpdatedDate": "2021-12-08",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            },
+            {
+              "dbId": 192869,
+              "displayName": "cRNA Synthesis",
+              "stId": "R-HSA-192869",
+              "stIdVersion": "R-HSA-192869.5",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "cRNA Synthesis"
+              ],
+              "releaseDate": "2007-02-28",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                168273
+              ],
+              "hasDiagram": false,
+              "hasEHLD": false,
+              "lastUpdatedDate": "2021-12-08",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            },
+            {
+              "dbId": 192814,
+              "displayName": "vRNA Synthesis",
+              "stId": "R-HSA-192814",
+              "stIdVersion": "R-HSA-192814.5",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "vRNA Synthesis"
+              ],
+              "releaseDate": "2007-02-28",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                168273
+              ],
+              "hasDiagram": false,
+              "hasEHLD": false,
+              "lastUpdatedDate": "2021-12-08",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            },
+            192823
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2012-06-30",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 192704,
+      "displayName": "Synthesis of PB1-F2",
+      "stId": "R-HSA-192704",
+      "stIdVersion": "R-HSA-192704.4",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Synthesis of PB1-F2"
+      ],
+      "releaseDate": "2006-01-23",
+      "speciesName": "Homo sapiens",
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 192841,
+      "displayName": "Viral Protein Synthesis",
+      "stId": "R-HSA-192841",
+      "stIdVersion": "R-HSA-192841.5",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Viral Protein Synthesis"
+      ],
+      "releaseDate": "2007-02-28",
+      "speciesName": "Homo sapiens",
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    168325,
+    {
+      "dbId": 192627,
+      "displayName": "Viral mRNA Export",
+      "stId": "R-HSA-192627",
+      "stIdVersion": "R-HSA-192627.4",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Viral mRNA Export"
+      ],
+      "releaseDate": "2006-01-23",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 168326,
+      "displayName": "Assembly of an Active Transcription Complex",
+      "stId": "R-HSA-168326",
+      "stIdVersion": "R-HSA-168326.5",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Assembly of an Active Transcription Complex"
+      ],
+      "releaseDate": "2006-01-23",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 168280,
+      "displayName": "Priming and Initiation of Transcription",
+      "stId": "R-HSA-168280",
+      "stIdVersion": "R-HSA-168280.4",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Priming and Initiation of Transcription"
+      ],
+      "releaseDate": "2005-06-13",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 168301,
+      "displayName": "Elongation, Polyadenylation and Termination",
+      "stId": "R-HSA-168301",
+      "stIdVersion": "R-HSA-168301.6",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Elongation, Polyadenylation and Termination"
+      ],
+      "releaseDate": "2005-06-13",
+      "speciesName": "Homo sapiens",
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 192781,
+      "displayName": "Viral mRNA Splicing (M, NS segments)",
+      "stId": "R-HSA-192781",
+      "stIdVersion": "R-HSA-192781.4",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Viral mRNA Splicing (M, NS segments)"
+      ],
+      "releaseDate": "2006-01-23",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 192925,
+      "displayName": "Export of Spliced Viral mRNA",
+      "stId": "R-HSA-192925",
+      "stIdVersion": "R-HSA-192925.5",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Export of Spliced Viral mRNA"
+      ],
+      "releaseDate": "2007-02-28",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    192869,
+    {
+      "dbId": 192832,
+      "displayName": "Initiation of cRNA Synthesis",
+      "stId": "R-HSA-192832",
+      "stIdVersion": "R-HSA-192832.6",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Initiation of cRNA Synthesis"
+      ],
+      "releaseDate": "2005-09-26",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 192624,
+      "displayName": "cRNA Extension",
+      "stId": "R-HSA-192624",
+      "stIdVersion": "R-HSA-192624.6",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "cRNA Extension"
+      ],
+      "releaseDate": "2005-09-26",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    192905,
+    {
+      "dbId": 192912,
+      "displayName": "NP binds vRNA",
+      "stId": "R-HSA-192912",
+      "stIdVersion": "R-HSA-192912.5",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "NP binds vRNA"
+      ],
+      "releaseDate": "2005-09-26",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 192830,
+      "displayName": "Viral Polymerase Assembly",
+      "stId": "R-HSA-192830",
+      "stIdVersion": "R-HSA-192830.5",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Viral Polymerase Assembly"
+      ],
+      "releaseDate": "2007-02-28",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    192814,
+    {
+      "dbId": 192851,
+      "displayName": "vRNA Extension",
+      "stId": "R-HSA-192851",
+      "stIdVersion": "R-HSA-192851.6",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "vRNA Extension"
+      ],
+      "releaseDate": "2007-02-28",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 192916,
+      "displayName": "Initiation of vRNA Synthesis",
+      "stId": "R-HSA-192916",
+      "stIdVersion": "R-HSA-192916.6",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Initiation of vRNA Synthesis"
+      ],
+      "releaseDate": "2005-09-26",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    }
+  ]
 }

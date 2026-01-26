@@ -989,5 +989,236 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 69416,
+      "displayName": "Dimerization of procaspase-8",
+      "stId": "R-HSA-69416",
+      "stIdVersion": "R-HSA-69416.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "Dimerization of procaspase-8"
+      ],
+      "releaseDate": "2004-10-27",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 140534,
+          "displayName": "Caspase activation via Death Receptors in the presence of ligand",
+          "stId": "R-HSA-140534",
+          "stIdVersion": "R-HSA-140534.8",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 3,
+          "name": [
+            "Caspase activation via Death Receptors in the presence of ligand",
+            "Ligand-dependent caspase activation"
+          ],
+          "releaseDate": "2004-10-27",
+          "speciesName": "Homo sapiens",
+          "doi": "10.3180/REACT_1503.5",
+          "hasDiagram": true,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2022-12-07",
+          "hasEvent": [
+            69416,
+            {
+              "dbId": 139952,
+              "displayName": "Caspase-8 processing in the DISC",
+              "stId": "R-HSA-139952",
+              "stIdVersion": "R-HSA-139952.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Caspase-8 processing in the DISC"
+              ],
+              "releaseDate": "2004-10-27",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                140534
+              ],
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 2562564,
+              "displayName": "Caspase-8 processing within TLR4 complex",
+              "stId": "R-HSA-2562564",
+              "stIdVersion": "R-HSA-2562564.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Caspase-8 processing within TLR4 complex"
+              ],
+              "releaseDate": "2012-12-04",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                140534
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 3371378,
+              "displayName": "Regulation by c-FLIP",
+              "stId": "R-HSA-3371378",
+              "stIdVersion": "R-HSA-3371378.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "Regulation by c-FLIP"
+              ],
+              "releaseDate": "2013-06-11",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                140534
+              ],
+              "hasDiagram": false,
+              "hasEHLD": false,
+              "lastUpdatedDate": "2022-12-07",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2014-12-08",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 141159,
+      "displayName": "TNF-mediated dimerization of procaspase-8",
+      "stId": "R-HSA-141159",
+      "stIdVersion": "R-HSA-141159.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "TNF-mediated dimerization of procaspase-8"
+      ],
+      "releaseDate": "2004-10-27",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 141156,
+      "displayName": "TRAIL-mediated dimerization of procaspase-8",
+      "stId": "R-HSA-141156",
+      "stIdVersion": "R-HSA-141156.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "TRAIL-mediated dimerization of procaspase-8"
+      ],
+      "releaseDate": "2004-10-27",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 73945,
+      "displayName": "FAS-mediated dimerization of procaspase-8",
+      "stId": "R-HSA-73945",
+      "stIdVersion": "R-HSA-73945.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "FAS-mediated dimerization of procaspase-8"
+      ],
+      "releaseDate": "2004-10-27",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    2562564,
+    139952,
+    3371378,
+    {
+      "dbId": 3371360,
+      "displayName": "FLIP(L) and procaspase-8 form heterodimer in TNF signaling",
+      "stId": "R-HSA-3371360",
+      "stIdVersion": "R-HSA-3371360.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "FLIP(L) and procaspase-8 form heterodimer in TNF signaling"
+      ],
+      "releaseDate": "2013-06-11",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 3465459,
+      "displayName": "FLIP(L) and procaspase-8 form heterodimer in FasL/CD95 signaling",
+      "stId": "R-HSA-3465459",
+      "stIdVersion": "R-HSA-3465459.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "FLIP(L) and procaspase-8 form heterodimer in FasL/CD95 signaling"
+      ],
+      "releaseDate": "2013-06-11",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 3371359,
+      "displayName": "FLIP(L) and procaspase-8 form heterodimer in TRAIL signaling",
+      "stId": "R-HSA-3371359",
+      "stIdVersion": "R-HSA-3371359.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "FLIP(L) and procaspase-8 form heterodimer in TRAIL signaling"
+      ],
+      "releaseDate": "2013-06-11",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 3465448,
+      "displayName": "Caspase-8 and FLIP(L) processing at DISC",
+      "stId": "R-HSA-3465448",
+      "stIdVersion": "R-HSA-3465448.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Caspase-8 and FLIP(L) processing at DISC"
+      ],
+      "releaseDate": "2013-06-11",
+      "speciesName": "Homo sapiens",
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    }
+  ]
 }

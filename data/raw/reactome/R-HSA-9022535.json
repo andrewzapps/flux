@@ -1120,5 +1120,47 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 9005561,
+      "displayName": "Active PKA, CaMK IV do not phosphorylate MECP2 mutants R306C,(R306H) at T308",
+      "stId": "R-HSA-9005561",
+      "stIdVersion": "R-HSA-9005561.3",
+      "isInDisease": true,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Active PKA, CaMK IV do not phosphorylate MECP2 mutants R306C,(R306H) at T308"
+      ],
+      "releaseDate": "2018-09-12",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 9022535,
+          "displayName": "Loss of phosphorylation of MECP2 at T308",
+          "stId": "R-HSA-9022535",
+          "stIdVersion": "R-HSA-9022535.2",
+          "isInDisease": true,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "Loss of phosphorylation of MECP2 at T308"
+          ],
+          "releaseDate": "2018-09-12",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": true,
+          "hasEHLD": false,
+          "hasEvent": [
+            9005561
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "FailedReaction"
+    }
+  ]
 }

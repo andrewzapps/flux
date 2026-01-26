@@ -1,0 +1,825 @@
+{
+  "pathway_id": "R-HSA-9623433",
+  "details": {
+    "dbId": 9623433,
+    "displayName": "NR1H2 & NR1H3 regulate gene expression to control bile acid homeostasis",
+    "stId": "R-HSA-9623433",
+    "stIdVersion": "R-HSA-9623433.2",
+    "created": {
+      "dbId": 9623432,
+      "displayName": "Shamovsky, Veronica, 2018-10-04",
+      "dateTime": "2018-10-04 19:59:26",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 10804804,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 03:56:12",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "NR1H2 & NR1H3 regulate gene expression to control bile acid homeostasis",
+      "LXRs regulate gene expression to control bile acid homeostasis"
+    ],
+    "releaseDate": "2019-09-10",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 9035107,
+        "displayName": "Shamovsky, Veronica, 2018-01-18",
+        "dateTime": "2018-01-19 03:46:51",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 9657765,
+        "displayName": "Shamovsky, Veronica, 2019-08-09",
+        "dateTime": "2019-08-09 08:55:51",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 9024446,
+        "displayName": "NR1H2 and NR1H3-mediated signaling",
+        "stId": "R-HSA-9024446",
+        "stIdVersion": "R-HSA-9024446.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "NR1H2 and NR1H3-mediated signaling",
+          "LXR-mediated signaling"
+        ],
+        "releaseDate": "2019-09-10",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 9024340,
+            "displayName": "Liver X receptor biology and pharmacology: new pathways, challenges and opportunities",
+            "title": "Liver X receptor biology and pharmacology: new pathways, challenges and opportunities",
+            "journal": "Trends Pharmacol. Sci.",
+            "pages": "394-404",
+            "pubMedIdentifier": 22541735,
+            "volume": 33,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22541735",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9029532,
+            "displayName": "Liver X receptors (LXRs). Part I: structure, function, regulation of activity, and role in lipid metabolism",
+            "title": "Liver X receptors (LXRs). Part I: structure, function, regulation of activity, and role in lipid metabolism",
+            "journal": "Postepy Hig Med Dosw (Online)",
+            "pages": "736-59",
+            "pubMedIdentifier": 18063918,
+            "volume": 61,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18063918",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/R-HSA-9024446.1",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "hasEvent": [
+          9623433
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "literatureReference": [
+      {
+        "dbId": 9024438,
+        "displayName": "The liver X-receptor alpha controls hepatic expression of the human bile acid-glucuronidating UGT1A3 enzyme in human cells and transgenic mice",
+        "title": "The liver X-receptor alpha controls hepatic expression of the human bile acid-glucuronidating UGT1A3 enzyme in human cells and transgenic mice",
+        "journal": "Hepatology",
+        "pages": "368-78",
+        "pubMedIdentifier": 16871576,
+        "volume": 44,
+        "year": 2006,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/16871576",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 9024460,
+        "displayName": "FXRE can function as an LXRE in the promoter of human ileal bile acid-binding protein (I-BABP) gene",
+        "title": "FXRE can function as an LXRE in the promoter of human ileal bile acid-binding protein (I-BABP) gene",
+        "journal": "FEBS Lett.",
+        "pages": "299-303",
+        "pubMedIdentifier": 14572640,
+        "volume": 553,
+        "year": 2003,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/14572640",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10888161,
+        "displayName": "NR1H2 & NR1H3 regulate gene expression to control bile acid homeostasis",
+        "stId": "R-DME-9623433",
+        "stIdVersion": "R-DME-9623433.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "NR1H2 & NR1H3 regulate gene expression to control bile acid homeostasis",
+          "LXRs regulate gene expression to control bile acid homeostasis"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          9623433
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10627259,
+        "displayName": "NR1H2 & NR1H3 regulate gene expression to control bile acid homeostasis",
+        "stId": "R-DRE-9623433",
+        "stIdVersion": "R-DRE-9623433.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "NR1H2 & NR1H3 regulate gene expression to control bile acid homeostasis",
+          "LXRs regulate gene expression to control bile acid homeostasis"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          9623433
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10536110,
+        "displayName": "NR1H2 & NR1H3 regulate gene expression to control bile acid homeostasis",
+        "stId": "R-SSC-9623433",
+        "stIdVersion": "R-SSC-9623433.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "NR1H2 & NR1H3 regulate gene expression to control bile acid homeostasis",
+          "LXRs regulate gene expression to control bile acid homeostasis"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          9623433
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10424051,
+        "displayName": "NR1H2 & NR1H3 regulate gene expression to control bile acid homeostasis",
+        "stId": "R-BTA-9623433",
+        "stIdVersion": "R-BTA-9623433.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "NR1H2 & NR1H3 regulate gene expression to control bile acid homeostasis",
+          "LXRs regulate gene expression to control bile acid homeostasis"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          9623433
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10310548,
+        "displayName": "NR1H2 & NR1H3 regulate gene expression to control bile acid homeostasis",
+        "stId": "R-CFA-9623433",
+        "stIdVersion": "R-CFA-9623433.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "NR1H2 & NR1H3 regulate gene expression to control bile acid homeostasis",
+          "LXRs regulate gene expression to control bile acid homeostasis"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          9623433
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10204639,
+        "displayName": "NR1H2 & NR1H3 regulate gene expression to control bile acid homeostasis",
+        "stId": "R-RNO-9623433",
+        "stIdVersion": "R-RNO-9623433.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "NR1H2 & NR1H3 regulate gene expression to control bile acid homeostasis",
+          "LXRs regulate gene expression to control bile acid homeostasis"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          9623433
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10089243,
+        "displayName": "NR1H2 & NR1H3 regulate gene expression to control bile acid homeostasis",
+        "stId": "R-MMU-9623433",
+        "stIdVersion": "R-MMU-9623433.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "NR1H2 & NR1H3 regulate gene expression to control bile acid homeostasis",
+          "LXRs regulate gene expression to control bile acid homeostasis"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          9623433
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 9633727,
+        "displayName": "D'Eustachio, Peter, 2018-12-29",
+        "dateTime": "2018-12-29 22:52:55",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 9657850,
+        "displayName": "Cummins, Carolyn L, Repa, Joyce J, 2019-08-09",
+        "dateTime": "2019-08-09 08:40:25",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 9623896,
+        "displayName": "Liver X receptors NR1H3 (LXR alpha) and NR1H2 (LXR beta) are...",
+        "text": "Liver X receptors NR1H3 (LXR alpha) and NR1H2 (LXR beta) are sterol-responsive transcription factors that become activated upon the engagement with their cognate oxysterol ligands. Besides inducing a genetic program aimed to reduce the cellular sterol load, ligand-activated NR1H2 & NR1H3 also modulate the expression and activity of genes controlling bile acid synthesis, transport and metabolism such as bile acid-glucuronidating enzyme UGT1A3 which converts hydrophobic bile acids into polar metabolites that can be excreted in the urine (Verreault M et al. 2006). ",
+        "literatureReference": [
+          9024438
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "hasEvent": [
+      {
+        "dbId": 9029517,
+        "displayName": "Oxysterol binds to the UGT1A3 gene:NR1H2,3:RXR:NCOR complex",
+        "stId": "R-HSA-9029517",
+        "stIdVersion": "R-HSA-9029517.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Oxysterol binds to the UGT1A3 gene:NR1H2,3:RXR:NCOR complex",
+          "Oxysterol binds to the UGT1A3 gene:LXR:RXR:NCOR complex"
+        ],
+        "releaseDate": "2019-09-10",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9623433
+        ],
+        "literatureReference": [
+          9024438
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9029566,
+        "displayName": "Co-repressor complex dissociates from the transcription unit of the UGT1A3 gene ",
+        "stId": "R-HSA-9029566",
+        "stIdVersion": "R-HSA-9029566.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Co-repressor complex dissociates from the transcription unit of the UGT1A3 gene "
+        ],
+        "releaseDate": "2019-09-10",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9623433
+        ],
+        "literatureReference": [
+          9024438,
+          9024340
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "dissociation",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9029580,
+        "displayName": "NCOA1 binds the UGT1A3 gene:NR1H2,3:RXR:NR1H2,3 ligand complex",
+        "stId": "R-HSA-9029580",
+        "stIdVersion": "R-HSA-9029580.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "NCOA1 binds the UGT1A3 gene:NR1H2,3:RXR:NR1H2,3 ligand complex",
+          "NCOA1 binds the UGT1A3 gene:LXR:RXR:LXR ligand complex"
+        ],
+        "releaseDate": "2019-09-10",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9623433
+        ],
+        "literatureReference": [
+          9024438
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9029536,
+        "displayName": "Expression of UGT1A3 ",
+        "stId": "R-HSA-9029536",
+        "stIdVersion": "R-HSA-9029536.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of UGT1A3 "
+        ],
+        "releaseDate": "2019-09-10",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9623433
+        ],
+        "literatureReference": [
+          9024438
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 9035459,
+            "displayName": "Positive gene expression regulation by 'UGT1A3 gene:NR1H2,3:RXR:NR1H2,3 ligand:NCOA1 [nucleoplasm]'",
+            "regulatedEntity": [
+              9029536
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 9631296,
+        "displayName": "NR1H2,3 binds the FABP6 gene",
+        "stId": "R-HSA-9631296",
+        "stIdVersion": "R-HSA-9631296.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "NR1H2,3 binds the FABP6 gene",
+          "LXR binds the FABP6 gene"
+        ],
+        "releaseDate": "2019-09-10",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9623433
+        ],
+        "literatureReference": [
+          9024460
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9607342,
+        "displayName": "Expression of FABP6 regulated by NR1H2,3",
+        "stId": "R-HSA-9607342",
+        "stIdVersion": "R-HSA-9607342.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of FABP6 regulated by NR1H2,3"
+        ],
+        "releaseDate": "2019-09-10",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          9623433
+        ],
+        "literatureReference": [
+          9024460
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "uncertain",
+        "regulatedBy": [
+          {
+            "dbId": 9631293,
+            "displayName": "Positive gene expression regulation by 'NR1H2,3:RXR:NR1H2,3 ligand:FABP6 gene [nucleoplasm]'",
+            "regulatedEntity": [
+              9607342
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": [
+    {
+      "dbId": 9631296,
+      "displayName": "NR1H2,3 binds the FABP6 gene",
+      "stId": "R-HSA-9631296",
+      "stIdVersion": "R-HSA-9631296.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "NR1H2,3 binds the FABP6 gene",
+        "LXR binds the FABP6 gene"
+      ],
+      "releaseDate": "2019-09-10",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 9623433,
+          "displayName": "NR1H2 & NR1H3 regulate gene expression to control bile acid homeostasis",
+          "stId": "R-HSA-9623433",
+          "stIdVersion": "R-HSA-9623433.2",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "NR1H2 & NR1H3 regulate gene expression to control bile acid homeostasis",
+            "LXRs regulate gene expression to control bile acid homeostasis"
+          ],
+          "releaseDate": "2019-09-10",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "hasEvent": [
+            {
+              "dbId": 9029517,
+              "displayName": "Oxysterol binds to the UGT1A3 gene:NR1H2,3:RXR:NCOR complex",
+              "stId": "R-HSA-9029517",
+              "stIdVersion": "R-HSA-9029517.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Oxysterol binds to the UGT1A3 gene:NR1H2,3:RXR:NCOR complex",
+                "Oxysterol binds to the UGT1A3 gene:LXR:RXR:NCOR complex"
+              ],
+              "releaseDate": "2019-09-10",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9623433
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9029566,
+              "displayName": "Co-repressor complex dissociates from the transcription unit of the UGT1A3 gene ",
+              "stId": "R-HSA-9029566",
+              "stIdVersion": "R-HSA-9029566.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Co-repressor complex dissociates from the transcription unit of the UGT1A3 gene "
+              ],
+              "releaseDate": "2019-09-10",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9623433
+              ],
+              "isChimeric": false,
+              "category": "dissociation",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9029580,
+              "displayName": "NCOA1 binds the UGT1A3 gene:NR1H2,3:RXR:NR1H2,3 ligand complex",
+              "stId": "R-HSA-9029580",
+              "stIdVersion": "R-HSA-9029580.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "NCOA1 binds the UGT1A3 gene:NR1H2,3:RXR:NR1H2,3 ligand complex",
+                "NCOA1 binds the UGT1A3 gene:LXR:RXR:LXR ligand complex"
+              ],
+              "releaseDate": "2019-09-10",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9623433
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9029536,
+              "displayName": "Expression of UGT1A3 ",
+              "stId": "R-HSA-9029536",
+              "stIdVersion": "R-HSA-9029536.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of UGT1A3 "
+              ],
+              "releaseDate": "2019-09-10",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9623433
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            9631296,
+            {
+              "dbId": 9607342,
+              "displayName": "Expression of FABP6 regulated by NR1H2,3",
+              "stId": "R-HSA-9607342",
+              "stIdVersion": "R-HSA-9607342.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of FABP6 regulated by NR1H2,3"
+              ],
+              "releaseDate": "2019-09-10",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9623433
+              ],
+              "isChimeric": false,
+              "category": "uncertain",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    9029517,
+    9029580,
+    9029566,
+    9029536,
+    9607342
+  ]
+}

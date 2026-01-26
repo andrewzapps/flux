@@ -2178,5 +2178,597 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 5693609,
+      "displayName": "ATM phosphorylates TP53 at S15",
+      "stId": "R-HSA-5693609",
+      "stIdVersion": "R-HSA-5693609.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ATM phosphorylates TP53 at S15"
+      ],
+      "releaseDate": "2003-11-03",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 6804756,
+          "displayName": "Regulation of TP53 Activity through Phosphorylation",
+          "stId": "R-HSA-6804756",
+          "stIdVersion": "R-HSA-6804756.4",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "Regulation of TP53 Activity through Phosphorylation"
+          ],
+          "releaseDate": "2016-03-23",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": true,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2016-06-27",
+          "hasEvent": [
+            5693609,
+            {
+              "dbId": 6799332,
+              "displayName": "ATR phosphorylates TP53",
+              "stId": "R-HSA-6799332",
+              "stIdVersion": "R-HSA-6799332.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "ATR phosphorylates TP53"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6804756
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 69685,
+              "displayName": "CHEK2 phosphorylates TP53",
+              "stId": "R-HSA-69685",
+              "stIdVersion": "R-HSA-69685.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "CHEK2 phosphorylates TP53",
+                "Phosphorylation of p53 by ATM-activated Chk2"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6804756
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 6799246,
+              "displayName": "CHEK1 phosphorylates TP53",
+              "stId": "R-HSA-6799246",
+              "stIdVersion": "R-HSA-6799246.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "CHEK1 phosphorylates TP53"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6804756
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 6798372,
+              "displayName": "ATM phosphorylates DYRK2",
+              "stId": "R-HSA-6798372",
+              "stIdVersion": "R-HSA-6798372.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "ATM phosphorylates DYRK2"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6804756
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 6798374,
+              "displayName": "DYRK2 phosphorylates TP53",
+              "stId": "R-HSA-6798374",
+              "stIdVersion": "R-HSA-6798374.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "DYRK2 phosphorylates TP53"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6804756
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 6798373,
+              "displayName": "MDM2 ubiquitinates DYRK2",
+              "stId": "R-HSA-6798373",
+              "stIdVersion": "R-HSA-6798373.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "MDM2 ubiquitinates DYRK2"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6804756
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 3215251,
+              "displayName": "TP53INP1 and HIPK2 bind TP53",
+              "stId": "R-HSA-3215251",
+              "stIdVersion": "R-HSA-3215251.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "TP53INP1 and HIPK2 bind TP53"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6804756
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 6799409,
+              "displayName": "HIPK2 phosphorylates TP53",
+              "stId": "R-HSA-6799409",
+              "stIdVersion": "R-HSA-6799409.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "HIPK2 phosphorylates TP53"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6804756
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 6799431,
+              "displayName": "TP53 binds HIPK1",
+              "stId": "R-HSA-6799431",
+              "stIdVersion": "R-HSA-6799431.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "TP53 binds HIPK1"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6804756
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 6805035,
+              "displayName": "TP53 binds STK11 and NUAK1",
+              "stId": "R-HSA-6805035",
+              "stIdVersion": "R-HSA-6805035.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "TP53 binds STK11 and NUAK1"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6804756
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 3222006,
+              "displayName": "STK11 (LKB1) phosphorylates NUAK1",
+              "stId": "R-HSA-3222006",
+              "stIdVersion": "R-HSA-3222006.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "STK11 (LKB1) phosphorylates NUAK1"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6804756
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 3222020,
+              "displayName": "NUAK1 phosphorylates TP53",
+              "stId": "R-HSA-3222020",
+              "stIdVersion": "R-HSA-3222020.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "NUAK1 phosphorylates TP53"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6804756
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 6805061,
+              "displayName": "CK2 binds FACT",
+              "stId": "R-HSA-6805061",
+              "stIdVersion": "R-HSA-6805061.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "CK2 binds FACT"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6804756
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 6805059,
+              "displayName": "CK2:FACT phosphorylates TP53",
+              "stId": "R-HSA-6805059",
+              "stIdVersion": "R-HSA-6805059.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "CK2:FACT phosphorylates TP53"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6804756
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 6805103,
+              "displayName": "AURKA phosphorylates TP53",
+              "stId": "R-HSA-6805103",
+              "stIdVersion": "R-HSA-6805103.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "AURKA phosphorylates TP53"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6804756
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 6805109,
+              "displayName": "CDK2 phosphorylates TP53",
+              "stId": "R-HSA-6805109",
+              "stIdVersion": "R-HSA-6805109.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "CDK2 phosphorylates TP53"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6804756
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 3222128,
+              "displayName": "NOC2L binds TP53",
+              "stId": "R-HSA-3222128",
+              "stIdVersion": "R-HSA-3222128.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "NOC2L binds TP53"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6804756
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 6805122,
+              "displayName": "AURKB binds TP53",
+              "stId": "R-HSA-6805122",
+              "stIdVersion": "R-HSA-6805122.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "AURKB binds TP53"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6804756
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 6805126,
+              "displayName": "AURKB phosphorylates TP53",
+              "stId": "R-HSA-6805126",
+              "stIdVersion": "R-HSA-6805126.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "AURKB phosphorylates TP53"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6804756
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 6805276,
+              "displayName": "CDK5 phosphorylates TP53",
+              "stId": "R-HSA-6805276",
+              "stIdVersion": "R-HSA-6805276.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "CDK5 phosphorylates TP53"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6804756
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 6805285,
+              "displayName": "PLK3 phosphorylates TP53",
+              "stId": "R-HSA-6805285",
+              "stIdVersion": "R-HSA-6805285.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "PLK3 phosphorylates TP53"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6804756
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 6805399,
+              "displayName": "TAF1 phosphorylates TP53",
+              "stId": "R-HSA-6805399",
+              "stIdVersion": "R-HSA-6805399.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "TAF1 phosphorylates TP53"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6804756
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 3239014,
+              "displayName": "MAPKAPK5 phosphorylates TP53",
+              "stId": "R-HSA-3239014",
+              "stIdVersion": "R-HSA-3239014.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "MAPKAPK5 phosphorylates TP53"
+              ],
+              "releaseDate": "2013-09-18",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6804756
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 6805470,
+              "displayName": "AMPK phosphorylates TP53",
+              "stId": "R-HSA-6805470",
+              "stIdVersion": "R-HSA-6805470.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "AMPK phosphorylates TP53"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6804756
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 6805479,
+              "displayName": "TP53RK phosphorylates TP53",
+              "stId": "R-HSA-6805479",
+              "stIdVersion": "R-HSA-6805479.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "TP53RK phosphorylates TP53"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                6804756
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    6805276,
+    6805470,
+    3222020,
+    69685,
+    6805399,
+    6799246,
+    6805122,
+    6805059,
+    6805061,
+    3215251,
+    6805126,
+    6799431,
+    3239014,
+    6799409,
+    6805109,
+    6805035,
+    6805103,
+    3222006,
+    6798372,
+    6799332,
+    6805285,
+    6798373,
+    3222128,
+    6798374,
+    6805479
+  ]
 }

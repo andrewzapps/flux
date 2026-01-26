@@ -951,5 +951,103 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 141430,
+      "displayName": "Inactivation of APC/C via direct inhibition of the APC/C complex",
+      "stId": "R-HSA-141430",
+      "stIdVersion": "R-HSA-141430.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "Inactivation of APC/C via direct inhibition of the APC/C complex"
+      ],
+      "releaseDate": "2005-02-01",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 141405,
+          "displayName": "Inhibition of the proteolytic activity of APC/C required for the onset of anaphase by mitotic spindle checkpoint components",
+          "stId": "R-HSA-141405",
+          "stIdVersion": "R-HSA-141405.6",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 3,
+          "name": [
+            "Inhibition of the proteolytic activity of APC/C required for the onset of anaphase by mitotic spindle checkpoint components"
+          ],
+          "releaseDate": "2005-02-01",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2017-06-22",
+          "hasEvent": [
+            {
+              "dbId": 141429,
+              "displayName": "Inactivation of APC/C via CDC20 sequestration",
+              "stId": "R-HSA-141429",
+              "stIdVersion": "R-HSA-141429.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Inactivation of APC/C via CDC20 sequestration"
+              ],
+              "releaseDate": "2005-02-01",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                141405
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            141430
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 141423,
+      "displayName": "Binding of the MCC complex to the APC/C complex",
+      "stId": "R-HSA-141423",
+      "stIdVersion": "R-HSA-141423.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Binding of the MCC complex to the APC/C complex"
+      ],
+      "releaseDate": "2005-02-01",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 141437,
+      "displayName": "Formation of the MCC complex",
+      "stId": "R-HSA-141437",
+      "stIdVersion": "R-HSA-141437.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Formation of the MCC complex"
+      ],
+      "releaseDate": "2005-02-01",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    141429
+  ]
 }

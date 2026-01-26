@@ -1,0 +1,795 @@
+{
+  "pathway_id": "R-HSA-205043",
+  "details": {
+    "dbId": 205043,
+    "displayName": "NRIF signals cell death from the nucleus",
+    "stId": "R-HSA-205043",
+    "stIdVersion": "R-HSA-205043.3",
+    "created": {
+      "dbId": 204953,
+      "displayName": "Jassal, B, 2007-12-06 11:10:12",
+      "dateTime": "2007-12-06 16:10:12",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 10708456,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 02:57:26",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "NRIF signals cell death from the nucleus"
+    ],
+    "releaseDate": "2008-06-30",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 188342,
+        "displayName": "Nasi, Sergio, Annibali, D, 2006-10-10",
+        "dateTime": "2006-10-10 13:07:07",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 350668,
+        "displayName": "Jassal, B, 2008-05-20 12:26:36",
+        "dateTime": "2008-05-20 16:26:36",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 204998,
+        "displayName": "Cell death signalling via NRAGE, NRIF and NADE",
+        "stId": "R-HSA-204998",
+        "stIdVersion": "R-HSA-204998.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "Cell death signalling via NRAGE, NRIF and NADE"
+        ],
+        "releaseDate": "2008-06-30",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 210958,
+            "displayName": "Ten years on: mediation of cell death by the common neurotrophin receptor p75(NTR)",
+            "title": "Ten years on: mediation of cell death by the common neurotrophin receptor p75(NTR)",
+            "journal": "Cytokine Growth Factor Rev",
+            "pages": "225-39",
+            "pubMedIdentifier": 12787561,
+            "volume": 14,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12787561",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2020-03-16",
+        "hasEvent": [
+          205043
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 160565,
+      "displayName": "positive regulation of apoptotic process",
+      "accession": "0043065",
+      "databaseName": "GO",
+      "definition": "Any process that activates or increases the frequency, rate or extent of cell death by apoptotic process.",
+      "name": "positive regulation of apoptotic process",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0043065",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 210979,
+        "displayName": "p75NTR--live or let die",
+        "title": "p75NTR--live or let die",
+        "journal": "Curr Opin Neurobiol",
+        "pages": "49-57",
+        "pubMedIdentifier": 15721744,
+        "volume": 15,
+        "year": 2005,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/15721744",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10422037,
+        "displayName": "NRIF signals cell death from the nucleus",
+        "stId": "R-BTA-205043",
+        "stIdVersion": "R-BTA-205043.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "NRIF signals cell death from the nucleus"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          205043
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10801868,
+        "displayName": "NRIF signals cell death from the nucleus",
+        "stId": "R-GGA-205043",
+        "stIdVersion": "R-GGA-205043.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "NRIF signals cell death from the nucleus"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          205043
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10308566,
+        "displayName": "NRIF signals cell death from the nucleus",
+        "stId": "R-CFA-205043",
+        "stIdVersion": "R-CFA-205043.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "NRIF signals cell death from the nucleus"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          205043
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10202597,
+        "displayName": "NRIF signals cell death from the nucleus",
+        "stId": "R-RNO-205043",
+        "stIdVersion": "R-RNO-205043.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "NRIF signals cell death from the nucleus"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          205043
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10087185,
+        "displayName": "NRIF signals cell death from the nucleus",
+        "stId": "R-MMU-205043",
+        "stIdVersion": "R-MMU-205043.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "NRIF signals cell death from the nucleus"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          205043
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 350667,
+        "displayName": "Friedman, WJ, 2008-05-20 12:23:46",
+        "dateTime": "2008-05-20 16:23:46",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      },
+      {
+        "dbId": 351795,
+        "displayName": "Chao, MV, 2008-05-28 09:46:01",
+        "dateTime": "2008-05-28 13:46:01",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 205096,
+        "displayName": "NRIF (nuclear receptor-interacting factor) is a DNA binding ...",
+        "text": "NRIF (nuclear receptor-interacting factor) is a DNA binding protein that is essential for p75-mediated apoptosis in retina and sympathetic neurons. Neurotrophin or proneurotrophin binding to p75TR induces nuclear translocation of NRIF, which involves gamma-secretase cleavage of p75NTR ICD (Intra Cellular Domain). Once in the nucleus, NRIF mediates apoptosis, probably by acting as transcription factor.",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9791510,
+        "displayName": "Update Tracker - [Pathway:205043] NRIF signals cell death from the nucleus - v29:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          205043
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9787812,
+        "displayName": "Update Tracker - [Pathway:205043] NRIF signals cell death from the nucleus - v44:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          205043
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9791066,
+        "displayName": "Update Tracker - [Pathway:205043] NRIF signals cell death from the nucleus - v32:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          205043
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2013-03-31",
+    "hasEvent": [
+      {
+        "dbId": 193677,
+        "displayName": "NRIF binds to p75NTR",
+        "stId": "R-HSA-193677",
+        "stIdVersion": "R-HSA-193677.2",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "NRIF binds to p75NTR"
+        ],
+        "releaseDate": "2008-06-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          205043
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 193669,
+        "displayName": "TRAF6 binds to p75NTR:NRIF",
+        "stId": "R-HSA-193669",
+        "stIdVersion": "R-HSA-193669.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "TRAF6 binds to p75NTR:NRIF"
+        ],
+        "releaseDate": "2008-06-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          205043
+        ],
+        "literatureReference": [
+          {
+            "dbId": 204956,
+            "displayName": "A functional interaction between the p75 neurotrophin receptor interacting factors, TRAF6 and NRIF",
+            "title": "A functional interaction between the p75 neurotrophin receptor interacting factors, TRAF6 and NRIF",
+            "journal": "J Biol Chem",
+            "pages": "16646-56",
+            "pubMedIdentifier": 14960584,
+            "volume": 279,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14960584",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 204949,
+        "displayName": "NRIF and TRAF6 may activate JNK",
+        "stId": "R-HSA-204949",
+        "stIdVersion": "R-HSA-204949.2",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "NRIF and TRAF6 may activate JNK"
+        ],
+        "releaseDate": "2008-06-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          205043
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 205112,
+        "displayName": "gamma-secretase cleaves p75NTR, releasing NRIF and TRAF6",
+        "stId": "R-HSA-205112",
+        "stIdVersion": "R-HSA-205112.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "gamma-secretase cleaves p75NTR, releasing NRIF and TRAF6"
+        ],
+        "releaseDate": "2008-06-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          205043
+        ],
+        "literatureReference": [
+          {
+            "dbId": 205069,
+            "displayName": "Ligand-dependent cleavage of the P75 neurotrophin receptor is necessary for NRIF nuclear translocation and apoptosis in sympathetic neurons",
+            "title": "Ligand-dependent cleavage of the P75 neurotrophin receptor is necessary for NRIF nuclear translocation and apoptosis in sympathetic neurons",
+            "journal": "Neuron",
+            "pages": "219-32",
+            "pubMedIdentifier": 16630834,
+            "volume": 50,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16630834",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 205118,
+        "displayName": "TRAF6 polyubiquitinates NRIF",
+        "stId": "R-HSA-205118",
+        "stIdVersion": "R-HSA-205118.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "TRAF6 polyubiquitinates NRIF"
+        ],
+        "releaseDate": "2008-06-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          205043
+        ],
+        "literatureReference": [
+          {
+            "dbId": 205015,
+            "displayName": "TRAF6-mediated ubiquitination regulates nuclear translocation of NRIF, the p75 receptor interactor",
+            "title": "TRAF6-mediated ubiquitination regulates nuclear translocation of NRIF, the p75 receptor interactor",
+            "journal": "EMBO J",
+            "pages": "3859-68",
+            "pubMedIdentifier": 16252010,
+            "volume": 24,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16252010",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 205008,
+        "displayName": "Polyubiquitinated NRIF binds to p62 (Sequestosome)",
+        "stId": "R-HSA-205008",
+        "stIdVersion": "R-HSA-205008.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Polyubiquitinated NRIF binds to p62 (Sequestosome)"
+        ],
+        "releaseDate": "2008-06-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          205043
+        ],
+        "literatureReference": [
+          205015
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 204947,
+        "displayName": "Polyubiquitinated NRIF migrates to the nucleus",
+        "stId": "R-HSA-204947",
+        "stIdVersion": "R-HSA-204947.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Polyubiquitinated NRIF migrates to the nucleus"
+        ],
+        "releaseDate": "2008-06-30",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          205043
+        ],
+        "literatureReference": [
+          205069
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": [
+    {
+      "dbId": 204947,
+      "displayName": "Polyubiquitinated NRIF migrates to the nucleus",
+      "stId": "R-HSA-204947",
+      "stIdVersion": "R-HSA-204947.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Polyubiquitinated NRIF migrates to the nucleus"
+      ],
+      "releaseDate": "2008-06-30",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 205043,
+          "displayName": "NRIF signals cell death from the nucleus",
+          "stId": "R-HSA-205043",
+          "stIdVersion": "R-HSA-205043.3",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "NRIF signals cell death from the nucleus"
+          ],
+          "releaseDate": "2008-06-30",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2013-03-31",
+          "hasEvent": [
+            {
+              "dbId": 193677,
+              "displayName": "NRIF binds to p75NTR",
+              "stId": "R-HSA-193677",
+              "stIdVersion": "R-HSA-193677.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "NRIF binds to p75NTR"
+              ],
+              "releaseDate": "2008-06-30",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                205043
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 193669,
+              "displayName": "TRAF6 binds to p75NTR:NRIF",
+              "stId": "R-HSA-193669",
+              "stIdVersion": "R-HSA-193669.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "TRAF6 binds to p75NTR:NRIF"
+              ],
+              "releaseDate": "2008-06-30",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                205043
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 204949,
+              "displayName": "NRIF and TRAF6 may activate JNK",
+              "stId": "R-HSA-204949",
+              "stIdVersion": "R-HSA-204949.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "NRIF and TRAF6 may activate JNK"
+              ],
+              "releaseDate": "2008-06-30",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                205043
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 205112,
+              "displayName": "gamma-secretase cleaves p75NTR, releasing NRIF and TRAF6",
+              "stId": "R-HSA-205112",
+              "stIdVersion": "R-HSA-205112.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "gamma-secretase cleaves p75NTR, releasing NRIF and TRAF6"
+              ],
+              "releaseDate": "2008-06-30",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                205043
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 205118,
+              "displayName": "TRAF6 polyubiquitinates NRIF",
+              "stId": "R-HSA-205118",
+              "stIdVersion": "R-HSA-205118.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "TRAF6 polyubiquitinates NRIF"
+              ],
+              "releaseDate": "2008-06-30",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                205043
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 205008,
+              "displayName": "Polyubiquitinated NRIF binds to p62 (Sequestosome)",
+              "stId": "R-HSA-205008",
+              "stIdVersion": "R-HSA-205008.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Polyubiquitinated NRIF binds to p62 (Sequestosome)"
+              ],
+              "releaseDate": "2008-06-30",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                205043
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            204947
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    205008,
+    204949,
+    193669,
+    205112,
+    205118,
+    193677
+  ]
+}

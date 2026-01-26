@@ -1,0 +1,861 @@
+{
+  "pathway_id": "R-HSA-176417",
+  "details": {
+    "dbId": 176417,
+    "displayName": "Phosphorylation of Emi1",
+    "stId": "R-HSA-176417",
+    "stIdVersion": "R-HSA-176417.4",
+    "created": {
+      "dbId": 176420,
+      "displayName": "Matthews, L, 2006-03-07 23:43:24",
+      "dateTime": "2006-03-08 04:43:24",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 12838712,
+      "displayName": "Weiser, Joel, 2025-10-24",
+      "dateTime": "2025-10-24 18:04:13",
+      "note": "BioModels reference database creation",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "Phosphorylation of Emi1"
+    ],
+    "releaseDate": "2006-04-24",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 174241,
+        "displayName": "Lorca, T, Castro, A, 2006-01-26 00:00:00",
+        "dateTime": "2006-01-26 05:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "crossReference": [
+      {
+        "dbId": 12838788,
+        "displayName": "BioModels Database:BIOMD0000000939",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000939",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000939",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838926,
+        "displayName": "BioModels Database:BIOMD0000000194",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000194",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000194",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838876,
+        "displayName": "BioModels Database:BIOMD0000000954",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000954",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000954",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838928,
+        "displayName": "BioModels Database:BIOMD0000000193",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000193",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000193",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838874,
+        "displayName": "BioModels Database:BIOMD0000000723",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000723",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000723",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 176408,
+        "displayName": "Regulation of APC/C activators between G1/S and early anaphase",
+        "stId": "R-HSA-176408",
+        "stIdVersion": "R-HSA-176408.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "Regulation of APC/C activators between G1/S and early anaphase"
+        ],
+        "releaseDate": "2006-04-24",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12838788,
+          12838926,
+          12838876,
+          12838928,
+          12838874,
+          {
+            "dbId": 12838836,
+            "displayName": "BioModels Database:BIOMD0000000700",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000700",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000700",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838792,
+            "displayName": "BioModels Database:BIOMD0000000187",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000187",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000187",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          },
+          {
+            "dbId": 12838790,
+            "displayName": "BioModels Database:BIOMD0000000186",
+            "databaseName": "BioModels Database",
+            "identifier": "BIOMD0000000186",
+            "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000186",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "literatureReference": [
+          {
+            "dbId": 176424,
+            "displayName": "How APC/C orders destruction",
+            "title": "How APC/C orders destruction",
+            "journal": "Nat Cell Biol",
+            "pages": "209-11",
+            "pubMedIdentifier": 16508672,
+            "volume": 8,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16508672",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 174165,
+            "displayName": "The anaphase-promoting complex: proteolysis in mitosis and beyond",
+            "title": "The anaphase-promoting complex: proteolysis in mitosis and beyond",
+            "journal": "Mol Cell",
+            "pages": "931-43",
+            "pubMedIdentifier": 12049731,
+            "volume": 9,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12049731",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 174118,
+            "displayName": "The anaphase-promoting complex: a key factor in the regulation of cell cycle",
+            "title": "The anaphase-promoting complex: a key factor in the regulation of cell cycle",
+            "journal": "Oncogene",
+            "pages": "314-25",
+            "pubMedIdentifier": 15678131,
+            "volume": 24,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15678131",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 69008,
+            "displayName": "The anaphase-promoting complex: it's not just for mitosis any more",
+            "title": "The anaphase-promoting complex: it's not just for mitosis any more.",
+            "journal": "Genes Dev",
+            "pages": "2179-206",
+            "pubMedIdentifier": 12208841,
+            "volume": 16,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12208841",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2022-04-07",
+        "hasEvent": [
+          176417
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "precedingEvent": [
+      {
+        "dbId": 174235,
+        "displayName": "Association of Emi1 with Cdc20",
+        "stId": "R-HSA-174235",
+        "stIdVersion": "R-HSA-174235.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Association of Emi1 with Cdc20"
+        ],
+        "releaseDate": "2005-09-26",
+        "speciesName": "Homo sapiens",
+        "followingEvent": [
+          176417
+        ],
+        "literatureReference": [
+          {
+            "dbId": 174062,
+            "displayName": "The tumour suppressor RASSF1A regulates mitosis by inhibiting the APC-Cdc20 complex",
+            "title": "The tumour suppressor RASSF1A regulates mitosis by inhibiting the APC-Cdc20 complex",
+            "journal": "Nat Cell Biol",
+            "pages": "129-37",
+            "pubMedIdentifier": 14743218,
+            "volume": 6,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14743218",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 176432,
+            "displayName": "E2F-dependent accumulation of hEmi1 regulates S phase entry by inhibiting APC(Cdh1)",
+            "title": "E2F-dependent accumulation of hEmi1 regulates S phase entry by inhibiting APC(Cdh1)",
+            "journal": "Nat Cell Biol",
+            "pages": "358-66",
+            "pubMedIdentifier": 11988738,
+            "volume": 4,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11988738",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 174097,
+        "displayName": "Association of Emi1 with Cdh1",
+        "stId": "R-HSA-174097",
+        "stIdVersion": "R-HSA-174097.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Association of Emi1 with Cdh1"
+        ],
+        "releaseDate": "2005-09-26",
+        "speciesName": "Homo sapiens",
+        "followingEvent": [
+          176417
+        ],
+        "literatureReference": [
+          176432
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10886317,
+        "displayName": "Phosphorylation of Emi1",
+        "stId": "R-DME-176417",
+        "stIdVersion": "R-DME-176417.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Phosphorylation of Emi1"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          176417
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10801652,
+        "displayName": "Phosphorylation of Emi1",
+        "stId": "R-GGA-176417",
+        "stIdVersion": "R-GGA-176417.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Phosphorylation of Emi1"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          176417
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10705543,
+        "displayName": "Phosphorylation of Emi1",
+        "stId": "R-XTR-176417",
+        "stIdVersion": "R-XTR-176417.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Phosphorylation of Emi1"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          176417
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10625175,
+        "displayName": "Phosphorylation of Emi1",
+        "stId": "R-DRE-176417",
+        "stIdVersion": "R-DRE-176417.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Phosphorylation of Emi1"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          176417
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10533904,
+        "displayName": "Phosphorylation of Emi1",
+        "stId": "R-SSC-176417",
+        "stIdVersion": "R-SSC-176417.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Phosphorylation of Emi1"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          176417
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10421813,
+        "displayName": "Phosphorylation of Emi1",
+        "stId": "R-BTA-176417",
+        "stIdVersion": "R-BTA-176417.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Phosphorylation of Emi1"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          176417
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10308342,
+        "displayName": "Phosphorylation of Emi1",
+        "stId": "R-CFA-176417",
+        "stIdVersion": "R-CFA-176417.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Phosphorylation of Emi1"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          176417
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10202377,
+        "displayName": "Phosphorylation of Emi1",
+        "stId": "R-RNO-176417",
+        "stIdVersion": "R-RNO-176417.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Phosphorylation of Emi1"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          176417
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10086965,
+        "displayName": "Phosphorylation of Emi1",
+        "stId": "R-MMU-176417",
+        "stIdVersion": "R-MMU-176417.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Phosphorylation of Emi1"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          176417
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 177300,
+        "displayName": "Peters, JM, 2006-03-27 22:55:09",
+        "dateTime": "2006-03-28 03:55:09",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 177313,
+        "displayName": "The phosphorylation of Emi1, which is required for its degra...",
+        "text": "The phosphorylation of Emi1, which is required for its degradation in mitosis, appears to involve both Plk1 and Cdk1.",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9789693,
+        "displayName": "Update Tracker - [Pathway:176417] Phosphorylation of Emi1 - v37:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          176417
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9782547,
+        "displayName": "Update Tracker - [Pathway:176417] Phosphorylation of Emi1 - v59:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          176417
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2016-12-21",
+    "hasEvent": [
+      {
+        "dbId": 174122,
+        "displayName": "Phosphorylation of the Emi1 DSGxxS degron by Cyclin B:Cdc2",
+        "stId": "R-HSA-174122",
+        "stIdVersion": "R-HSA-174122.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Phosphorylation of the Emi1 DSGxxS degron by Cyclin B:Cdc2"
+        ],
+        "releaseDate": "2005-06-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          176417
+        ],
+        "literatureReference": [
+          {
+            "dbId": 174253,
+            "displayName": "Prophase destruction of Emi1 by the SCF(betaTrCP/Slimb) ubiquitin ligase activates the anaphase promoting complex to allow progression beyond prometaphase",
+            "title": "Prophase destruction of Emi1 by the SCF(betaTrCP/Slimb) ubiquitin ligase activates the anaphase promoting complex to allow progression beyond prometaphase",
+            "journal": "Dev Cell",
+            "pages": "813-26",
+            "pubMedIdentifier": 12791267,
+            "volume": 4,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12791267",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 174174,
+        "displayName": "Phosphorylation of the Emi1 DSGxxS degron by Plk1",
+        "stId": "R-HSA-174174",
+        "stIdVersion": "R-HSA-174174.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Phosphorylation of the Emi1 DSGxxS degron by Plk1"
+        ],
+        "releaseDate": "2006-04-24",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          176417
+        ],
+        "literatureReference": [
+          {
+            "dbId": 163011,
+            "displayName": "Plk1 regulates activation of the anaphase promoting complex by phosphorylating and triggering SCFbetaTrCP-dependent destruction of the APC Inhibitor Emi1",
+            "title": "Plk1 regulates activation of the anaphase promoting complex by phosphorylating and triggering SCFbetaTrCP-dependent destruction of the APC Inhibitor Emi1",
+            "journal": "Mol Biol Cell",
+            "pages": "5623-34",
+            "pubMedIdentifier": 15469984,
+            "volume": 15,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15469984",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": [
+    {
+      "dbId": 174122,
+      "displayName": "Phosphorylation of the Emi1 DSGxxS degron by Cyclin B:Cdc2",
+      "stId": "R-HSA-174122",
+      "stIdVersion": "R-HSA-174122.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Phosphorylation of the Emi1 DSGxxS degron by Cyclin B:Cdc2"
+      ],
+      "releaseDate": "2005-06-13",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 176417,
+          "displayName": "Phosphorylation of Emi1",
+          "stId": "R-HSA-176417",
+          "stIdVersion": "R-HSA-176417.4",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "Phosphorylation of Emi1"
+          ],
+          "releaseDate": "2006-04-24",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2016-12-21",
+          "hasEvent": [
+            174122,
+            {
+              "dbId": 174174,
+              "displayName": "Phosphorylation of the Emi1 DSGxxS degron by Plk1",
+              "stId": "R-HSA-174174",
+              "stIdVersion": "R-HSA-174174.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Phosphorylation of the Emi1 DSGxxS degron by Plk1"
+              ],
+              "releaseDate": "2006-04-24",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                176417
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    174174
+  ]
+}

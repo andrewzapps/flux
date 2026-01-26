@@ -903,5 +903,110 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 69015,
+      "displayName": "Cytoplasmic phosphorylated Cdc6 is ubiquitinated by the anaphase-promoting complex",
+      "stId": "R-HSA-69015",
+      "stIdVersion": "R-HSA-69015.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Cytoplasmic phosphorylated Cdc6 is ubiquitinated by the anaphase-promoting complex"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 69017,
+          "displayName": "CDK-mediated phosphorylation and removal of Cdc6",
+          "stId": "R-HSA-69017",
+          "stIdVersion": "R-HSA-69017.4",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "CDK-mediated phosphorylation and removal of Cdc6"
+          ],
+          "releaseDate": "2004-07-06",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2018-03-26",
+          "hasEvent": [
+            {
+              "dbId": 69005,
+              "displayName": "Cdc6 protein is phosphorylated by CDK",
+              "stId": "R-HSA-69005",
+              "stIdVersion": "R-HSA-69005.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Cdc6 protein is phosphorylated by CDK"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                69017
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 69006,
+              "displayName": "Phosphorylated Cdc6 is exported from the nucleus",
+              "stId": "R-HSA-69006",
+              "stIdVersion": "R-HSA-69006.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Phosphorylated Cdc6 is exported from the nucleus"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                69017
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            69015,
+            {
+              "dbId": 69016,
+              "displayName": "Ubiquitinated Cdc6 is degraded by the proteasome",
+              "stId": "R-HSA-69016",
+              "stIdVersion": "R-HSA-69016.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Ubiquitinated Cdc6 is degraded by the proteasome"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                69017
+              ],
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    69016,
+    69005,
+    69006
+  ]
 }

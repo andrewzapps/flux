@@ -848,5 +848,195 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 373717,
+      "displayName": "DCC interacts with DIP13alpha",
+      "stId": "R-HSA-373717",
+      "stIdVersion": "R-HSA-373717.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "DCC interacts with DIP13alpha"
+      ],
+      "releaseDate": "2010-06-15",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 418889,
+          "displayName": "Caspase activation via Dependence Receptors in the absence of ligand",
+          "stId": "R-HSA-418889",
+          "stIdVersion": "R-HSA-418889.5",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "Caspase activation via Dependence Receptors in the absence of ligand",
+            "Ligand-independent caspase activation via DCC"
+          ],
+          "releaseDate": "2010-06-15",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": true,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2015-12-15",
+          "hasEvent": [
+            {
+              "dbId": 373705,
+              "displayName": "Caspase cleavage of DCC",
+              "stId": "R-HSA-373705",
+              "stIdVersion": "R-HSA-373705.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Caspase cleavage of DCC"
+              ],
+              "releaseDate": "2010-06-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                418889
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            373717,
+            {
+              "dbId": 373700,
+              "displayName": "Caspase-9 binds DCC:DIP13alpha complex",
+              "stId": "R-HSA-373700",
+              "stIdVersion": "R-HSA-373700.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Caspase-9 binds DCC:DIP13alpha complex"
+              ],
+              "releaseDate": "2010-06-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                418889
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 418845,
+              "displayName": "Activation of caspase-3",
+              "stId": "R-HSA-418845",
+              "stIdVersion": "R-HSA-418845.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Activation of caspase-3"
+              ],
+              "releaseDate": "2010-06-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                418889
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 418852,
+              "displayName": "Caspase cleavage of UNC5B",
+              "stId": "R-HSA-418852",
+              "stIdVersion": "R-HSA-418852.3",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "Caspase cleavage of UNC5B"
+              ],
+              "releaseDate": "2010-06-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                418889
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 418849,
+              "displayName": "DAPK binds UNC5B",
+              "stId": "R-HSA-418849",
+              "stIdVersion": "R-HSA-418849.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "DAPK binds UNC5B"
+              ],
+              "releaseDate": "2010-06-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                418889
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 418846,
+              "displayName": "Caspase cleavage of UNC5A",
+              "stId": "R-HSA-418846",
+              "stIdVersion": "R-HSA-418846.3",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "Caspase cleavage of UNC5A"
+              ],
+              "releaseDate": "2010-06-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                418889
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 374699,
+              "displayName": "UNC5A binds NRAGE",
+              "stId": "R-HSA-374699",
+              "stIdVersion": "R-HSA-374699.3",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "UNC5A binds NRAGE"
+              ],
+              "releaseDate": "2010-06-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                418889
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    373700,
+    418852,
+    418849,
+    418846,
+    418845,
+    373705,
+    374699
+  ]
 }

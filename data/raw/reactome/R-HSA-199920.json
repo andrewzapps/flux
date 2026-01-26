@@ -708,5 +708,110 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 199895,
+      "displayName": "RSK1/2/3 phosphorylates CREB at Serine 119",
+      "stId": "R-HSA-199895",
+      "stIdVersion": "R-HSA-199895.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "RSK1/2/3 phosphorylates CREB at Serine 119"
+      ],
+      "releaseDate": "2008-03-12",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 199920,
+          "displayName": "CREB phosphorylation",
+          "stId": "R-HSA-199920",
+          "stIdVersion": "R-HSA-199920.3",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "CREB phosphorylation"
+          ],
+          "releaseDate": "2008-03-12",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2023-03-29",
+          "hasEvent": [
+            {
+              "dbId": 199935,
+              "displayName": "MSK1 activates CREB",
+              "stId": "R-HSA-199935",
+              "stIdVersion": "R-HSA-199935.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "MSK1 activates CREB"
+              ],
+              "releaseDate": "2008-03-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                199920
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 199910,
+              "displayName": "MSK1 activates ATF1",
+              "stId": "R-HSA-199910",
+              "stIdVersion": "R-HSA-199910.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "MSK1 activates ATF1"
+              ],
+              "releaseDate": "2008-03-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                199920
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            199895,
+            {
+              "dbId": 199917,
+              "displayName": "MAPKAPK2 phosphorylates CREB at Serine 133",
+              "stId": "R-HSA-199917",
+              "stIdVersion": "R-HSA-199917.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "MAPKAPK2 phosphorylates CREB at Serine 133"
+              ],
+              "releaseDate": "2008-03-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                199920
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    199910,
+    199935,
+    199917
+  ]
 }

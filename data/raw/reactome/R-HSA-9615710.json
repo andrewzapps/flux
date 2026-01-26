@@ -410,5 +410,93 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 9615721,
+      "displayName": "HSPA8 binds substrate",
+      "stId": "R-HSA-9615721",
+      "stIdVersion": "R-HSA-9615721.5",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "HSPA8 binds substrate"
+      ],
+      "releaseDate": "2019-06-12",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 9615710,
+          "displayName": "Late endosomal microautophagy",
+          "stId": "R-HSA-9615710",
+          "stIdVersion": "R-HSA-9615710.5",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "Late endosomal microautophagy"
+          ],
+          "releaseDate": "2019-06-12",
+          "speciesName": "Homo sapiens",
+          "doi": "10.3180/R-HSA-9615710.1",
+          "hasDiagram": true,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2019-09-09",
+          "hasEvent": [
+            9615721,
+            {
+              "dbId": 9631068,
+              "displayName": "HSPA8:substrate binds late endosomal phospholipids",
+              "stId": "R-HSA-9631068",
+              "stIdVersion": "R-HSA-9631068.3",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "HSPA8:substrate binds late endosomal phospholipids"
+              ],
+              "releaseDate": "2019-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9615710
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9631065,
+              "displayName": "Substrate translocates into late endosomal lumen",
+              "stId": "R-HSA-9631065",
+              "stIdVersion": "R-HSA-9631065.3",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "Substrate translocates into late endosomal lumen"
+              ],
+              "releaseDate": "2019-06-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9615710
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    9631065,
+    9631068
+  ]
 }

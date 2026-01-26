@@ -730,5 +730,110 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 167477,
+      "displayName": "Abortive HIV-1 initiation after formation of the first phosphodiester bond",
+      "stId": "R-HSA-167477",
+      "stIdVersion": "R-HSA-167477.5",
+      "isInDisease": true,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Abortive HIV-1 initiation after formation of the first phosphodiester bond"
+      ],
+      "releaseDate": "2006-01-23",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 167161,
+          "displayName": "HIV Transcription Initiation",
+          "stId": "R-HSA-167161",
+          "stIdVersion": "R-HSA-167161.4",
+          "isInDisease": true,
+          "isInferred": true,
+          "maxDepth": 2,
+          "name": [
+            "HIV Transcription Initiation"
+          ],
+          "releaseDate": "2005-06-13",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2021-12-08",
+          "hasEvent": [
+            {
+              "dbId": 167118,
+              "displayName": "NTP binds active site of RNA Polymerase II in HIV-1 open pre-initiation complex",
+              "stId": "R-HSA-167118",
+              "stIdVersion": "R-HSA-167118.5",
+              "isInDisease": true,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "NTP binds active site of RNA Polymerase II in HIV-1 open pre-initiation complex"
+              ],
+              "releaseDate": "2005-06-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                167161
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 167130,
+              "displayName": "Nucleophillic attack by 3'-hydroxyl oxygen of nascent HIV-1 transcript on the Alpha phosphate of NTP",
+              "stId": "R-HSA-167130",
+              "stIdVersion": "R-HSA-167130.4",
+              "isInDisease": true,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "Nucleophillic attack by 3'-hydroxyl oxygen of nascent HIV-1 transcript on the Alpha phosphate of NTP"
+              ],
+              "releaseDate": "2005-06-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                167161
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 167134,
+              "displayName": "Newly formed phosphodiester bond stabilized and PPi released",
+              "stId": "R-HSA-167134",
+              "stIdVersion": "R-HSA-167134.4",
+              "isInDisease": true,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "Newly formed phosphodiester bond stabilized and PPi released"
+              ],
+              "releaseDate": "2005-06-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                167161
+              ],
+              "category": "dissociation",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            167477
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "category": "dissociation",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    167130,
+    167118,
+    167134
+  ]
 }

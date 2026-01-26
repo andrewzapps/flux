@@ -1,0 +1,461 @@
+{
+  "pathway_id": "hsa00120",
+  "entry": "hsa00120",
+  "name": "Primary bile acid biosynthesis - Homo sapiens (human)",
+  "description": "Bile acids are steroid carboxylic acids derived from cholesterol in vertebrates. The primary bile acids, cholic acid and chenodeoxycholic acid, are synthesized in the liver and conjugated with taurine or glycine before secretion via bile into the intestine. The conversion from cholesterol to cholic and chenodeoxycholic acids involves four steps: 1) the initiation of synthesis by 7alpha-hydroxylation of sterol precursors, 2) further modifications to the ring structures, 3) side-chain oxidation and shortening (cleavage) by three carbons, and 4) conjugation of the bile acid with taurine or glycine.",
+  "classes": [
+    "Metabolism",
+    "Lipid metabolism"
+  ],
+  "genes": [
+    {
+      "id": "10005",
+      "name": "ACOT8; acyl-CoA thioesterase 8 [KO:K11992] [EC:3.1.2.27]"
+    },
+    {
+      "id": "10858",
+      "name": "CYP46A1; cytochrome P450 family 46 subfamily A member 1 [KO:K07440] [EC:1.14.14.25]"
+    },
+    {
+      "id": "10998",
+      "name": "SLC27A5; solute carrier family 27 member 5 [KO:K08748] [EC:6.2.1.7]"
+    },
+    {
+      "id": "1109",
+      "name": "AKR1C4; aldo-keto reductase family 1 member C4 [KO:K00037] [EC:1.1.1.50 1.1.1.357 1.1.1.225]"
+    },
+    {
+      "id": "1581",
+      "name": "CYP7A1; cytochrome P450 family 7 subfamily A member 1 [KO:K00489] [EC:1.14.14.23]"
+    },
+    {
+      "id": "1582",
+      "name": "CYP8B1; cytochrome P450 family 8 subfamily B member 1 [KO:K07431] [EC:1.14.14.139]"
+    },
+    {
+      "id": "1593",
+      "name": "CYP27A1; cytochrome P450 family 27 subfamily A member 1 [KO:K00488] [EC:1.14.15.15]"
+    },
+    {
+      "id": "23600",
+      "name": "AMACR; alpha-methylacyl-CoA racemase [KO:K01796] [EC:5.1.99.4]"
+    },
+    {
+      "id": "3295",
+      "name": "HSD17B4; hydroxysteroid 17-beta dehydrogenase 4 [KO:K12405] [EC:1.1.1.- 4.2.1.107 4.2.1.119]"
+    },
+    {
+      "id": "51302",
+      "name": "CYP39A1; cytochrome P450 family 39 subfamily A member 1 [KO:K07439] [EC:1.14.14.26]"
+    },
+    {
+      "id": "570",
+      "name": "BAAT; bile acid-CoA:amino acid N-acyltransferase [KO:K00659] [EC:2.3.1.65 3.1.2.27 3.1.2.2]"
+    },
+    {
+      "id": "6342",
+      "name": "SCP2; sterol carrier protein 2 [KO:K08764] [EC:2.3.1.176]"
+    },
+    {
+      "id": "6718",
+      "name": "AKR1D1; aldo-keto reductase family 1 member D1 [KO:K00251] [EC:1.3.1.3]"
+    },
+    {
+      "id": "80270",
+      "name": "HSD3B7; hydroxy-delta-5-steroid dehydrogenase, 3 beta- and steroid delta-isomerase 7 [KO:K12408] [EC:1.1.1.181]"
+    },
+    {
+      "id": "8309",
+      "name": "ACOX2; acyl-CoA oxidase 2 [KO:K10214] [EC:1.17.99.3]"
+    },
+    {
+      "id": "9023",
+      "name": "CH25H; cholesterol 25-hydroxylase [KO:K10223] [EC:1.14.99.38]"
+    },
+    {
+      "id": "9420",
+      "name": "CYP7B1; cytochrome P450 family 7 subfamily B member 1 [KO:K07430] [EC:1.14.14.29]"
+    },
+    {
+      "id": "C00187",
+      "name": "Cholesterol"
+    },
+    {
+      "id": "C00245",
+      "name": "Taurine"
+    },
+    {
+      "id": "C00695",
+      "name": "Cholic acid"
+    },
+    {
+      "id": "C01301",
+      "name": "3alpha,7alpha,12alpha-Trihydroxy-5beta-cholestan-26-al"
+    },
+    {
+      "id": "C01794",
+      "name": "Choloyl-CoA"
+    },
+    {
+      "id": "C01921",
+      "name": "Glycocholate"
+    },
+    {
+      "id": "C02528",
+      "name": "Chenodeoxycholate"
+    },
+    {
+      "id": "C03594",
+      "name": "7alpha-Hydroxycholesterol"
+    },
+    {
+      "id": "C04554",
+      "name": "3alpha,7alpha-Dihydroxy-5beta-cholestanate"
+    },
+    {
+      "id": "C04722",
+      "name": "3alpha,7alpha,12alpha-Trihydroxy-5beta-cholestanoate"
+    },
+    {
+      "id": "C05122",
+      "name": "Taurocholate"
+    },
+    {
+      "id": "C05337",
+      "name": "Chenodeoxycholoyl-CoA"
+    },
+    {
+      "id": "C05444",
+      "name": "3alpha,7alpha,26-Trihydroxy-5beta-cholestane"
+    },
+    {
+      "id": "C05445",
+      "name": "3alpha,7alpha-Dihydroxy-5beta-cholestan-26-al"
+    },
+    {
+      "id": "C05446",
+      "name": "3alpha,7alpha,12alpha,26-Tetrahydroxy-5beta-cholestane"
+    },
+    {
+      "id": "C05447",
+      "name": "(24E)-3alpha,7alpha-Dihydroxy-5beta-cholest-24-enoyl-CoA"
+    },
+    {
+      "id": "C05448",
+      "name": "(24R,25R)-3alpha,7alpha,24-Trihydroxy-5beta-cholestanoyl-CoA"
+    },
+    {
+      "id": "C05449",
+      "name": "3alpha,7alpha-Dihydroxy-5beta-24-oxocholestanoyl-CoA"
+    },
+    {
+      "id": "C05451",
+      "name": "7alpha-Hydroxy-5beta-cholestan-3-one"
+    },
+    {
+      "id": "C05452",
+      "name": "3alpha,7alpha-Dihydroxy-5beta-cholestane"
+    },
+    {
+      "id": "C05453",
+      "name": "7alpha,12alpha-Dihydroxy-5beta-cholestan-3-one"
+    },
+    {
+      "id": "C05454",
+      "name": "3alpha,7alpha,12alpha-Trihydroxy-5beta-cholestane"
+    },
+    {
+      "id": "C05455",
+      "name": "7alpha-Hydroxycholest-4-en-3-one"
+    },
+    {
+      "id": "C05460",
+      "name": "(24E)-3alpha,7alpha,12alpha-Trihydroxy-5beta-cholest-24-enoyl-CoA"
+    },
+    {
+      "id": "C05465",
+      "name": "Taurochenodeoxycholate"
+    },
+    {
+      "id": "C05466",
+      "name": "Glycochenodeoxycholate"
+    },
+    {
+      "id": "C05467",
+      "name": "3alpha,7alpha,12alpha-Trihydroxy-5beta-24-oxocholestanoyl-CoA"
+    },
+    {
+      "id": "C05468",
+      "name": "5beta-Cyprinolsulfate"
+    },
+    {
+      "id": "C06341",
+      "name": "7alpha,27-Dihydroxycholesterol"
+    },
+    {
+      "id": "C13550",
+      "name": "Cerebrosterol"
+    },
+    {
+      "id": "C15518",
+      "name": "(24S)-Cholest-5-ene-3beta,7alpha,24-triol"
+    },
+    {
+      "id": "C15519",
+      "name": "25-Hydroxycholesterol"
+    },
+    {
+      "id": "C15520",
+      "name": "Cholest-5-ene-3beta,7alpha,25-triol"
+    },
+    {
+      "id": "C15610",
+      "name": "Cholest-5-ene-3beta,26-diol"
+    },
+    {
+      "id": "C15613",
+      "name": "(25R)-3alpha,7alpha,12alpha-Trihydroxy-5beta-cholestan-26-oyl-CoA"
+    },
+    {
+      "id": "C15614",
+      "name": "(24R,25R)-3alpha,7alpha,12alpha,24-Tetrahydroxy-5beta-cholestanoyl-CoA"
+    },
+    {
+      "id": "C17331",
+      "name": "7alpha,24-Dihydroxy-4-cholesten-3-one"
+    },
+    {
+      "id": "C17332",
+      "name": "7alpha,25-Dihydroxy-4-cholesten-3-one"
+    },
+    {
+      "id": "C17333",
+      "name": "3beta-Hydroxy-5-cholestenoate"
+    },
+    {
+      "id": "C17335",
+      "name": "3beta,7alpha-Dihydroxy-5-cholestenoate"
+    },
+    {
+      "id": "C17336",
+      "name": "7alpha,26-Dihydroxy-4-cholesten-3-one"
+    },
+    {
+      "id": "C17337",
+      "name": "7alpha-Hydroxy-3-oxo-4-cholestenoate"
+    },
+    {
+      "id": "C17339",
+      "name": "4-Cholesten-7alpha,12alpha-diol-3-one"
+    },
+    {
+      "id": "C17343",
+      "name": "(25S)-3alpha,7alpha,12alpha-Trihydroxy-5beta-cholestan-26-oyl-CoA"
+    },
+    {
+      "id": "C17345",
+      "name": "(25R)-3alpha,7alpha-Dihydroxy-5beta-cholestanoyl-CoA"
+    },
+    {
+      "id": "C17346",
+      "name": "(25S)-3alpha,7alpha-Dihydroxy-5beta-cholestanoyl-CoA"
+    }
+  ],
+  "compounds": [
+    {
+      "id": "C00037",
+      "name": "Glycine"
+    },
+    {
+      "id": "C00187",
+      "name": "Cholesterol"
+    },
+    {
+      "id": "C00245",
+      "name": "Taurine"
+    },
+    {
+      "id": "C00695",
+      "name": "Cholic acid"
+    },
+    {
+      "id": "C01301",
+      "name": "3alpha,7alpha,12alpha-Trihydroxy-5beta-cholestan-26-al"
+    },
+    {
+      "id": "C01794",
+      "name": "Choloyl-CoA"
+    },
+    {
+      "id": "C01921",
+      "name": "Glycocholate"
+    },
+    {
+      "id": "C02528",
+      "name": "Chenodeoxycholate"
+    },
+    {
+      "id": "C03594",
+      "name": "7alpha-Hydroxycholesterol"
+    },
+    {
+      "id": "C04554",
+      "name": "3alpha,7alpha-Dihydroxy-5beta-cholestanate"
+    },
+    {
+      "id": "C04722",
+      "name": "3alpha,7alpha,12alpha-Trihydroxy-5beta-cholestanoate"
+    },
+    {
+      "id": "C05122",
+      "name": "Taurocholate"
+    },
+    {
+      "id": "C05337",
+      "name": "Chenodeoxycholoyl-CoA"
+    },
+    {
+      "id": "C05444",
+      "name": "3alpha,7alpha,26-Trihydroxy-5beta-cholestane"
+    },
+    {
+      "id": "C05445",
+      "name": "3alpha,7alpha-Dihydroxy-5beta-cholestan-26-al"
+    },
+    {
+      "id": "C05446",
+      "name": "3alpha,7alpha,12alpha,26-Tetrahydroxy-5beta-cholestane"
+    },
+    {
+      "id": "C05447",
+      "name": "(24E)-3alpha,7alpha-Dihydroxy-5beta-cholest-24-enoyl-CoA"
+    },
+    {
+      "id": "C05448",
+      "name": "(24R,25R)-3alpha,7alpha,24-Trihydroxy-5beta-cholestanoyl-CoA"
+    },
+    {
+      "id": "C05449",
+      "name": "3alpha,7alpha-Dihydroxy-5beta-24-oxocholestanoyl-CoA"
+    },
+    {
+      "id": "C05451",
+      "name": "7alpha-Hydroxy-5beta-cholestan-3-one"
+    },
+    {
+      "id": "C05452",
+      "name": "3alpha,7alpha-Dihydroxy-5beta-cholestane"
+    },
+    {
+      "id": "C05453",
+      "name": "7alpha,12alpha-Dihydroxy-5beta-cholestan-3-one"
+    },
+    {
+      "id": "C05454",
+      "name": "3alpha,7alpha,12alpha-Trihydroxy-5beta-cholestane"
+    },
+    {
+      "id": "C05455",
+      "name": "7alpha-Hydroxycholest-4-en-3-one"
+    },
+    {
+      "id": "C05460",
+      "name": "(24E)-3alpha,7alpha,12alpha-Trihydroxy-5beta-cholest-24-enoyl-CoA"
+    },
+    {
+      "id": "C05465",
+      "name": "Taurochenodeoxycholate"
+    },
+    {
+      "id": "C05466",
+      "name": "Glycochenodeoxycholate"
+    },
+    {
+      "id": "C05467",
+      "name": "3alpha,7alpha,12alpha-Trihydroxy-5beta-24-oxocholestanoyl-CoA"
+    },
+    {
+      "id": "C05468",
+      "name": "5beta-Cyprinolsulfate"
+    },
+    {
+      "id": "C06341",
+      "name": "7alpha,27-Dihydroxycholesterol"
+    },
+    {
+      "id": "C13550",
+      "name": "Cerebrosterol"
+    },
+    {
+      "id": "C15518",
+      "name": "(24S)-Cholest-5-ene-3beta,7alpha,24-triol"
+    },
+    {
+      "id": "C15519",
+      "name": "25-Hydroxycholesterol"
+    },
+    {
+      "id": "C15520",
+      "name": "Cholest-5-ene-3beta,7alpha,25-triol"
+    },
+    {
+      "id": "C15610",
+      "name": "Cholest-5-ene-3beta,26-diol"
+    },
+    {
+      "id": "C15613",
+      "name": "(25R)-3alpha,7alpha,12alpha-Trihydroxy-5beta-cholestan-26-oyl-CoA"
+    },
+    {
+      "id": "C15614",
+      "name": "(24R,25R)-3alpha,7alpha,12alpha,24-Tetrahydroxy-5beta-cholestanoyl-CoA"
+    },
+    {
+      "id": "C17331",
+      "name": "7alpha,24-Dihydroxy-4-cholesten-3-one"
+    },
+    {
+      "id": "C17332",
+      "name": "7alpha,25-Dihydroxy-4-cholesten-3-one"
+    },
+    {
+      "id": "C17333",
+      "name": "3beta-Hydroxy-5-cholestenoate"
+    },
+    {
+      "id": "C17335",
+      "name": "3beta,7alpha-Dihydroxy-5-cholestenoate"
+    },
+    {
+      "id": "C17336",
+      "name": "7alpha,26-Dihydroxy-4-cholesten-3-one"
+    },
+    {
+      "id": "C17337",
+      "name": "7alpha-Hydroxy-3-oxo-4-cholestenoate"
+    },
+    {
+      "id": "C17339",
+      "name": "4-Cholesten-7alpha,12alpha-diol-3-one"
+    },
+    {
+      "id": "C17343",
+      "name": "(25S)-3alpha,7alpha,12alpha-Trihydroxy-5beta-cholestan-26-oyl-CoA"
+    },
+    {
+      "id": "C17345",
+      "name": "(25R)-3alpha,7alpha-Dihydroxy-5beta-cholestanoyl-CoA"
+    },
+    {
+      "id": "C17346",
+      "name": "(25S)-3alpha,7alpha-Dihydroxy-5beta-cholestanoyl-CoA"
+    }
+  ],
+  "reactions": [
+    {
+      "id": "R50001",
+      "name": ""
+    }
+  ],
+  "raw_text": "ENTRY       hsa00120                    Pathway\nNAME        Primary bile acid biosynthesis - Homo sapiens (human)\nDESCRIPTION Bile acids are steroid carboxylic acids derived from cholesterol in vertebrates. The primary bile acids, cholic acid and chenodeoxycholic acid, are synthesized in the liver and conjugated with taurine or glycine before secretion via bile into the intestine. The conversion from cholesterol to cholic and chenodeoxycholic acids involves four steps: 1) the initiation of synthesis by 7alpha-hydroxylation of sterol precursors, 2) further modifications to the ring structures, 3) side-chain oxidation and shortening (cleavage) by three carbons, and 4) conjugation of the bile acid with taurine or glycine.\nCLASS       Metabolism; Lipid metabolism\nPATHWAY_MAP hsa00120  Primary bile acid biosynthesis\nMODULE      hsa_M00106  Conjugated bile acid biosynthesis, cholate => taurocholate/glycocholate [PATH:hsa00120]\n            hsa_M00862  beta-Oxidation, peroxisome, tri/dihydroxycholestanoyl-CoA => choloyl/chenodeoxycholoyl-CoA [PATH:hsa00120]\nNETWORK     nt06021  beta-Oxidation in peroxisome\n            nt06022  Bile acid biosynthesis\n  ELEMENT   N00779  beta-Oxidation, peroxisome, bile acid\n            N00805  Bile acid biosynthesis\nORGANISM    Homo sapiens (human) [GN:hsa]\nGENE        10005  ACOT8; acyl-CoA thioesterase 8 [KO:K11992] [EC:3.1.2.27]\n            10858  CYP46A1; cytochrome P450 family 46 subfamily A member 1 [KO:K07440] [EC:1.14.14.25]\n            10998  SLC27A5; solute carrier family 27 member 5 [KO:K08748] [EC:6.2.1.7]\n            1109  AKR1C4; aldo-keto reductase family 1 member C4 [KO:K00037] [EC:1.1.1.50 1.1.1.357 1.1.1.225]\n            1581  CYP7A1; cytochrome P450 family 7 subfamily A member 1 [KO:K00489] [EC:1.14.14.23]\n            1582  CYP8B1; cytochrome P450 family 8 subfamily B member 1 [KO:K07431] [EC:1.14.14.139]\n            1593  CYP27A1; cytochrome P450 family 27 subfamily A member 1 [KO:K00488] [EC:1.14.15.15]\n            23600  AMACR; alpha-methylacyl-CoA racemase [KO:K01796] [EC:5.1.99.4]\n            3295  HSD17B4; hydroxysteroid 17-beta dehydrogenase 4 [KO:K12405] [EC:1.1.1.- 4.2.1.107 4.2.1.119]\n            51302  CYP39A1; cytochrome P450 family 39 subfamily A member 1 [KO:K07439] [EC:1.14.14.26]\n            570  BAAT; bile acid-CoA:amino acid N-acyltransferase [KO:K00659] [EC:2.3.1.65 3.1.2.27 3.1.2.2]\n            6342  SCP2; sterol carrier protein 2 [KO:K08764] [EC:2.3.1.176]\n            6718  AKR1D1; aldo-keto reductase family 1 member D1 [KO:K00251] [EC:1.3.1.3]\n            80270  HSD3B7; hydroxy-delta-5-steroid dehydrogenase, 3 beta- and steroid delta-isomerase 7 [KO:K12408] [EC:1.1.1.181]\n            8309  ACOX2; acyl-CoA oxidase 2 [KO:K10214] [EC:1.17.99.3]\n            9023  CH25H; cholesterol 25-hydroxylase [KO:K10223] [EC:1.14.99.38]\n            9420  CYP7B1; cytochrome P450 family 7 subfamily B member 1 [KO:K07430] [EC:1.14.14.29]\nCOMPOUND    C00037  Glycine\n            C00187  Cholesterol\n            C00245  Taurine\n            C00695  Cholic acid\n            C01301  3alpha,7alpha,12alpha-Trihydroxy-5beta-cholestan-26-al\n            C01794  Choloyl-CoA\n            C01921  Glycocholate\n            C02528  Chenodeoxycholate\n            C03594  7alpha-Hydroxycholesterol\n            C04554  3alpha,7alpha-Dihydroxy-5beta-cholestanate\n            C04722  3alpha,7alpha,12alpha-Trihydroxy-5beta-cholestanoate\n            C05122  Taurocholate\n            C05337  Chenodeoxycholoyl-CoA\n            C05444  3alpha,7alpha,26-Trihydroxy-5beta-cholestane\n            C05445  3alpha,7alpha-Dihydroxy-5beta-cholestan-26-al\n            C05446  3alpha,7alpha,12alpha,26-Tetrahydroxy-5beta-cholestane\n            C05447  (24E)-3alpha,7alpha-Dihydroxy-5beta-cholest-24-enoyl-CoA\n            C05448  (24R,25R)-3alpha,7alpha,24-Trihydroxy-5beta-cholestanoyl-CoA\n            C05449  3alpha,7alpha-Dihydroxy-5beta-24-oxocholestanoyl-CoA\n            C05451  7alpha-Hydroxy-5beta-cholestan-3-one\n            C05452  3alpha,7alpha-Dihydroxy-5beta-cholestane\n            C05453  7alpha,12alpha-Dihydroxy-5beta-cholestan-3-one\n            C05454  3alpha,7alpha,12alpha-Trihydroxy-5beta-cholestane\n            C05455  7alpha-Hydroxycholest-4-en-3-one\n            C05460  (24E)-3alpha,7alpha,12alpha-Trihydroxy-5beta-cholest-24-enoyl-CoA\n            C05465  Taurochenodeoxycholate\n            C05466  Glycochenodeoxycholate\n            C05467  3alpha,7alpha,12alpha-Trihydroxy-5beta-24-oxocholestanoyl-CoA\n            C05468  5beta-Cyprinolsulfate\n            C06341  7alpha,27-Dihydroxycholesterol\n            C13550  Cerebrosterol\n            C15518  (24S)-Cholest-5-ene-3beta,7alpha,24-triol\n            C15519  25-Hydroxycholesterol\n            C15520  Cholest-5-ene-3beta,7alpha,25-triol\n            C15610  Cholest-5-ene-3beta,26-diol\n            C15613  (25R)-3alpha,7alpha,12alpha-Trihydroxy-5beta-cholestan-26-oyl-CoA\n            C15614  (24R,25R)-3alpha,7alpha,12alpha,24-Tetrahydroxy-5beta-cholestanoyl-CoA\n            C17331  7alpha,24-Dihydroxy-4-cholesten-3-one\n            C17332  7alpha,25-Dihydroxy-4-cholesten-3-one\n            C17333  3beta-Hydroxy-5-cholestenoate\n            C17335  3beta,7alpha-Dihydroxy-5-cholestenoate\n            C17336  7alpha,26-Dihydroxy-4-cholesten-3-one\n            C17337  7alpha-Hydroxy-3-oxo-4-cholestenoate\n            C17339  4-Cholesten-7alpha,12alpha-diol-3-one\n            C17343  (25S)-3alpha,7alpha,12alpha-Trihydroxy-5beta-cholestan-26-oyl-CoA\n            C17345  (25R)-3alpha,7alpha-Dihydroxy-5beta-cholestanoyl-CoA\n            C17346  (25S)-3alpha,7alpha-Dihydroxy-5beta-cholestanoyl-CoA\nREFERENCE   PMID:12543708\n  AUTHORS   Russell DW\n  TITLE     The enzymes, regulation, and genetics of bile acid synthesis.\n  JOURNAL   Annu Rev Biochem 72:137-74 (2003)\n            DOI:10.1146/annurev.biochem.72.121801.161712\nREFERENCE   PMID:17346171\n  AUTHORS   Norlin M, Wikvall K\n  TITLE     Enzymes in the conversion of cholesterol into bile acids.\n  JOURNAL   Curr Mol Med 7:199-218 (2007)\n            DOI:10.2174/156652407780059168\nREFERENCE   PMID:10198776\n  AUTHORS   Vlahcevic ZR, Pandak WM, Stravitz RT\n  TITLE     Regulation of bile acid biosynthesis.\n  JOURNAL   Gastroenterol Clin North Am 28:1-25, v (1999)\n            DOI:10.1016/S0889-8553(05)70041-8\nREFERENCE   PMID:18081658\n  AUTHORS   Pellicoro A, Faber KN\n  TITLE     Review article: The function and regulation of proteins involved in bile salt biosynthesis and transport.\n  JOURNAL   Aliment Pharmacol Ther 26 Suppl 2:149-60 (2007)\n            DOI:10.1111/j.1365-2036.2007.03522.x\nREFERENCE   PMID:18488143\n  AUTHORS   Hofmann AF, Hagey LR\n  TITLE     Bile acids: chemistry, pathochemistry, biology, pathobiology, and therapeutics.\n  JOURNAL   Cell Mol Life Sci 65:2461-83 (2008)\n            DOI:10.1007/s00018-008-7568-6\nREFERENCE   PMID:11067870\n  AUTHORS   Schwarz M, Wright AC, Davis DL, Nazer H, Bjorkhem I, Russell DW\n  TITLE     The bile acid synthetic gene 3beta-hydroxy-Delta(5)-C(27)-steroid oxidoreductase is mutated in progressive intrahepatic cholestasis.\n  JOURNAL   J Clin Invest 106:1175-84 (2000)\n            DOI:10.1172/JCI10902\nREFERENCE   PMID:16299351\n  AUTHORS   Ridlon JM, Kang DJ, Hylemon PB\n  TITLE     Bile salt biotransformations by human intestinal bacteria.\n  JOURNAL   J Lipid Res 47:241-59 (2006)\n            DOI:10.1194/jlr.R500013-JLR200\nREFERENCE   PMID:9292932\n  AUTHORS   Bortolini O, Medici A, Poli S\n  TITLE     Biotransformations on steroid nucleus of bile acids.\n  JOURNAL   Steroids 62:564-77 (1997)\n            DOI:10.1016/S0039-128X(97)00043-3\nREL_PATHWAY hsa00100  Steroid biosynthesis\nKO_PATHWAY  ko00120\n///\n"
+}

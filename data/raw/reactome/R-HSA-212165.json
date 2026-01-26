@@ -2172,5 +2172,2560 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 212300,
+      "displayName": "PRC2 methylates histones and DNA",
+      "stId": "R-HSA-212300",
+      "stIdVersion": "R-HSA-212300.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "PRC2 methylates histones and DNA",
+        "Methylation of Histones and DNA by Polycomb Repressive Complex 2 (PRC2)"
+      ],
+      "releaseDate": "2014-03-12",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 212165,
+          "displayName": "Epigenetic regulation of gene expression",
+          "stId": "R-HSA-212165",
+          "stIdVersion": "R-HSA-212165.7",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 6,
+          "name": [
+            "Epigenetic regulation of gene expression"
+          ],
+          "releaseDate": "2014-03-12",
+          "releaseStatus": "UPDATED",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": true,
+          "hasEHLD": true,
+          "lastUpdatedDate": "2023-03-29",
+          "hasEvent": [
+            212300,
+            {
+              "dbId": 5221030,
+              "displayName": "TET1,2,3 and TDG demethylate DNA",
+              "stId": "R-HSA-5221030",
+              "stIdVersion": "R-HSA-5221030.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "TET1,2,3 and TDG demethylate DNA",
+                "Active DNA Demethylation by TET1,2,3",
+                "Oxidative demethylation of DNA"
+              ],
+              "releaseDate": "2014-03-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                212165
+              ],
+              "doi": "10.3180/REACT_200682.1",
+              "hasDiagram": true,
+              "hasEHLD": false,
+              "lastUpdatedDate": "2017-06-22",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            },
+            {
+              "dbId": 5250913,
+              "displayName": "Positive epigenetic regulation of rRNA expression",
+              "stId": "R-HSA-5250913",
+              "stIdVersion": "R-HSA-5250913.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 3,
+              "name": [
+                "Positive epigenetic regulation of rRNA expression"
+              ],
+              "releaseDate": "2015-12-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                212165
+              ],
+              "hasDiagram": true,
+              "hasEHLD": true,
+              "lastUpdatedDate": "2021-09-15",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            },
+            {
+              "dbId": 5250941,
+              "displayName": "Negative epigenetic regulation of rRNA expression",
+              "stId": "R-HSA-5250941",
+              "stIdVersion": "R-HSA-5250941.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 3,
+              "name": [
+                "Negative epigenetic regulation of rRNA expression"
+              ],
+              "releaseDate": "2014-03-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                212165
+              ],
+              "hasDiagram": true,
+              "hasEHLD": true,
+              "lastUpdatedDate": "2018-12-13",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            },
+            {
+              "dbId": 5334118,
+              "displayName": "DNA methylation",
+              "stId": "R-HSA-5334118",
+              "stIdVersion": "R-HSA-5334118.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "DNA methylation"
+              ],
+              "releaseDate": "2014-09-30",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                212165
+              ],
+              "doi": "10.3180/REACT_267652.1",
+              "hasDiagram": true,
+              "hasEHLD": false,
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            },
+            {
+              "dbId": 9917777,
+              "displayName": "Epigenetic regulation by WDR5-containing histone modifying complexes",
+              "stId": "R-HSA-9917777",
+              "stIdVersion": "R-HSA-9917777.1",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 5,
+              "name": [
+                "Epigenetic regulation by WDR5-containing histone modifying complexes"
+              ],
+              "releaseDate": "2024-09-11",
+              "releaseStatus": "UPDATED",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                212165
+              ],
+              "hasDiagram": true,
+              "hasEHLD": false,
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            },
+            {
+              "dbId": 9842860,
+              "displayName": "Regulation of endogenous retroelements",
+              "stId": "R-HSA-9842860",
+              "stIdVersion": "R-HSA-9842860.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 3,
+              "name": [
+                "Regulation of endogenous retroelements"
+              ],
+              "releaseDate": "2024-06-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                212165
+              ],
+              "doi": "10.3180/R-HSA-9842860.1",
+              "hasDiagram": true,
+              "hasEHLD": false,
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "doi": "10.3180/REACT_200808.1",
+      "hasDiagram": true,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2020-03-16",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 212263,
+      "displayName": "PRC2 trimethylates histone H3 at lysine-27",
+      "stId": "R-HSA-212263",
+      "stIdVersion": "R-HSA-212263.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "PRC2 trimethylates histone H3 at lysine-27"
+      ],
+      "releaseDate": "2014-03-12",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 212222,
+      "displayName": "PRC2 recruits DNA methyltransferases",
+      "stId": "R-HSA-212222",
+      "stIdVersion": "R-HSA-212222.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "PRC2 recruits DNA methyltransferases"
+      ],
+      "releaseDate": "2014-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 212269,
+      "displayName": "DNMT1,3A,3B:PRC2 methylates cytosine and histone H3",
+      "stId": "R-HSA-212269",
+      "stIdVersion": "R-HSA-212269.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "DNMT1,3A,3B:PRC2 methylates cytosine and histone H3"
+      ],
+      "releaseDate": "2014-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 212252,
+      "displayName": "Polycomb Repressive Complex 2 (PRC2) Is recruited to chromatin",
+      "stId": "R-HSA-212252",
+      "stIdVersion": "R-HSA-212252.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Polycomb Repressive Complex 2 (PRC2) Is recruited to chromatin"
+      ],
+      "releaseDate": "2014-03-12",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    5250941,
+    {
+      "dbId": 427413,
+      "displayName": "NoRC negatively regulates rRNA expression",
+      "stId": "R-HSA-427413",
+      "stIdVersion": "R-HSA-427413.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "NoRC negatively regulates rRNA expression",
+        "Methylation of histones and DNA negatively regulates rRNA expression"
+      ],
+      "releaseDate": "2014-03-12",
+      "speciesName": "Homo sapiens",
+      "doi": "10.3180/REACT_200856.1",
+      "hasDiagram": true,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2018-12-13",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 427366,
+      "displayName": "Transcription of intergenic spacer of the rRNA gene",
+      "stId": "R-HSA-427366",
+      "stIdVersion": "R-HSA-427366.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Transcription of intergenic spacer of the rRNA gene"
+      ],
+      "releaseDate": "2014-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 427394,
+      "displayName": "Cleavage of intergenic spacer RNA to yield fragments of 150-300 nucleotides",
+      "stId": "R-HSA-427394",
+      "stIdVersion": "R-HSA-427394.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Cleavage of intergenic spacer RNA to yield fragments of 150-300 nucleotides"
+      ],
+      "releaseDate": "2014-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 427409,
+      "displayName": "Nucleolar Remodelling Complex (NoRC) binds intergenic region of rDNA",
+      "stId": "R-HSA-427409",
+      "stIdVersion": "R-HSA-427409.5",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Nucleolar Remodelling Complex (NoRC) binds intergenic region of rDNA",
+        "Binding of Nucleolar Chromatin Remodeling Complex to Intergenic Spacer of rRNA Gene"
+      ],
+      "releaseDate": "2014-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 74987,
+      "displayName": "TTF-I binds to the Sal Box",
+      "stId": "R-HSA-74987",
+      "stIdVersion": "R-HSA-74987.4",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "TTF-I binds to the Sal Box"
+      ],
+      "releaseDate": "2014-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5227490,
+      "displayName": "NoRC:HDAC:DNMT methylates cytosine of the rRNA genes",
+      "stId": "R-HSA-5227490",
+      "stIdVersion": "R-HSA-5227490.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "NoRC:HDAC:DNMT methylates cytosine of the rRNA genes"
+      ],
+      "releaseDate": "2014-03-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 433672,
+      "displayName": "NoRC:HDAC:DNMT deacetylates histone H4 and methylates histone H3",
+      "stId": "R-HSA-433672",
+      "stIdVersion": "R-HSA-433672.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "NoRC:HDAC:DNMT deacetylates histone H4 and methylates histone H3",
+        "Deacetylation of Histone H4 and Dimethylation of Lysine-9 of Histone H3 in Promoter of rRNA Gene"
+      ],
+      "releaseDate": "2014-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 427337,
+      "displayName": "MBD2 binds methylcytosine in chromatin",
+      "stId": "R-HSA-427337",
+      "stIdVersion": "R-HSA-427337.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "MBD2 binds methylcytosine in chromatin"
+      ],
+      "releaseDate": "2014-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 427359,
+      "displayName": "SIRT1 negatively regulates rRNA expression",
+      "stId": "R-HSA-427359",
+      "stIdVersion": "R-HSA-427359.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "SIRT1 negatively regulates rRNA expression",
+        "Regulation of rRNA Expression by NAD-dependent Deacetylase Sirtuin-1"
+      ],
+      "releaseDate": "2014-03-12",
+      "speciesName": "Homo sapiens",
+      "doi": "10.3180/REACT_200827.1",
+      "hasDiagram": true,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2014-10-08",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 427527,
+      "displayName": "eNoSC dimethylates histone H3 at lysine-9",
+      "stId": "R-HSA-427527",
+      "stIdVersion": "R-HSA-427527.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "eNoSC dimethylates histone H3 at lysine-9"
+      ],
+      "releaseDate": "2014-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5096488,
+      "displayName": "RRP8 binds RNA",
+      "stId": "R-HSA-5096488",
+      "stIdVersion": "R-HSA-5096488.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "RRP8 binds RNA"
+      ],
+      "releaseDate": "2014-03-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5211239,
+      "displayName": "SIRT1 deacetylates TAF1B in SL1 complex",
+      "stId": "R-HSA-5211239",
+      "stIdVersion": "R-HSA-5211239.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "SIRT1 deacetylates TAF1B in SL1 complex"
+      ],
+      "releaseDate": "2014-03-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 427514,
+      "displayName": "eNoSC deacetylates histone H3",
+      "stId": "R-HSA-427514",
+      "stIdVersion": "R-HSA-427514.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "eNoSC deacetylates histone H3"
+      ],
+      "releaseDate": "2014-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 427528,
+      "displayName": "Formation of energy-dependent Nucleolar Silencing Complex (eNoSC)",
+      "stId": "R-HSA-427528",
+      "stIdVersion": "R-HSA-427528.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Formation of energy-dependent Nucleolar Silencing Complex (eNoSC)"
+      ],
+      "releaseDate": "2014-03-12",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    9842860,
+    {
+      "dbId": 9845323,
+      "displayName": "Regulation of endogenous retroelements by Piwi-interacting RNAs (piRNAs)",
+      "stId": "R-HSA-9845323",
+      "stIdVersion": "R-HSA-9845323.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "Regulation of endogenous retroelements by Piwi-interacting RNAs (piRNAs)"
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 9845308,
+      "displayName": "DNMT3A:DNMT3L in nascent RNA transcript:MeR-PIWIL4:2'-O-methyl-piRNA:SPOCD1:DNMT3A:DNMT3L methylates cytosine in DNA",
+      "stId": "R-HSA-9845308",
+      "stIdVersion": "R-HSA-9845308.1",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "DNMT3A:DNMT3L in nascent RNA transcript:MeR-PIWIL4:2'-O-methyl-piRNA:SPOCD1:DNMT3A:DNMT3L methylates cytosine in DNA"
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9727450,
+      "displayName": "PIWIL4:piRNA binds nascent LINE1 pre-RNA and recruits SPOCD1, C19ORF84, DNMT3A, DNMT3L, the NURD complex, and the BAF complex",
+      "stId": "R-HSA-9727450",
+      "stIdVersion": "R-HSA-9727450.1",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PIWIL4:piRNA binds nascent LINE1 pre-RNA and recruits SPOCD1, C19ORF84, DNMT3A, DNMT3L, the NURD complex, and the BAF complex"
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9843970,
+      "displayName": "Regulation of endogenous retroelements by the Human Silencing Hub (HUSH) complex",
+      "stId": "R-HSA-9843970",
+      "stIdVersion": "R-HSA-9843970.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "Regulation of endogenous retroelements by the Human Silencing Hub (HUSH) complex"
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 9843990,
+      "displayName": "HUSH complex binds LINE1 (L1) RNA",
+      "stId": "R-HSA-9843990",
+      "stIdVersion": "R-HSA-9843990.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "HUSH complex binds LINE1 (L1) RNA"
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9844006,
+      "displayName": "SETDB1 in me3-K16-ATF7IP:SETDB1:MORC2:HUSH complex:L1 RNA trimethylates lysine-9 of histone H3 (H3K9me3)",
+      "stId": "R-HSA-9844006",
+      "stIdVersion": "R-HSA-9844006.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "SETDB1 in me3-K16-ATF7IP:SETDB1:MORC2:HUSH complex:L1 RNA trimethylates lysine-9 of histone H3 (H3K9me3)"
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9843927,
+      "displayName": "me3-K16-ATF7IP:SETDB1 and MORC2 bind MPHOSPH8 (MPP8) in HUSH complex:L1HS,L1PA2,3 heterochromatin",
+      "stId": "R-HSA-9843927",
+      "stIdVersion": "R-HSA-9843927.1",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "me3-K16-ATF7IP:SETDB1 and MORC2 bind MPHOSPH8 (MPP8) in HUSH complex:L1HS,L1PA2,3 heterochromatin"
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9844111,
+      "displayName": "EHMT1,EHMT2 trimethylates lysine-16 of ATF7IP",
+      "stId": "R-HSA-9844111",
+      "stIdVersion": "R-HSA-9844111.1",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "EHMT1,EHMT2 trimethylates lysine-16 of ATF7IP"
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9844015,
+      "displayName": "MPHOSPH8 (MPP8) in HUSH complex binds histone H3 trimethyl-lysine 9 (H3K9me3) in L1HS,L1PA2,3 heterochromatin",
+      "stId": "R-HSA-9844015",
+      "stIdVersion": "R-HSA-9844015.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "MPHOSPH8 (MPP8) in HUSH complex binds histone H3 trimethyl-lysine 9 (H3K9me3) in L1HS,L1PA2,3 heterochromatin"
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9844716,
+      "displayName": "MPHOSPH8 of the HUSH complex bound to retroelement chromatin binds ZCCHC8 of the NEXT complex",
+      "stId": "R-HSA-9844716",
+      "stIdVersion": "R-HSA-9844716.1",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "MPHOSPH8 of the HUSH complex bound to retroelement chromatin binds ZCCHC8 of the NEXT complex"
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9843993,
+      "displayName": "me3-K16-ATF7IP:SETDB1 and MORC2 bind MPHOSPH8 (MPP8) in HUSH complex:L1 RNA",
+      "stId": "R-HSA-9843993",
+      "stIdVersion": "R-HSA-9843993.1",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "me3-K16-ATF7IP:SETDB1 and MORC2 bind MPHOSPH8 (MPP8) in HUSH complex:L1 RNA"
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9844057,
+      "displayName": "SETDB1 in me3-K16-ATF7IP:SETDB1:MORC2:HUSH complex:L1HS,L1PA2,3 heterochromatin trimethylates lysine-9 of histone H3 in adjacent nucleosome",
+      "stId": "R-HSA-9844057",
+      "stIdVersion": "R-HSA-9844057.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "SETDB1 in me3-K16-ATF7IP:SETDB1:MORC2:HUSH complex:L1HS,L1PA2,3 heterochromatin trimethylates lysine-9 of histone H3 in adjacent nucleosome"
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9843940,
+      "displayName": "Regulation of endogenous retroelements by KRAB-ZFP proteins",
+      "stId": "R-HSA-9843940",
+      "stIdVersion": "R-HSA-9843940.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "Regulation of endogenous retroelements by KRAB-ZFP proteins"
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 9842839,
+      "displayName": "ATF7IP:SETDB1 binds SUMO2-6K-TRIM28:KRAB-ZFP:retroelement chromatin",
+      "stId": "R-HSA-9842839",
+      "stIdVersion": "R-HSA-9842839.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ATF7IP:SETDB1 binds SUMO2-6K-TRIM28:KRAB-ZFP:retroelement chromatin"
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9842868,
+      "displayName": "TRIM28 in TRIM28:KRAB-ZFP:retroelement chromatin autoSUMOylates with SUMO2",
+      "stId": "R-HSA-9842868",
+      "stIdVersion": "R-HSA-9842868.1",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "TRIM28 in TRIM28:KRAB-ZFP:retroelement chromatin autoSUMOylates with SUMO2"
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9842850,
+      "displayName": "TRIM28 (KAP1) binds KRAB-ZFP in KRAB-ZFP:retroelement chromatin",
+      "stId": "R-HSA-9842850",
+      "stIdVersion": "R-HSA-9842850.1",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "TRIM28 (KAP1) binds KRAB-ZFP in KRAB-ZFP:retroelement chromatin"
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9842835,
+      "displayName": "KRAB-ZFP binds retroelement DNA in chromatin",
+      "stId": "R-HSA-9842835",
+      "stIdVersion": "R-HSA-9842835.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "KRAB-ZFP binds retroelement DNA in chromatin"
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9842833,
+      "displayName": "SETDB1 in ATF7IP:SETDB1:SUMO2-6K-TRIM28:KRAB-ZFP:retroelement trimethylates lysine-9 of histone H3 in nucleosomes",
+      "stId": "R-HSA-9842833",
+      "stIdVersion": "R-HSA-9842833.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "SETDB1 in ATF7IP:SETDB1:SUMO2-6K-TRIM28:KRAB-ZFP:retroelement trimethylates lysine-9 of histone H3 in nucleosomes"
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9842876,
+      "displayName": "NuRD complex binds SUMO2-6K-TRIM28:KRAB-ZNF:retroelement",
+      "stId": "R-HSA-9842876",
+      "stIdVersion": "R-HSA-9842876.1",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "NuRD complex binds SUMO2-6K-TRIM28:KRAB-ZNF:retroelement"
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9843978,
+      "displayName": "CBX5 (HP-1alpha) binds TRIM28 (KAP1) in SUMO2-6K-TRIM28:KRAB-ZFP:retroelement chromatin",
+      "stId": "R-HSA-9843978",
+      "stIdVersion": "R-HSA-9843978.1",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "CBX5 (HP-1alpha) binds TRIM28 (KAP1) in SUMO2-6K-TRIM28:KRAB-ZFP:retroelement chromatin"
+      ],
+      "releaseDate": "2024-06-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    5221030,
+    {
+      "dbId": 5220959,
+      "displayName": "TDG excises 5-formylcytosine",
+      "stId": "R-HSA-5220959",
+      "stIdVersion": "R-HSA-5220959.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "TDG excises 5-formylcytosine"
+      ],
+      "releaseDate": "2014-03-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5220990,
+      "displayName": "TET1,2,3 oxidizes 5-hydroxymethylcytosine to 5-formylcytosine",
+      "stId": "R-HSA-5220990",
+      "stIdVersion": "R-HSA-5220990.4",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "TET1,2,3 oxidizes 5-hydroxymethylcytosine to 5-formylcytosine"
+      ],
+      "releaseDate": "2014-03-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5220952,
+      "displayName": "TET1,2,3 oxidizes 5-formylcytosine to 5-carboxylcytosine",
+      "stId": "R-HSA-5220952",
+      "stIdVersion": "R-HSA-5220952.4",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "TET1,2,3 oxidizes 5-formylcytosine to 5-carboxylcytosine"
+      ],
+      "releaseDate": "2014-03-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5221014,
+      "displayName": "TET1,2,3 oxidizes 5-methylcytosine to 5-hydroxymethylcytosine",
+      "stId": "R-HSA-5221014",
+      "stIdVersion": "R-HSA-5221014.6",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "TET1,2,3 oxidizes 5-methylcytosine to 5-hydroxymethylcytosine"
+      ],
+      "releaseDate": "2014-03-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5221061,
+      "displayName": "TDG excises 5-carboxylcytosine",
+      "stId": "R-HSA-5221061",
+      "stIdVersion": "R-HSA-5221061.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "TDG excises 5-carboxylcytosine"
+      ],
+      "releaseDate": "2014-03-12",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    5334118,
+    {
+      "dbId": 5334097,
+      "displayName": "DNMT3B:DNMT3L methylates cytosine in DNA",
+      "stId": "R-HSA-5334097",
+      "stIdVersion": "R-HSA-5334097.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "DNMT3B:DNMT3L methylates cytosine in DNA"
+      ],
+      "releaseDate": "2014-09-30",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5334160,
+      "displayName": "UHRF1:Chromatin binds DNMT1",
+      "stId": "R-HSA-5334160",
+      "stIdVersion": "R-HSA-5334160.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "UHRF1:Chromatin binds DNMT1",
+        "UHRF1 recruits DNMT1"
+      ],
+      "releaseDate": "2014-09-30",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5334179,
+      "displayName": "DNMT3A:DNMT3L binds chromatin",
+      "stId": "R-HSA-5334179",
+      "stIdVersion": "R-HSA-5334179.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "DNMT3A:DNMT3L binds chromatin"
+      ],
+      "releaseDate": "2014-09-30",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5334099,
+      "displayName": "UHRF1 binds chromatin with hemimethylated cytosine",
+      "stId": "R-HSA-5334099",
+      "stIdVersion": "R-HSA-5334099.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "UHRF1 binds chromatin with hemimethylated cytosine"
+      ],
+      "releaseDate": "2014-09-30",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5334164,
+      "displayName": "DNMT3B:DNMT3L binds chromatin",
+      "stId": "R-HSA-5334164",
+      "stIdVersion": "R-HSA-5334164.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "DNMT3B:DNMT3L binds chromatin"
+      ],
+      "releaseDate": "2014-09-30",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5334151,
+      "displayName": "DNMT1 methylates cytosine in hemimethylated DNA",
+      "stId": "R-HSA-5334151",
+      "stIdVersion": "R-HSA-5334151.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "DNMT1 methylates cytosine in hemimethylated DNA"
+      ],
+      "releaseDate": "2014-09-30",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5334152,
+      "displayName": "DNMT3A:DNMT3L methylates cytosine in DNA",
+      "stId": "R-HSA-5334152",
+      "stIdVersion": "R-HSA-5334152.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "DNMT3A:DNMT3L methylates cytosine in DNA"
+      ],
+      "releaseDate": "2014-09-30",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    9917777,
+    {
+      "dbId": 9818564,
+      "displayName": "Epigenetic regulation of gene expression by MLL3 and MLL4 complexes",
+      "stId": "R-HSA-9818564",
+      "stIdVersion": "R-HSA-9818564.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 4,
+      "name": [
+        "Epigenetic regulation of gene expression by MLL3 and MLL4 complexes"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "doi": "10.3180/R-HSA-9818564.2",
+      "hasDiagram": true,
+      "hasEHLD": false,
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 9821412,
+      "displayName": "PAXIP1:PAGR1 complex, NCOA6 and KDM6A bind MLL3 complex",
+      "stId": "R-HSA-9821412",
+      "stIdVersion": "R-HSA-9821412.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "PAXIP1:PAGR1 complex, NCOA6 and KDM6A bind MLL3 complex"
+      ],
+      "releaseDate": "2023-03-29",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9821395,
+      "displayName": "PAXIP1 binds PAGR1",
+      "stId": "R-HSA-9821395",
+      "stIdVersion": "R-HSA-9821395.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "PAXIP1 binds PAGR1"
+      ],
+      "releaseDate": "2023-03-29",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9821410,
+      "displayName": "PAXIP1:PAGR1 complex, NCOA6 and KDM6A bind MLL4 complex",
+      "stId": "R-HSA-9821410",
+      "stIdVersion": "R-HSA-9821410.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "PAXIP1:PAGR1 complex, NCOA6 and KDM6A bind MLL4 complex"
+      ],
+      "releaseDate": "2023-03-29",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9851695,
+      "displayName": "Epigenetic regulation of adipogenesis genes by MLL3 and MLL4 complexes",
+      "stId": "R-HSA-9851695",
+      "stIdVersion": "R-HSA-9851695.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 3,
+      "name": [
+        "Epigenetic regulation of adipogenesis genes by MLL3 and MLL4 complexes"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "doi": "10.3180/R-HSA-9851695.2",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 9841922,
+      "displayName": "MLL4 and MLL3 complexes regulate expression of PPARG target genes in adipogenesis and hepatic steatosis",
+      "stId": "R-HSA-9841922",
+      "stIdVersion": "R-HSA-9841922.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "MLL4 and MLL3 complexes regulate expression of PPARG target genes in adipogenesis and hepatic steatosis"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 9843112,
+      "displayName": "PPARG binds RXRA",
+      "stId": "R-HSA-9843112",
+      "stIdVersion": "R-HSA-9843112.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PPARG binds RXRA"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9843115,
+      "displayName": "Unliganded PPARG:RXRA heterodimer recruits corepressors to target gene loci",
+      "stId": "R-HSA-9843115",
+      "stIdVersion": "R-HSA-9843115.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Unliganded PPARG:RXRA heterodimer recruits corepressors to target gene loci"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9843117,
+      "displayName": "Corepressors are released from liganded PPARG:RXRA heterodimer",
+      "stId": "R-HSA-9843117",
+      "stIdVersion": "R-HSA-9843117.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Corepressors are released from liganded PPARG:RXRA heterodimer"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9843116,
+      "displayName": "PPARG2 transcription is stimulated by PPARG2:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9843116",
+      "stIdVersion": "R-HSA-9843116.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PPARG2 transcription is stimulated by PPARG2:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9842028,
+      "displayName": "ABL1 binds PPARG2",
+      "stId": "R-HSA-9842028",
+      "stIdVersion": "R-HSA-9842028.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ABL1 binds PPARG2"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9859119,
+      "displayName": "PDK4 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9859119",
+      "stIdVersion": "R-HSA-9859119.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PDK4 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9843119,
+      "displayName": "MLL4-ASCOM,(MLL3-ASCOM) complex is recruited to ligand- and coactivator-bound PPARG:RXRA heterodimer",
+      "stId": "R-HSA-9843119",
+      "stIdVersion": "R-HSA-9843119.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "MLL4-ASCOM,(MLL3-ASCOM) complex is recruited to ligand- and coactivator-bound PPARG:RXRA heterodimer"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9859182,
+      "displayName": "LPL gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9859182",
+      "stIdVersion": "R-HSA-9859182.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "LPL gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9843118,
+      "displayName": "RXRA binds ligands",
+      "stId": "R-HSA-9843118",
+      "stIdVersion": "R-HSA-9843118.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "RXRA binds ligands"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9856486,
+      "displayName": "CEBPA gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9856486",
+      "stIdVersion": "R-HSA-9856486.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "CEBPA gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9859005,
+      "displayName": "PEX11A gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9859005",
+      "stIdVersion": "R-HSA-9859005.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PEX11A gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9854141,
+      "displayName": "GPAM gene expression is stimulated by PPARG2:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9854141",
+      "stIdVersion": "R-HSA-9854141.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "GPAM gene expression is stimulated by PPARG2:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9859196,
+      "displayName": "PLIN2 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9859196",
+      "stIdVersion": "R-HSA-9859196.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PLIN2 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9843900,
+      "displayName": "FABP4 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9843900",
+      "stIdVersion": "R-HSA-9843900.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "FABP4 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9859007,
+      "displayName": "PLIN1 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9859007",
+      "stIdVersion": "R-HSA-9859007.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PLIN1 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9842815,
+      "displayName": "PPARG binds ligands",
+      "stId": "R-HSA-9842815",
+      "stIdVersion": "R-HSA-9842815.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PPARG binds ligands"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9854142,
+      "displayName": "ELOVL5 gene expression is stimulated by PPARG2:RXRA:MLL4(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9854142",
+      "stIdVersion": "R-HSA-9854142.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "ELOVL5 gene expression is stimulated by PPARG2:RXRA:MLL4(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9859121,
+      "displayName": "ANGPTL4 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9859121",
+      "stIdVersion": "R-HSA-9859121.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "ANGPTL4 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9843121,
+      "displayName": "MLL4-ASCOM, (MLL3-ASCOM) complex monomethylates nucleosomes at PPARG:RXRA-bound enhancers",
+      "stId": "R-HSA-9843121",
+      "stIdVersion": "R-HSA-9843121.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "MLL4-ASCOM, (MLL3-ASCOM) complex monomethylates nucleosomes at PPARG:RXRA-bound enhancers"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9854128,
+      "displayName": "ACSS3 gene expression is stimulated by PPARG2:RXRA:MLL4(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9854128",
+      "stIdVersion": "R-HSA-9854128.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "ACSS3 gene expression is stimulated by PPARG2:RXRA:MLL4(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9843120,
+      "displayName": "Coactivators are recruited to liganded PPARG:RXRA heterodimer",
+      "stId": "R-HSA-9843120",
+      "stIdVersion": "R-HSA-9843120.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Coactivators are recruited to liganded PPARG:RXRA heterodimer"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "uncertain",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9854130,
+      "displayName": "THRSP gene expression is stimulated by PPARG2:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9854130",
+      "stIdVersion": "R-HSA-9854130.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "THRSP gene expression is stimulated by PPARG2:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9843122,
+      "displayName": "PPARG:RXRA heterodimer binds target gene loci",
+      "stId": "R-HSA-9843122",
+      "stIdVersion": "R-HSA-9843122.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PPARG:RXRA heterodimer binds target gene loci"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9859188,
+      "displayName": "ACSL1 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9859188",
+      "stIdVersion": "R-HSA-9859188.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "ACSL1 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9859273,
+      "displayName": "MGLL gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9859273",
+      "stIdVersion": "R-HSA-9859273.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "MGLL gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9859082,
+      "displayName": "PNPLA2 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9859082",
+      "stIdVersion": "R-HSA-9859082.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PNPLA2 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9851530,
+      "displayName": "CD36 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9851530",
+      "stIdVersion": "R-HSA-9851530.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "CD36 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9859084,
+      "displayName": "AGPAT2 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9859084",
+      "stIdVersion": "R-HSA-9859084.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "AGPAT2 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9851534,
+      "displayName": "CIDEC gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9851534",
+      "stIdVersion": "R-HSA-9851534.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "CIDEC gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9841924,
+      "displayName": "ABL1 phosphorylates PPARG2",
+      "stId": "R-HSA-9841924",
+      "stIdVersion": "R-HSA-9841924.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ABL1 phosphorylates PPARG2"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9859206,
+      "displayName": "PLIN4 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9859206",
+      "stIdVersion": "R-HSA-9859206.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PLIN4 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9859334,
+      "displayName": "LPIN1 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9859334",
+      "stIdVersion": "R-HSA-9859334.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "LPIN1 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9859291,
+      "displayName": "DGAT2 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9859291",
+      "stIdVersion": "R-HSA-9859291.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "DGAT2 gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9851539,
+      "displayName": "SCD gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9851539",
+      "stIdVersion": "R-HSA-9851539.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "SCD gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9856211,
+      "displayName": "ADIPOQ gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9856211",
+      "stIdVersion": "R-HSA-9856211.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "ADIPOQ gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9843219,
+      "displayName": "PHLDA1 binds PPARG",
+      "stId": "R-HSA-9843219",
+      "stIdVersion": "R-HSA-9843219.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "PHLDA1 binds PPARG"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9859223,
+      "displayName": "LIPE gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex",
+      "stId": "R-HSA-9859223",
+      "stIdVersion": "R-HSA-9859223.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "LIPE gene expression is stimulated by PPARG:RXRA:MLL4,(MLL3)-ASCOM complex"
+      ],
+      "releaseDate": "2024-09-11",
+      "releaseStatus": "UPDATED",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9772755,
+      "displayName": "Formation of WDR5-containing histone-modifying complexes",
+      "stId": "R-HSA-9772755",
+      "stIdVersion": "R-HSA-9772755.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "Formation of WDR5-containing histone-modifying complexes"
+      ],
+      "releaseDate": "2023-03-29",
+      "speciesName": "Homo sapiens",
+      "doi": "10.3180/R-HSA-9772755.1",
+      "hasDiagram": true,
+      "hasEHLD": false,
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 9676268,
+      "displayName": "Formation of the MLL4 complex",
+      "stId": "R-HSA-9676268",
+      "stIdVersion": "R-HSA-9676268.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Formation of the MLL4 complex"
+      ],
+      "releaseDate": "2023-03-29",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9821931,
+      "displayName": "BOD1L1 binds SET1A complex",
+      "stId": "R-HSA-9821931",
+      "stIdVersion": "R-HSA-9821931.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "BOD1L1 binds SET1A complex"
+      ],
+      "releaseDate": "2023-03-29",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9821486,
+      "displayName": "HCFC1 binds SET1A complex",
+      "stId": "R-HSA-9821486",
+      "stIdVersion": "R-HSA-9821486.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "HCFC1 binds SET1A complex"
+      ],
+      "releaseDate": "2023-03-29",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9676264,
+      "displayName": "Formation of the SET1B complex",
+      "stId": "R-HSA-9676264",
+      "stIdVersion": "R-HSA-9676264.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Formation of the SET1B complex"
+      ],
+      "releaseDate": "2023-03-29",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9821475,
+      "displayName": "CXXC1 and WDR82 bind SET1A complex",
+      "stId": "R-HSA-9821475",
+      "stIdVersion": "R-HSA-9821475.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "CXXC1 and WDR82 bind SET1A complex"
+      ],
+      "releaseDate": "2023-03-29",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9676257,
+      "displayName": "Formation of the SET1A complex",
+      "stId": "R-HSA-9676257",
+      "stIdVersion": "R-HSA-9676257.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Formation of the SET1A complex"
+      ],
+      "releaseDate": "2023-03-29",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9821476,
+      "displayName": "CXXC1 and WDR82 bind SET1B complex",
+      "stId": "R-HSA-9821476",
+      "stIdVersion": "R-HSA-9821476.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "CXXC1 and WDR82 bind SET1B complex"
+      ],
+      "releaseDate": "2023-03-29",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9818682,
+      "displayName": "MEN1 binds MLL2 complex",
+      "stId": "R-HSA-9818682",
+      "stIdVersion": "R-HSA-9818682.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "MEN1 binds MLL2 complex"
+      ],
+      "releaseDate": "2023-03-29",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9821368,
+      "displayName": "AKAP8L binds MLL1 complex",
+      "stId": "R-HSA-9821368",
+      "stIdVersion": "R-HSA-9821368.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "AKAP8L binds MLL1 complex"
+      ],
+      "releaseDate": "2023-03-29",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9818937,
+      "displayName": "MEN1 binds MLL1 complex",
+      "stId": "R-HSA-9818937",
+      "stIdVersion": "R-HSA-9818937.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "MEN1 binds MLL1 complex"
+      ],
+      "releaseDate": "2023-03-29",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9677050,
+      "displayName": "Formation of the GCN5-ATAC complex",
+      "stId": "R-HSA-9677050",
+      "stIdVersion": "R-HSA-9677050.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Formation of the GCN5-ATAC complex"
+      ],
+      "releaseDate": "2023-03-29",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9677051,
+      "displayName": "Formation of the PCAF-ATAC complex",
+      "stId": "R-HSA-9677051",
+      "stIdVersion": "R-HSA-9677051.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Formation of the PCAF-ATAC complex"
+      ],
+      "releaseDate": "2023-03-29",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9821235,
+      "displayName": "HCFC1, HCFC2 bind the MLL1:MEN1 complex",
+      "stId": "R-HSA-9821235",
+      "stIdVersion": "R-HSA-9821235.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "HCFC1, HCFC2 bind the MLL1:MEN1 complex"
+      ],
+      "releaseDate": "2023-03-29",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9821366,
+      "displayName": "AKAP8L binds MLL2 complex",
+      "stId": "R-HSA-9821366",
+      "stIdVersion": "R-HSA-9821366.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "AKAP8L binds MLL2 complex"
+      ],
+      "releaseDate": "2023-03-29",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9821941,
+      "displayName": "BOD1 binds SET1B complex",
+      "stId": "R-HSA-9821941",
+      "stIdVersion": "R-HSA-9821941.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "BOD1 binds SET1B complex"
+      ],
+      "releaseDate": "2023-03-29",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9818954,
+      "displayName": "PSIP1 binds MLL1 and MEN1",
+      "stId": "R-HSA-9818954",
+      "stIdVersion": "R-HSA-9818954.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "PSIP1 binds MLL1 and MEN1"
+      ],
+      "releaseDate": "2023-03-29",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9675214,
+      "displayName": "Formation of the WRAD complex",
+      "stId": "R-HSA-9675214",
+      "stIdVersion": "R-HSA-9675214.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Formation of the WRAD complex"
+      ],
+      "releaseDate": "2023-03-29",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9675215,
+      "displayName": "Formation of the RBBP5:ASH2L heterodimer",
+      "stId": "R-HSA-9675215",
+      "stIdVersion": "R-HSA-9675215.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Formation of the RBBP5:ASH2L heterodimer"
+      ],
+      "releaseDate": "2023-03-29",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9821902,
+      "displayName": "PSIP1 binds MEN1 associated with MLL2 complex",
+      "stId": "R-HSA-9821902",
+      "stIdVersion": "R-HSA-9821902.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "PSIP1 binds MEN1 associated with MLL2 complex"
+      ],
+      "releaseDate": "2023-03-29",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9818574,
+      "displayName": "TASP1 cleaves KMT2A",
+      "stId": "R-HSA-9818574",
+      "stIdVersion": "R-HSA-9818574.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "TASP1 cleaves KMT2A"
+      ],
+      "releaseDate": "2023-03-29",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9828175,
+      "displayName": "Formation of the NSL complex",
+      "stId": "R-HSA-9828175",
+      "stIdVersion": "R-HSA-9828175.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Formation of the NSL complex"
+      ],
+      "releaseDate": "2023-03-29",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9676254,
+      "displayName": "Formation of the MLL3 complex",
+      "stId": "R-HSA-9676254",
+      "stIdVersion": "R-HSA-9676254.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Formation of the MLL3 complex"
+      ],
+      "releaseDate": "2023-03-29",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9676255,
+      "displayName": "Formation of the MLL2 complex",
+      "stId": "R-HSA-9676255",
+      "stIdVersion": "R-HSA-9676255.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Formation of the MLL2 complex"
+      ],
+      "releaseDate": "2023-03-29",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9818578,
+      "displayName": "Cleaved KMT2B dimers translocate to the nucleus",
+      "stId": "R-HSA-9818578",
+      "stIdVersion": "R-HSA-9818578.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Cleaved KMT2B dimers translocate to the nucleus"
+      ],
+      "releaseDate": "2023-03-29",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9818576,
+      "displayName": "Cleaved KMT2A dimers translocate to the nucleus",
+      "stId": "R-HSA-9818576",
+      "stIdVersion": "R-HSA-9818576.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Cleaved KMT2A dimers translocate to the nucleus"
+      ],
+      "releaseDate": "2023-03-29",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9818577,
+      "displayName": "TASP1 cleaves KMT2B",
+      "stId": "R-HSA-9818577",
+      "stIdVersion": "R-HSA-9818577.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "TASP1 cleaves KMT2B"
+      ],
+      "releaseDate": "2023-03-29",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9675026,
+      "displayName": "Formation of the MLL1 complex",
+      "stId": "R-HSA-9675026",
+      "stIdVersion": "R-HSA-9675026.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Formation of the MLL1 complex"
+      ],
+      "releaseDate": "2023-03-29",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    5250913,
+    {
+      "dbId": 427389,
+      "displayName": "ERCC6 (CSB) and EHMT2 (G9a) positively regulate rRNA expression",
+      "stId": "R-HSA-427389",
+      "stIdVersion": "R-HSA-427389.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "ERCC6 (CSB) and EHMT2 (G9a) positively regulate rRNA expression",
+        "Activation of rRNA Expression by ERCC6 (CSB) and EHMT2 (G9a)",
+        "Activation of rRNA Expression by Cockayne Syndrome Protein CSB and Histone Methyltransferase G9a"
+      ],
+      "releaseDate": "2016-03-23",
+      "speciesName": "Homo sapiens",
+      "doi": "10.3180/r-hsa-427389.1",
+      "hasDiagram": true,
+      "hasEHLD": false,
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 427383,
+      "displayName": "CBX3 (HP1gamma) binds histone H3 dimethylated at lysine-9",
+      "stId": "R-HSA-427383",
+      "stIdVersion": "R-HSA-427383.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "CBX3 (HP1gamma) binds histone H3 dimethylated at lysine-9"
+      ],
+      "releaseDate": "2016-03-23",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 427404,
+      "displayName": "Recruitment of ERCC6 (CSB), EHMT2 (G9a), and NuRD to the promoter of rRNA gene",
+      "stId": "R-HSA-427404",
+      "stIdVersion": "R-HSA-427404.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Recruitment of ERCC6 (CSB), EHMT2 (G9a), and NuRD to the promoter of rRNA gene"
+      ],
+      "releaseDate": "2016-03-23",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 427336,
+      "displayName": "TTF1:rRNA promoter:ERCC6:EHMT2 complex dimethylates histone H3 at lysine-9",
+      "stId": "R-HSA-427336",
+      "stIdVersion": "R-HSA-427336.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "TTF1:rRNA promoter:ERCC6:EHMT2 complex dimethylates histone H3 at lysine-9",
+        "TTF-I;rRNA Promoter:CSB:G9a Complex Dimethylates Histone H3 at lysine-9"
+      ],
+      "releaseDate": "2016-03-23",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5250924,
+      "displayName": "B-WICH complex positively regulates rRNA expression",
+      "stId": "R-HSA-5250924",
+      "stIdVersion": "R-HSA-5250924.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "B-WICH complex positively regulates rRNA expression"
+      ],
+      "releaseDate": "2015-12-15",
+      "speciesName": "Homo sapiens",
+      "doi": "10.3180/r-hsa-5250924.1",
+      "hasDiagram": true,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2021-09-15",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 5250930,
+      "displayName": "B-WICH recruits histone acetyltransferases",
+      "stId": "R-HSA-5250930",
+      "stIdVersion": "R-HSA-5250930.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "B-WICH recruits histone acetyltransferases"
+      ],
+      "releaseDate": "2015-12-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5250947,
+      "displayName": "B-WICH complex binds rDNA promoter",
+      "stId": "R-HSA-5250947",
+      "stIdVersion": "R-HSA-5250947.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "B-WICH complex binds rDNA promoter"
+      ],
+      "releaseDate": "2015-12-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 5250938,
+      "displayName": "B-WICH:histone acetyltransferase acetylates histone H3 at lysine-9",
+      "stId": "R-HSA-5250938",
+      "stIdVersion": "R-HSA-5250938.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "B-WICH:histone acetyltransferase acetylates histone H3 at lysine-9"
+      ],
+      "releaseDate": "2015-12-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    }
+  ]
 }

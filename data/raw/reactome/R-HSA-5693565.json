@@ -1,0 +1,3953 @@
+{
+  "pathway_id": "R-HSA-5693565",
+  "details": {
+    "dbId": 5693565,
+    "displayName": "Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks",
+    "stId": "R-HSA-5693565",
+    "stIdVersion": "R-HSA-5693565.6",
+    "created": {
+      "dbId": 5693618,
+      "displayName": "Orlic-Milacic, Marija, 2015-05-16",
+      "dateTime": "2015-05-16 10:55:28",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 11082479,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 09:17:55",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks"
+    ],
+    "releaseDate": "2015-09-22",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 83535,
+        "displayName": "Matthews, L, 2003-11-18 00:00:00",
+        "dateTime": "2003-11-18 05:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "crossReference": [
+      {
+        "dbId": 12838750,
+        "displayName": "BioModels Database:BIOMD0000000940",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000940",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000940",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838880,
+        "displayName": "BioModels Database:BIOMD0000000634",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000634",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000634",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      },
+      {
+        "dbId": 12838878,
+        "displayName": "BioModels Database:BIOMD0000000188",
+        "databaseName": "BioModels Database",
+        "identifier": "BIOMD0000000188",
+        "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000188",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 5692524,
+        "displayName": "Orlic-Milacic, Marija, 2015-05-12",
+        "dateTime": "2015-05-12 22:54:01",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 5693606,
+        "displayName": "DNA Double Strand Break Response",
+        "stId": "R-HSA-5693606",
+        "stIdVersion": "R-HSA-5693606.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "DNA Double Strand Break Response"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 5686229,
+            "displayName": "The DNA damage response: making it safe to play with knives",
+            "title": "The DNA damage response: making it safe to play with knives",
+            "journal": "Mol. Cell",
+            "pages": "179-204",
+            "pubMedIdentifier": 20965415,
+            "volume": 40,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20965415",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2023-03-29",
+        "hasEvent": [
+          5693565
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "figure": [
+      {
+        "dbId": 111406,
+        "displayName": "/figures/RepairFoci.jpg",
+        "url": "/figures/RepairFoci.jpg",
+        "className": "Figure",
+        "schemaClass": "Figure"
+      }
+    ],
+    "precedingEvent": [
+      {
+        "dbId": 5693540,
+        "displayName": "MRN activates ATM",
+        "stId": "R-HSA-5693540",
+        "stIdVersion": "R-HSA-5693540.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "MRN activates ATM"
+        ],
+        "releaseDate": "2013-09-18",
+        "speciesName": "Homo sapiens",
+        "followingEvent": [
+          5693565
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5682134,
+            "displayName": "Dimer monomer transition and dimer re-formation play important role for ATM cellular function during DNA repair",
+            "title": "Dimer monomer transition and dimer re-formation play important role for ATM cellular function during DNA repair",
+            "journal": "Biochem. Biophys. Res. Commun.",
+            "pages": "1034-9",
+            "pubMedIdentifier": 25240135,
+            "volume": 452,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/25240135",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5682146,
+            "displayName": "Direct activation of the ATM protein kinase by the Mre11/Rad50/Nbs1 complex",
+            "title": "Direct activation of the ATM protein kinase by the Mre11/Rad50/Nbs1 complex",
+            "journal": "Science",
+            "pages": "93-6",
+            "pubMedIdentifier": 15064416,
+            "volume": 304,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15064416",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 83540,
+            "displayName": "DNA damage activates ATM through intermolecular autophosphorylation and dimer dissociation",
+            "title": "DNA damage activates ATM through intermolecular autophosphorylation and dimer dissociation",
+            "journal": "Nature",
+            "pages": "499-506",
+            "pubMedIdentifier": 12556884,
+            "volume": 421,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12556884",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5682032,
+            "displayName": "DNA damage-induced acetylation of lysine 3016 of ATM activates ATM kinase activity",
+            "title": "DNA damage-induced acetylation of lysine 3016 of ATM activates ATM kinase activity",
+            "journal": "Mol. Cell. Biol.",
+            "pages": "8502-9",
+            "pubMedIdentifier": 17923702,
+            "volume": 27,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17923702",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5682124,
+            "displayName": "Autophosphorylation of ataxia-telangiectasia mutated is regulated by protein phosphatase 2A",
+            "title": "Autophosphorylation of ataxia-telangiectasia mutated is regulated by protein phosphatase 2A",
+            "journal": "EMBO J.",
+            "pages": "4451-61",
+            "pubMedIdentifier": 15510216,
+            "volume": 23,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15510216",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5682140,
+            "displayName": "Involvement of novel autophosphorylation sites in ATM activation",
+            "title": "Involvement of novel autophosphorylation sites in ATM activation",
+            "journal": "EMBO J.",
+            "pages": "3504-14",
+            "pubMedIdentifier": 16858402,
+            "volume": 25,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16858402",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 111549,
+            "displayName": "Requirement of the MRN complex for ATM activation by DNA damage.",
+            "title": "Requirement of the MRN complex for ATM activation by DNA damage.",
+            "journal": "EMBO J",
+            "pages": "5612-21",
+            "pubMedIdentifier": 14532133,
+            "volume": 22,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14532133",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5682155,
+            "displayName": "Nuclear retention of ATM at sites of DNA double strand breaks",
+            "title": "Nuclear retention of ATM at sites of DNA double strand breaks",
+            "journal": "J. Biol. Chem.",
+            "pages": "38224-30",
+            "pubMedIdentifier": 11454856,
+            "volume": 276,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11454856",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 912403,
+            "displayName": "ATM activation by DNA double-strand breaks through the Mre11-Rad50-Nbs1 complex",
+            "title": "ATM activation by DNA double-strand breaks through the Mre11-Rad50-Nbs1 complex",
+            "journal": "Science",
+            "pages": "551-4",
+            "pubMedIdentifier": 15790808,
+            "volume": 308,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15790808",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5693548,
+        "displayName": "Sensing of DNA Double Strand Breaks",
+        "stId": "R-HSA-5693548",
+        "stIdVersion": "R-HSA-5693548.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "Sensing of DNA Double Strand Breaks"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "followingEvent": [
+          5693565
+        ],
+        "literatureReference": [
+          83540,
+          5682032,
+          912403,
+          {
+            "dbId": 5682041,
+            "displayName": "A role for the Tip60 histone acetyltransferase in the acetylation and activation of ATM",
+            "title": "A role for the Tip60 histone acetyltransferase in the acetylation and activation of ATM",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "13182-7",
+            "pubMedIdentifier": 16141325,
+            "volume": 102,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16141325",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 83546,
+            "displayName": "Recombinational DNA repair and human disease.",
+            "title": "Recombinational DNA repair and human disease.",
+            "journal": "Mutat Res",
+            "pages": "49-78",
+            "pubMedIdentifier": 12427531,
+            "volume": 509,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12427531",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 83544,
+            "displayName": "Functional link between BLM defective in Bloom's syndrome and the ataxia-telangiectasia-mutated protein, ATM.",
+            "title": "Functional link between BLM defective in Bloom's syndrome and the ataxia-telangiectasia-mutated protein, ATM.",
+            "journal": "J Biol Chem",
+            "pages": "30515-23",
+            "pubMedIdentifier": 12034743,
+            "volume": 277,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12034743",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          5686229
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-09-15",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "literatureReference": [
+      {
+        "dbId": 83579,
+        "displayName": "Requirement of ATM-dependent phosphorylation of brca1 in the DNA damage response to double-strand breaks",
+        "title": "Requirement of ATM-dependent phosphorylation of brca1 in the DNA damage response to double-strand breaks",
+        "journal": "Science",
+        "pages": "1162-6",
+        "pubMedIdentifier": 10550055,
+        "volume": 286,
+        "year": 1999,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/10550055",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5682988,
+        "displayName": "RNF8- and RNF168-dependent degradation of KDM4A/JMJD2A triggers 53BP1 recruitment to DNA damage sites",
+        "title": "RNF8- and RNF168-dependent degradation of KDM4A/JMJD2A triggers 53BP1 recruitment to DNA damage sites",
+        "journal": "EMBO J.",
+        "pages": "1865-78",
+        "pubMedIdentifier": 22373579,
+        "volume": 31,
+        "year": 2012,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/22373579",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5682479,
+        "displayName": "Mdc1 couples DNA double-strand break recognition by Nbs1 with its H2AX-dependent chromatin retention",
+        "title": "Mdc1 couples DNA double-strand break recognition by Nbs1 with its H2AX-dependent chromatin retention",
+        "journal": "EMBO J.",
+        "pages": "2674-83",
+        "pubMedIdentifier": 15201865,
+        "volume": 23,
+        "year": 2004,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/15201865",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5682158,
+        "displayName": "ATM-dependent phosphorylation of nibrin in response to radiation exposure",
+        "title": "ATM-dependent phosphorylation of nibrin in response to radiation exposure",
+        "journal": "Nat. Genet.",
+        "pages": "115-9",
+        "pubMedIdentifier": 10802669,
+        "volume": 25,
+        "year": 2000,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/10802669",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5682980,
+        "displayName": "MMSET regulates histone H4K20 methylation and 53BP1 accumulation at DNA damage sites",
+        "title": "MMSET regulates histone H4K20 methylation and 53BP1 accumulation at DNA damage sites",
+        "journal": "Nature",
+        "pages": "124-8",
+        "pubMedIdentifier": 21293379,
+        "volume": 470,
+        "year": 2011,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/21293379",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5682918,
+        "displayName": "RNF168 binds and amplifies ubiquitin conjugates on damaged chromosomes to allow accumulation of repair proteins",
+        "title": "RNF168 binds and amplifies ubiquitin conjugates on damaged chromosomes to allow accumulation of repair proteins",
+        "journal": "Cell",
+        "pages": "435-46",
+        "pubMedIdentifier": 19203579,
+        "volume": 136,
+        "year": 2009,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/19203579",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5682555,
+        "displayName": "Orchestration of the DNA-damage response by the RNF8 ubiquitin ligase",
+        "title": "Orchestration of the DNA-damage response by the RNF8 ubiquitin ligase",
+        "journal": "Science",
+        "pages": "1637-40",
+        "pubMedIdentifier": 18006705,
+        "volume": 318,
+        "year": 2007,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/18006705",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5682943,
+        "displayName": "RNF8 transduces the DNA-damage signal via histone ubiquitylation and checkpoint protein assembly",
+        "title": "RNF8 transduces the DNA-damage signal via histone ubiquitylation and checkpoint protein assembly",
+        "journal": "Cell",
+        "pages": "901-14",
+        "pubMedIdentifier": 18001825,
+        "volume": 131,
+        "year": 2007,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/18001825",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5682622,
+        "displayName": "Molecular insights into the function of RING finger (RNF)-containing proteins hRNF8 and hRNF168 in Ubc13/Mms2-dependent ubiquitylation",
+        "title": "Molecular insights into the function of RING finger (RNF)-containing proteins hRNF8 and hRNF168 in Ubc13/Mms2-dependent ubiquitylation",
+        "journal": "J. Biol. Chem.",
+        "pages": "23900-10",
+        "pubMedIdentifier": 22589545,
+        "volume": 287,
+        "year": 2012,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/22589545",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5682930,
+        "displayName": "The RIDDLE syndrome protein mediates a ubiquitin-dependent signaling cascade at sites of DNA damage",
+        "title": "The RIDDLE syndrome protein mediates a ubiquitin-dependent signaling cascade at sites of DNA damage",
+        "journal": "Cell",
+        "pages": "420-34",
+        "pubMedIdentifier": 19203578,
+        "volume": 136,
+        "year": 2009,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/19203578",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5683957,
+        "displayName": "Tyrosine dephosphorylation of H2AX modulates apoptosis and survival decisions",
+        "title": "Tyrosine dephosphorylation of H2AX modulates apoptosis and survival decisions",
+        "journal": "Nature",
+        "pages": "591-6",
+        "pubMedIdentifier": 19234442,
+        "volume": 458,
+        "year": 2009,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/19234442",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5683382,
+        "displayName": "Abraxas and RAP80 form a BRCA1 protein complex required for the DNA damage response",
+        "title": "Abraxas and RAP80 form a BRCA1 protein complex required for the DNA damage response",
+        "journal": "Science",
+        "pages": "1194-8",
+        "pubMedIdentifier": 17525340,
+        "volume": 316,
+        "year": 2007,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/17525340",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5659849,
+        "displayName": "DNA damage-induced BARD1 phosphorylation is critical for the inhibition of messenger RNA processing by BRCA1/BARD1 complex",
+        "title": "DNA damage-induced BARD1 phosphorylation is critical for the inhibition of messenger RNA processing by BRCA1/BARD1 complex",
+        "journal": "Cancer Res.",
+        "pages": "4561-5",
+        "pubMedIdentifier": 16651405,
+        "volume": 66,
+        "year": 2006,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/16651405",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5682186,
+        "displayName": "MDC1 directly binds phosphorylated histone H2AX to regulate cellular responses to DNA double-strand breaks",
+        "title": "MDC1 directly binds phosphorylated histone H2AX to regulate cellular responses to DNA double-strand breaks",
+        "journal": "Cell",
+        "pages": "1213-26",
+        "pubMedIdentifier": 16377563,
+        "volume": 123,
+        "year": 2005,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/16377563",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5683725,
+        "displayName": "Role for ATM in DNA damage-induced phosphorylation of BRCA1",
+        "title": "Role for ATM in DNA damage-induced phosphorylation of BRCA1",
+        "journal": "Cancer Res.",
+        "pages": "3299-304",
+        "pubMedIdentifier": 10866324,
+        "volume": 60,
+        "year": 2000,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/10866324",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5682944,
+        "displayName": "RNF8 ubiquitylates histones at DNA double-strand breaks and promotes assembly of repair proteins",
+        "title": "RNF8 ubiquitylates histones at DNA double-strand breaks and promotes assembly of repair proteins",
+        "journal": "Cell",
+        "pages": "887-900",
+        "pubMedIdentifier": 18001824,
+        "volume": 131,
+        "year": 2007,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/18001824",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5683396,
+        "displayName": "Characterisation of the sites of DNA damage-induced 53BP1 phosphorylation catalysed by ATM and ATR",
+        "title": "Characterisation of the sites of DNA damage-induced 53BP1 phosphorylation catalysed by ATM and ATR",
+        "journal": "DNA Repair (Amst.)",
+        "pages": "1536-44",
+        "pubMedIdentifier": 17553757,
+        "volume": 6,
+        "year": 2007,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/17553757",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5683739,
+        "displayName": "Threonine 68 is required for radiation-induced phosphorylation and activation of Cds1",
+        "title": "Threonine 68 is required for radiation-induced phosphorylation and activation of Cds1",
+        "journal": "Nat. Cell Biol.",
+        "pages": "762-5",
+        "pubMedIdentifier": 11025670,
+        "volume": 2,
+        "year": 2000,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/11025670",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5682587,
+        "displayName": "HERC2 coordinates ubiquitin-dependent assembly of DNA repair factors on damaged chromosomes",
+        "title": "HERC2 coordinates ubiquitin-dependent assembly of DNA repair factors on damaged chromosomes",
+        "journal": "Nat. Cell Biol.",
+        "pages": "80-6; sup pp 1-12",
+        "pubMedIdentifier": 20023648,
+        "volume": 12,
+        "year": 2010,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/20023648",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5683931,
+        "displayName": "WSTF regulates the H2A.X DNA damage response via a novel tyrosine kinase activity",
+        "title": "WSTF regulates the H2A.X DNA damage response via a novel tyrosine kinase activity",
+        "journal": "Nature",
+        "pages": "57-62",
+        "pubMedIdentifier": 19092802,
+        "volume": 457,
+        "year": 2009,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/19092802",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5686687,
+        "displayName": "A cell cycle-dependent regulatory circuit composed of 53BP1-RIF1 and BRCA1-CtIP controls DNA repair pathway choice",
+        "title": "A cell cycle-dependent regulatory circuit composed of 53BP1-RIF1 and BRCA1-CtIP controls DNA repair pathway choice",
+        "journal": "Mol. Cell",
+        "pages": "872-83",
+        "pubMedIdentifier": 23333306,
+        "volume": 49,
+        "year": 2013,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/23333306",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5682526,
+        "displayName": "Structural mechanism of the phosphorylation-dependent dimerization of the MDC1 forkhead-associated domain",
+        "title": "Structural mechanism of the phosphorylation-dependent dimerization of the MDC1 forkhead-associated domain",
+        "journal": "Nucleic Acids Res.",
+        "pages": "3898-912",
+        "pubMedIdentifier": 22234877,
+        "volume": 40,
+        "year": 2012,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/22234877",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 83590,
+        "displayName": "DNA double-stranded breaks induce histone H2AX phosphorylation on serine 139.",
+        "title": "DNA double-stranded breaks induce histone H2AX phosphorylation on serine 139.",
+        "journal": "J Biol Chem",
+        "pages": "5858-68",
+        "pubMedIdentifier": 9488723,
+        "volume": 273,
+        "year": 1998,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/9488723",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5687895,
+        "displayName": "Activation of the cellular DNA damage response in the absence of DNA lesions",
+        "title": "Activation of the cellular DNA damage response in the absence of DNA lesions",
+        "journal": "Science",
+        "pages": "1507-10",
+        "pubMedIdentifier": 18483401,
+        "volume": 320,
+        "year": 2008,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/18483401",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5683732,
+        "displayName": "NFBD1/MDC1, 53BP1 and BRCA1 have both redundant and unique roles in the ATM pathway",
+        "title": "NFBD1/MDC1, 53BP1 and BRCA1 have both redundant and unique roles in the ATM pathway",
+        "journal": "Cell Cycle",
+        "pages": "3584-94",
+        "pubMedIdentifier": 19001859,
+        "volume": 7,
+        "year": 2008,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/19001859",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 110405,
+        "displayName": "53BP1, a mediator of the DNA damage checkpoint.",
+        "title": "53BP1, a mediator of the DNA damage checkpoint.",
+        "journal": "Science",
+        "pages": "1435-8",
+        "pubMedIdentifier": 12364621,
+        "volume": 298,
+        "year": 2002,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/12364621",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 5683603,
+        "displayName": "Ubc13/Rnf8 ubiquitin ligases control foci formation of the Rap80/Abraxas/Brca1/Brcc36 complex in response to DNA damage",
+        "title": "Ubc13/Rnf8 ubiquitin ligases control foci formation of the Rap80/Abraxas/Brca1/Brcc36 complex in response to DNA damage",
+        "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+        "pages": "20759-63",
+        "pubMedIdentifier": 18077395,
+        "volume": 104,
+        "year": 2007,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/18077395",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 914123,
+        "displayName": "ATM phosphorylates histone H2AX in response to DNA double-strand breaks",
+        "title": "ATM phosphorylates histone H2AX in response to DNA double-strand breaks",
+        "journal": "J Biol Chem",
+        "pages": "42462-7",
+        "pubMedIdentifier": 11571274,
+        "volume": 276,
+        "year": 2001,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/11571274",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10201405,
+        "displayName": "Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks",
+        "stId": "R-RNO-5693565",
+        "stIdVersion": "R-RNO-5693565.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          5693565
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11102783,
+        "displayName": "Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks",
+        "stId": "R-PFA-5693565",
+        "stIdVersion": "R-PFA-5693565.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Plasmodium falciparum",
+        "inferredFrom": [
+          5693565
+        ],
+        "species": [
+          {
+            "dbId": 170928,
+            "displayName": "Plasmodium falciparum",
+            "name": [
+              "Plasmodium falciparum",
+              "malaria parasite P. falciparum"
+            ],
+            "taxId": "5833",
+            "abbreviation": "PFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11081725,
+        "displayName": "Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks",
+        "stId": "R-SCE-5693565",
+        "stIdVersion": "R-SCE-5693565.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          5693565
+        ],
+        "species": [
+          {
+            "dbId": 68322,
+            "displayName": "Saccharomyces cerevisiae",
+            "name": [
+              "Saccharomyces cerevisiae",
+              "S.cerevisiae",
+              "S. cerevisiae",
+              "Sc",
+              "baker's yeast",
+              "brewer's yeast",
+              "Saccharomyces cerevisiae (strain RM11-1a)",
+              "Saccharomyces cerevisiae (strain YJM789)"
+            ],
+            "taxId": "4932",
+            "abbreviation": "SCE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11053548,
+        "displayName": "Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks",
+        "stId": "R-SPO-5693565",
+        "stIdVersion": "R-SPO-5693565.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          5693565
+        ],
+        "species": [
+          {
+            "dbId": 68324,
+            "displayName": "Schizosaccharomyces pombe",
+            "name": [
+              "Schizosaccharomyces pombe",
+              "S.pombe",
+              "S. pombe",
+              "fission yeast",
+              "Sp"
+            ],
+            "taxId": "4896",
+            "abbreviation": "SPO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11024714,
+        "displayName": "Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks",
+        "stId": "R-DDI-5693565",
+        "stIdVersion": "R-DDI-5693565.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          5693565
+        ],
+        "species": [
+          {
+            "dbId": 170941,
+            "displayName": "Dictyostelium discoideum",
+            "name": [
+              "Dictyostelium discoideum"
+            ],
+            "taxId": "44689",
+            "abbreviation": "DDI",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10970032,
+        "displayName": "Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks",
+        "stId": "R-CEL-5693565",
+        "stIdVersion": "R-CEL-5693565.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          5693565
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10887815,
+        "displayName": "Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks",
+        "stId": "R-DME-5693565",
+        "stIdVersion": "R-DME-5693565.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          5693565
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10800782,
+        "displayName": "Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks",
+        "stId": "R-GGA-5693565",
+        "stIdVersion": "R-GGA-5693565.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          5693565
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10707157,
+        "displayName": "Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks",
+        "stId": "R-XTR-5693565",
+        "stIdVersion": "R-XTR-5693565.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          5693565
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10626853,
+        "displayName": "Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks",
+        "stId": "R-DRE-5693565",
+        "stIdVersion": "R-DRE-5693565.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          5693565
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10532950,
+        "displayName": "Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks",
+        "stId": "R-SSC-5693565",
+        "stIdVersion": "R-SSC-5693565.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          5693565
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10420855,
+        "displayName": "Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks",
+        "stId": "R-BTA-5693565",
+        "stIdVersion": "R-BTA-5693565.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          5693565
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10307424,
+        "displayName": "Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks",
+        "stId": "R-CFA-5693565",
+        "stIdVersion": "R-CFA-5693565.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          5693565
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10085995,
+        "displayName": "Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks",
+        "stId": "R-MMU-5693565",
+        "stIdVersion": "R-MMU-5693565.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          5693565
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 5693179,
+        "displayName": "Borowiec, James A, 2015-06-12",
+        "dateTime": "2015-06-12 04:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 5693619,
+        "displayName": "Activated ATM phosphorylates a number of proteins involved i...",
+        "text": "Activated ATM phosphorylates a number of proteins involved in the DNA damage checkpoint and DNA repair (Thompson and Schild 2002, Ciccia and Elledge 2010), thereby triggering and coordinating accumulation of DNA DSB repair proteins in nuclear foci known as ionizing radiation-induced foci (IRIF). While IRIFs include chromatin regions kilobases away from the actual DSB site, this Reactome pathway represents simplified foci and events that happen proximal to the DNA DSB ends. In general, proteins localizing to the nuclear foci in response to ATM signaling are cooperatively retained at the DNA DSB site, forming a positive feedback loop and amplifying DNA damage response (Soutoglou and Misteli 2008).<p>Activated ATM phosphorylates the NBN (NBS1) subunit of the MRN complex (MRE11A:RAD50:NBN) (Gatei et al. 2000), as well as the nucleosome histone H2AFX (H2AX) on serine residue S139, producing gamma-H2AFX (gamma-H2AX) containing nucleosomes (Rogakou et al. 1998, Burma et al. 2001). H2AFX is phosphorylated on tyrosine 142 (Y142) under basal conditions (Xiao et al. 2009). After ATM-mediated phosphorylation of H2AFX on S139, tyrosine Y142 has to be dephosphorylated by EYA family phosphatases in order for the DNA repair to proceed and to avoid apoptosis induced by DNA DSBs (Cook et al. 2009). Gamma-H2AFX recruits MDC1 to DNA DSBs (Stucki et al. 2005). After ATM phosphorylates MDC1 (Liu et al. 2012), the MRN complex, gamma-H2AFX nucleosomes, and MDC1 serve as a core of the nuclear focus and a platform for the recruitment of other proteins involved in DNA damage signaling and repair (Lukas et al. 2004, Soutoglou and Misteli 2008).<p>RNF8 ubiquitin ligase binds phosphorylated MDC1 (Kolas et al. 2007) and, in cooperation with HERC2 and RNF168 (Bekker-Jensen et al. 2010, Campbell et al. 2012), ubiquitinates H2AFX (Mailand et al. 2007, Huen et al. 2007, Stewart et al. 2009, Doil et al. 2009) and histone demethylases KDM4A and KDM4B (Mallette et al. 2012).<p>Ubiquitinated gamma-H2AFX recruits UIMC1 (RAP80), promoting the assembly of the BRCA1-A complex at DNA DSBs. The BRCA1-A complex consists of RAP80, FAM175A (Abraxas), BRCA1:BARD1 heterodimer, BRCC3 (BRCC36), BRE (BRCC45) and BABAM1 (MERIT40, NBA1) (Wang et al. 2007, Wang and Elledge 2007)<p>Ubiquitin mediated degradation of KDM4A and KDM4B allows TP53BP1 (53BP1) to associate with histone H4 dimethylated on lysine K21 (H4K20Me2 mark) by WHSC1 at DNA DSB sites (Pei et al. 2011).<p>Once recruited to DNA DSBs, both BRCA1:BARD1 heterodimers and TP53BP1 are phosphorylated by ATM (Cortez et al. 1999, Gatei et al. 2000, Kim et al. 2006, Jowsey et al. 2007), which triggers recruitment and activation of CHEK2 (Chk2, Cds1) (Wang et al. 2002, Wilson and Stern 2008, Melchionna et al. 2000).<p>Depending on the cell cycle stage, BRCA1 and TP53BP1 competitively promote either homology directed repair (HDR) or nonhomologous end joining (NHEJ) of DNA DSBs. HDR through homologous recombination repair (HRR) or single strand annealing (SSA) is promoted by BRCA1 in association with RBBP8 (CtIP), while NHEJ is promoted by TP53BP1 in association with RIF1 (Escribano-Diaz et al. 2013). ",
+        "literatureReference": [
+          111549,
+          {
+            "dbId": 111550,
+            "displayName": "53BP1 and NFBD1/MDC1-Nbs1 function in parallel interacting pathways activating ataxia-telangiectasia mutated (ATM) in response to DNA damage.",
+            "title": "53BP1 and NFBD1/MDC1-Nbs1 function in parallel interacting pathways activating ataxia-telangiectasia mutated (ATM) in response to DNA damage.",
+            "journal": "Cancer Res",
+            "pages": "8586-91",
+            "pubMedIdentifier": 14695167,
+            "volume": 63,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14695167",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 111375,
+            "displayName": "The MRN complex: coordinating and mediating the response to broken chromosomes.",
+            "title": "The MRN complex: coordinating and mediating the response to broken chromosomes.",
+            "journal": "EMBO Rep",
+            "pages": "844-9",
+            "pubMedIdentifier": 12949583,
+            "volume": 4,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12949583",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "deleted": [
+      {
+        "dbId": 6793353,
+        "displayName": "Deletion of instance: 83542",
+        "replacementInstances": [
+          5693565
+        ],
+        "deletedInstanceDbId": [
+          83542
+        ],
+        "className": "Deleted",
+        "schemaClass": "Deleted"
+      },
+      {
+        "dbId": 6793258,
+        "displayName": "Deletion of instance: 75148",
+        "replacementInstances": [
+          5693565
+        ],
+        "deletedInstanceDbId": [
+          75148
+        ],
+        "className": "Deleted",
+        "schemaClass": "Deleted"
+      },
+      {
+        "dbId": 6793401,
+        "displayName": "Deletion of instance: 75154",
+        "replacementInstances": [
+          5693565
+        ],
+        "deletedInstanceDbId": [
+          75154
+        ],
+        "className": "Deleted",
+        "schemaClass": "Deleted"
+      }
+    ],
+    "updateTrackers": [
+      {
+        "dbId": 9846749,
+        "displayName": "Update Tracker - [Pathway:5693565] Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks - v84:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          5693565
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9776530,
+        "displayName": "Update Tracker - [Pathway:5693565] Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks - v75:[addHasEvent, updateContainedRLE]",
+        "action": [
+          "addHasEvent",
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          5693565
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9775800,
+        "displayName": "Update Tracker - [Pathway:5693565] Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks - v78:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          5693565
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9783043,
+        "displayName": "Update Tracker - [Pathway:5693565] Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks - v57:[add_removeHasEvent, updateContainedRLE]",
+        "action": [
+          "add_removeHasEvent",
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          5693565
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "doi": "10.3180/R-HSA-5693565.3",
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2023-03-29",
+    "hasEvent": [
+      {
+        "dbId": 5693598,
+        "displayName": "ATM phosphorylates NBN",
+        "stId": "R-HSA-5693598",
+        "stIdVersion": "R-HSA-5693598.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "ATM phosphorylates NBN"
+        ],
+        "releaseDate": "2003-11-03",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693565
+        ],
+        "literatureReference": [
+          5682158,
+          5682146,
+          {
+            "dbId": 83554,
+            "displayName": "A subset of ATM- and ATR-dependent phosphorylation events requires the BRCA1 protein.",
+            "title": "A subset of ATM- and ATR-dependent phosphorylation events requires the BRCA1 protein.",
+            "journal": "EMBO J",
+            "pages": "2860-71",
+            "pubMedIdentifier": 12773400,
+            "volume": 22,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12773400",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5682163,
+            "displayName": "ATM phosphorylates p95/nbs1 in an S-phase checkpoint pathway",
+            "title": "ATM phosphorylates p95/nbs1 in an S-phase checkpoint pathway",
+            "journal": "Nature",
+            "pages": "613-7",
+            "pubMedIdentifier": 10766245,
+            "volume": 404,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10766245",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5683930,
+        "displayName": "WICH phosphorylates H2AFX on Y142",
+        "stId": "R-HSA-5683930",
+        "stIdVersion": "R-HSA-5683930.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "WICH phosphorylates H2AFX on Y142"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693565
+        ],
+        "literatureReference": [
+          5683931
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5693602,
+        "displayName": "ATM recognizes H2AFX-Nucleosomes",
+        "stId": "R-HSA-5693602",
+        "stIdVersion": "R-HSA-5693602.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "ATM recognizes H2AFX-Nucleosomes"
+        ],
+        "releaseDate": "2003-11-03",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693565
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5682473,
+            "displayName": "Histone H2A variants H2AX and H2AZ",
+            "title": "Histone H2A variants H2AX and H2AZ",
+            "journal": "Curr. Opin. Genet. Dev.",
+            "pages": "162-9",
+            "pubMedIdentifier": 11893489,
+            "volume": 12,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11893489",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5682460,
+            "displayName": "Genomic instability in mice lacking histone H2AX",
+            "title": "Genomic instability in mice lacking histone H2AX",
+            "journal": "Science",
+            "pages": "922-7",
+            "pubMedIdentifier": 11934988,
+            "volume": 296,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11934988",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 83547,
+            "displayName": "A critical role for histone H2AX in recruitment of repair factors to nuclear foci after DNA damage.",
+            "title": "A critical role for histone H2AX in recruitment of repair factors to nuclear foci after DNA damage.",
+            "journal": "Curr Biol",
+            "pages": "886-95",
+            "pubMedIdentifier": 10959836,
+            "volume": 10,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10959836",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 75188,
+            "displayName": "Histone H2AX phosphorylation is dispensable for the initial recognition of DNA breaks.",
+            "title": "Histone H2AX phosphorylation is dispensable for the initial recognition of DNA breaks.",
+            "journal": "Nat Cell Biol",
+            "pages": "675-9",
+            "pubMedIdentifier": 12792649,
+            "volume": 5,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12792649",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5682470,
+            "displayName": "H2AX: the histone guardian of the genome",
+            "title": "H2AX: the histone guardian of the genome",
+            "journal": "DNA Repair (Amst.)",
+            "pages": "959-67",
+            "pubMedIdentifier": 15279782,
+            "volume": 3,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15279782",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5693549,
+        "displayName": "ATM phosphorylates histone H2AFX on S139 at DNA DSBs",
+        "stId": "R-HSA-5693549",
+        "stIdVersion": "R-HSA-5693549.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "ATM phosphorylates histone H2AFX on S139 at DNA DSBs"
+        ],
+        "releaseDate": "2003-11-03",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693565
+        ],
+        "literatureReference": [
+          5683957,
+          83590,
+          914123,
+          5682460,
+          83547,
+          75188
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5683986,
+        "displayName": "APBB1 and MAPK8 bind diphosphorylated H2AFX",
+        "stId": "R-HSA-5683986",
+        "stIdVersion": "R-HSA-5683986.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "APBB1 and MAPK8 bind diphosphorylated H2AFX"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693565
+        ],
+        "literatureReference": [
+          5683957
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5683964,
+        "displayName": "ATM phosphorylates EYA1-4",
+        "stId": "R-HSA-5683964",
+        "stIdVersion": "R-HSA-5683964.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "ATM phosphorylates EYA1-4"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693565
+        ],
+        "literatureReference": [
+          5683957,
+          {
+            "dbId": 5683976,
+            "displayName": "Dephosphorylation of the C-terminal tyrosyl residue of the DNA damage-related histone H2A.X is mediated by the protein phosphatase eyes absent",
+            "title": "Dephosphorylation of the C-terminal tyrosyl residue of the DNA damage-related histone H2A.X is mediated by the protein phosphatase eyes absent",
+            "journal": "J. Biol. Chem.",
+            "pages": "16066-70",
+            "pubMedIdentifier": 19351884,
+            "volume": 284,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19351884",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5683967,
+        "displayName": "EYA1-4 dephosphorylates tyrosine Y142 of H2AFX",
+        "stId": "R-HSA-5683967",
+        "stIdVersion": "R-HSA-5683967.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "EYA1-4 dephosphorylates tyrosine Y142 of H2AFX"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693565
+        ],
+        "literatureReference": [
+          5683957,
+          {
+            "dbId": 5683992,
+            "displayName": "Dual recognition of phosphoserine and phosphotyrosine in histone variant H2A.X by DNA damage response protein MCPH1",
+            "title": "Dual recognition of phosphoserine and phosphotyrosine in histone variant H2A.X by DNA damage response protein MCPH1",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "14381-6",
+            "pubMedIdentifier": 22908299,
+            "volume": 109,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22908299",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          5683976
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5693583,
+        "displayName": "MDC1 associates with gamma-H2AFX at nuclear foci",
+        "stId": "R-HSA-5693583",
+        "stIdVersion": "R-HSA-5693583.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "MDC1 associates with gamma-H2AFX at nuclear foci"
+        ],
+        "releaseDate": "2003-11-03",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693565
+        ],
+        "literatureReference": [
+          5682479,
+          5682186,
+          {
+            "dbId": 83562,
+            "displayName": "MDC1 is a mediator of the mammalian DNA damage checkpoint.",
+            "title": "MDC1 is a mediator of the mammalian DNA damage checkpoint.",
+            "journal": "Nature",
+            "pages": "961-6",
+            "pubMedIdentifier": 12607005,
+            "volume": 421,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12607005",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 83563,
+            "displayName": "MDC1 is required for the intra-S-phase DNA damage checkpoint.",
+            "title": "MDC1 is required for the intra-S-phase DNA damage checkpoint.",
+            "journal": "Nature",
+            "pages": "952-6",
+            "pubMedIdentifier": 12607003,
+            "volume": 421,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12607003",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5682487,
+            "displayName": "MDC1 maintains genomic stability by participating in the amplification of ATM-dependent DNA damage signals",
+            "title": "MDC1 maintains genomic stability by participating in the amplification of ATM-dependent DNA damage signals",
+            "journal": "Mol. Cell",
+            "pages": "187-200",
+            "pubMedIdentifier": 16427009,
+            "volume": 21,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16427009",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5693536,
+        "displayName": "ATM phosphorylates MDC1",
+        "stId": "R-HSA-5693536",
+        "stIdVersion": "R-HSA-5693536.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "ATM phosphorylates MDC1"
+        ],
+        "releaseDate": "2003-11-03",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693565
+        ],
+        "literatureReference": [
+          5682555,
+          5682526,
+          83563
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5682967,
+        "displayName": "WHSC1 binds DNA DSBs",
+        "stId": "R-HSA-5682967",
+        "stIdVersion": "R-HSA-5682967.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "WHSC1 binds DNA DSBs"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693565
+        ],
+        "literatureReference": [
+          5682980
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5682983,
+        "displayName": "ATM phosphorylates WHSC1",
+        "stId": "R-HSA-5682983",
+        "stIdVersion": "R-HSA-5682983.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "ATM phosphorylates WHSC1"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693565
+        ],
+        "literatureReference": [
+          5682980,
+          {
+            "dbId": 2581448,
+            "displayName": "ATM and ATR substrate analysis reveals extensive protein networks responsive to DNA damage",
+            "title": "ATM and ATR substrate analysis reveals extensive protein networks responsive to DNA damage",
+            "journal": "Science",
+            "pages": "1160-6",
+            "pubMedIdentifier": 17525332,
+            "volume": 316,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17525332",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5682965,
+        "displayName": "WHSC1 dimethylates histone H4 on lysine K21 at DSBs",
+        "stId": "R-HSA-5682965",
+        "stIdVersion": "R-HSA-5682965.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "WHSC1 dimethylates histone H4 on lysine K21 at DSBs"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693565
+        ],
+        "literatureReference": [
+          5682980
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5682992,
+        "displayName": "KDM4A,B bind H4K20Me2",
+        "stId": "R-HSA-5682992",
+        "stIdVersion": "R-HSA-5682992.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "KDM4A,B bind H4K20Me2"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693565
+        ],
+        "literatureReference": [
+          5682988
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5682588,
+        "displayName": "RNF8 binds phosphorylated MDC1 at DNA DSBs",
+        "stId": "R-HSA-5682588",
+        "stIdVersion": "R-HSA-5682588.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "RNF8 binds phosphorylated MDC1 at DNA DSBs"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693565
+        ],
+        "literatureReference": [
+          5682555,
+          5682622
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5682586,
+        "displayName": "HERC2 and PIAS4 are recruited to DNA DSBs",
+        "stId": "R-HSA-5682586",
+        "stIdVersion": "R-HSA-5682586.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "HERC2 and PIAS4 are recruited to DNA DSBs"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693565
+        ],
+        "literatureReference": [
+          5682587,
+          {
+            "dbId": 2997586,
+            "displayName": "Mammalian SUMO E3-ligases PIAS1 and PIAS4 promote responses to DNA double-strand breaks",
+            "title": "Mammalian SUMO E3-ligases PIAS1 and PIAS4 promote responses to DNA double-strand breaks",
+            "journal": "Nature",
+            "pages": "935-9",
+            "pubMedIdentifier": 20016603,
+            "volume": 462,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20016603",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5682598,
+        "displayName": "ATM phosphorylates HERC2",
+        "stId": "R-HSA-5682598",
+        "stIdVersion": "R-HSA-5682598.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "ATM phosphorylates HERC2"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693565
+        ],
+        "literatureReference": [
+          5682587
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5682607,
+        "displayName": "PIAS4 SUMOylates HERC2 with SUMO1 at DNA DSBs",
+        "stId": "R-HSA-5682607",
+        "stIdVersion": "R-HSA-5682607.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "PIAS4 SUMOylates HERC2 with SUMO1 at DNA DSBs"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693565
+        ],
+        "literatureReference": [
+          5682587,
+          {
+            "dbId": 4551664,
+            "displayName": "DNA damage-inducible SUMOylation of HERC2 promotes RNF8 binding via a novel SUMO-binding Zinc finger",
+            "title": "DNA damage-inducible SUMOylation of HERC2 promotes RNF8 binding via a novel SUMO-binding Zinc finger",
+            "journal": "J. Cell Biol.",
+            "pages": "179-87",
+            "pubMedIdentifier": 22508508,
+            "volume": 197,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22508508",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5682629,
+        "displayName": "HERC2 facilitates UBE2N:UBE2V2 binding to RNF8",
+        "stId": "R-HSA-5682629",
+        "stIdVersion": "R-HSA-5682629.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "HERC2 facilitates UBE2N:UBE2V2 binding to RNF8"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693565
+        ],
+        "literatureReference": [
+          5682555,
+          5682622,
+          5682587
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5682863,
+        "displayName": "RNF168 binds DNA DSBs",
+        "stId": "R-HSA-5682863",
+        "stIdVersion": "R-HSA-5682863.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "RNF168 binds DNA DSBs"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693565
+        ],
+        "literatureReference": [
+          5682918,
+          5682622,
+          5682930,
+          5682587,
+          {
+            "dbId": 5682916,
+            "displayName": "RNF168 ubiquitinates K13-15 on H2A/H2AX to drive DNA damage signaling",
+            "title": "RNF168 ubiquitinates K13-15 on H2A/H2AX to drive DNA damage signaling",
+            "journal": "Cell",
+            "pages": "1182-95",
+            "pubMedIdentifier": 22980979,
+            "volume": 150,
+            "year": 2012,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/22980979",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5682858,
+        "displayName": "RNF8 and RNF168 ubiquitinate H2AFX",
+        "stId": "R-HSA-5682858",
+        "stIdVersion": "R-HSA-5682858.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "RNF8 and RNF168 ubiquitinate H2AFX"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693565
+        ],
+        "literatureReference": [
+          5682918,
+          5682943,
+          5682622,
+          5682930,
+          5682944,
+          5682916
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5683077,
+        "displayName": "RNF8 and RNF168 ubiquitinate KDM4A,B",
+        "stId": "R-HSA-5683077",
+        "stIdVersion": "R-HSA-5683077.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "RNF8 and RNF168 ubiquitinate KDM4A,B"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693565
+        ],
+        "literatureReference": [
+          5682988
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5693566,
+        "displayName": "TP53BP1 associates with H4K20Me2 at DNA DSBs",
+        "stId": "R-HSA-5693566",
+        "stIdVersion": "R-HSA-5693566.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "TP53BP1 associates with H4K20Me2 at DNA DSBs"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693565
+        ],
+        "literatureReference": [
+          5682988,
+          5682980
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5683425,
+        "displayName": "ATM phosphorylates TP53BP1 at DNA DSBs",
+        "stId": "R-HSA-5683425",
+        "stIdVersion": "R-HSA-5683425.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "ATM phosphorylates TP53BP1 at DNA DSBs"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693565
+        ],
+        "literatureReference": [
+          5683396,
+          {
+            "dbId": 5683426,
+            "displayName": "Protein phosphatase 5 regulates the function of 53BP1 after neocarzinostatin-induced DNA damage",
+            "title": "Protein phosphatase 5 regulates the function of 53BP1 after neocarzinostatin-induced DNA damage",
+            "journal": "J. Biol. Chem.",
+            "pages": "9845-53",
+            "pubMedIdentifier": 19176521,
+            "volume": 284,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19176521",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5683400,
+            "displayName": "DNA damage-induced G2-M checkpoint activation by histone H2AX and 53BP1",
+            "title": "DNA damage-induced G2-M checkpoint activation by histone H2AX and 53BP1",
+            "journal": "Nat. Cell Biol.",
+            "pages": "993-7",
+            "pubMedIdentifier": 12447390,
+            "volume": 4,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12447390",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5683402,
+            "displayName": "Accumulation of checkpoint protein 53BP1 at DNA breaks involves its binding to phosphorylated histone H2AX",
+            "title": "Accumulation of checkpoint protein 53BP1 at DNA breaks involves its binding to phosphorylated histone H2AX",
+            "journal": "J. Biol. Chem.",
+            "pages": "19579-82",
+            "pubMedIdentifier": 12697768,
+            "volume": 278,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12697768",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5683405,
+        "displayName": "PPP5C dephosphorylates TP53BP1",
+        "stId": "R-HSA-5683405",
+        "stIdVersion": "R-HSA-5683405.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "PPP5C dephosphorylates TP53BP1"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693565
+        ],
+        "literatureReference": [
+          5683426
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5683384,
+        "displayName": "UIMC1 and FAM175A bind DNA DSBs",
+        "stId": "R-HSA-5683384",
+        "stIdVersion": "R-HSA-5683384.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "UIMC1 and FAM175A bind DNA DSBs"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693565
+        ],
+        "literatureReference": [
+          5682555,
+          5682943,
+          5683382,
+          5682944,
+          5683603
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5659781,
+        "displayName": "BRCA1 forms a heterodimer with BARD1",
+        "stId": "R-HSA-5659781",
+        "stIdVersion": "R-HSA-5659781.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "BRCA1 forms a heterodimer with BARD1"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693565
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5659807,
+            "displayName": "The basal-like mammary carcinomas induced by Brca1 or Bard1 inactivation implicate the BRCA1/BARD1 heterodimer in tumor suppression",
+            "title": "The basal-like mammary carcinomas induced by Brca1 or Bard1 inactivation implicate the BRCA1/BARD1 heterodimer in tumor suppression",
+            "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+            "pages": "7040-5",
+            "pubMedIdentifier": 18443292,
+            "volume": 105,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18443292",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5659777,
+            "displayName": "Structural requirements for the BARD1 tumor suppressor in chromosomal stability and homology-directed DNA repair",
+            "title": "Structural requirements for the BARD1 tumor suppressor in chromosomal stability and homology-directed DNA repair",
+            "journal": "J. Biol. Chem.",
+            "pages": "34325-33",
+            "pubMedIdentifier": 17848578,
+            "volume": 282,
+            "year": 2007,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/17848578",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5659825,
+            "displayName": "Structure of a BRCA1-BARD1 heterodimeric RING-RING complex",
+            "title": "Structure of a BRCA1-BARD1 heterodimeric RING-RING complex",
+            "journal": "Nat. Struct. Biol.",
+            "pages": "833-7",
+            "pubMedIdentifier": 11573085,
+            "volume": 8,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11573085",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5659810,
+            "displayName": "Identification of a RING protein that can interact in vivo with the BRCA1 gene product",
+            "title": "Identification of a RING protein that can interact in vivo with the BRCA1 gene product",
+            "journal": "Nat. Genet.",
+            "pages": "430-40",
+            "pubMedIdentifier": 8944023,
+            "volume": 14,
+            "year": 1996,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8944023",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5659799,
+            "displayName": "BARD1 participates with BRCA1 in homology-directed repair of chromosome breaks",
+            "title": "BARD1 participates with BRCA1 in homology-directed repair of chromosome breaks",
+            "journal": "Mol. Cell. Biol.",
+            "pages": "7926-36",
+            "pubMedIdentifier": 14560035,
+            "volume": 23,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14560035",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5659798,
+            "displayName": "Loss of Bard1, the heterodimeric partner of the Brca1 tumor suppressor, results in early embryonic lethality and chromosomal instability",
+            "title": "Loss of Bard1, the heterodimeric partner of the Brca1 tumor suppressor, results in early embryonic lethality and chromosomal instability",
+            "journal": "Mol. Cell. Biol.",
+            "pages": "5056-63",
+            "pubMedIdentifier": 12832489,
+            "volume": 23,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12832489",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9701000,
+        "displayName": "BRCA1:BARD1 heterodimer autoubiquitinates",
+        "stId": "R-HSA-9701000",
+        "stIdVersion": "R-HSA-9701000.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "BRCA1:BARD1 heterodimer autoubiquitinates"
+        ],
+        "releaseDate": "2020-12-08",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693565
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9701001,
+            "displayName": "Activation of the E3 ligase function of the BRCA1/BARD1 complex by polyubiquitin chains",
+            "title": "Activation of the E3 ligase function of the BRCA1/BARD1 complex by polyubiquitin chains",
+            "journal": "EMBO J.",
+            "pages": "6755-62",
+            "pubMedIdentifier": 12485996,
+            "volume": 21,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12485996",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9701008,
+            "displayName": "Autoubiquitination of the BRCA1*BARD1 RING ubiquitin ligase",
+            "title": "Autoubiquitination of the BRCA1*BARD1 RING ubiquitin ligase",
+            "journal": "J. Biol. Chem.",
+            "pages": "22085-92",
+            "pubMedIdentifier": 11927591,
+            "volume": 277,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11927591",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9700997,
+            "displayName": "The BRCA1/BARD1 heterodimer assembles polyubiquitin chains through an unconventional linkage involving lysine residue K6 of ubiquitin",
+            "title": "The BRCA1/BARD1 heterodimer assembles polyubiquitin chains through an unconventional linkage involving lysine residue K6 of ubiquitin",
+            "journal": "J. Biol. Chem.",
+            "pages": "34743-6",
+            "pubMedIdentifier": 12890688,
+            "volume": 278,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12890688",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "regulatedBy": [
+          {
+            "dbId": 8868791,
+            "displayName": "Negative regulation by 'BAP1:BARD1 [nucleoplasm]'",
+            "stId": "R-HSA-8868791",
+            "stIdVersion": "R-HSA-8868791.3",
+            "regulatedEntity": [
+              9701000
+            ],
+            "schemaClass": "NegativeRegulation",
+            "className": "NegativeRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9701003,
+        "displayName": "BAP1 binds BRCA1:BARD1 heterodimer",
+        "stId": "R-HSA-9701003",
+        "stIdVersion": "R-HSA-9701003.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "BAP1 binds BRCA1:BARD1 heterodimer"
+        ],
+        "releaseDate": "2020-12-08",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693565
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5689660,
+            "displayName": "BRCA1-associated protein 1 interferes with BRCA1/BARD1 RING heterodimer activity",
+            "title": "BRCA1-associated protein 1 interferes with BRCA1/BARD1 RING heterodimer activity",
+            "journal": "Cancer Res.",
+            "pages": "111-9",
+            "pubMedIdentifier": 19117993,
+            "volume": 69,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19117993",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9700998,
+        "displayName": "BAP1 disrupts the BRCA1:BARD1 heterodimer",
+        "stId": "R-HSA-9700998",
+        "stIdVersion": "R-HSA-9700998.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "BAP1 disrupts the BRCA1:BARD1 heterodimer"
+        ],
+        "releaseDate": "2020-12-08",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693565
+        ],
+        "literatureReference": [
+          5689660
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "dissociation",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9707051,
+        "displayName": "UBXN1 binds BRCA1:BARD1 heterodimer",
+        "stId": "R-HSA-9707051",
+        "stIdVersion": "R-HSA-9707051.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "UBXN1 binds BRCA1:BARD1 heterodimer"
+        ],
+        "releaseDate": "2020-12-08",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693565
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9706966,
+            "displayName": "The UBXN1 protein associates with autoubiquitinated forms of the BRCA1 tumor suppressor and inhibits its enzymatic function",
+            "title": "The UBXN1 protein associates with autoubiquitinated forms of the BRCA1 tumor suppressor and inhibits its enzymatic function",
+            "journal": "Mol Cell Biol",
+            "pages": "2787-98",
+            "pubMedIdentifier": 20351172,
+            "volume": 30,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20351172",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5683385,
+        "displayName": "Formation of BRCA1-A complex at DNA DSBs",
+        "stId": "R-HSA-5683385",
+        "stIdVersion": "R-HSA-5683385.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Formation of BRCA1-A complex at DNA DSBs"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693565
+        ],
+        "literatureReference": [
+          5683382,
+          {
+            "dbId": 5683611,
+            "displayName": "NBA1/MERIT40 and BRE interaction is required for the integrity of two distinct deubiquitinating enzyme BRCC36-containing complexes",
+            "title": "NBA1/MERIT40 and BRE interaction is required for the integrity of two distinct deubiquitinating enzyme BRCC36-containing complexes",
+            "journal": "J. Biol. Chem.",
+            "pages": "11734-45",
+            "pubMedIdentifier": 21282113,
+            "volume": 286,
+            "year": 2011,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/21282113",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5683618,
+            "displayName": "Role of MERIT40 in stabilization of BRCA1 complex: a protein-protein interaction study",
+            "title": "Role of MERIT40 in stabilization of BRCA1 complex: a protein-protein interaction study",
+            "journal": "Biochem. Biophys. Res. Commun.",
+            "pages": "1139-44",
+            "pubMedIdentifier": 24667604,
+            "volume": 446,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24667604",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5683623,
+            "displayName": "NBA1, a new player in the Brca1 A complex, is required for DNA damage resistance and checkpoint control",
+            "title": "NBA1, a new player in the Brca1 A complex, is required for DNA damage resistance and checkpoint control",
+            "journal": "Genes Dev.",
+            "pages": "729-39",
+            "pubMedIdentifier": 19261749,
+            "volume": 23,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19261749",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5693551,
+        "displayName": "Phosphorylation of BRCA1-A complex at multiple sites by ATM",
+        "stId": "R-HSA-5693551",
+        "stIdVersion": "R-HSA-5693551.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Phosphorylation of BRCA1-A complex at multiple sites by ATM"
+        ],
+        "releaseDate": "2003-11-03",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693565
+        ],
+        "literatureReference": [
+          83579,
+          5659849,
+          5683725,
+          {
+            "dbId": 5683721,
+            "displayName": "Functional interactions between BRCA1 and the checkpoint kinase ATR during genotoxic stress",
+            "title": "Functional interactions between BRCA1 and the checkpoint kinase ATR during genotoxic stress",
+            "journal": "Genes Dev.",
+            "pages": "2989-3002",
+            "pubMedIdentifier": 11114888,
+            "volume": 14,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11114888",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5683735,
+        "displayName": "CHEK2 is recruited to DNA DSBs",
+        "stId": "R-HSA-5683735",
+        "stIdVersion": "R-HSA-5683735.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "CHEK2 is recruited to DNA DSBs"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693565
+        ],
+        "literatureReference": [
+          5683732,
+          110405
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 69891,
+        "displayName": "Phosphorylation and activation of CHEK2 by ATM",
+        "stId": "R-HSA-69891",
+        "stIdVersion": "R-HSA-69891.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Phosphorylation and activation of CHEK2 by ATM"
+        ],
+        "releaseDate": "2003-11-03",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693565
+        ],
+        "literatureReference": [
+          5683739,
+          110405,
+          {
+            "dbId": 5683742,
+            "displayName": "DNA damage regulates Chk2 association with chromatin",
+            "title": "DNA damage regulates Chk2 association with chromatin",
+            "journal": "J. Biol. Chem.",
+            "pages": "37948-56",
+            "pubMedIdentifier": 16150728,
+            "volume": 280,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16150728",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 179441,
+            "displayName": "Ataxia telangiectasia-mutated phosphorylates Chk2 in vivo and in vitro",
+            "title": "Ataxia telangiectasia-mutated phosphorylates Chk2 in vivo and in vitro",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "10389-94",
+            "pubMedIdentifier": 10973490,
+            "volume": 97,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10973490",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          83554
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5683774,
+        "displayName": "p-T68-CHEK2 dimerizes",
+        "stId": "R-HSA-5683774",
+        "stIdVersion": "R-HSA-5683774.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "p-T68-CHEK2 dimerizes"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693565
+        ],
+        "literatureReference": [
+          {
+            "dbId": 5683772,
+            "displayName": "Structure and activation mechanism of the CHK2 DNA damage checkpoint kinase",
+            "title": "Structure and activation mechanism of the CHK2 DNA damage checkpoint kinase",
+            "journal": "Mol. Cell",
+            "pages": "818-29",
+            "pubMedIdentifier": 19782031,
+            "volume": 35,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19782031",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5683792,
+        "displayName": "p-T68-CHEK2 autophosphorylates",
+        "stId": "R-HSA-5683792",
+        "stIdVersion": "R-HSA-5683792.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "p-T68-CHEK2 autophosphorylates"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693565
+        ],
+        "literatureReference": [
+          5683772,
+          {
+            "dbId": 5683794,
+            "displayName": "Regulation of Chk2 ubiquitination and signaling through autophosphorylation of serine 379",
+            "title": "Regulation of Chk2 ubiquitination and signaling through autophosphorylation of serine 379",
+            "journal": "Mol. Cell. Biol.",
+            "pages": "5874-85",
+            "pubMedIdentifier": 18644861,
+            "volume": 28,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18644861",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5683783,
+            "displayName": "The hCds1 (Chk2)-FHA domain is essential for a chain of phosphorylation events on hCds1 that is induced by ionizing radiation",
+            "title": "The hCds1 (Chk2)-FHA domain is essential for a chain of phosphorylation events on hCds1 that is induced by ionizing radiation",
+            "journal": "J. Biol. Chem.",
+            "pages": "30537-41",
+            "pubMedIdentifier": 11390408,
+            "volume": 276,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11390408",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5683801,
+        "displayName": "CHEK2 phosphorylates BRCA1",
+        "stId": "R-HSA-5683801",
+        "stIdVersion": "R-HSA-5683801.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "CHEK2 phosphorylates BRCA1"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693565
+        ],
+        "literatureReference": [
+          5659849,
+          {
+            "dbId": 5683807,
+            "displayName": "hCds1-mediated phosphorylation of BRCA1 regulates the DNA damage response",
+            "title": "hCds1-mediated phosphorylation of BRCA1 regulates the DNA damage response",
+            "journal": "Nature",
+            "pages": "201-4",
+            "pubMedIdentifier": 10724175,
+            "volume": 404,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10724175",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5693609,
+        "displayName": "ATM phosphorylates TP53 at S15",
+        "stId": "R-HSA-5693609",
+        "stIdVersion": "R-HSA-5693609.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "ATM phosphorylates TP53 at S15"
+        ],
+        "releaseDate": "2003-11-03",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693565
+        ],
+        "literatureReference": [
+          {
+            "dbId": 69530,
+            "displayName": "ATM associates with and phosphorylates p53: mapping the region of interaction.",
+            "title": "ATM associates with and phosphorylates p53: mapping the region of interaction.",
+            "journal": "Nat Genet",
+            "pages": "398-400",
+            "pubMedIdentifier": 9843217,
+            "volume": 20,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9843217",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 69512,
+            "displayName": "Activation of the ATM kinase by ionizing radiation and phosphorylation of p53.\\nActivation of the ATM kinase by ionizing radiation and phosphorylation of p53.\\n",
+            "title": "Activation of the ATM kinase by ionizing radiation and phosphorylation of p53.",
+            "journal": "Science",
+            "pages": "1677-9",
+            "pubMedIdentifier": 9733515,
+            "volume": 281,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9733515",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 69520,
+            "displayName": "Enhanced phosphorylation of p53 by ATM in response to DNA damage.",
+            "title": "Enhanced phosphorylation of p53 by ATM in response to DNA damage.",
+            "journal": "Science",
+            "pages": "1674-7",
+            "pubMedIdentifier": 9733514,
+            "volume": 281,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9733514",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 5686578,
+        "displayName": "Activated ATM phosphorylates ABL1",
+        "stId": "R-HSA-5686578",
+        "stIdVersion": "R-HSA-5686578.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Activated ATM phosphorylates ABL1"
+        ],
+        "releaseDate": "2015-09-22",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          5693565
+        ],
+        "literatureReference": [
+          {
+            "dbId": 217096,
+            "displayName": "Ataxia telangiectasia mutant protein activates c-Abl tyrosine kinase in response to ionizing radiation",
+            "title": "Ataxia telangiectasia mutant protein activates c-Abl tyrosine kinase in response to ionizing radiation",
+            "journal": "Nature",
+            "pages": "516-9",
+            "pubMedIdentifier": 9168116,
+            "volume": 387,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9168116",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": [
+    {
+      "dbId": 5693609,
+      "displayName": "ATM phosphorylates TP53 at S15",
+      "stId": "R-HSA-5693609",
+      "stIdVersion": "R-HSA-5693609.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ATM phosphorylates TP53 at S15"
+      ],
+      "releaseDate": "2003-11-03",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 5693565,
+          "displayName": "Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks",
+          "stId": "R-HSA-5693565",
+          "stIdVersion": "R-HSA-5693565.6",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks"
+          ],
+          "releaseDate": "2015-09-22",
+          "speciesName": "Homo sapiens",
+          "doi": "10.3180/R-HSA-5693565.3",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2023-03-29",
+          "hasEvent": [
+            {
+              "dbId": 5693598,
+              "displayName": "ATM phosphorylates NBN",
+              "stId": "R-HSA-5693598",
+              "stIdVersion": "R-HSA-5693598.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "ATM phosphorylates NBN"
+              ],
+              "releaseDate": "2003-11-03",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5693565
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5683930,
+              "displayName": "WICH phosphorylates H2AFX on Y142",
+              "stId": "R-HSA-5683930",
+              "stIdVersion": "R-HSA-5683930.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "WICH phosphorylates H2AFX on Y142"
+              ],
+              "releaseDate": "2015-09-22",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5693565
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5693602,
+              "displayName": "ATM recognizes H2AFX-Nucleosomes",
+              "stId": "R-HSA-5693602",
+              "stIdVersion": "R-HSA-5693602.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "ATM recognizes H2AFX-Nucleosomes"
+              ],
+              "releaseDate": "2003-11-03",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5693565
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5693549,
+              "displayName": "ATM phosphorylates histone H2AFX on S139 at DNA DSBs",
+              "stId": "R-HSA-5693549",
+              "stIdVersion": "R-HSA-5693549.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "ATM phosphorylates histone H2AFX on S139 at DNA DSBs"
+              ],
+              "releaseDate": "2003-11-03",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5693565
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5683986,
+              "displayName": "APBB1 and MAPK8 bind diphosphorylated H2AFX",
+              "stId": "R-HSA-5683986",
+              "stIdVersion": "R-HSA-5683986.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "APBB1 and MAPK8 bind diphosphorylated H2AFX"
+              ],
+              "releaseDate": "2015-09-22",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5693565
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5683964,
+              "displayName": "ATM phosphorylates EYA1-4",
+              "stId": "R-HSA-5683964",
+              "stIdVersion": "R-HSA-5683964.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "ATM phosphorylates EYA1-4"
+              ],
+              "releaseDate": "2015-09-22",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5693565
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5683967,
+              "displayName": "EYA1-4 dephosphorylates tyrosine Y142 of H2AFX",
+              "stId": "R-HSA-5683967",
+              "stIdVersion": "R-HSA-5683967.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "EYA1-4 dephosphorylates tyrosine Y142 of H2AFX"
+              ],
+              "releaseDate": "2015-09-22",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5693565
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5693583,
+              "displayName": "MDC1 associates with gamma-H2AFX at nuclear foci",
+              "stId": "R-HSA-5693583",
+              "stIdVersion": "R-HSA-5693583.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "MDC1 associates with gamma-H2AFX at nuclear foci"
+              ],
+              "releaseDate": "2003-11-03",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5693565
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5693536,
+              "displayName": "ATM phosphorylates MDC1",
+              "stId": "R-HSA-5693536",
+              "stIdVersion": "R-HSA-5693536.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "ATM phosphorylates MDC1"
+              ],
+              "releaseDate": "2003-11-03",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5693565
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5682967,
+              "displayName": "WHSC1 binds DNA DSBs",
+              "stId": "R-HSA-5682967",
+              "stIdVersion": "R-HSA-5682967.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "WHSC1 binds DNA DSBs"
+              ],
+              "releaseDate": "2015-09-22",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5693565
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5682983,
+              "displayName": "ATM phosphorylates WHSC1",
+              "stId": "R-HSA-5682983",
+              "stIdVersion": "R-HSA-5682983.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "ATM phosphorylates WHSC1"
+              ],
+              "releaseDate": "2015-09-22",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5693565
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5682965,
+              "displayName": "WHSC1 dimethylates histone H4 on lysine K21 at DSBs",
+              "stId": "R-HSA-5682965",
+              "stIdVersion": "R-HSA-5682965.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "WHSC1 dimethylates histone H4 on lysine K21 at DSBs"
+              ],
+              "releaseDate": "2015-09-22",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5693565
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5682992,
+              "displayName": "KDM4A,B bind H4K20Me2",
+              "stId": "R-HSA-5682992",
+              "stIdVersion": "R-HSA-5682992.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "KDM4A,B bind H4K20Me2"
+              ],
+              "releaseDate": "2015-09-22",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5693565
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5682588,
+              "displayName": "RNF8 binds phosphorylated MDC1 at DNA DSBs",
+              "stId": "R-HSA-5682588",
+              "stIdVersion": "R-HSA-5682588.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "RNF8 binds phosphorylated MDC1 at DNA DSBs"
+              ],
+              "releaseDate": "2015-09-22",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5693565
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5682586,
+              "displayName": "HERC2 and PIAS4 are recruited to DNA DSBs",
+              "stId": "R-HSA-5682586",
+              "stIdVersion": "R-HSA-5682586.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "HERC2 and PIAS4 are recruited to DNA DSBs"
+              ],
+              "releaseDate": "2015-09-22",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5693565
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5682598,
+              "displayName": "ATM phosphorylates HERC2",
+              "stId": "R-HSA-5682598",
+              "stIdVersion": "R-HSA-5682598.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "ATM phosphorylates HERC2"
+              ],
+              "releaseDate": "2015-09-22",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5693565
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5682607,
+              "displayName": "PIAS4 SUMOylates HERC2 with SUMO1 at DNA DSBs",
+              "stId": "R-HSA-5682607",
+              "stIdVersion": "R-HSA-5682607.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "PIAS4 SUMOylates HERC2 with SUMO1 at DNA DSBs"
+              ],
+              "releaseDate": "2015-09-22",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5693565
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5682629,
+              "displayName": "HERC2 facilitates UBE2N:UBE2V2 binding to RNF8",
+              "stId": "R-HSA-5682629",
+              "stIdVersion": "R-HSA-5682629.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "HERC2 facilitates UBE2N:UBE2V2 binding to RNF8"
+              ],
+              "releaseDate": "2015-09-22",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5693565
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5682863,
+              "displayName": "RNF168 binds DNA DSBs",
+              "stId": "R-HSA-5682863",
+              "stIdVersion": "R-HSA-5682863.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "RNF168 binds DNA DSBs"
+              ],
+              "releaseDate": "2015-09-22",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5693565
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5682858,
+              "displayName": "RNF8 and RNF168 ubiquitinate H2AFX",
+              "stId": "R-HSA-5682858",
+              "stIdVersion": "R-HSA-5682858.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "RNF8 and RNF168 ubiquitinate H2AFX"
+              ],
+              "releaseDate": "2015-09-22",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5693565
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5683077,
+              "displayName": "RNF8 and RNF168 ubiquitinate KDM4A,B",
+              "stId": "R-HSA-5683077",
+              "stIdVersion": "R-HSA-5683077.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "RNF8 and RNF168 ubiquitinate KDM4A,B"
+              ],
+              "releaseDate": "2015-09-22",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5693565
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5693566,
+              "displayName": "TP53BP1 associates with H4K20Me2 at DNA DSBs",
+              "stId": "R-HSA-5693566",
+              "stIdVersion": "R-HSA-5693566.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "TP53BP1 associates with H4K20Me2 at DNA DSBs"
+              ],
+              "releaseDate": "2015-09-22",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5693565
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5683425,
+              "displayName": "ATM phosphorylates TP53BP1 at DNA DSBs",
+              "stId": "R-HSA-5683425",
+              "stIdVersion": "R-HSA-5683425.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "ATM phosphorylates TP53BP1 at DNA DSBs"
+              ],
+              "releaseDate": "2015-09-22",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5693565
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5683405,
+              "displayName": "PPP5C dephosphorylates TP53BP1",
+              "stId": "R-HSA-5683405",
+              "stIdVersion": "R-HSA-5683405.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "PPP5C dephosphorylates TP53BP1"
+              ],
+              "releaseDate": "2015-09-22",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5693565
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5683384,
+              "displayName": "UIMC1 and FAM175A bind DNA DSBs",
+              "stId": "R-HSA-5683384",
+              "stIdVersion": "R-HSA-5683384.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "UIMC1 and FAM175A bind DNA DSBs"
+              ],
+              "releaseDate": "2015-09-22",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5693565
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5659781,
+              "displayName": "BRCA1 forms a heterodimer with BARD1",
+              "stId": "R-HSA-5659781",
+              "stIdVersion": "R-HSA-5659781.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "BRCA1 forms a heterodimer with BARD1"
+              ],
+              "releaseDate": "2015-09-22",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5693565
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9701000,
+              "displayName": "BRCA1:BARD1 heterodimer autoubiquitinates",
+              "stId": "R-HSA-9701000",
+              "stIdVersion": "R-HSA-9701000.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "BRCA1:BARD1 heterodimer autoubiquitinates"
+              ],
+              "releaseDate": "2020-12-08",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5693565
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9701003,
+              "displayName": "BAP1 binds BRCA1:BARD1 heterodimer",
+              "stId": "R-HSA-9701003",
+              "stIdVersion": "R-HSA-9701003.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "BAP1 binds BRCA1:BARD1 heterodimer"
+              ],
+              "releaseDate": "2020-12-08",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5693565
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9700998,
+              "displayName": "BAP1 disrupts the BRCA1:BARD1 heterodimer",
+              "stId": "R-HSA-9700998",
+              "stIdVersion": "R-HSA-9700998.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "BAP1 disrupts the BRCA1:BARD1 heterodimer"
+              ],
+              "releaseDate": "2020-12-08",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5693565
+              ],
+              "isChimeric": false,
+              "category": "dissociation",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9707051,
+              "displayName": "UBXN1 binds BRCA1:BARD1 heterodimer",
+              "stId": "R-HSA-9707051",
+              "stIdVersion": "R-HSA-9707051.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "UBXN1 binds BRCA1:BARD1 heterodimer"
+              ],
+              "releaseDate": "2020-12-08",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5693565
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5683385,
+              "displayName": "Formation of BRCA1-A complex at DNA DSBs",
+              "stId": "R-HSA-5683385",
+              "stIdVersion": "R-HSA-5683385.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Formation of BRCA1-A complex at DNA DSBs"
+              ],
+              "releaseDate": "2015-09-22",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5693565
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5693551,
+              "displayName": "Phosphorylation of BRCA1-A complex at multiple sites by ATM",
+              "stId": "R-HSA-5693551",
+              "stIdVersion": "R-HSA-5693551.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Phosphorylation of BRCA1-A complex at multiple sites by ATM"
+              ],
+              "releaseDate": "2003-11-03",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5693565
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5683735,
+              "displayName": "CHEK2 is recruited to DNA DSBs",
+              "stId": "R-HSA-5683735",
+              "stIdVersion": "R-HSA-5683735.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "CHEK2 is recruited to DNA DSBs"
+              ],
+              "releaseDate": "2015-09-22",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5693565
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 69891,
+              "displayName": "Phosphorylation and activation of CHEK2 by ATM",
+              "stId": "R-HSA-69891",
+              "stIdVersion": "R-HSA-69891.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Phosphorylation and activation of CHEK2 by ATM"
+              ],
+              "releaseDate": "2003-11-03",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5693565
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5683774,
+              "displayName": "p-T68-CHEK2 dimerizes",
+              "stId": "R-HSA-5683774",
+              "stIdVersion": "R-HSA-5683774.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "p-T68-CHEK2 dimerizes"
+              ],
+              "releaseDate": "2015-09-22",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5693565
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5683792,
+              "displayName": "p-T68-CHEK2 autophosphorylates",
+              "stId": "R-HSA-5683792",
+              "stIdVersion": "R-HSA-5683792.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "p-T68-CHEK2 autophosphorylates"
+              ],
+              "releaseDate": "2015-09-22",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5693565
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 5683801,
+              "displayName": "CHEK2 phosphorylates BRCA1",
+              "stId": "R-HSA-5683801",
+              "stIdVersion": "R-HSA-5683801.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "CHEK2 phosphorylates BRCA1"
+              ],
+              "releaseDate": "2015-09-22",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5693565
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            5693609,
+            {
+              "dbId": 5686578,
+              "displayName": "Activated ATM phosphorylates ABL1",
+              "stId": "R-HSA-5686578",
+              "stIdVersion": "R-HSA-5686578.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Activated ATM phosphorylates ABL1"
+              ],
+              "releaseDate": "2015-09-22",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                5693565
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    9707051,
+    5682858,
+    5693549,
+    5693551,
+    5682863,
+    5682607,
+    5683425,
+    5693536,
+    5693602,
+    5682983,
+    5682598,
+    5683385,
+    5683384,
+    5683964,
+    5683967,
+    5683774,
+    5693566,
+    5682992,
+    5686578,
+    9701003,
+    9701000,
+    5683405,
+    5693583,
+    5659781,
+    5683077,
+    5682629,
+    9700998,
+    5683801,
+    5682586,
+    5683930,
+    5682588,
+    5693598,
+    5683792,
+    5683986,
+    5682965,
+    69891,
+    5683735,
+    5682967
+  ]
+}

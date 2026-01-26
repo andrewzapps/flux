@@ -1572,5 +1572,509 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 9620813,
+      "displayName": "RBL2 gene expression is stimulated by FOXO1,FOXO3,FOXO4",
+      "stId": "R-HSA-9620813",
+      "stIdVersion": "R-HSA-9620813.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "RBL2 gene expression is stimulated by FOXO1,FOXO3,FOXO4"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 9617828,
+          "displayName": "FOXO-mediated transcription of cell cycle genes",
+          "stId": "R-HSA-9617828",
+          "stIdVersion": "R-HSA-9617828.2",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "FOXO-mediated transcription of cell cycle genes"
+          ],
+          "releaseDate": "2018-12-13",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": true,
+          "hasEHLD": false,
+          "hasEvent": [
+            {
+              "dbId": 9617840,
+              "displayName": "FOXO1,FOXO3,FOXO4 bind CDKN1A gene promoter",
+              "stId": "R-HSA-9617840",
+              "stIdVersion": "R-HSA-9617840.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "FOXO1,FOXO3,FOXO4 bind CDKN1A gene promoter"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9617828
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9617996,
+              "displayName": "FOXO1,FOXO3,FOXO4 bind p-2S-SMAD2/3:SMAD4",
+              "stId": "R-HSA-9617996",
+              "stIdVersion": "R-HSA-9617996.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "FOXO1,FOXO3,FOXO4 bind p-2S-SMAD2/3:SMAD4"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9617828
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9618004,
+              "displayName": "FOXO:SMAD complex binds CDKN1A gene promoter",
+              "stId": "R-HSA-9618004",
+              "stIdVersion": "R-HSA-9618004.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "FOXO:SMAD complex binds CDKN1A gene promoter"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9617828
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9617838,
+              "displayName": "CDKN1A gene transcription is stimulated by FOXO1,FOXO3,FOXO4",
+              "stId": "R-HSA-9617838",
+              "stIdVersion": "R-HSA-9617838.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "CDKN1A gene transcription is stimulated by FOXO1,FOXO3,FOXO4"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9617828
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9618021,
+              "displayName": "FOXG1 binds FOXO:SMAD complexes",
+              "stId": "R-HSA-9618021",
+              "stIdVersion": "R-HSA-9618021.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "FOXG1 binds FOXO:SMAD complexes"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9617828
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 6803403,
+              "displayName": "PCBP4 binds the CDKN1A mRNA",
+              "stId": "R-HSA-6803403",
+              "stIdVersion": "R-HSA-6803403.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "PCBP4 binds the CDKN1A mRNA"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9617828
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 6803411,
+              "displayName": "PCBP4 modulates CDKN1A translation",
+              "stId": "R-HSA-6803411",
+              "stIdVersion": "R-HSA-6803411.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "PCBP4 modulates CDKN1A translation"
+              ],
+              "releaseDate": "2016-03-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9617828
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9617848,
+              "displayName": "CDKN1B gene expression is stimulated by FOXO1,FOXO3,FOXO4",
+              "stId": "R-HSA-9617848",
+              "stIdVersion": "R-HSA-9617848.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "CDKN1B gene expression is stimulated by FOXO1,FOXO3,FOXO4"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9617828
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9617852,
+              "displayName": "FOXO3,FOXO4,(FOXO1) bind GADD45A gene promoter",
+              "stId": "R-HSA-9617852",
+              "stIdVersion": "R-HSA-9617852.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "FOXO3,FOXO4,(FOXO1) bind GADD45A gene promoter"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9617828
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9617853,
+              "displayName": "GADD45A gene expression is stimulated by FOXO3,FOXO4,(FOXO1)",
+              "stId": "R-HSA-9617853",
+              "stIdVersion": "R-HSA-9617853.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "GADD45A gene expression is stimulated by FOXO3,FOXO4,(FOXO1)"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9617828
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9620788,
+              "displayName": "FOXO1,FOXO3,FOXO4 binds RBL2 gene",
+              "stId": "R-HSA-9620788",
+              "stIdVersion": "R-HSA-9620788.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "FOXO1,FOXO3,FOXO4 binds RBL2 gene"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9617828
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            9620813,
+            {
+              "dbId": 9620828,
+              "displayName": "FOXO1,FOXO3,(FOXO4) binds CCNG2 gene promoter",
+              "stId": "R-HSA-9620828",
+              "stIdVersion": "R-HSA-9620828.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "FOXO1,FOXO3,(FOXO4) binds CCNG2 gene promoter"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9617828
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9620837,
+              "displayName": "CCNG2 gene expression is stimulated by FOXO1,FOXO3,(FOXO4)",
+              "stId": "R-HSA-9620837",
+              "stIdVersion": "R-HSA-9620837.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "CCNG2 gene expression is stimulated by FOXO1,FOXO3,(FOXO4)"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9617828
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9620891,
+              "displayName": "FOXO3 binds BTG1 gene promoter",
+              "stId": "R-HSA-9620891",
+              "stIdVersion": "R-HSA-9620891.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "FOXO3 binds BTG1 gene promoter"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9617828
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9620915,
+              "displayName": "BTG1 gene expression is stimulated by FOXO3",
+              "stId": "R-HSA-9620915",
+              "stIdVersion": "R-HSA-9620915.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "BTG1 gene expression is stimulated by FOXO3"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9617828
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9624976,
+              "displayName": "FOXO1,FOXO3 binds CAV1 gene promoter",
+              "stId": "R-HSA-9624976",
+              "stIdVersion": "R-HSA-9624976.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "FOXO1,FOXO3 binds CAV1 gene promoter"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9617828
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9624985,
+              "displayName": "CAV1 gene expression is stimulated by FOXO1,FOXO3",
+              "stId": "R-HSA-9624985",
+              "stIdVersion": "R-HSA-9624985.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "CAV1 gene expression is stimulated by FOXO1,FOXO3"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9617828
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9625406,
+              "displayName": "FOXO1,FOXO3 bind KLF4 gene promoter",
+              "stId": "R-HSA-9625406",
+              "stIdVersion": "R-HSA-9625406.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "FOXO1,FOXO3 bind KLF4 gene promoter"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9617828
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9625409,
+              "displayName": "KLF4 gene expression is stimulated by FOXO1,FOXO3",
+              "stId": "R-HSA-9625409",
+              "stIdVersion": "R-HSA-9625409.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "KLF4 gene expression is stimulated by FOXO1,FOXO3"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9617828
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9625510,
+              "displayName": "FOXO1 and p-2S-SMAD2/3:SMAD4 bind MSTN gene promoter",
+              "stId": "R-HSA-9625510",
+              "stIdVersion": "R-HSA-9625510.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "FOXO1 and p-2S-SMAD2/3:SMAD4 bind MSTN gene promoter"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9617828
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9625520,
+              "displayName": "MSTN gene expression is stimulated by FOXO1 and p-2S-SMAD2/3:SMAD4",
+              "stId": "R-HSA-9625520",
+              "stIdVersion": "R-HSA-9625520.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "MSTN gene expression is stimulated by FOXO1 and p-2S-SMAD2/3:SMAD4"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9617828
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    9617996,
+    9617838,
+    9620837,
+    9618021,
+    9625510,
+    6803411,
+    9625409,
+    9617853,
+    9620828,
+    9617852,
+    9625406,
+    6803403,
+    9624985,
+    9617848,
+    9620891,
+    9620788,
+    9618004,
+    9625520,
+    9624976,
+    9617840,
+    9620915
+  ]
 }

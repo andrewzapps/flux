@@ -935,5 +935,308 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 9618834,
+      "displayName": "Activated calmodulin dissociates from CaMKII-gamma",
+      "stId": "R-HSA-9618834",
+      "stIdVersion": "R-HSA-9618834.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Activated calmodulin dissociates from CaMKII-gamma"
+      ],
+      "releaseDate": "2018-12-13",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 111932,
+          "displayName": "CaMK IV-mediated phosphorylation of CREB",
+          "stId": "R-HSA-111932",
+          "stIdVersion": "R-HSA-111932.5",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "CaMK IV-mediated phosphorylation of CREB"
+          ],
+          "releaseDate": "2008-12-17",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2023-03-29",
+          "hasEvent": [
+            {
+              "dbId": 442725,
+              "displayName": "CaMKII binds activated calmodulin",
+              "stId": "R-HSA-442725",
+              "stIdVersion": "R-HSA-442725.5",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "CaMKII binds activated calmodulin"
+              ],
+              "releaseDate": "2009-12-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                111932
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9617583,
+              "displayName": "CaMKII autophosphorylates",
+              "stId": "R-HSA-9617583",
+              "stIdVersion": "R-HSA-9617583.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "CaMKII autophosphorylates"
+              ],
+              "releaseDate": "2009-12-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                111932
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9619127,
+              "displayName": "CAMK4 binds KPNA2",
+              "stId": "R-HSA-9619127",
+              "stIdVersion": "R-HSA-9619127.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "CAMK4 binds KPNA2"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                111932
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 112282,
+              "displayName": "CAMK4 enters the nucleus",
+              "stId": "R-HSA-112282",
+              "stIdVersion": "R-HSA-112282.3",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "CAMK4 enters the nucleus"
+              ],
+              "releaseDate": "2008-12-17",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                111932
+              ],
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 444792,
+              "displayName": "Calmodulin-bound CaMKII-gamma enters the nucleus",
+              "stId": "R-HSA-444792",
+              "stIdVersion": "R-HSA-444792.3",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "Calmodulin-bound CaMKII-gamma enters the nucleus",
+                "p-T287-CAMK2G:CALM1:4xCa2+ enters nucleus"
+              ],
+              "releaseDate": "2009-12-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                111932
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            9618834,
+            {
+              "dbId": 111913,
+              "displayName": "Calmodulin binds CAMK4",
+              "stId": "R-HSA-111913",
+              "stIdVersion": "R-HSA-111913.4",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "Calmodulin binds CAMK4"
+              ],
+              "releaseDate": "2008-12-17",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                111932
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9618863,
+              "displayName": "CaMKK binds activated calmodulin in the nucleus",
+              "stId": "R-HSA-9618863",
+              "stIdVersion": "R-HSA-9618863.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "CaMKK binds activated calmodulin in the nucleus"
+              ],
+              "releaseDate": "2009-12-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                111932
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 442749,
+              "displayName": "CaMKK autophosphorylates in the nucleus",
+              "stId": "R-HSA-442749",
+              "stIdVersion": "R-HSA-442749.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "CaMKK autophosphorylates in the nucleus"
+              ],
+              "releaseDate": "2009-12-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                111932
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9619125,
+              "displayName": "CaMKK phosphorylates CAMK4",
+              "stId": "R-HSA-9619125",
+              "stIdVersion": "R-HSA-9619125.2",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "CaMKK phosphorylates CAMK4"
+              ],
+              "releaseDate": "2018-12-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                111932
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 111915,
+              "displayName": "CAMK4 autophosphorylates",
+              "stId": "R-HSA-111915",
+              "stIdVersion": "R-HSA-111915.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "CAMK4 autophosphorylates"
+              ],
+              "releaseDate": "2008-12-17",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                111932
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 111912,
+              "displayName": "CaMK4 phosphorylates CREB1",
+              "stId": "R-HSA-111912",
+              "stIdVersion": "R-HSA-111912.4",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "CaMK4 phosphorylates CREB1"
+              ],
+              "releaseDate": "2008-12-17",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                111932
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 111916,
+              "displayName": "Dimerization of p-S133-CREB1",
+              "stId": "R-HSA-111916",
+              "stIdVersion": "R-HSA-111916.7",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "Dimerization of p-S133-CREB1"
+              ],
+              "releaseDate": "2008-12-17",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                111932
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "dissociation",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    442725,
+    9619127,
+    9619125,
+    111913,
+    111912,
+    111915,
+    111916,
+    112282,
+    442749,
+    9617583,
+    9618863,
+    444792
+  ]
 }

@@ -1,0 +1,695 @@
+{
+  "pathway_id": "R-HSA-167160",
+  "details": {
+    "dbId": 167160,
+    "displayName": "RNA Pol II CTD phosphorylation and interaction with CE during HIV infection",
+    "stId": "R-HSA-167160",
+    "stIdVersion": "R-HSA-167160.4",
+    "created": {
+      "dbId": 167159,
+      "displayName": "Matthews, L, 2005-10-11 08:40:23",
+      "dateTime": "2005-10-11 12:40:23",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 9847082,
+      "displayName": "Weiser, Joel, 2023-10-12",
+      "dateTime": "2023-10-12 00:40:25",
+      "note": "Pathway updated date",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": true,
+    "isInferred": true,
+    "maxDepth": 2,
+    "name": [
+      "RNA Pol II CTD phosphorylation and interaction with CE during HIV infection"
+    ],
+    "releaseDate": "2006-01-23",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 165064,
+        "displayName": "Matthews, L, Rice, AP, 2005-07-27 00:00:00",
+        "dateTime": "2005-07-27 04:00:00",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "crossReference": [
+      {
+        "dbId": 12000648,
+        "displayName": "Mondo:0005109",
+        "databaseName": "Mondo",
+        "identifier": "0005109",
+        "url": "https://monarchinitiative.org/MONDO:0005109",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "disease": [
+      {
+        "dbId": 1660559,
+        "displayName": "Human immunodeficiency virus infectious disease",
+        "databaseName": "DOID",
+        "definition": "A viral infectious disease that results_in destruction of immune system, leading to life-threatening opportunistic infections and cancers, has_material_basis_in Human immunodeficiency virus 1 or has_material_basis_in Human immunodeficiency virus 2, which are transmitted_by sexual contact, transmitted_by transfer of blood, semen, vaginal fluid, pre-ejaculate, or breast milk, transmitted_by congenital method, and transmitted_by contaminated needles. The virus infects helper T cells (CD4+ T cells) which are directly or indirectly destroyed, macrophages, and dendritic cells. The infection has_symptom diarrhea, has_symptom fatigue, has_symptom fever, has_symptom vaginal yeast infection, has_symptom headache, has_symptom mouth sores, has_symptom muscle aches, has_symptom sore throat, and has_symptom swollen lymph glands.",
+        "identifier": "526",
+        "name": [
+          "Human immunodeficiency virus infectious disease"
+        ],
+        "synonym": [
+          "HIV infection"
+        ],
+        "url": "https://www.ebi.ac.uk/ols/ontologies/doid/terms?obo_id=DOID:526",
+        "className": "Disease",
+        "schemaClass": "Disease"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 165066,
+        "displayName": "Matthews, L, 2005-07-26 23:29:22",
+        "dateTime": "2005-07-27 03:29:22",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 167172,
+        "displayName": "Transcription of the HIV genome",
+        "stId": "R-HSA-167172",
+        "stIdVersion": "R-HSA-167172.4",
+        "isInDisease": true,
+        "isInferred": true,
+        "maxDepth": 5,
+        "name": [
+          "Transcription of the HIV genome"
+        ],
+        "releaseDate": "2006-01-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000648
+        ],
+        "literatureReference": [
+          {
+            "dbId": 167724,
+            "displayName": "Tackling Tat",
+            "title": "Tackling Tat",
+            "journal": "J Mol Biol",
+            "pages": "235-54",
+            "pubMedIdentifier": 10550206,
+            "volume": 293,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10550206",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 165620,
+            "displayName": "Retroviruses as model systems for the study of nuclear RNA export",
+            "title": "Retroviruses as model systems for the study of nuclear RNA export",
+            "journal": "Virology",
+            "pages": "203-10",
+            "pubMedIdentifier": 9791012,
+            "volume": 249,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9791012",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2021-12-08",
+        "hasEvent": [
+          167160
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "inferredFrom": [
+      {
+        "dbId": 77075,
+        "displayName": "RNA Pol II CTD phosphorylation and interaction with CE",
+        "stId": "R-HSA-77075",
+        "stIdVersion": "R-HSA-77075.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "RNA Pol II CTD phosphorylation and interaction with CE"
+        ],
+        "releaseDate": "2004-07-06",
+        "speciesName": "Homo sapiens",
+        "orthologousEvent": [
+          167160
+        ],
+        "species": [
+          48887
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2018-09-30",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "relatedSpecies": [
+      {
+        "dbId": 164493,
+        "displayName": "Human immunodeficiency virus 1",
+        "name": [
+          "Human immunodeficiency virus 1",
+          "Human immunodeficiency virus type 1",
+          "HIV1",
+          "HIV-1",
+          "Human immunodeficiency virus type 1 (isolate 90CF056 group M subtype H)",
+          "Human immunodeficiency virus type 1 (isolate 92BR025 group M subtype C)",
+          "Human immunodeficiency virus type 1 (isolate 92NG083 group M subtype G)",
+          "Human immunodeficiency virus type 1 (isolate 93BR020 group M subtype F1)",
+          "Human immunodeficiency virus type 1 (isolate 96CM-MP535 group M subtype K)",
+          "Human immunodeficiency virus type 1 (isolate 97ZR-EQTB11 group M subtype K)",
+          "Human immunodeficiency virus type 1 (isolate ANT70 group O)",
+          "Human immunodeficiency virus type 1 (isolate ARV2/SF2 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate BH10 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate BH5 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate BH8 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate BRU/LAI group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate BRVA group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate CDC-451 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate ELI group M subtype D)",
+          "Human immunodeficiency virus type 1 (isolate ETH2220 group M subtype C)",
+          "Human immunodeficiency virus type 1 (isolate HXB2 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate HXB3 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate JH32 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate JRCSF group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate KB-1/ETR group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate Lai group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate LW123 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate MAL group M subtype A)",
+          "Human immunodeficiency virus type 1 (isolate MFA group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate MN group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate MP255 group M subtype F2)",
+          "Human immunodeficiency virus type 1 (isolate MP257 group M subtype F2)",
+          "Human immunodeficiency virus type 1 (isolate MVP5180 group O)",
+          "Human immunodeficiency virus type 1 (isolate N1T-A group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate NDK group M subtype D)",
+          "Human immunodeficiency virus type 1 (isolate NY5 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate OYI group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate PCV12 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate RF/HAT3 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate SC group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate SE6165 group M subtype G)",
+          "Human immunodeficiency virus type 1 (isolate SE9173 group M subtype J)",
+          "Human immunodeficiency virus type 1 (isolate SE9280 group M subtype J)",
+          "Human immunodeficiency virus type 1 (isolate SF162 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate SF33 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate U455 group M subtype A)",
+          "Human immunodeficiency virus type 1 (isolate VI850 group M subtype F1)",
+          "Human immunodeficiency virus type 1 (isolate VI991 group M subtype H)",
+          "Human immunodeficiency virus type 1 (isolate WMJ1 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate WMJ22 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate YBF106 group N)",
+          "Human immunodeficiency virus type 1 (isolate YBF30 group N)",
+          "Human immunodeficiency virus type 1 (isolate YU-2 group M subtype B)",
+          "Human immunodeficiency virus type 1 (isolate Z2/CDC-Z34 group M subtype D)",
+          "Human immunodeficiency virus type 1 (isolate Z3 group M subtype U)",
+          "Human immunodeficiency virus type 1 (isolate Z321 group M subtype A)",
+          "Human immunodeficiency virus type 1 (isolate Z6 group M subtype D)",
+          "Human immunodeficiency virus type 1 (isolate Z84 group M subtype D)",
+          "Human immunodeficiency virus type 1 (strain 89.6 group M subtype B)"
+        ],
+        "taxId": "11676",
+        "crossReference": [
+          {
+            "dbId": 164488,
+            "displayName": "NCBI_taxonomy:11676",
+            "databaseName": "NCBI Taxonomy",
+            "identifier": "11676",
+            "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=11676",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "abbreviation": "HIV",
+        "className": "Species",
+        "schemaClass": "Species"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 77076,
+        "displayName": "To facilitate co-transcriptional capping, and thereby restri...",
+        "text": "To facilitate co-transcriptional capping, and thereby restrict the cap structure to RNAs made by RNA polymerase II, the capping enzymes bind directly to the RNA polymerase II.  The C-terminal domain of the largest Pol II subunit contains several phosphorylation sites on its heptapeptide repeats.  The capping enzyme guanylyltransferase and the methyltransferase bind  specifically to CTD phosphorylated at Serine 5 within the CTD.  Kinase subunit of TFIIH, Cdk7, catalyzes this phosphorylation event that occurs near the promoter.  In addition, it has been shown that binding of capping enzyme to the Serine-5 phosphorylated CTD stimulates guanylyltransferase activity in vitro.",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9778981,
+        "displayName": "Update Tracker - [Pathway:167160] RNA Pol II CTD phosphorylation and interaction with CE during HIV infection - v66:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          167160
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9781006,
+        "displayName": "Update Tracker - [Pathway:167160] RNA Pol II CTD phosphorylation and interaction with CE during HIV infection - v61:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          167160
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9791873,
+        "displayName": "Update Tracker - [Pathway:167160] RNA Pol II CTD phosphorylation and interaction with CE during HIV infection - v25:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          167160
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9784594,
+        "displayName": "Update Tracker - [Pathway:167160] RNA Pol II CTD phosphorylation and interaction with CE during HIV infection - v53:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          167160
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9784535,
+        "displayName": "Update Tracker - [Pathway:167160] RNA Pol II CTD phosphorylation and interaction with CE during HIV infection - v54:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          167160
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9788069,
+        "displayName": "Update Tracker - [Pathway:167160] RNA Pol II CTD phosphorylation and interaction with CE during HIV infection - v44:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          167160
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9789826,
+        "displayName": "Update Tracker - [Pathway:167160] RNA Pol II CTD phosphorylation and interaction with CE during HIV infection - v37:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          167160
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2018-09-30",
+    "hasEvent": [
+      {
+        "dbId": 167111,
+        "displayName": "Extrusion of 5'-end of 30 nt long HIV-1 transcript through the pore in Pol II complex",
+        "stId": "R-HSA-167111",
+        "stIdVersion": "R-HSA-167111.4",
+        "isInDisease": true,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "Extrusion of 5'-end of 30 nt long HIV-1 transcript through the pore in Pol II complex"
+        ],
+        "releaseDate": "2006-01-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000648
+        ],
+        "eventOf": [
+          167160
+        ],
+        "literatureReference": [
+          {
+            "dbId": 6787500,
+            "displayName": "Progression through the RNA polymerase II CTD cycle",
+            "title": "Progression through the RNA polymerase II CTD cycle",
+            "journal": "Mol. Cell",
+            "pages": "541-6",
+            "pubMedIdentifier": 19941815,
+            "volume": 36,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19941815",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 167098,
+        "displayName": "Phosphorylation (Ser5) of RNA pol II CTD",
+        "stId": "R-HSA-167098",
+        "stIdVersion": "R-HSA-167098.6",
+        "isInDisease": true,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "Phosphorylation (Ser5) of RNA pol II CTD"
+        ],
+        "releaseDate": "2005-09-26",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000648
+        ],
+        "eventOf": [
+          167160
+        ],
+        "literatureReference": [
+          6787500
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 167128,
+        "displayName": "RNA Polymerase II CTD (phosphorylated) binds to CE",
+        "stId": "R-HSA-167128",
+        "stIdVersion": "R-HSA-167128.4",
+        "isInDisease": true,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "RNA Polymerase II CTD (phosphorylated) binds to CE"
+        ],
+        "releaseDate": "2005-06-13",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000648
+        ],
+        "eventOf": [
+          167160
+        ],
+        "literatureReference": [
+          {
+            "dbId": 6787501,
+            "displayName": "Cap-binding complex (CBC)",
+            "title": "Cap-binding complex (CBC)",
+            "journal": "Biochem. J.",
+            "pages": "231-42",
+            "pubMedIdentifier": 24354960,
+            "volume": 457,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24354960",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 167133,
+        "displayName": "Activation of GT",
+        "stId": "R-HSA-167133",
+        "stIdVersion": "R-HSA-167133.4",
+        "isInDisease": true,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "Activation of GT"
+        ],
+        "releaseDate": "2005-06-13",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000648
+        ],
+        "eventOf": [
+          167160
+        ],
+        "literatureReference": [
+          6787501
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 167153,
+        "displayName": "SPT5 subunit of Pol II binds the RNA triphosphatase (RTP)",
+        "stId": "R-HSA-167153",
+        "stIdVersion": "R-HSA-167153.4",
+        "isInDisease": true,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "SPT5 subunit of Pol II binds the RNA triphosphatase (RTP)"
+        ],
+        "releaseDate": "2006-01-23",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000648
+        ],
+        "eventOf": [
+          167160
+        ],
+        "literatureReference": [
+          6787501
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": [
+    {
+      "dbId": 167153,
+      "displayName": "SPT5 subunit of Pol II binds the RNA triphosphatase (RTP)",
+      "stId": "R-HSA-167153",
+      "stIdVersion": "R-HSA-167153.4",
+      "isInDisease": true,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "SPT5 subunit of Pol II binds the RNA triphosphatase (RTP)"
+      ],
+      "releaseDate": "2006-01-23",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 167160,
+          "displayName": "RNA Pol II CTD phosphorylation and interaction with CE during HIV infection",
+          "stId": "R-HSA-167160",
+          "stIdVersion": "R-HSA-167160.4",
+          "isInDisease": true,
+          "isInferred": true,
+          "maxDepth": 2,
+          "name": [
+            "RNA Pol II CTD phosphorylation and interaction with CE during HIV infection"
+          ],
+          "releaseDate": "2006-01-23",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2018-09-30",
+          "hasEvent": [
+            {
+              "dbId": 167111,
+              "displayName": "Extrusion of 5'-end of 30 nt long HIV-1 transcript through the pore in Pol II complex",
+              "stId": "R-HSA-167111",
+              "stIdVersion": "R-HSA-167111.4",
+              "isInDisease": true,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "Extrusion of 5'-end of 30 nt long HIV-1 transcript through the pore in Pol II complex"
+              ],
+              "releaseDate": "2006-01-23",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                167160
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 167098,
+              "displayName": "Phosphorylation (Ser5) of RNA pol II CTD",
+              "stId": "R-HSA-167098",
+              "stIdVersion": "R-HSA-167098.6",
+              "isInDisease": true,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "Phosphorylation (Ser5) of RNA pol II CTD"
+              ],
+              "releaseDate": "2005-09-26",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                167160
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 167128,
+              "displayName": "RNA Polymerase II CTD (phosphorylated) binds to CE",
+              "stId": "R-HSA-167128",
+              "stIdVersion": "R-HSA-167128.4",
+              "isInDisease": true,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "RNA Polymerase II CTD (phosphorylated) binds to CE"
+              ],
+              "releaseDate": "2005-06-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                167160
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 167133,
+              "displayName": "Activation of GT",
+              "stId": "R-HSA-167133",
+              "stIdVersion": "R-HSA-167133.4",
+              "isInDisease": true,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "Activation of GT"
+              ],
+              "releaseDate": "2005-06-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                167160
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            167153
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    167111,
+    167098,
+    167128,
+    167133
+  ]
+}

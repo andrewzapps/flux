@@ -903,5 +903,306 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 163748,
+      "displayName": "Transcriptional activation of AGPAT1 by ChREBP:MLX",
+      "stId": "R-HSA-163748",
+      "stIdVersion": "R-HSA-163748.6",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Transcriptional activation of AGPAT1 by ChREBP:MLX"
+      ],
+      "releaseDate": "2005-09-26",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 163765,
+          "displayName": "ChREBP activates metabolic gene expression",
+          "stId": "R-HSA-163765",
+          "stIdVersion": "R-HSA-163765.6",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "ChREBP activates metabolic gene expression"
+          ],
+          "releaseDate": "2005-09-26",
+          "speciesName": "Homo sapiens",
+          "doi": "10.3180/R-HSA-163765.5",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2019-12-10",
+          "hasEvent": [
+            {
+              "dbId": 163666,
+              "displayName": "Formation of ChREBP:MLX heterodimer",
+              "stId": "R-HSA-163666",
+              "stIdVersion": "R-HSA-163666.4",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "Formation of ChREBP:MLX heterodimer"
+              ],
+              "releaseDate": "2005-09-26",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                163765
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9856539,
+              "displayName": "MLXIPL:MLX binds PKLR gene promoter",
+              "stId": "R-HSA-9856539",
+              "stIdVersion": "R-HSA-9856539.1",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "MLXIPL:MLX binds PKLR gene promoter"
+              ],
+              "releaseDate": "2024-03-27",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                163765
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 163669,
+              "displayName": "Transcriptional activation of PKLR gene by ChREBP:MLX",
+              "stId": "R-HSA-163669",
+              "stIdVersion": "R-HSA-163669.6",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "Transcriptional activation of PKLR gene by ChREBP:MLX"
+              ],
+              "releaseDate": "2005-09-26",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                163765
+              ],
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9856549,
+              "displayName": "MLXIPL:MLX binds ACLY gene promoter",
+              "stId": "R-HSA-9856549",
+              "stIdVersion": "R-HSA-9856549.1",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "MLXIPL:MLX binds ACLY gene promoter"
+              ],
+              "releaseDate": "2024-03-27",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                163765
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 163770,
+              "displayName": "Transcriptional activation of Citrate lyase monomer gene by ChREBP:MLX",
+              "stId": "R-HSA-163770",
+              "stIdVersion": "R-HSA-163770.8",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Transcriptional activation of Citrate lyase monomer gene by ChREBP:MLX"
+              ],
+              "releaseDate": "2005-04-11",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                163765
+              ],
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9856546,
+              "displayName": "MLXIPL:MLX binds FASN gene promoter",
+              "stId": "R-HSA-9856546",
+              "stIdVersion": "R-HSA-9856546.1",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "MLXIPL:MLX binds FASN gene promoter"
+              ],
+              "releaseDate": "2024-03-27",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                163765
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 163733,
+              "displayName": "Transcriptional activation of FASN monomer gene by ChREBP:MLX",
+              "stId": "R-HSA-163733",
+              "stIdVersion": "R-HSA-163733.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Transcriptional activation of FASN monomer gene by ChREBP:MLX"
+              ],
+              "releaseDate": "2005-09-26",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                163765
+              ],
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9856550,
+              "displayName": "MLXIPL:MLX binds ACACA gene promoter",
+              "stId": "R-HSA-9856550",
+              "stIdVersion": "R-HSA-9856550.1",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "MLXIPL:MLX binds ACACA gene promoter"
+              ],
+              "releaseDate": "2024-03-27",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                163765
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 163743,
+              "displayName": "Transcriptional activation of ACACA by ChREBP:MLX",
+              "stId": "R-HSA-163743",
+              "stIdVersion": "R-HSA-163743.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Transcriptional activation of ACACA by ChREBP:MLX"
+              ],
+              "releaseDate": "2005-09-26",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                163765
+              ],
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9856548,
+              "displayName": "MLXIPL:MLX binds ACACB gene promoter",
+              "stId": "R-HSA-9856548",
+              "stIdVersion": "R-HSA-9856548.1",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "MLXIPL:MLX binds ACACB gene promoter"
+              ],
+              "releaseDate": "2024-03-27",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                163765
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9856605,
+              "displayName": "Transcriptional activation of ACACB by ChREBP:MLX",
+              "stId": "R-HSA-9856605",
+              "stIdVersion": "R-HSA-9856605.1",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Transcriptional activation of ACACB by ChREBP:MLX"
+              ],
+              "releaseDate": "2024-03-27",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                163765
+              ],
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9856604,
+              "displayName": "MLXIPL:MLX binds AGPAT1 gene promoter",
+              "stId": "R-HSA-9856604",
+              "stIdVersion": "R-HSA-9856604.1",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "MLXIPL:MLX binds AGPAT1 gene promoter"
+              ],
+              "releaseDate": "2024-03-27",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                163765
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            163748
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    9856604,
+    9856605,
+    9856539,
+    163666,
+    9856550,
+    9856548,
+    9856549,
+    9856546,
+    163669,
+    163733,
+    163770,
+    163743
+  ]
 }

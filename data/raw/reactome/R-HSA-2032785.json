@@ -1,0 +1,1501 @@
+{
+  "pathway_id": "R-HSA-2032785",
+  "details": {
+    "dbId": 2032785,
+    "displayName": "YAP1- and WWTR1 (TAZ)-stimulated gene expression",
+    "stId": "R-HSA-2032785",
+    "stIdVersion": "R-HSA-2032785.5",
+    "created": {
+      "dbId": 2032782,
+      "displayName": "D'Eustachio, P, 2012-01-06",
+      "dateTime": "2012-01-07 04:08:20",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 10889020,
+      "displayName": "Weiser, Joel, 2025-11-15",
+      "dateTime": "2025-11-15 05:10:51",
+      "note": "Inserted by org.reactome.orthoinference",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "YAP1- and WWTR1 (TAZ)-stimulated gene expression"
+    ],
+    "releaseDate": "2012-03-13",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 2085531,
+        "displayName": "D'Eustachio, P, 2012-02-03",
+        "dateTime": "2012-02-03 21:53:11",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 70101,
+        "displayName": "cytosol",
+        "accession": "0005829",
+        "databaseName": "GO",
+        "definition": "The part of the cytoplasm that does not contain organelles but which does contain other particulate matter, such as protein complexes.",
+        "name": "cytosol",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005829",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      },
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      {
+        "dbId": 2032771,
+        "displayName": "D'Eustachio, P, 2012-01-06",
+        "dateTime": "2012-01-07 04:06:16",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "eventOf": [
+      {
+        "dbId": 212436,
+        "displayName": "Generic Transcription Pathway",
+        "stId": "R-HSA-212436",
+        "stIdVersion": "R-HSA-212436.13",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 6,
+        "name": [
+          "Generic Transcription Pathway"
+        ],
+        "releaseDate": "2008-03-12",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 212866,
+            "displayName": "The mammalian Mediator complex",
+            "title": "The mammalian Mediator complex",
+            "journal": "FEBS Lett",
+            "pages": "904-8",
+            "pubMedIdentifier": 15680972,
+            "volume": 579,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15680972",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 212896,
+            "displayName": "Transcriptional regulation and the role of diverse coactivators in animal cells",
+            "title": "Transcriptional regulation and the role of diverse coactivators in animal cells",
+            "journal": "FEBS Lett",
+            "pages": "909-15",
+            "pubMedIdentifier": 15680973,
+            "volume": 579,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15680973",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 212902,
+            "displayName": "Dynamic regulation of pol II transcription by the mammalian Mediator complex",
+            "title": "Dynamic regulation of pol II transcription by the mammalian Mediator complex",
+            "journal": "Trends Biochem Sci",
+            "pages": "256-63",
+            "pubMedIdentifier": 15896744,
+            "volume": 30,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15896744",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 212869,
+            "displayName": "Three habits of highly effective signaling pathways: principles of transcriptional control by developmental cell signaling",
+            "title": "Three habits of highly effective signaling pathways: principles of transcriptional control by developmental cell signaling",
+            "journal": "Genes Dev",
+            "pages": "1167-81",
+            "pubMedIdentifier": 12023297,
+            "volume": 16,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12023297",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 212868,
+            "displayName": "Regulation of RNA polymerase II transcription by sequence-specific DNA binding factors",
+            "title": "Regulation of RNA polymerase II transcription by sequence-specific DNA binding factors",
+            "journal": "Cell",
+            "pages": "247-57",
+            "pubMedIdentifier": 14744435,
+            "volume": 116,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14744435",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 212872,
+            "displayName": "Notch signalling in vertebrate neural development",
+            "title": "Notch signalling in vertebrate neural development",
+            "journal": "Nat Rev Neurosci",
+            "pages": "93-102",
+            "pubMedIdentifier": 16429119,
+            "volume": 7,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16429119",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 215119,
+            "displayName": "Ligand-dependent transcription activation by nuclear receptors requires the DRIP complex",
+            "title": "Ligand-dependent transcription activation by nuclear receptors requires the DRIP complex",
+            "journal": "Nature",
+            "pages": "824-8",
+            "pubMedIdentifier": 10235266,
+            "volume": 398,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10235266",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 212914,
+            "displayName": "Sensors and signals: a coactivator/corepressor/epigenetic code for integrating signal-dependent programs of transcriptional response",
+            "title": "Sensors and signals: a coactivator/corepressor/epigenetic code for integrating signal-dependent programs of transcriptional response",
+            "journal": "Genes Dev",
+            "pages": "1405-28",
+            "pubMedIdentifier": 16751179,
+            "volume": 20,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16751179",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 212913,
+            "displayName": "The mediator of RNA polymerase II",
+            "title": "The mediator of RNA polymerase II",
+            "journal": "Chromosoma",
+            "pages": "399-408",
+            "pubMedIdentifier": 15690163,
+            "volume": 113,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15690163",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 212880,
+            "displayName": "A unified nomenclature for protein subunits of mediator complexes linking transcriptional regulators to RNA polymerase II",
+            "title": "A unified nomenclature for protein subunits of mediator complexes linking transcriptional regulators to RNA polymerase II",
+            "journal": "Mol Cell",
+            "pages": "553-7",
+            "pubMedIdentifier": 15175151,
+            "volume": 14,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15175151",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 212885,
+            "displayName": "Notch signalling: a simple pathway becomes complex",
+            "title": "Notch signalling: a simple pathway becomes complex",
+            "journal": "Nat Rev Mol Cell Biol",
+            "pages": "678-89",
+            "pubMedIdentifier": 16921404,
+            "volume": 7,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16921404",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 163864,
+            "displayName": "Notch signaling activity",
+            "title": "Notch signaling activity",
+            "journal": "Curr Biol",
+            "pages": "R129-38",
+            "pubMedIdentifier": 14986688,
+            "volume": 14,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/14986688",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 212351,
+            "displayName": "Transcriptional regulatory elements in the human genome",
+            "title": "Transcriptional regulatory elements in the human genome",
+            "journal": "Annu Rev Genomics Hum Genet",
+            "pages": "29-59",
+            "pubMedIdentifier": 16719718,
+            "volume": 7,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16719718",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 212862,
+            "displayName": "Transcriptional coactivator complexes",
+            "title": "Transcriptional coactivator complexes",
+            "journal": "Annu Rev Biochem",
+            "pages": "475-501",
+            "pubMedIdentifier": 11395415,
+            "volume": 70,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11395415",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 212894,
+            "displayName": "Variations on the Notch pathway in neural development",
+            "title": "Variations on the Notch pathway in neural development",
+            "journal": "Curr Opin Neurobiol",
+            "pages": "64-70",
+            "pubMedIdentifier": 11861166,
+            "volume": 12,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11861166",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/REACT_12627.1",
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2022-09-14",
+        "hasEvent": [
+          2032785
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 17841,
+      "displayName": "transcription initiation at RNA polymerase II promoter",
+      "accession": "0006367",
+      "databaseName": "GO",
+      "definition": "A transcription initiation process that takes place at a RNA polymerase II gene promoter. Messenger RNAs (mRNA) genes, as well as some non-coding RNAs, are transcribed by RNA polymerase II.",
+      "name": "transcription initiation at RNA polymerase II promoter",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0006367",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 2032792,
+        "displayName": "A WW domain protein TAZ is a critical coactivator for TBX5, a transcription factor implicated in Holt-Oram syndrome",
+        "title": "A WW domain protein TAZ is a critical coactivator for TBX5, a transcription factor implicated in Holt-Oram syndrome",
+        "journal": "Proc Natl Acad Sci U S A",
+        "pages": "18034-9",
+        "pubMedIdentifier": 16332960,
+        "volume": 102,
+        "year": 2005,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/16332960",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 2028572,
+        "displayName": "Yorkie: the final destination of Hippo signaling",
+        "title": "Yorkie: the final destination of Hippo signaling",
+        "journal": "Trends Cell Biol",
+        "pages": "410-7",
+        "pubMedIdentifier": 20452772,
+        "volume": 20,
+        "year": 2010,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/20452772",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10309706,
+        "displayName": "YAP1- and WWTR1 (TAZ)-stimulated gene expression",
+        "stId": "R-CFA-2032785",
+        "stIdVersion": "R-CFA-2032785.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "YAP1- and WWTR1 (TAZ)-stimulated gene expression"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          2032785
+        ],
+        "species": [
+          {
+            "dbId": 49646,
+            "displayName": "Canis familiaris",
+            "name": [
+              "Canis familiaris",
+              "Canis lupus familiaris"
+            ],
+            "taxId": "9615",
+            "abbreviation": "CFA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10969640,
+        "displayName": "YAP1- and WWTR1 (TAZ)-stimulated gene expression",
+        "stId": "R-CEL-2032785",
+        "stIdVersion": "R-CEL-2032785.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "YAP1- and WWTR1 (TAZ)-stimulated gene expression"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          2032785
+        ],
+        "species": [
+          {
+            "dbId": 68320,
+            "displayName": "Caenorhabditis elegans",
+            "name": [
+              "Caenorhabditis elegans",
+              "C.elegans",
+              "C. elegans",
+              "Ce"
+            ],
+            "taxId": "6239",
+            "abbreviation": "CEL",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10887431,
+        "displayName": "YAP1- and WWTR1 (TAZ)-stimulated gene expression",
+        "stId": "R-DME-2032785",
+        "stIdVersion": "R-DME-2032785.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "YAP1- and WWTR1 (TAZ)-stimulated gene expression"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          2032785
+        ],
+        "species": [
+          {
+            "dbId": 56210,
+            "displayName": "Drosophila melanogaster",
+            "name": [
+              "Drosophila melanogaster",
+              "D. melanogaster",
+              "Dm",
+              "fruit fly"
+            ],
+            "taxId": "7227",
+            "abbreviation": "DME",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10803006,
+        "displayName": "YAP1- and WWTR1 (TAZ)-stimulated gene expression",
+        "stId": "R-GGA-2032785",
+        "stIdVersion": "R-GGA-2032785.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "YAP1- and WWTR1 (TAZ)-stimulated gene expression"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          2032785
+        ],
+        "species": [
+          {
+            "dbId": 49591,
+            "displayName": "Gallus gallus",
+            "name": [
+              "Gallus gallus",
+              "chicken"
+            ],
+            "taxId": "9031",
+            "abbreviation": "GGA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10706741,
+        "displayName": "YAP1- and WWTR1 (TAZ)-stimulated gene expression",
+        "stId": "R-XTR-2032785",
+        "stIdVersion": "R-XTR-2032785.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "YAP1- and WWTR1 (TAZ)-stimulated gene expression"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          2032785
+        ],
+        "species": [
+          {
+            "dbId": 205621,
+            "displayName": "Xenopus tropicalis",
+            "name": [
+              "Xenopus tropicalis",
+              "Western clawed frog",
+              "Silurana tropicalis"
+            ],
+            "taxId": "8364",
+            "abbreviation": "XTR",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10626411,
+        "displayName": "YAP1- and WWTR1 (TAZ)-stimulated gene expression",
+        "stId": "R-DRE-2032785",
+        "stIdVersion": "R-DRE-2032785.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "YAP1- and WWTR1 (TAZ)-stimulated gene expression"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          2032785
+        ],
+        "species": [
+          {
+            "dbId": 68323,
+            "displayName": "Danio rerio",
+            "name": [
+              "Danio rerio",
+              "D.rerio",
+              "D. rerio",
+              "Dr",
+              "Brachydanio rerio",
+              "zebrafish",
+              "zebra fish"
+            ],
+            "taxId": "7955",
+            "abbreviation": "DRE",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10535236,
+        "displayName": "YAP1- and WWTR1 (TAZ)-stimulated gene expression",
+        "stId": "R-SSC-2032785",
+        "stIdVersion": "R-SSC-2032785.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "YAP1- and WWTR1 (TAZ)-stimulated gene expression"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          2032785
+        ],
+        "species": [
+          {
+            "dbId": 49633,
+            "displayName": "Sus scrofa",
+            "name": [
+              "Sus scrofa",
+              "pig",
+              "swine"
+            ],
+            "taxId": "9823",
+            "abbreviation": "SSC",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10423197,
+        "displayName": "YAP1- and WWTR1 (TAZ)-stimulated gene expression",
+        "stId": "R-BTA-2032785",
+        "stIdVersion": "R-BTA-2032785.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "YAP1- and WWTR1 (TAZ)-stimulated gene expression"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          2032785
+        ],
+        "species": [
+          {
+            "dbId": 48898,
+            "displayName": "Bos taurus",
+            "name": [
+              "Bos taurus",
+              "B. taurus",
+              "Bt",
+              "bovine",
+              "cattle",
+              "cow",
+              "domestic cattle",
+              "domestic cow"
+            ],
+            "taxId": "9913",
+            "abbreviation": "BTA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10203775,
+        "displayName": "YAP1- and WWTR1 (TAZ)-stimulated gene expression",
+        "stId": "R-RNO-2032785",
+        "stIdVersion": "R-RNO-2032785.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "YAP1- and WWTR1 (TAZ)-stimulated gene expression"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          2032785
+        ],
+        "species": [
+          {
+            "dbId": 48895,
+            "displayName": "Rattus norvegicus",
+            "name": [
+              "Rattus norvegicus",
+              "R. norvegicus",
+              "Rn",
+              "brown rat",
+              "Norway rat"
+            ],
+            "taxId": "10116",
+            "abbreviation": "RNO",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10088373,
+        "displayName": "YAP1- and WWTR1 (TAZ)-stimulated gene expression",
+        "stId": "R-MMU-2032785",
+        "stIdVersion": "R-MMU-2032785.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 2,
+        "name": [
+          "YAP1- and WWTR1 (TAZ)-stimulated gene expression"
+        ],
+        "releaseDate": "2025-12-08",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          2032785
+        ],
+        "species": [
+          {
+            "dbId": 48892,
+            "displayName": "Mus musculus",
+            "name": [
+              "Mus musculus",
+              "M. musculus",
+              "Mm",
+              "house mouse"
+            ],
+            "taxId": "10090",
+            "abbreviation": "MMU",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "reviewed": [
+      {
+        "dbId": 2085532,
+        "displayName": "Sudol, M, 2012-02-03",
+        "dateTime": "2012-02-03 21:53:58",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 2032790,
+        "displayName": "YAP1 and WWTR1 (TAZ) are transcriptional co-activators, both...",
+        "text": "YAP1 and WWTR1 (TAZ) are transcriptional co-activators, both homologues of the Drosophila Yorkie protein. They both interact with members of the TEAD family of transcription factors, and WWTR1 interacts as well with TBX5 and RUNX2, to promote gene expression. Their transcriptional targets include genes critical to regulation of cell proliferation and apoptosis. Their subcellular location is regulated by the Hippo signaling cascade: phosphorylation mediated by this cascade leads to the cytosolic sequestration of both proteins (Murakami et al. 2005; Oh and Irvine 2010).",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9783095,
+        "displayName": "Update Tracker - [Pathway:2032785] YAP1- and WWTR1 (TAZ)-stimulated gene expression - v57:[addHasEvent, updateContainedRLE]",
+        "action": [
+          "addHasEvent",
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          2032785
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9785996,
+        "displayName": "Update Tracker - [Pathway:2032785] YAP1- and WWTR1 (TAZ)-stimulated gene expression - v50:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          2032785
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9779886,
+        "displayName": "Update Tracker - [Pathway:2032785] YAP1- and WWTR1 (TAZ)-stimulated gene expression - v64:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          2032785
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9784120,
+        "displayName": "Update Tracker - [Pathway:2032785] YAP1- and WWTR1 (TAZ)-stimulated gene expression - v54:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          2032785
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9780596,
+        "displayName": "Update Tracker - [Pathway:2032785] YAP1- and WWTR1 (TAZ)-stimulated gene expression - v62:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          2032785
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9785362,
+        "displayName": "Update Tracker - [Pathway:2032785] YAP1- and WWTR1 (TAZ)-stimulated gene expression - v52:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          2032785
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9781860,
+        "displayName": "Update Tracker - [Pathway:2032785] YAP1- and WWTR1 (TAZ)-stimulated gene expression - v60:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          2032785
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9781061,
+        "displayName": "Update Tracker - [Pathway:2032785] YAP1- and WWTR1 (TAZ)-stimulated gene expression - v61:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          2032785
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "doi": "10.3180/REACT_118713.1",
+    "hasDiagram": true,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2018-03-26",
+    "hasEvent": [
+      {
+        "dbId": 2032781,
+        "displayName": "WWTR1 (TAZ) binds TEAD",
+        "stId": "R-HSA-2032781",
+        "stIdVersion": "R-HSA-2032781.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "WWTR1 (TAZ) binds TEAD"
+        ],
+        "releaseDate": "2012-03-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          2032785
+        ],
+        "literatureReference": [
+          {
+            "dbId": 2032765,
+            "displayName": "TEADs mediate nuclear retention of TAZ to promote oncogenic transformation",
+            "title": "TEADs mediate nuclear retention of TAZ to promote oncogenic transformation",
+            "journal": "J Biol Chem",
+            "pages": "14347-58",
+            "pubMedIdentifier": 19324876,
+            "volume": 284,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19324876",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2032764,
+            "displayName": "TEAD transcription factors mediate the function of TAZ in cell growth and epithelial-mesenchymal transition",
+            "title": "TEAD transcription factors mediate the function of TAZ in cell growth and epithelial-mesenchymal transition",
+            "journal": "J Biol Chem",
+            "pages": "13355-62",
+            "pubMedIdentifier": 19324877,
+            "volume": 284,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19324877",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 2032775,
+        "displayName": "YAP1 binds TEAD1",
+        "stId": "R-HSA-2032775",
+        "stIdVersion": "R-HSA-2032775.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "YAP1 binds TEAD1"
+        ],
+        "releaseDate": "2012-03-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          2032785
+        ],
+        "literatureReference": [
+          2032765
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 8871260,
+        "displayName": "YAP1 binds TEAD2",
+        "stId": "R-HSA-8871260",
+        "stIdVersion": "R-HSA-8871260.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "YAP1 binds TEAD2"
+        ],
+        "releaseDate": "2012-03-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          2032785
+        ],
+        "literatureReference": [
+          2032765
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 8871266,
+        "displayName": "YAP1 binds TEAD3",
+        "stId": "R-HSA-8871266",
+        "stIdVersion": "R-HSA-8871266.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "YAP1 binds TEAD3"
+        ],
+        "releaseDate": "2012-03-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          2032785
+        ],
+        "literatureReference": [
+          2032765
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 8871265,
+        "displayName": "YAP1 binds TEAD4",
+        "stId": "R-HSA-8871265",
+        "stIdVersion": "R-HSA-8871265.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "YAP1 binds TEAD4"
+        ],
+        "releaseDate": "2012-03-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          2032785
+        ],
+        "literatureReference": [
+          2032765
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 2032794,
+        "displayName": "WWTR1 (TAZ), TBX5, and PCAF form a complex",
+        "stId": "R-HSA-2032794",
+        "stIdVersion": "R-HSA-2032794.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "WWTR1 (TAZ), TBX5, and PCAF form a complex"
+        ],
+        "releaseDate": "2012-03-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          2032785
+        ],
+        "literatureReference": [
+          2032792
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 2064932,
+        "displayName": "WWTR1 (TAZ) binds RUNX2",
+        "stId": "R-HSA-2064932",
+        "stIdVersion": "R-HSA-2064932.4",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "WWTR1 (TAZ) binds RUNX2"
+        ],
+        "releaseDate": "2012-03-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          2032785
+        ],
+        "literatureReference": [
+          {
+            "dbId": 8985222,
+            "displayName": "TAZ, a transcriptional modulator of mesenchymal stem cell differentiation",
+            "title": "TAZ, a transcriptional modulator of mesenchymal stem cell differentiation",
+            "journal": "Science",
+            "pages": "1074-8",
+            "pubMedIdentifier": 16099986,
+            "volume": 309,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16099986",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 2064918,
+            "displayName": "Transcriptional coactivation of bone-specific transcription factor Cbfa1 by TAZ",
+            "title": "Transcriptional coactivation of bone-specific transcription factor Cbfa1 by TAZ",
+            "journal": "Mol Cell Biol",
+            "pages": "1004-13",
+            "pubMedIdentifier": 12529404,
+            "volume": 23,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12529404",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 1989766,
+        "displayName": "Expression of CTGF",
+        "stId": "R-HSA-1989766",
+        "stIdVersion": "R-HSA-1989766.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of CTGF"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          2032785
+        ],
+        "literatureReference": [
+          2032765,
+          {
+            "dbId": 561142,
+            "displayName": "Profiling of promoter occupancy by PPAR{alpha} in human hepatoma cells via ChIP-chip analysis",
+            "title": "Profiling of promoter occupancy by PPAR{alpha} in human hepatoma cells via ChIP-chip analysis",
+            "journal": "Nucleic Acids Res",
+            "pubMedIdentifier": 20110263,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20110263",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8951887,
+            "displayName": "TEAD mediates YAP-dependent gene induction and growth control",
+            "title": "TEAD mediates YAP-dependent gene induction and growth control",
+            "journal": "Genes Dev.",
+            "pages": "1962-71",
+            "pubMedIdentifier": 18579750,
+            "volume": 22,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18579750",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          2032764
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 2032788,
+            "displayName": "Positive gene expression regulation by 'TEADs:YAP1 [nucleoplasm]'",
+            "stId": "R-HSA-2032788",
+            "stIdVersion": "R-HSA-2032788.2",
+            "regulatedEntity": [
+              1989766
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          },
+          {
+            "dbId": 2032783,
+            "displayName": "Positive gene expression regulation by 'TEAD:WWTR1(TAZ) [nucleoplasm]'",
+            "stId": "R-HSA-2032783",
+            "stIdVersion": "R-HSA-2032783.1",
+            "regulatedEntity": [
+              1989766
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 2032800,
+        "displayName": "Expression of NPPA (ANF)",
+        "stId": "R-HSA-2032800",
+        "stIdVersion": "R-HSA-2032800.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of NPPA (ANF)"
+        ],
+        "releaseDate": "2012-03-13",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          2032785
+        ],
+        "literatureReference": [
+          2032792,
+          {
+            "dbId": 5578844,
+            "displayName": "The cardiac tissue-restricted homeobox protein Csx/Nkx2.5 physically associates with the zinc finger protein GATA4 and cooperatively activates atrial natriuretic factor gene expression",
+            "title": "The cardiac tissue-restricted homeobox protein Csx/Nkx2.5 physically associates with the zinc finger protein GATA4 and cooperatively activates atrial natriuretic factor gene expression",
+            "journal": "Mol. Cell. Biol.",
+            "pages": "3120-9",
+            "pubMedIdentifier": 9584153,
+            "volume": 18,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9584153",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5578851,
+            "displayName": "Congenital heart disease caused by mutations in the transcription factor NKX2-5",
+            "title": "Congenital heart disease caused by mutations in the transcription factor NKX2-5",
+            "journal": "Science",
+            "pages": "108-11",
+            "pubMedIdentifier": 9651244,
+            "volume": 281,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9651244",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5578868,
+            "displayName": "Mutations in the cardiac transcription factor NKX2.5 affect diverse cardiac developmental pathways",
+            "title": "Mutations in the cardiac transcription factor NKX2.5 affect diverse cardiac developmental pathways",
+            "journal": "J. Clin. Invest.",
+            "pages": "1567-73",
+            "pubMedIdentifier": 10587520,
+            "volume": 104,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10587520",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 2032803,
+            "displayName": "Positive gene expression regulation by 'TBX5:WWTR1:PCAF [nucleoplasm]'",
+            "stId": "R-HSA-2032803",
+            "stIdVersion": "R-HSA-2032803.1",
+            "regulatedEntity": [
+              2032800
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          },
+          {
+            "dbId": 5578876,
+            "displayName": "Positive gene expression regulation by 'NKX2-5:GATA4:HIPK1,2 [nucleoplasm]'",
+            "stId": "R-HSA-5578876",
+            "stIdVersion": "R-HSA-5578876.1",
+            "regulatedEntity": [
+              2032800
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": [
+    {
+      "dbId": 2032781,
+      "displayName": "WWTR1 (TAZ) binds TEAD",
+      "stId": "R-HSA-2032781",
+      "stIdVersion": "R-HSA-2032781.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "WWTR1 (TAZ) binds TEAD"
+      ],
+      "releaseDate": "2012-03-13",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 2032785,
+          "displayName": "YAP1- and WWTR1 (TAZ)-stimulated gene expression",
+          "stId": "R-HSA-2032785",
+          "stIdVersion": "R-HSA-2032785.5",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "YAP1- and WWTR1 (TAZ)-stimulated gene expression"
+          ],
+          "releaseDate": "2012-03-13",
+          "speciesName": "Homo sapiens",
+          "doi": "10.3180/REACT_118713.1",
+          "hasDiagram": true,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2018-03-26",
+          "hasEvent": [
+            2032781,
+            {
+              "dbId": 2032775,
+              "displayName": "YAP1 binds TEAD1",
+              "stId": "R-HSA-2032775",
+              "stIdVersion": "R-HSA-2032775.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "YAP1 binds TEAD1"
+              ],
+              "releaseDate": "2012-03-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                2032785
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 8871260,
+              "displayName": "YAP1 binds TEAD2",
+              "stId": "R-HSA-8871260",
+              "stIdVersion": "R-HSA-8871260.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "YAP1 binds TEAD2"
+              ],
+              "releaseDate": "2012-03-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                2032785
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 8871266,
+              "displayName": "YAP1 binds TEAD3",
+              "stId": "R-HSA-8871266",
+              "stIdVersion": "R-HSA-8871266.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "YAP1 binds TEAD3"
+              ],
+              "releaseDate": "2012-03-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                2032785
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 8871265,
+              "displayName": "YAP1 binds TEAD4",
+              "stId": "R-HSA-8871265",
+              "stIdVersion": "R-HSA-8871265.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "YAP1 binds TEAD4"
+              ],
+              "releaseDate": "2012-03-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                2032785
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 2032794,
+              "displayName": "WWTR1 (TAZ), TBX5, and PCAF form a complex",
+              "stId": "R-HSA-2032794",
+              "stIdVersion": "R-HSA-2032794.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "WWTR1 (TAZ), TBX5, and PCAF form a complex"
+              ],
+              "releaseDate": "2012-03-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                2032785
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 2064932,
+              "displayName": "WWTR1 (TAZ) binds RUNX2",
+              "stId": "R-HSA-2064932",
+              "stIdVersion": "R-HSA-2064932.4",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "WWTR1 (TAZ) binds RUNX2"
+              ],
+              "releaseDate": "2012-03-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                2032785
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 1989766,
+              "displayName": "Expression of CTGF",
+              "stId": "R-HSA-1989766",
+              "stIdVersion": "R-HSA-1989766.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of CTGF"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                2032785
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 2032800,
+              "displayName": "Expression of NPPA (ANF)",
+              "stId": "R-HSA-2032800",
+              "stIdVersion": "R-HSA-2032800.4",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of NPPA (ANF)"
+              ],
+              "releaseDate": "2012-03-13",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                2032785
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    8871266,
+    2032794,
+    8871265,
+    2032775,
+    1989766,
+    8871260,
+    2064932,
+    2032800
+  ]
+}

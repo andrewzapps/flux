@@ -1,0 +1,3636 @@
+{
+  "pathway_id": "R-HSA-1989781",
+  "details": {
+    "dbId": 1989781,
+    "displayName": "PPARA activates gene expression",
+    "stId": "R-HSA-1989781",
+    "stIdVersion": "R-HSA-1989781.6",
+    "created": {
+      "dbId": 1989780,
+      "displayName": "May, B, 2011-11-13",
+      "dateTime": "2011-11-13 14:43:58",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 9847082,
+      "displayName": "Weiser, Joel, 2023-10-12",
+      "dateTime": "2023-10-12 00:40:25",
+      "note": "Pathway updated date",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "PPARA activates gene expression"
+    ],
+    "releaseDate": "2011-12-06",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 1989769,
+        "displayName": "May, B, 2011-11-08",
+        "dateTime": "2011-11-08 15:19:33",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "compartment": [
+      {
+        "dbId": 70101,
+        "displayName": "cytosol",
+        "accession": "0005829",
+        "databaseName": "GO",
+        "definition": "The part of the cytoplasm that does not contain organelles but which does contain other particulate matter, such as protein complexes.",
+        "name": "cytosol",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005829",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      },
+      {
+        "dbId": 12045,
+        "displayName": "endoplasmic reticulum membrane",
+        "accession": "0005789",
+        "databaseName": "GO",
+        "definition": "The lipid bilayer surrounding the endoplasmic reticulum.",
+        "name": "endoplasmic reticulum membrane",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005789",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      },
+      {
+        "dbId": 984,
+        "displayName": "extracellular region",
+        "accession": "0005576",
+        "databaseName": "GO",
+        "definition": "The space external to the outermost structure of a cell. For cells without external protective or external encapsulating structures this refers to space outside of the plasma membrane. This term covers the host cell environment outside an intracellular parasite.",
+        "name": "extracellular region",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005576",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      },
+      {
+        "dbId": 13977,
+        "displayName": "lipid droplet",
+        "accession": "0005811",
+        "databaseName": "GO",
+        "definition": "An intracellular non-membrane-bounded organelle comprising a matrix of coalesced lipids surrounded by a phospholipid monolayer. May include associated proteins.",
+        "name": "lipid droplet",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005811",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      },
+      {
+        "dbId": 70616,
+        "displayName": "mitochondrial inner membrane",
+        "accession": "0005743",
+        "databaseName": "GO",
+        "definition": "The inner, i.e. lumen-facing, lipid bilayer of the mitochondrial envelope. It is highly folded to form cristae.",
+        "name": "mitochondrial inner membrane",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005743",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      },
+      {
+        "dbId": 5460,
+        "displayName": "mitochondrial matrix",
+        "accession": "0005759",
+        "databaseName": "GO",
+        "definition": "The gel-like material, with considerable fine structure, that lies in the matrix space, or lumen, of a mitochondrion. It contains the enzymes of the tricarboxylic acid cycle and, in some organisms, the enzymes concerned with fatty acid oxidation.",
+        "name": "mitochondrial matrix",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005759",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      },
+      {
+        "dbId": 17906,
+        "displayName": "mitochondrial outer membrane",
+        "accession": "0005741",
+        "databaseName": "GO",
+        "definition": "The outer, i.e. cytoplasm-facing, lipid bilayer of the mitochondrial envelope.",
+        "name": "mitochondrial outer membrane",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005741",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      },
+      {
+        "dbId": 7660,
+        "displayName": "nucleoplasm",
+        "accession": "0005654",
+        "databaseName": "GO",
+        "definition": "That part of the nuclear content other than the chromosomes or the nucleolus.",
+        "name": "nucleoplasm",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005654",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      },
+      {
+        "dbId": 17951,
+        "displayName": "peroxisomal matrix",
+        "accession": "0005782",
+        "databaseName": "GO",
+        "definition": "The volume contained within the membranes of a peroxisome; in many cells the matrix contains a crystalloid core largely composed of urate oxidase.",
+        "name": "peroxisomal matrix",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005782",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      },
+      {
+        "dbId": 17947,
+        "displayName": "peroxisomal membrane",
+        "accession": "0005778",
+        "databaseName": "GO",
+        "definition": "The lipid bilayer surrounding a peroxisome.",
+        "name": "peroxisomal membrane",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005778",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      },
+      {
+        "dbId": 876,
+        "displayName": "plasma membrane",
+        "accession": "0005886",
+        "databaseName": "GO",
+        "definition": "The membrane surrounding a cell that separates the cell from its external environment. It consists of a phospholipid bilayer and associated proteins.",
+        "name": "plasma membrane",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005886",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "edited": [
+      1989769
+    ],
+    "eventOf": [
+      {
+        "dbId": 400206,
+        "displayName": "Regulation of lipid metabolism by PPARalpha",
+        "stId": "R-HSA-400206",
+        "stIdVersion": "R-HSA-400206.8",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 3,
+        "name": [
+          "Regulation of lipid metabolism by PPARalpha",
+          "Regulation of lipid metabolism by Peroxisome proliferator-activated receptor alpha (PPARalpha)"
+        ],
+        "releaseDate": "2009-09-30",
+        "speciesName": "Homo sapiens",
+        "literatureReference": [
+          {
+            "dbId": 400127,
+            "displayName": "Peroxisome proliferator-activated receptors: nuclear control of metabolism",
+            "title": "Peroxisome proliferator-activated receptors: nuclear control of metabolism",
+            "journal": "Endocr Rev",
+            "pages": "649-88",
+            "pubMedIdentifier": 10529898,
+            "volume": 20,
+            "year": 1999,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10529898",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 400147,
+            "displayName": "Peroxisome proliferator activated receptors and lipoprotein metabolism",
+            "title": "Peroxisome proliferator activated receptors and lipoprotein metabolism",
+            "journal": "PPAR Res",
+            "pages": "132960",
+            "pubMedIdentifier": 18288277,
+            "volume": 2008,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18288277",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 400106,
+            "displayName": "From molecular action to physiological outputs: peroxisome proliferator-activated receptors are nuclear receptors at the crossroads of key cellular functions",
+            "title": "From molecular action to physiological outputs: peroxisome proliferator-activated receptors are nuclear receptors at the crossroads of key cellular functions",
+            "journal": "Prog Lipid Res",
+            "pages": "120-59",
+            "pubMedIdentifier": 16476485,
+            "volume": 45,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16476485",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 400187,
+            "displayName": "Peroxisome proliferator-activated receptor alpha (PPARalpha) and athero-sclerosis",
+            "title": "Peroxisome proliferator-activated receptor alpha (PPARalpha) and athero-sclerosis",
+            "journal": "Curr Drug Targets Cardiovasc Haematol Disord",
+            "pages": "513-23",
+            "pubMedIdentifier": 16503871,
+            "volume": 5,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16503871",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2022-06-09",
+        "hasEvent": [
+          1989781
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "goBiologicalProcess": {
+      "dbId": 3320,
+      "displayName": "regulation of metabolic process",
+      "accession": "0019222",
+      "databaseName": "GO",
+      "definition": "Any process that modulates the frequency, rate or extent of the chemical reactions and pathways within a cell or an organism.",
+      "name": "regulation of metabolic process",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0019222",
+      "className": "GO_BiologicalProcess",
+      "schemaClass": "GO_BiologicalProcess"
+    },
+    "literatureReference": [
+      {
+        "dbId": 400170,
+        "displayName": "Peroxisome proliferator-activated receptor alpha target genes",
+        "title": "Peroxisome proliferator-activated receptor alpha target genes",
+        "journal": "Cell Mol Life Sci",
+        "pages": "393-416",
+        "pubMedIdentifier": 14999402,
+        "volume": 61,
+        "year": 2004,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/14999402",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      400127,
+      {
+        "dbId": 1998761,
+        "displayName": "Peroxisome proliferator-activated receptor alpha target genes",
+        "title": "Peroxisome proliferator-activated receptor alpha target genes",
+        "journal": "PPAR Res",
+        "pubMedIdentifier": 20936127,
+        "volume": 2010,
+        "year": 2010,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/20936127",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 400211,
+        "displayName": "Peroxisome proliferator-activated receptors, coactivators, and downstream targets",
+        "title": "Peroxisome proliferator-activated receptors, coactivators, and downstream targets",
+        "journal": "Cell Biochem Biophys",
+        "pages": "187-204",
+        "pubMedIdentifier": 11330046,
+        "volume": 32,
+        "year": 2000,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/11330046",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      400147
+    ],
+    "reviewed": [
+      {
+        "dbId": 425906,
+        "displayName": "Kersten, S, 2009-06-08",
+        "dateTime": "2009-06-08 22:06:35",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 400179,
+        "displayName": "The set of genes regulated by PPAR-alpha is not fully known ...",
+        "text": "The set of genes regulated by PPAR-alpha is not fully known in humans, however many examples have been found in mice. Genes directly activated by PPAR-alpha contain peroxisome proliferator receptor elements (PPREs) in their promoters and include: <br>1) genes involved in fatty acid oxidation and ketogenesis (Acox1, Cyp4a, Acadm, Hmgcs2);<br>2) genes involved in fatty acid transport (Cd36, , Slc27a1, Fabp1, Cpt1a, Cpt2);<br>3) genes involved in producing fatty acids and very low density lipoproteins (Me1, Scd1);<br>4) genes encoding apolipoproteins (Apoa1, Apoa2, Apoa5);<br>5) genes involved in triglyceride clearance ( Angptl4);<br>6) genes involved in glycerol metabolism (Gpd1 in mouse);<br>7) genes involved in glucose metabolism (Pdk4);<br>8) genes involved in peroxisome proliferation (Pex11a);<br>9) genes involved in lipid storage (Plin, Adfp).<br>Many other genes are known to be regulated by PPAR-alpha but whether their regulation is direct or indirect remains to be found. These genes include: ACACA, FAS, SREBP1, FADS1, DGAT1, ABCA1, PLTP, ABCB4, UGT2B4, SULT2A1, Pnpla2, Acsl1, Slc27a4, many Acot genes, and others (reviewed in Rakhshandehroo et al. 2010). ",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "updateTrackers": [
+      {
+        "dbId": 9783005,
+        "displayName": "Update Tracker - [Pathway:1989781] PPARA activates gene expression - v57:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          1989781
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9787112,
+        "displayName": "Update Tracker - [Pathway:1989781] PPARA activates gene expression - v46:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          1989781
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9786617,
+        "displayName": "Update Tracker - [Pathway:1989781] PPARA activates gene expression - v49:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          1989781
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9779415,
+        "displayName": "Update Tracker - [Pathway:1989781] PPARA activates gene expression - v65:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          1989781
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9787867,
+        "displayName": "Update Tracker - [Pathway:1989781] PPARA activates gene expression - v44:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          1989781
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9788787,
+        "displayName": "Update Tracker - [Pathway:1989781] PPARA activates gene expression - v40:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          1989781
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9785189,
+        "displayName": "Update Tracker - [Pathway:1989781] PPARA activates gene expression - v52:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          1989781
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9788118,
+        "displayName": "Update Tracker - [Pathway:1989781] PPARA activates gene expression - v43:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          1989781
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9775897,
+        "displayName": "Update Tracker - [Pathway:1989781] PPARA activates gene expression - v78:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          1989781
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9781975,
+        "displayName": "Update Tracker - [Pathway:1989781] PPARA activates gene expression - v60:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          1989781
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9776233,
+        "displayName": "Update Tracker - [Pathway:1989781] PPARA activates gene expression - v77:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          1989781
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9782603,
+        "displayName": "Update Tracker - [Pathway:1989781] PPARA activates gene expression - v59:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          1989781
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9776448,
+        "displayName": "Update Tracker - [Pathway:1989781] PPARA activates gene expression - v76:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          1989781
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9779930,
+        "displayName": "Update Tracker - [Pathway:1989781] PPARA activates gene expression - v64:[removeHasEvent, updateContainedRLE]",
+        "action": [
+          "removeHasEvent",
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          1989781
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9778490,
+        "displayName": "Update Tracker - [Pathway:1989781] PPARA activates gene expression - v68:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          1989781
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9785897,
+        "displayName": "Update Tracker - [Pathway:1989781] PPARA activates gene expression - v51:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          1989781
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      },
+      {
+        "dbId": 9788419,
+        "displayName": "Update Tracker - [Pathway:1989781] PPARA activates gene expression - v42:[updateContainedRLE]",
+        "action": [
+          "updateContainedRLE"
+        ],
+        "updatedInstance": [
+          1989781
+        ],
+        "className": "UpdateTracker",
+        "schemaClass": "UpdateTracker"
+      }
+    ],
+    "hasDiagram": false,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2021-09-15",
+    "hasEvent": [
+      {
+        "dbId": 1655826,
+        "displayName": "Expression of 3-Hydroxy-3-methylglutaryl-coenzyme A Reductase (HMGCR)",
+        "stId": "R-HSA-1655826",
+        "stIdVersion": "R-HSA-1655826.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of 3-Hydroxy-3-methylglutaryl-coenzyme A Reductase (HMGCR)"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          {
+            "dbId": 1655563,
+            "displayName": "A direct role for sterol regulatory element binding protein in activation of 3-hydroxy-3-methylglutaryl coenzyme A reductase gene",
+            "title": "A direct role for sterol regulatory element binding protein in activation of 3-hydroxy-3-methylglutaryl coenzyme A reductase gene",
+            "journal": "J Biol Chem",
+            "pages": "12247-53",
+            "pubMedIdentifier": 8647822,
+            "volume": 271,
+            "year": 1996,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8647822",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 5660538,
+            "displayName": "Negative gene expression regulation by 'MTF1 dimer:12Zn2+:HMGCR gene [nucleoplasm]'",
+            "stId": "R-HSA-5660538",
+            "stIdVersion": "R-HSA-5660538.3",
+            "regulatedEntity": [
+              1655826
+            ],
+            "schemaClass": "NegativeGeneExpressionRegulation",
+            "className": "NegativeGeneExpressionRegulation"
+          },
+          {
+            "dbId": 1989785,
+            "displayName": "Positive gene expression regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989785",
+            "stIdVersion": "R-HSA-1989785.1",
+            "regulatedEntity": [
+              1655826
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          },
+          {
+            "dbId": 5649958,
+            "displayName": "Positive gene expression regulation by 'SREBP1A,2:NF-Y:HMGCR gene [nucleoplasm]'",
+            "stId": "R-HSA-5649958",
+            "stIdVersion": "R-HSA-5649958.1",
+            "regulatedEntity": [
+              1655826
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 1989765,
+        "displayName": "Expression of ABCA1",
+        "stId": "R-HSA-1989765",
+        "stIdVersion": "R-HSA-1989765.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of ABCA1"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          {
+            "dbId": 561153,
+            "displayName": "Comparative analysis of gene regulation by the transcription factor PPARalpha between mouse and human",
+            "title": "Comparative analysis of gene regulation by the transcription factor PPARalpha between mouse and human",
+            "journal": "PLoS One",
+            "pages": "e6796",
+            "pubMedIdentifier": 19710929,
+            "volume": 4,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19710929",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 9029646,
+            "displayName": "Negative gene expression regulation by 'ABCA1gene:NR1H2,3:RXR:NCOR:GPS2:TBL1:HDAC3 [nucleoplasm]'",
+            "stId": "R-HSA-9029646",
+            "stIdVersion": "R-HSA-9029646.1",
+            "regulatedEntity": [
+              1989765
+            ],
+            "schemaClass": "NegativeGeneExpressionRegulation",
+            "className": "NegativeGeneExpressionRegulation"
+          },
+          {
+            "dbId": 1989820,
+            "displayName": "Positive gene expression regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989820",
+            "stIdVersion": "R-HSA-1989820.1",
+            "regulatedEntity": [
+              1989765
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 1989762,
+        "displayName": "Expression of ABCB4",
+        "stId": "R-HSA-1989762",
+        "stIdVersion": "R-HSA-1989762.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of ABCB4"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          561153
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 1989788,
+            "displayName": "Positive gene expression regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989788",
+            "stIdVersion": "R-HSA-1989788.1",
+            "regulatedEntity": [
+              1989762
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 1989745,
+        "displayName": "Expression of ACADM",
+        "stId": "R-HSA-1989745",
+        "stIdVersion": "R-HSA-1989745.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of ACADM"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          561153
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 1989794,
+            "displayName": "Positive gene expression regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989794",
+            "stIdVersion": "R-HSA-1989794.1",
+            "regulatedEntity": [
+              1989745
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 1989749,
+        "displayName": "Expression of ACOX1",
+        "stId": "R-HSA-1989749",
+        "stIdVersion": "R-HSA-1989749.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of ACOX1"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          561153,
+          {
+            "dbId": 561142,
+            "displayName": "Profiling of promoter occupancy by PPAR{alpha} in human hepatoma cells via ChIP-chip analysis",
+            "title": "Profiling of promoter occupancy by PPAR{alpha} in human hepatoma cells via ChIP-chip analysis",
+            "journal": "Nucleic Acids Res",
+            "pubMedIdentifier": 20110263,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20110263",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 1989796,
+            "displayName": "Positive gene expression regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989796",
+            "stIdVersion": "R-HSA-1989796.1",
+            "regulatedEntity": [
+              1989749
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 1989778,
+        "displayName": "Expression of ACSL1",
+        "stId": "R-HSA-1989778",
+        "stIdVersion": "R-HSA-1989778.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of ACSL1"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          561153
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 1989787,
+            "displayName": "Positive gene expression regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989787",
+            "stIdVersion": "R-HSA-1989787.1",
+            "regulatedEntity": [
+              1989778
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 1989774,
+        "displayName": "Expression of AGT",
+        "stId": "R-HSA-1989774",
+        "stIdVersion": "R-HSA-1989774.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of AGT"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          {
+            "dbId": 400145,
+            "displayName": "Effect of peroxisome proliferator-activated receptor alpha on human angiotensinogen promoter",
+            "title": "Effect of peroxisome proliferator-activated receptor alpha on human angiotensinogen promoter",
+            "journal": "Int J Mol Med",
+            "pages": "729-33",
+            "pubMedIdentifier": 15067378,
+            "volume": 13,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15067378",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 1989825,
+            "displayName": "Positive gene expression regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989825",
+            "stIdVersion": "R-HSA-1989825.1",
+            "regulatedEntity": [
+              1989774
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 1592238,
+        "displayName": "Expression of ALAS1",
+        "stId": "R-HSA-1592238",
+        "stIdVersion": "R-HSA-1592238.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of ALAS1",
+          "Expression of 5-aminolevulinate synthase 1"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          {
+            "dbId": 1605543,
+            "displayName": "Alternative splicing and tissue-specific transcription of human and rodent ubiquitous 5-aminolevulinate synthase (ALAS1) genes",
+            "title": "Alternative splicing and tissue-specific transcription of human and rodent ubiquitous 5-aminolevulinate synthase (ALAS1) genes",
+            "journal": "Biochim Biophys Acta",
+            "pages": "95-105",
+            "pubMedIdentifier": 11267664,
+            "volume": 1518,
+            "year": 2001,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/11267664",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1605432,
+            "displayName": "Differential regulation of human ALAS1 mRNA and protein levels by heme and cobalt protoporphyrin",
+            "title": "Differential regulation of human ALAS1 mRNA and protein levels by heme and cobalt protoporphyrin",
+            "journal": "Mol Cell Biochem",
+            "pages": "153-61",
+            "pubMedIdentifier": 18719978,
+            "volume": 319,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18719978",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 5649960,
+            "displayName": "Positive gene expression regulation by 'ALAS1 gene:NRF1:PPARGC1B [nucleoplasm]'",
+            "stId": "R-HSA-5649960",
+            "stIdVersion": "R-HSA-5649960.3",
+            "regulatedEntity": [
+              1592238
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          },
+          {
+            "dbId": 1989808,
+            "displayName": "Positive gene expression regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989808",
+            "stIdVersion": "R-HSA-1989808.1",
+            "regulatedEntity": [
+              1592238
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          },
+          {
+            "dbId": 1605570,
+            "displayName": "Positive gene expression regulation by 'ESRRA [nucleoplasm]'",
+            "stId": "R-HSA-1605570",
+            "stIdVersion": "R-HSA-1605570.1",
+            "regulatedEntity": [
+              1592238
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 560473,
+        "displayName": "Expression of ANGPTL4",
+        "stId": "R-HSA-560473",
+        "stIdVersion": "R-HSA-560473.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of ANGPTL4",
+          "Induction of Angiopoietin-related protein 4 (ANGPTL4) Expression"
+        ],
+        "releaseDate": "2011-03-15",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          561153,
+          {
+            "dbId": 560492,
+            "displayName": "Activating peroxisome proliferator-activated receptor gamma mutant promotes tumor growth in vivo by enhancing angiogenesis",
+            "title": "Activating peroxisome proliferator-activated receptor gamma mutant promotes tumor growth in vivo by enhancing angiogenesis",
+            "journal": "Cancer Res",
+            "pages": "9236-44",
+            "pubMedIdentifier": 19934321,
+            "volume": 69,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19934321",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 560539,
+            "displayName": "Positive gene expression regulation by 'PPARG:Fatty Acid:RXRA:Mediator:Coactivator Complex [nucleoplasm]'",
+            "stId": "R-HSA-560539",
+            "stIdVersion": "R-HSA-560539.1",
+            "regulatedEntity": [
+              560473
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          },
+          {
+            "dbId": 1989823,
+            "displayName": "Positive gene expression regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989823",
+            "stIdVersion": "R-HSA-1989823.3",
+            "regulatedEntity": [
+              560473
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 1989779,
+        "displayName": "Expression of ANKRD1",
+        "stId": "R-HSA-1989779",
+        "stIdVersion": "R-HSA-1989779.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of ANKRD1"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          561142
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 1989812,
+            "displayName": "Positive gene expression regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989812",
+            "stIdVersion": "R-HSA-1989812.1",
+            "regulatedEntity": [
+              1989779
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 1989754,
+        "displayName": "Expression of APOA1",
+        "stId": "R-HSA-1989754",
+        "stIdVersion": "R-HSA-1989754.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of APOA1"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          {
+            "dbId": 1989665,
+            "displayName": "The nuclear receptors peroxisome proliferator-activated receptor alpha and Rev-erbalpha mediate the species-specific regulation of apolipoprotein A-I expression by fibrates",
+            "title": "The nuclear receptors peroxisome proliferator-activated receptor alpha and Rev-erbalpha mediate the species-specific regulation of apolipoprotein A-I expression by fibrates",
+            "journal": "J Biol Chem",
+            "pages": "25713-20",
+            "pubMedIdentifier": 9748239,
+            "volume": 273,
+            "year": 1998,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9748239",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 1989818,
+            "displayName": "Positive gene expression regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989818",
+            "stIdVersion": "R-HSA-1989818.1",
+            "regulatedEntity": [
+              1989754
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 1989776,
+        "displayName": "Expression of APOA2",
+        "stId": "R-HSA-1989776",
+        "stIdVersion": "R-HSA-1989776.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of APOA2"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          561153
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 1989786,
+            "displayName": "Positive gene expression regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989786",
+            "stIdVersion": "R-HSA-1989786.1",
+            "regulatedEntity": [
+              1989776
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 1989761,
+        "displayName": "Expression of APOA5",
+        "stId": "R-HSA-1989761",
+        "stIdVersion": "R-HSA-1989761.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of APOA5"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          561153
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 1989791,
+            "displayName": "Positive gene expression regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989791",
+            "stIdVersion": "R-HSA-1989791.1",
+            "regulatedEntity": [
+              1989761
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 560517,
+        "displayName": "Expression of CD36 (platelet glycoprotein IV, FAT)",
+        "stId": "R-HSA-560517",
+        "stIdVersion": "R-HSA-560517.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of CD36 (platelet glycoprotein IV, FAT)",
+          "Induction of Platelet glycoprotein IV (PAS IV, CD36, GPIV) Expression During Adipogenesis"
+        ],
+        "releaseDate": "2011-03-15",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          {
+            "dbId": 560478,
+            "displayName": "Identification of novel PPARgamma target genes in primary human adipocytes",
+            "title": "Identification of novel PPARgamma target genes in primary human adipocytes",
+            "journal": "Gene",
+            "pages": "90-9",
+            "pubMedIdentifier": 16380219,
+            "volume": 369,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16380219",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 560540,
+            "displayName": "Positive gene expression regulation by 'PPARG:Fatty Acid:RXRA:Mediator:Coactivator Complex [nucleoplasm]'",
+            "stId": "R-HSA-560540",
+            "stIdVersion": "R-HSA-560540.1",
+            "regulatedEntity": [
+              560517
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          },
+          {
+            "dbId": 1989789,
+            "displayName": "Positive gene expression regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989789",
+            "stIdVersion": "R-HSA-1989789.3",
+            "regulatedEntity": [
+              560517
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 1801587,
+        "displayName": "Expression of Carnitine O-palmitoyltransferase 1 CPT1A",
+        "stId": "R-HSA-1801587",
+        "stIdVersion": "R-HSA-1801587.9",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "Expression of Carnitine O-palmitoyltransferase 1 CPT1A"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          561153,
+          {
+            "dbId": 400114,
+            "displayName": "Regulation of P450 4A expression by peroxisome proliferator activated receptors",
+            "title": "Regulation of P450 4A expression by peroxisome proliferator activated receptors",
+            "journal": "Toxicology",
+            "pages": "203-6",
+            "pubMedIdentifier": 12505311,
+            "volume": 181,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12505311",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1801582,
+            "displayName": "Human liver mitochondrial carnitine palmitoyltransferase I: characterization of its cDNA and chromosomal localization and partial analysis of the gene",
+            "title": "Human liver mitochondrial carnitine palmitoyltransferase I: characterization of its cDNA and chromosomal localization and partial analysis of the gene",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "1984-8",
+            "pubMedIdentifier": 7892212,
+            "volume": 92,
+            "year": 1995,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7892212",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "uncertain",
+        "regulatedBy": [
+          {
+            "dbId": 1989798,
+            "displayName": "Positive gene expression regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989798",
+            "stIdVersion": "R-HSA-1989798.3",
+            "regulatedEntity": [
+              1801587
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          },
+          {
+            "dbId": 1801583,
+            "displayName": "Positive gene expression regulation by 'RORA:EP300:CPT1A gene [nucleoplasm]'",
+            "stId": "R-HSA-1801583",
+            "stIdVersion": "R-HSA-1801583.1",
+            "regulatedEntity": [
+              1801587
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 1989773,
+        "displayName": "Expression of CPT2",
+        "stId": "R-HSA-1989773",
+        "stIdVersion": "R-HSA-1989773.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of CPT2"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          561153
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 1989793,
+            "displayName": "Positive regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989793",
+            "stIdVersion": "R-HSA-1989793.1",
+            "regulatedEntity": [
+              1989773
+            ],
+            "schemaClass": "PositiveRegulation",
+            "className": "PositiveRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 1989764,
+        "displayName": "Expression of CYP1A1",
+        "stId": "R-HSA-1989764",
+        "stIdVersion": "R-HSA-1989764.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of CYP1A1"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          561153,
+          561142,
+          {
+            "dbId": 8937206,
+            "displayName": "The aryl hydrocarbon receptor complex and the control of gene expression",
+            "title": "The aryl hydrocarbon receptor complex and the control of gene expression",
+            "journal": "Crit. Rev. Eukaryot. Gene Expr.",
+            "pages": "207-50",
+            "pubMedIdentifier": 18540824,
+            "volume": 18,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18540824",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8937186,
+            "displayName": "The arylhydrocarbon receptor repressor (AhRR): structure, expression, and function",
+            "title": "The arylhydrocarbon receptor repressor (AhRR): structure, expression, and function",
+            "journal": "Biol. Chem.",
+            "pages": "1195-9",
+            "pubMedIdentifier": 16972786,
+            "volume": 387,
+            "year": 2006,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/16972786",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 8937160,
+            "displayName": "Regulation of constitutive and inducible AHR signaling: complex interactions involving the AHR repressor",
+            "title": "Regulation of constitutive and inducible AHR signaling: complex interactions involving the AHR repressor",
+            "journal": "Biochem. Pharmacol.",
+            "pages": "485-97",
+            "pubMedIdentifier": 18848529,
+            "volume": 77,
+            "year": 2009,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/18848529",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 8937237,
+            "displayName": "Negative gene expression regulation by 'AHRR:ARNT [nucleoplasm]'",
+            "stId": "R-HSA-8937237",
+            "stIdVersion": "R-HSA-8937237.1",
+            "regulatedEntity": [
+              1989764
+            ],
+            "schemaClass": "NegativeGeneExpressionRegulation",
+            "className": "NegativeGeneExpressionRegulation"
+          },
+          {
+            "dbId": 1989817,
+            "displayName": "Positive gene expression regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989817",
+            "stIdVersion": "R-HSA-1989817.1",
+            "regulatedEntity": [
+              1989764
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          },
+          {
+            "dbId": 8937241,
+            "displayName": "Positive gene expression regulation by 'AHR:TCDD:ARNT [nucleoplasm]'",
+            "stId": "R-HSA-8937241",
+            "stIdVersion": "R-HSA-8937241.1",
+            "regulatedEntity": [
+              1989764
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 1989755,
+        "displayName": "Expression of CYP4A11",
+        "stId": "R-HSA-1989755",
+        "stIdVersion": "R-HSA-1989755.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of CYP4A11"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          561153,
+          400114
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 1989801,
+            "displayName": "Positive gene expression regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989801",
+            "stIdVersion": "R-HSA-1989801.1",
+            "regulatedEntity": [
+              1989755
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 1989746,
+        "displayName": "Expression of CYP7A1",
+        "stId": "R-HSA-1989746",
+        "stIdVersion": "R-HSA-1989746.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of CYP7A1"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          {
+            "dbId": 1989697,
+            "displayName": "The murine and human cholesterol 7alpha-hydroxylase gene promoters are differentially responsive to regulation by fatty acids mediated via peroxisome proliferator-activated receptor alpha",
+            "title": "The murine and human cholesterol 7alpha-hydroxylase gene promoters are differentially responsive to regulation by fatty acids mediated via peroxisome proliferator-activated receptor alpha",
+            "journal": "J Biol Chem",
+            "pages": "12530-6",
+            "pubMedIdentifier": 10777541,
+            "volume": 275,
+            "year": 2000,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/10777541",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 5340415,
+            "displayName": "Negative gene expression regulation by 'NCOA1,2:RXRA:NR1H4:DCA,CDCA,LCHA [nucleoplasm]'",
+            "stId": "R-HSA-5340415",
+            "stIdVersion": "R-HSA-5340415.1",
+            "regulatedEntity": [
+              1989746
+            ],
+            "schemaClass": "NegativeGeneExpressionRegulation",
+            "className": "NegativeGeneExpressionRegulation"
+          },
+          {
+            "dbId": 1989813,
+            "displayName": "Positive gene expression regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989813",
+            "stIdVersion": "R-HSA-1989813.1",
+            "regulatedEntity": [
+              1989746
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 1989751,
+        "displayName": "Expression of FABP1",
+        "stId": "R-HSA-1989751",
+        "stIdVersion": "R-HSA-1989751.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of FABP1"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          561153,
+          {
+            "dbId": 1989737,
+            "displayName": "Functional analysis of peroxisome-proliferator-responsive element motifs in genes of fatty acid-binding proteins",
+            "title": "Functional analysis of peroxisome-proliferator-responsive element motifs in genes of fatty acid-binding proteins",
+            "journal": "Biochem J",
+            "pages": "239-45",
+            "pubMedIdentifier": 15130092,
+            "volume": 382,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15130092",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 1989803,
+            "displayName": "Positive gene expression regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989803",
+            "stIdVersion": "R-HSA-1989803.1",
+            "regulatedEntity": [
+              1989751
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 1989757,
+        "displayName": "Expression of FADS1",
+        "stId": "R-HSA-1989757",
+        "stIdVersion": "R-HSA-1989757.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of FADS1"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          561153
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 1989811,
+            "displayName": "Positive gene expression regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989811",
+            "stIdVersion": "R-HSA-1989811.1",
+            "regulatedEntity": [
+              1989757
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 1989750,
+        "displayName": "Expression of FATP1 (SLC27A1)",
+        "stId": "R-HSA-1989750",
+        "stIdVersion": "R-HSA-1989750.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of FATP1 (SLC27A1)"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          {
+            "dbId": 1989689,
+            "displayName": "Peroxisome proliferator-activated receptor alpha (PPARalpha ) turnover by the ubiquitin-proteasome system controls the ligand-induced expression level of its target genes",
+            "title": "Peroxisome proliferator-activated receptor alpha (PPARalpha ) turnover by the ubiquitin-proteasome system controls the ligand-induced expression level of its target genes",
+            "journal": "J Biol Chem",
+            "pages": "37254-9",
+            "pubMedIdentifier": 12118000,
+            "volume": 277,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12118000",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 1989799,
+            "displayName": "Positive gene expression regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989799",
+            "stIdVersion": "R-HSA-1989799.1",
+            "regulatedEntity": [
+              1989750
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 1989747,
+        "displayName": "Expression of FHL2",
+        "stId": "R-HSA-1989747",
+        "stIdVersion": "R-HSA-1989747.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of FHL2"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          561153,
+          561142
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 1989797,
+            "displayName": "Positive gene expression regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989797",
+            "stIdVersion": "R-HSA-1989797.1",
+            "regulatedEntity": [
+              1989747
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 1655850,
+        "displayName": "Expression of Farnesyldiphosphate Farnesyltransferase (FDFT1, Squalene Synthase)",
+        "stId": "R-HSA-1655850",
+        "stIdVersion": "R-HSA-1655850.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of Farnesyldiphosphate Farnesyltransferase (FDFT1, Squalene Synthase)"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          {
+            "dbId": 1660630,
+            "displayName": "Transcriptional regulation by lovastatin and 25-hydroxycholesterol in HepG2 cells and molecular cloning and expression of the cDNA for the human hepatic squalene synthase",
+            "title": "Transcriptional regulation by lovastatin and 25-hydroxycholesterol in HepG2 cells and molecular cloning and expression of the cDNA for the human hepatic squalene synthase",
+            "journal": "J Biol Chem",
+            "pages": "12818-24",
+            "pubMedIdentifier": 7685352,
+            "volume": 268,
+            "year": 1993,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7685352",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 1989809,
+            "displayName": "Positive gene expression regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989809",
+            "stIdVersion": "R-HSA-1989809.3",
+            "regulatedEntity": [
+              1655850
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          },
+          {
+            "dbId": 5649959,
+            "displayName": "Positive gene expression regulation by 'SREBP1A,1C,2:NF-Y:SP1:FDFT1 gene [nucleoplasm]'",
+            "stId": "R-HSA-5649959",
+            "stIdVersion": "R-HSA-5649959.1",
+            "regulatedEntity": [
+              1655850
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 1989759,
+        "displayName": "Expression of G0S2",
+        "stId": "R-HSA-1989759",
+        "stIdVersion": "R-HSA-1989759.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of G0S2"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          561142
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 1989807,
+            "displayName": "Positive gene expression regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989807",
+            "stIdVersion": "R-HSA-1989807.1",
+            "regulatedEntity": [
+              1989759
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 1989772,
+        "displayName": "Expression of GLIPR1",
+        "stId": "R-HSA-1989772",
+        "stIdVersion": "R-HSA-1989772.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of GLIPR1"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          561142
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 1989810,
+            "displayName": "Positive gene expression regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989810",
+            "stIdVersion": "R-HSA-1989810.1",
+            "regulatedEntity": [
+              1989772
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 1989748,
+        "displayName": "Expression of GRHL1",
+        "stId": "R-HSA-1989748",
+        "stIdVersion": "R-HSA-1989748.5",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of GRHL1"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          561153,
+          561142
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 1989826,
+            "displayName": "Positive gene expression regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989826",
+            "stIdVersion": "R-HSA-1989826.1",
+            "regulatedEntity": [
+              1989748
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 1655848,
+        "displayName": "Expression of Hydroxymethylglutaryl coenzyme A synthase (HMGCS1)",
+        "stId": "R-HSA-1655848",
+        "stIdVersion": "R-HSA-1655848.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of Hydroxymethylglutaryl coenzyme A synthase (HMGCS1)"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          {
+            "dbId": 1655524,
+            "displayName": "Transcriptional activities of nuclear SREBP-1a, -1c, and -2 to different target promoters of lipogenic and cholesterogenic genes",
+            "title": "Transcriptional activities of nuclear SREBP-1a, -1c, and -2 to different target promoters of lipogenic and cholesterogenic genes",
+            "journal": "J Lipid Res",
+            "pages": "1220-35",
+            "pubMedIdentifier": 12177166,
+            "volume": 43,
+            "year": 2002,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12177166",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 1660622,
+            "displayName": "Transcriptional regulation of HMG-CoA synthase and HMG-CoA reductase genes by human ACBP",
+            "title": "Transcriptional regulation of HMG-CoA synthase and HMG-CoA reductase genes by human ACBP",
+            "journal": "Cell Physiol Biochem",
+            "pages": "515-24",
+            "pubMedIdentifier": 19088433,
+            "volume": 22,
+            "year": 2008,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/19088433",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 1989814,
+            "displayName": "Positive gene expression regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989814",
+            "stIdVersion": "R-HSA-1989814.3",
+            "regulatedEntity": [
+              1655848
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          },
+          {
+            "dbId": 5649957,
+            "displayName": "Positive gene expression regulation by 'SREBP1A,1C,2:NF-Y:HMGCS1 gene [nucleoplasm]'",
+            "stId": "R-HSA-5649957",
+            "stIdVersion": "R-HSA-5649957.1",
+            "regulatedEntity": [
+              1655848
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 1989760,
+        "displayName": "Expression of HMGCS2",
+        "stId": "R-HSA-1989760",
+        "stIdVersion": "R-HSA-1989760.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of HMGCS2"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          561153
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 1989792,
+            "displayName": "Positive gene expression regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989792",
+            "stIdVersion": "R-HSA-1989792.1",
+            "regulatedEntity": [
+              1989760
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 1989756,
+        "displayName": "Expression of ME1",
+        "stId": "R-HSA-1989756",
+        "stIdVersion": "R-HSA-1989756.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of ME1"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          561153
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 1989821,
+            "displayName": "Positive gene expression regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989821",
+            "stIdVersion": "R-HSA-1989821.1",
+            "regulatedEntity": [
+              1989756
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 1368065,
+        "displayName": "RORA and PPARA positively regulate and NR1D1 negatively regulates expression of NPAS2",
+        "stId": "R-HSA-1368065",
+        "stIdVersion": "R-HSA-1368065.11",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "RORA and PPARA positively regulate and NR1D1 negatively regulates expression of NPAS2",
+          "NPAS2 gene produces NPAS2"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          {
+            "dbId": 1368907,
+            "displayName": "Molecular characterization of two mammalian bHLH-PAS domain proteins selectively expressed in the central nervous system",
+            "title": "Molecular characterization of two mammalian bHLH-PAS domain proteins selectively expressed in the central nervous system",
+            "journal": "Proc Natl Acad Sci U S A",
+            "pages": "713-8",
+            "pubMedIdentifier": 9012850,
+            "volume": 94,
+            "year": 1997,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/9012850",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 5669329,
+            "displayName": "Nuclear receptor-mediated cell-autonomous oscillatory expression of the circadian transcription factor, neuronal PAS domain protein 2 (NPAS2)",
+            "title": "Nuclear receptor-mediated cell-autonomous oscillatory expression of the circadian transcription factor, neuronal PAS domain protein 2 (NPAS2)",
+            "journal": "J. Biol. Chem.",
+            "pages": "36548-53",
+            "pubMedIdentifier": 24196956,
+            "volume": 288,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/24196956",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "uncertain",
+        "regulatedBy": [
+          {
+            "dbId": 1989795,
+            "displayName": "Positive gene expression regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989795",
+            "stIdVersion": "R-HSA-1989795.1",
+            "regulatedEntity": [
+              1368065
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          },
+          {
+            "dbId": 1368161,
+            "displayName": "Negative gene expression regulation by 'NR1D1:heme:Corepressors:NPAS2 gene [nucleoplasm]'",
+            "stId": "R-HSA-1368161",
+            "stIdVersion": "R-HSA-1368161.3",
+            "regulatedEntity": [
+              1368065
+            ],
+            "schemaClass": "NegativeGeneExpressionRegulation",
+            "className": "NegativeGeneExpressionRegulation"
+          },
+          {
+            "dbId": 1368165,
+            "displayName": "Positive gene expression regulation by 'RORA:EP300:NPAS2 gene [nucleoplasm]'",
+            "stId": "R-HSA-1368165",
+            "stIdVersion": "R-HSA-1368165.1",
+            "regulatedEntity": [
+              1368065
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 1989753,
+        "displayName": "Expression of PEX11A",
+        "stId": "R-HSA-1989753",
+        "stIdVersion": "R-HSA-1989753.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of PEX11A"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          561153
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 1989800,
+            "displayName": "Positive gene expression regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989800",
+            "stIdVersion": "R-HSA-1989800.1",
+            "regulatedEntity": [
+              1989753
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 1989770,
+        "displayName": "Expression of PLIN2",
+        "stId": "R-HSA-1989770",
+        "stIdVersion": "R-HSA-1989770.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of PLIN2"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          561153
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 1989806,
+            "displayName": "Positive gene expression regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989806",
+            "stIdVersion": "R-HSA-1989806.1",
+            "regulatedEntity": [
+              1989770
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 879724,
+        "displayName": "Expression of PPARA",
+        "stId": "R-HSA-879724",
+        "stIdVersion": "R-HSA-879724.6",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "Expression of PPARA"
+        ],
+        "releaseDate": "2010-09-21",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          561153,
+          {
+            "dbId": 1368864,
+            "displayName": "Human and rat peroxisome proliferator activated receptors (PPARs) demonstrate similar tissue distribution but different responsiveness to PPAR activators",
+            "title": "Human and rat peroxisome proliferator activated receptors (PPARs) demonstrate similar tissue distribution but different responsiveness to PPAR activators",
+            "journal": "J Steroid Biochem Mol Biol",
+            "pages": "157-66",
+            "pubMedIdentifier": 7981125,
+            "volume": 51,
+            "year": 1994,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/7981125",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 879833,
+            "displayName": "Positive gene expression regulation by 'p-S90-BMAL1:p-T451,T461-CLOCK:PPARA gene [nucleoplasm]'",
+            "stId": "R-HSA-879833",
+            "stIdVersion": "R-HSA-879833.3",
+            "regulatedEntity": [
+              879724
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          },
+          {
+            "dbId": 1989805,
+            "displayName": "Positive gene expression regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989805",
+            "stIdVersion": "R-HSA-1989805.1",
+            "regulatedEntity": [
+              879724
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 1989777,
+        "displayName": "Expression of RGL1",
+        "stId": "R-HSA-1989777",
+        "stIdVersion": "R-HSA-1989777.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of RGL1"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          561142
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 1989822,
+            "displayName": "Positive gene expression regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989822",
+            "stIdVersion": "R-HSA-1989822.1",
+            "regulatedEntity": [
+              1989777
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 1989775,
+        "displayName": "Expression of SULT2A1",
+        "stId": "R-HSA-1989775",
+        "stIdVersion": "R-HSA-1989775.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of SULT2A1"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          561142,
+          {
+            "dbId": 561151,
+            "displayName": "Regulation of human hepatic hydroxysteroid sulfotransferase gene expression by the peroxisome proliferator-activated receptor alpha transcription factor",
+            "title": "Regulation of human hepatic hydroxysteroid sulfotransferase gene expression by the peroxisome proliferator-activated receptor alpha transcription factor",
+            "journal": "Mol Pharmacol",
+            "pages": "1257-67",
+            "pubMedIdentifier": 15635043,
+            "volume": 67,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15635043",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 1989782,
+            "displayName": "Positive gene expression regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989782",
+            "stIdVersion": "R-HSA-1989782.1",
+            "regulatedEntity": [
+              1989775
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 1989768,
+        "displayName": "Expression of TIAM2",
+        "stId": "R-HSA-1989768",
+        "stIdVersion": "R-HSA-1989768.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of TIAM2"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          561142
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 1989804,
+            "displayName": "Positive gene expression regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989804",
+            "stIdVersion": "R-HSA-1989804.1",
+            "regulatedEntity": [
+              1989768
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 1989771,
+        "displayName": "Expression of TNFRSF21",
+        "stId": "R-HSA-1989771",
+        "stIdVersion": "R-HSA-1989771.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of TNFRSF21"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          561153,
+          561142
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 1989790,
+            "displayName": "Positive gene expression regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989790",
+            "stIdVersion": "R-HSA-1989790.1",
+            "regulatedEntity": [
+              1989771
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 1989767,
+        "displayName": "Expression of TRIB3",
+        "stId": "R-HSA-1989767",
+        "stIdVersion": "R-HSA-1989767.7",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of TRIB3"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          561142
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 1989816,
+            "displayName": "Positive gene expression regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989816",
+            "stIdVersion": "R-HSA-1989816.1",
+            "regulatedEntity": [
+              1989767
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 1989752,
+        "displayName": "Expression of TXNRD1",
+        "stId": "R-HSA-1989752",
+        "stIdVersion": "R-HSA-1989752.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of TXNRD1"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          561153
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 1989824,
+            "displayName": "Positive gene expression regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989824",
+            "stIdVersion": "R-HSA-1989824.1",
+            "regulatedEntity": [
+              1989752
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      },
+      {
+        "dbId": 1989758,
+        "displayName": "Expression of UGT1A9",
+        "stId": "R-HSA-1989758",
+        "stIdVersion": "R-HSA-1989758.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Expression of UGT1A9"
+        ],
+        "releaseDate": "2011-12-06",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          1989781
+        ],
+        "literatureReference": [
+          {
+            "dbId": 1989666,
+            "displayName": "The UDP-glucuronosyltransferase 1A9 enzyme is a peroxisome proliferator-activated receptor alpha and gamma target gene",
+            "title": "The UDP-glucuronosyltransferase 1A9 enzyme is a peroxisome proliferator-activated receptor alpha and gamma target gene",
+            "journal": "J Biol Chem",
+            "pages": "13975-83",
+            "pubMedIdentifier": 12582161,
+            "volume": 278,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12582161",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "omitted",
+        "regulatedBy": [
+          {
+            "dbId": 1989819,
+            "displayName": "Positive gene expression regulation by 'PPARA:RXRA Coactivator complex [nucleoplasm]'",
+            "stId": "R-HSA-1989819",
+            "stIdVersion": "R-HSA-1989819.1",
+            "regulatedEntity": [
+              1989758
+            ],
+            "schemaClass": "PositiveGeneExpressionRegulation",
+            "className": "PositiveGeneExpressionRegulation"
+          }
+        ],
+        "className": "Reaction",
+        "schemaClass": "BlackBoxEvent"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": [
+    {
+      "dbId": 1592238,
+      "displayName": "Expression of ALAS1",
+      "stId": "R-HSA-1592238",
+      "stIdVersion": "R-HSA-1592238.7",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Expression of ALAS1",
+        "Expression of 5-aminolevulinate synthase 1"
+      ],
+      "releaseDate": "2011-12-06",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 1989781,
+          "displayName": "PPARA activates gene expression",
+          "stId": "R-HSA-1989781",
+          "stIdVersion": "R-HSA-1989781.6",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "PPARA activates gene expression"
+          ],
+          "releaseDate": "2011-12-06",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2021-09-15",
+          "hasEvent": [
+            {
+              "dbId": 1655826,
+              "displayName": "Expression of 3-Hydroxy-3-methylglutaryl-coenzyme A Reductase (HMGCR)",
+              "stId": "R-HSA-1655826",
+              "stIdVersion": "R-HSA-1655826.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of 3-Hydroxy-3-methylglutaryl-coenzyme A Reductase (HMGCR)"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1989781
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 1989765,
+              "displayName": "Expression of ABCA1",
+              "stId": "R-HSA-1989765",
+              "stIdVersion": "R-HSA-1989765.7",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of ABCA1"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1989781
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 1989762,
+              "displayName": "Expression of ABCB4",
+              "stId": "R-HSA-1989762",
+              "stIdVersion": "R-HSA-1989762.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of ABCB4"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1989781
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 1989745,
+              "displayName": "Expression of ACADM",
+              "stId": "R-HSA-1989745",
+              "stIdVersion": "R-HSA-1989745.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of ACADM"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1989781
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 1989749,
+              "displayName": "Expression of ACOX1",
+              "stId": "R-HSA-1989749",
+              "stIdVersion": "R-HSA-1989749.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of ACOX1"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1989781
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 1989778,
+              "displayName": "Expression of ACSL1",
+              "stId": "R-HSA-1989778",
+              "stIdVersion": "R-HSA-1989778.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of ACSL1"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1989781
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 1989774,
+              "displayName": "Expression of AGT",
+              "stId": "R-HSA-1989774",
+              "stIdVersion": "R-HSA-1989774.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of AGT"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1989781
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            1592238,
+            {
+              "dbId": 560473,
+              "displayName": "Expression of ANGPTL4",
+              "stId": "R-HSA-560473",
+              "stIdVersion": "R-HSA-560473.7",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of ANGPTL4",
+                "Induction of Angiopoietin-related protein 4 (ANGPTL4) Expression"
+              ],
+              "releaseDate": "2011-03-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1989781
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 1989779,
+              "displayName": "Expression of ANKRD1",
+              "stId": "R-HSA-1989779",
+              "stIdVersion": "R-HSA-1989779.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of ANKRD1"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1989781
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 1989754,
+              "displayName": "Expression of APOA1",
+              "stId": "R-HSA-1989754",
+              "stIdVersion": "R-HSA-1989754.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of APOA1"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1989781
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 1989776,
+              "displayName": "Expression of APOA2",
+              "stId": "R-HSA-1989776",
+              "stIdVersion": "R-HSA-1989776.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of APOA2"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1989781
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 1989761,
+              "displayName": "Expression of APOA5",
+              "stId": "R-HSA-1989761",
+              "stIdVersion": "R-HSA-1989761.7",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of APOA5"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1989781
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 560517,
+              "displayName": "Expression of CD36 (platelet glycoprotein IV, FAT)",
+              "stId": "R-HSA-560517",
+              "stIdVersion": "R-HSA-560517.7",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of CD36 (platelet glycoprotein IV, FAT)",
+                "Induction of Platelet glycoprotein IV (PAS IV, CD36, GPIV) Expression During Adipogenesis"
+              ],
+              "releaseDate": "2011-03-15",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1989781
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 1801587,
+              "displayName": "Expression of Carnitine O-palmitoyltransferase 1 CPT1A",
+              "stId": "R-HSA-1801587",
+              "stIdVersion": "R-HSA-1801587.9",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "Expression of Carnitine O-palmitoyltransferase 1 CPT1A"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1989781
+              ],
+              "isChimeric": false,
+              "category": "uncertain",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 1989773,
+              "displayName": "Expression of CPT2",
+              "stId": "R-HSA-1989773",
+              "stIdVersion": "R-HSA-1989773.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of CPT2"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1989781
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 1989764,
+              "displayName": "Expression of CYP1A1",
+              "stId": "R-HSA-1989764",
+              "stIdVersion": "R-HSA-1989764.7",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of CYP1A1"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1989781
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 1989755,
+              "displayName": "Expression of CYP4A11",
+              "stId": "R-HSA-1989755",
+              "stIdVersion": "R-HSA-1989755.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of CYP4A11"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1989781
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 1989746,
+              "displayName": "Expression of CYP7A1",
+              "stId": "R-HSA-1989746",
+              "stIdVersion": "R-HSA-1989746.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of CYP7A1"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1989781
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 1989751,
+              "displayName": "Expression of FABP1",
+              "stId": "R-HSA-1989751",
+              "stIdVersion": "R-HSA-1989751.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of FABP1"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1989781
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 1989757,
+              "displayName": "Expression of FADS1",
+              "stId": "R-HSA-1989757",
+              "stIdVersion": "R-HSA-1989757.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of FADS1"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1989781
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 1989750,
+              "displayName": "Expression of FATP1 (SLC27A1)",
+              "stId": "R-HSA-1989750",
+              "stIdVersion": "R-HSA-1989750.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of FATP1 (SLC27A1)"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1989781
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 1989747,
+              "displayName": "Expression of FHL2",
+              "stId": "R-HSA-1989747",
+              "stIdVersion": "R-HSA-1989747.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of FHL2"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1989781
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 1655850,
+              "displayName": "Expression of Farnesyldiphosphate Farnesyltransferase (FDFT1, Squalene Synthase)",
+              "stId": "R-HSA-1655850",
+              "stIdVersion": "R-HSA-1655850.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of Farnesyldiphosphate Farnesyltransferase (FDFT1, Squalene Synthase)"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1989781
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 1989759,
+              "displayName": "Expression of G0S2",
+              "stId": "R-HSA-1989759",
+              "stIdVersion": "R-HSA-1989759.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of G0S2"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1989781
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 1989772,
+              "displayName": "Expression of GLIPR1",
+              "stId": "R-HSA-1989772",
+              "stIdVersion": "R-HSA-1989772.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of GLIPR1"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1989781
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 1989748,
+              "displayName": "Expression of GRHL1",
+              "stId": "R-HSA-1989748",
+              "stIdVersion": "R-HSA-1989748.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of GRHL1"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1989781
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 1655848,
+              "displayName": "Expression of Hydroxymethylglutaryl coenzyme A synthase (HMGCS1)",
+              "stId": "R-HSA-1655848",
+              "stIdVersion": "R-HSA-1655848.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of Hydroxymethylglutaryl coenzyme A synthase (HMGCS1)"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1989781
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 1989760,
+              "displayName": "Expression of HMGCS2",
+              "stId": "R-HSA-1989760",
+              "stIdVersion": "R-HSA-1989760.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of HMGCS2"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1989781
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 1989756,
+              "displayName": "Expression of ME1",
+              "stId": "R-HSA-1989756",
+              "stIdVersion": "R-HSA-1989756.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of ME1"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1989781
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 1368065,
+              "displayName": "RORA and PPARA positively regulate and NR1D1 negatively regulates expression of NPAS2",
+              "stId": "R-HSA-1368065",
+              "stIdVersion": "R-HSA-1368065.11",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "RORA and PPARA positively regulate and NR1D1 negatively regulates expression of NPAS2",
+                "NPAS2 gene produces NPAS2"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1989781
+              ],
+              "isChimeric": false,
+              "category": "uncertain",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 1989753,
+              "displayName": "Expression of PEX11A",
+              "stId": "R-HSA-1989753",
+              "stIdVersion": "R-HSA-1989753.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of PEX11A"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1989781
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 1989770,
+              "displayName": "Expression of PLIN2",
+              "stId": "R-HSA-1989770",
+              "stIdVersion": "R-HSA-1989770.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of PLIN2"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1989781
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 879724,
+              "displayName": "Expression of PPARA",
+              "stId": "R-HSA-879724",
+              "stIdVersion": "R-HSA-879724.6",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "Expression of PPARA"
+              ],
+              "releaseDate": "2010-09-21",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1989781
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 1989777,
+              "displayName": "Expression of RGL1",
+              "stId": "R-HSA-1989777",
+              "stIdVersion": "R-HSA-1989777.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of RGL1"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1989781
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 1989775,
+              "displayName": "Expression of SULT2A1",
+              "stId": "R-HSA-1989775",
+              "stIdVersion": "R-HSA-1989775.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of SULT2A1"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1989781
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 1989768,
+              "displayName": "Expression of TIAM2",
+              "stId": "R-HSA-1989768",
+              "stIdVersion": "R-HSA-1989768.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of TIAM2"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1989781
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 1989771,
+              "displayName": "Expression of TNFRSF21",
+              "stId": "R-HSA-1989771",
+              "stIdVersion": "R-HSA-1989771.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of TNFRSF21"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1989781
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 1989767,
+              "displayName": "Expression of TRIB3",
+              "stId": "R-HSA-1989767",
+              "stIdVersion": "R-HSA-1989767.7",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of TRIB3"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1989781
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 1989752,
+              "displayName": "Expression of TXNRD1",
+              "stId": "R-HSA-1989752",
+              "stIdVersion": "R-HSA-1989752.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of TXNRD1"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1989781
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 1989758,
+              "displayName": "Expression of UGT1A9",
+              "stId": "R-HSA-1989758",
+              "stIdVersion": "R-HSA-1989758.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Expression of UGT1A9"
+              ],
+              "releaseDate": "2011-12-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                1989781
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    1655850,
+    1655848,
+    1989745,
+    1989747,
+    1989746,
+    1989749,
+    1989748,
+    1989751,
+    1989750,
+    1801587,
+    1989753,
+    1989752,
+    1989755,
+    1989754,
+    1989757,
+    1989756,
+    879724,
+    1989759,
+    1989758,
+    1989761,
+    1989760,
+    1989762,
+    1989765,
+    1989764,
+    1989767,
+    1989768,
+    1989771,
+    1368065,
+    1989770,
+    1989773,
+    1989772,
+    1989775,
+    560473,
+    1989774,
+    1989777,
+    1989776,
+    560517,
+    1989779,
+    1989778,
+    1655826
+  ]
+}

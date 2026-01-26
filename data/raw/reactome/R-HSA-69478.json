@@ -654,5 +654,68 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 170070,
+      "displayName": "Wee1-mediated phosphorylation of Cyclin B1:phospho-Cdc2 complexes",
+      "stId": "R-HSA-170070",
+      "stIdVersion": "R-HSA-170070.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Wee1-mediated phosphorylation of Cyclin B1:phospho-Cdc2 complexes"
+      ],
+      "releaseDate": "2005-04-11",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 69478,
+          "displayName": "G2/M DNA replication checkpoint",
+          "stId": "R-HSA-69478",
+          "stIdVersion": "R-HSA-69478.5",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "G2/M DNA replication checkpoint"
+          ],
+          "releaseDate": "2004-07-06",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2017-06-22",
+          "hasEvent": [
+            {
+              "dbId": 170055,
+              "displayName": "Myt-1 mediated phosphorylation of Cyclin B:Cdc2 complexes",
+              "stId": "R-HSA-170055",
+              "stIdVersion": "R-HSA-170055.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Myt-1 mediated phosphorylation of Cyclin B:Cdc2 complexes"
+              ],
+              "releaseDate": "2005-04-11",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                69478
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            170070
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    170055
+  ]
 }

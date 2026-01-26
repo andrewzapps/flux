@@ -1161,5 +1161,671 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 68867,
+      "displayName": "Assembly of the pre-replicative complex",
+      "stId": "R-HSA-68867",
+      "stIdVersion": "R-HSA-68867.10",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 3,
+      "name": [
+        "Assembly of the pre-replicative complex"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 69002,
+          "displayName": "DNA Replication Pre-Initiation",
+          "stId": "R-HSA-69002",
+          "stIdVersion": "R-HSA-69002.4",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 4,
+          "name": [
+            "DNA Replication Pre-Initiation"
+          ],
+          "releaseDate": "2004-07-06",
+          "speciesName": "Homo sapiens",
+          "doi": "10.3180/REACT_734.2",
+          "hasDiagram": true,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2021-12-08",
+          "hasEvent": [
+            68867,
+            {
+              "dbId": 68962,
+              "displayName": "Activation of the pre-replicative complex",
+              "stId": "R-HSA-68962",
+              "stIdVersion": "R-HSA-68962.6",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "Activation of the pre-replicative complex"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                69002
+              ],
+              "hasDiagram": true,
+              "hasEHLD": false,
+              "lastUpdatedDate": "2021-12-08",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "doi": "10.3180/R-HSA-68867.7",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2021-12-08",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 9757258,
+      "displayName": "MCM2 binds MCM4:MCM6:MCM7 heterotrimer",
+      "stId": "R-HSA-9757258",
+      "stIdVersion": "R-HSA-9757258.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "MCM2 binds MCM4:MCM6:MCM7 heterotrimer"
+      ],
+      "releaseDate": "2021-12-08",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9757257,
+      "displayName": "MCM4, MCM6 and MCM7 form a heterotrimer",
+      "stId": "R-HSA-9757257",
+      "stIdVersion": "R-HSA-9757257.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "MCM4, MCM6 and MCM7 form a heterotrimer"
+      ],
+      "releaseDate": "2021-12-08",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9749320,
+      "displayName": "CDT1-mediated loading of MCM2-7 to replication origins",
+      "stId": "R-HSA-9749320",
+      "stIdVersion": "R-HSA-9749320.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "CDT1-mediated loading of MCM2-7 to replication origins"
+      ],
+      "releaseDate": "2021-12-08",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9757256,
+      "displayName": "MCM3 binds MCM5",
+      "stId": "R-HSA-9757256",
+      "stIdVersion": "R-HSA-9757256.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "MCM3 binds MCM5"
+      ],
+      "releaseDate": "2021-12-08",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 68712,
+      "displayName": "The geminin component of geminin:Cdt1 complexes is ubiquitinated, releasing Cdt1",
+      "stId": "R-HSA-68712",
+      "stIdVersion": "R-HSA-68712.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "The geminin component of geminin:Cdt1 complexes is ubiquitinated, releasing Cdt1"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 68616,
+      "displayName": "Assembly of the ORC complex at the origin of replication",
+      "stId": "R-HSA-68616",
+      "stIdVersion": "R-HSA-68616.6",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "Assembly of the ORC complex at the origin of replication"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "doi": "10.3180/R-HSA-68616.3",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2021-12-08",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 9749098,
+      "displayName": "ORC1 binds to DNA at origin of replication sites",
+      "stId": "R-HSA-9749098",
+      "stIdVersion": "R-HSA-9749098.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ORC1 binds to DNA at origin of replication sites"
+      ],
+      "releaseDate": "2021-09-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9734730,
+      "displayName": "ORC1 translocates to the nucleus",
+      "stId": "R-HSA-9734730",
+      "stIdVersion": "R-HSA-9734730.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ORC1 translocates to the nucleus"
+      ],
+      "releaseDate": "2021-09-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9734713,
+      "displayName": "ORC6 translocates to the nucleus",
+      "stId": "R-HSA-9734713",
+      "stIdVersion": "R-HSA-9734713.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ORC6 translocates to the nucleus"
+      ],
+      "releaseDate": "2021-09-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9734687,
+      "displayName": "ORC6 is phosphorylated on T195",
+      "stId": "R-HSA-9734687",
+      "stIdVersion": "R-HSA-9734687.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ORC6 is phosphorylated on T195"
+      ],
+      "releaseDate": "2021-09-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "uncertain",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 68603,
+      "displayName": "ORC5 binds ORC2:ORC3",
+      "stId": "R-HSA-68603",
+      "stIdVersion": "R-HSA-68603.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ORC5 binds ORC2:ORC3"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9734670,
+      "displayName": "ORC6 binds KPNA1 or KPNA6",
+      "stId": "R-HSA-9734670",
+      "stIdVersion": "R-HSA-9734670.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ORC6 binds KPNA1 or KPNA6"
+      ],
+      "releaseDate": "2021-09-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9749197,
+      "displayName": "ORC1 binds to H4K20me2",
+      "stId": "R-HSA-9749197",
+      "stIdVersion": "R-HSA-9749197.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ORC1 binds to H4K20me2"
+      ],
+      "releaseDate": "2021-09-15",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 68615,
+      "displayName": "Formation of ORC(1-6) complex",
+      "stId": "R-HSA-68615",
+      "stIdVersion": "R-HSA-68615.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Formation of ORC(1-6) complex"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 68610,
+      "displayName": "Formation of ORC(2-5) complex",
+      "stId": "R-HSA-68610",
+      "stIdVersion": "R-HSA-68610.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Formation of ORC(2-5) complex"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 68611,
+      "displayName": "Formation of ORC(1-5) complex",
+      "stId": "R-HSA-68611",
+      "stIdVersion": "R-HSA-68611.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Formation of ORC(1-5) complex"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 68595,
+      "displayName": "ORC2 binds ORC3",
+      "stId": "R-HSA-68595",
+      "stIdVersion": "R-HSA-68595.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ORC2 binds ORC3"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 68825,
+      "displayName": "Ubiquitinated geminin is degraded by the proteasome",
+      "stId": "R-HSA-68825",
+      "stIdVersion": "R-HSA-68825.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Ubiquitinated geminin is degraded by the proteasome"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    {
+      "dbId": 9749351,
+      "displayName": "CDT1-mediated formation of MCM2-7 double hexamer at the replication origin",
+      "stId": "R-HSA-9749351",
+      "stIdVersion": "R-HSA-9749351.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "CDT1-mediated formation of MCM2-7 double hexamer at the replication origin"
+      ],
+      "releaseDate": "2021-12-08",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9749350,
+      "displayName": "ATP-dependent release of CDT1 from the OCCM complex",
+      "stId": "R-HSA-9749350",
+      "stIdVersion": "R-HSA-9749350.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "ATP-dependent release of CDT1 from the OCCM complex"
+      ],
+      "releaseDate": "2021-12-08",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9749286,
+      "displayName": "CDT1 binds MCM2-7",
+      "stId": "R-HSA-9749286",
+      "stIdVersion": "R-HSA-9749286.2",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "CDT1 binds MCM2-7"
+      ],
+      "releaseDate": "2021-12-08",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9749253,
+      "displayName": "Formation of MCM2-7 complex",
+      "stId": "R-HSA-9749253",
+      "stIdVersion": "R-HSA-9749253.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Formation of MCM2-7 complex"
+      ],
+      "releaseDate": "2021-12-08",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 68689,
+      "displayName": "CDC6 association with the ORC:origin complex",
+      "stId": "R-HSA-68689",
+      "stIdVersion": "R-HSA-68689.6",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "CDC6 association with the ORC:origin complex"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2021-12-08",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 68688,
+      "displayName": "CDC6 association with ORC(1-6) at replication origins",
+      "stId": "R-HSA-68688",
+      "stIdVersion": "R-HSA-68688.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "CDC6 association with ORC(1-6) at replication origins"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 9749215,
+      "displayName": "MCM8 binds CDC6",
+      "stId": "R-HSA-9749215",
+      "stIdVersion": "R-HSA-9749215.2",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "MCM8 binds CDC6"
+      ],
+      "releaseDate": "2021-12-08",
+      "speciesName": "Homo sapiens",
+      "isChimeric": false,
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    68962,
+    {
+      "dbId": 68940,
+      "displayName": "Cdt1 is displaced from the pre-replicative complex",
+      "stId": "R-HSA-68940",
+      "stIdVersion": "R-HSA-68940.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Cdt1 is displaced from the pre-replicative complex"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "dissociation",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 68954,
+      "displayName": "Mcm2-7 is phosphorylated by DDK",
+      "stId": "R-HSA-68954",
+      "stIdVersion": "R-HSA-68954.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Mcm2-7 is phosphorylated by DDK"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 68918,
+      "displayName": "CDK and DDK associate with the Mcm10:pre-replicative complex",
+      "stId": "R-HSA-68918",
+      "stIdVersion": "R-HSA-68918.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "CDK and DDK associate with the Mcm10:pre-replicative complex"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 68919,
+      "displayName": "Mcm10 associates with the pre-replicative complex, stabilizing Mcm2-7",
+      "stId": "R-HSA-68919",
+      "stIdVersion": "R-HSA-68919.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Mcm10 associates with the pre-replicative complex, stabilizing Mcm2-7"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 68916,
+      "displayName": "DNA Replication Factor A (RPA) associates with the pre-replicative complex at the origin",
+      "stId": "R-HSA-68916",
+      "stIdVersion": "R-HSA-68916.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "DNA Replication Factor A (RPA) associates with the pre-replicative complex at the origin"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 68917,
+      "displayName": "Cdc45 associates with the pre-replicative complex at the origin",
+      "stId": "R-HSA-68917",
+      "stIdVersion": "R-HSA-68917.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Cdc45 associates with the pre-replicative complex at the origin"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 68914,
+      "displayName": "DNA polymerase alpha:primase binds at the origin",
+      "stId": "R-HSA-68914",
+      "stIdVersion": "R-HSA-68914.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "DNA polymerase alpha:primase binds at the origin"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 69299,
+      "displayName": "CDT1 binds geminin",
+      "stId": "R-HSA-69299",
+      "stIdVersion": "R-HSA-69299.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "CDT1 binds geminin"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 68960,
+      "displayName": "DNA polymerase epsilon binds at the origin",
+      "stId": "R-HSA-68960",
+      "stIdVersion": "R-HSA-68960.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "DNA polymerase epsilon binds at the origin"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    }
+  ]
 }

@@ -634,5 +634,115 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 2984220,
+      "displayName": "CDK1:CCNB phosphorylates NEK9",
+      "stId": "R-HSA-2984220",
+      "stIdVersion": "R-HSA-2984220.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "CDK1:CCNB phosphorylates NEK9"
+      ],
+      "releaseDate": "2013-03-12",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 2980767,
+          "displayName": "Activation of NIMA Kinases NEK9, NEK6, NEK7",
+          "stId": "R-HSA-2980767",
+          "stIdVersion": "R-HSA-2980767.4",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "Activation of NIMA Kinases NEK9, NEK6, NEK7"
+          ],
+          "releaseDate": "2013-03-12",
+          "speciesName": "Homo sapiens",
+          "doi": "10.3180/REACT_160122.1",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2017-06-22",
+          "hasEvent": [
+            2984220,
+            {
+              "dbId": 2984226,
+              "displayName": "PLK1 phosphorylates NEK9",
+              "stId": "R-HSA-2984226",
+              "stIdVersion": "R-HSA-2984226.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "PLK1 phosphorylates NEK9"
+              ],
+              "releaseDate": "2013-03-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                2980767
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 2980720,
+              "displayName": "NEK9 binds NEK6/NEK7 in the cytosol",
+              "stId": "R-HSA-2980720",
+              "stIdVersion": "R-HSA-2980720.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "NEK9 binds NEK6/NEK7 in the cytosol"
+              ],
+              "releaseDate": "2013-03-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                2980767
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 2984258,
+              "displayName": "NEK9 phosphorylates NEK6/NEK7",
+              "stId": "R-HSA-2984258",
+              "stIdVersion": "R-HSA-2984258.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "NEK9 phosphorylates NEK6/NEK7"
+              ],
+              "releaseDate": "2013-03-12",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                2980767
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    2980720,
+    2984226,
+    2984258
+  ]
 }

@@ -923,5 +923,159 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 8854071,
+      "displayName": "Proteasome-mediated degradation of PolyUb-FBXL7",
+      "stId": "R-HSA-8854071",
+      "stIdVersion": "R-HSA-8854071.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Proteasome-mediated degradation of PolyUb-FBXL7"
+      ],
+      "releaseDate": "2016-09-19",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 8854050,
+          "displayName": "FBXL7 down-regulates AURKA during mitotic entry and in early mitosis",
+          "stId": "R-HSA-8854050",
+          "stIdVersion": "R-HSA-8854050.4",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "FBXL7 down-regulates AURKA during mitotic entry and in early mitosis"
+          ],
+          "releaseDate": "2016-09-19",
+          "speciesName": "Homo sapiens",
+          "doi": "10.3180/R-HSA-8854050.1",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2019-03-25",
+          "hasEvent": [
+            {
+              "dbId": 8854052,
+              "displayName": "Formation of the SCF-FBXL7 complex",
+              "stId": "R-HSA-8854052",
+              "stIdVersion": "R-HSA-8854052.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Formation of the SCF-FBXL7 complex"
+              ],
+              "releaseDate": "2016-09-19",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                8854050
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 8853496,
+              "displayName": "SCF:FBXL7 binds AURKA",
+              "stId": "R-HSA-8853496",
+              "stIdVersion": "R-HSA-8853496.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SCF:FBXL7 binds AURKA"
+              ],
+              "releaseDate": "2016-09-19",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                8854050
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 8854041,
+              "displayName": "SCF-FBXL7 ubiquitinates AURKA",
+              "stId": "R-HSA-8854041",
+              "stIdVersion": "R-HSA-8854041.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SCF-FBXL7 ubiquitinates AURKA"
+              ],
+              "releaseDate": "2016-09-19",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                8854050
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 8854044,
+              "displayName": "Proteasome degrades AURKA ubiquitinated by SCF-FBXL7",
+              "stId": "R-HSA-8854044",
+              "stIdVersion": "R-HSA-8854044.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Proteasome degrades AURKA ubiquitinated by SCF-FBXL7"
+              ],
+              "releaseDate": "2016-09-19",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                8854050
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 8854051,
+              "displayName": "SCF-FBXL18 ubiquitinates FBXL7",
+              "stId": "R-HSA-8854051",
+              "stIdVersion": "R-HSA-8854051.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SCF-FBXL18 ubiquitinates FBXL7"
+              ],
+              "releaseDate": "2016-09-19",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                8854050
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            8854071
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    8854052,
+    8854051,
+    8854044,
+    8854041,
+    8853496
+  ]
 }

@@ -1,0 +1,893 @@
+{
+  "pathway_id": "R-HSA-9673767",
+  "details": {
+    "dbId": 9673767,
+    "displayName": "Signaling by PDGFRA transmembrane, juxtamembrane and kinase domain mutants",
+    "stId": "R-HSA-9673767",
+    "stIdVersion": "R-HSA-9673767.2",
+    "created": {
+      "dbId": 9673769,
+      "displayName": "Rothfels, Karen, 2020-01-08",
+      "dateTime": "2020-01-08 22:30:27",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "modified": {
+      "dbId": 9830342,
+      "displayName": "Matthews, Lisa, 2023-03-08",
+      "dateTime": "2023-03-08 14:40:28",
+      "className": "InstanceEdit",
+      "schemaClass": "InstanceEdit"
+    },
+    "isInDisease": true,
+    "isInferred": false,
+    "maxDepth": 2,
+    "name": [
+      "Signaling by PDGFRA transmembrane, juxtamembrane and kinase domain mutants"
+    ],
+    "releaseDate": "2020-03-17",
+    "speciesName": "Homo sapiens",
+    "authored": [
+      {
+        "dbId": 9677035,
+        "displayName": "Rothfels, Karen, 2020-02-25",
+        "dateTime": "2020-02-25 20:26:22",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "crossReference": [
+      {
+        "dbId": 12000628,
+        "displayName": "Mondo:0004992",
+        "databaseName": "Mondo",
+        "identifier": "0004992",
+        "url": "https://monarchinitiative.org/MONDO:0004992",
+        "className": "DatabaseIdentifier",
+        "schemaClass": "DatabaseIdentifier"
+      }
+    ],
+    "disease": [
+      {
+        "dbId": 1500689,
+        "displayName": "cancer",
+        "databaseName": "DOID",
+        "definition": "A disease of cellular proliferation that is malignant and primary, characterized by uncontrolled cellular proliferation, local cell invasion and metastasis.",
+        "identifier": "162",
+        "name": [
+          "cancer"
+        ],
+        "synonym": [
+          "malignant tumor",
+          "malignant neoplasm",
+          "primary cancer"
+        ],
+        "url": "https://www.ebi.ac.uk/ols/ontologies/doid/terms?obo_id=DOID:162",
+        "className": "Disease",
+        "schemaClass": "Disease"
+      }
+    ],
+    "edited": [
+      9677035
+    ],
+    "eventOf": [
+      {
+        "dbId": 9671555,
+        "displayName": "Signaling by PDGFR in disease",
+        "stId": "R-HSA-9671555",
+        "stIdVersion": "R-HSA-9671555.4",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 4,
+        "name": [
+          "Signaling by PDGFR in disease"
+        ],
+        "releaseDate": "2020-03-17",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "literatureReference": [
+          {
+            "dbId": 9673580,
+            "displayName": "The platelet-derived growth factors (PDGFs) and their receptors (PDGFRs) are major players in oncogenesis, drug resistance, and attractive oncologic targets in cancer",
+            "title": "The platelet-derived growth factors (PDGFs) and their receptors (PDGFRs) are major players in oncogenesis, drug resistance, and attractive oncologic targets in cancer",
+            "journal": "Growth Factors",
+            "pages": "64-71",
+            "pubMedIdentifier": 27170215,
+            "volume": 34,
+            "year": 2016,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/27170215",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9673583,
+            "displayName": "The role of small molecule platelet-derived growth factor receptor (PDGFR) inhibitors in the treatment of neoplastic disorders",
+            "title": "The role of small molecule platelet-derived growth factor receptor (PDGFR) inhibitors in the treatment of neoplastic disorders",
+            "journal": "Pharmacol. Res.",
+            "pages": "65-83",
+            "pubMedIdentifier": 29408302,
+            "volume": 129,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29408302",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9671447,
+            "displayName": "Structural and clinical consequences of activation loop mutations in class III receptor tyrosine kinases",
+            "title": "Structural and clinical consequences of activation loop mutations in class III receptor tyrosine kinases",
+            "journal": "Pharmacol. Ther.",
+            "pages": "123-134",
+            "pubMedIdentifier": 29964125,
+            "volume": 191,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/29964125",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9673534,
+            "displayName": "Integrated genomic analysis identifies clinically relevant subtypes of glioblastoma characterized by abnormalities in PDGFRA, IDH1, EGFR, and NF1",
+            "title": "Integrated genomic analysis identifies clinically relevant subtypes of glioblastoma characterized by abnormalities in PDGFRA, IDH1, EGFR, and NF1",
+            "journal": "Cancer Cell",
+            "pages": "98-110",
+            "pubMedIdentifier": 20129251,
+            "volume": 17,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20129251",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9673557,
+            "displayName": "Platelet-derived growth factor receptors (PDGFRs) fusion genes involvement in hematological malignancies",
+            "title": "Platelet-derived growth factor receptors (PDGFRs) fusion genes involvement in hematological malignancies",
+            "journal": "Crit. Rev. Oncol. Hematol.",
+            "pages": "20-34",
+            "pubMedIdentifier": 28010895,
+            "volume": 109,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28010895",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9673542,
+            "displayName": "PDGF signaling in cells and mice",
+            "title": "PDGF signaling in cells and mice",
+            "journal": "Cytokine Growth Factor Rev.",
+            "pages": "205-13",
+            "pubMedIdentifier": 15207812,
+            "volume": 15,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15207812",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9671911,
+            "displayName": "PDGFRA mutations in gastrointestinal stromal tumors: frequency, spectrum and in vitro sensitivity to imatinib",
+            "title": "PDGFRA mutations in gastrointestinal stromal tumors: frequency, spectrum and in vitro sensitivity to imatinib",
+            "journal": "J. Clin. Oncol.",
+            "pages": "5357-64",
+            "pubMedIdentifier": 15928335,
+            "volume": 23,
+            "year": 2005,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15928335",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9673553,
+            "displayName": "PDGFRA gene rearrangements are frequent genetic events in PDGFRA-amplified glioblastomas",
+            "title": "PDGFRA gene rearrangements are frequent genetic events in PDGFRA-amplified glioblastomas",
+            "journal": "Genes Dev.",
+            "pages": "2205-18",
+            "pubMedIdentifier": 20889717,
+            "volume": 24,
+            "year": 2010,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/20889717",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          {
+            "dbId": 48887,
+            "displayName": "Homo sapiens",
+            "name": [
+              "Homo sapiens",
+              "H. sapiens",
+              "Hs",
+              "human",
+              "man"
+            ],
+            "taxId": "9606",
+            "crossReference": [
+              {
+                "dbId": 72938,
+                "displayName": "NCBI_taxonomy:9606",
+                "databaseName": "NCBI Taxonomy",
+                "identifier": "9606",
+                "url": "http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=9606",
+                "className": "DatabaseIdentifier",
+                "schemaClass": "DatabaseIdentifier"
+              }
+            ],
+            "abbreviation": "HSA",
+            "className": "Species",
+            "schemaClass": "Species"
+          }
+        ],
+        "doi": "10.3180/R-HSA-9671555.1",
+        "hasDiagram": true,
+        "hasEHLD": true,
+        "hasEvent": [
+          9673767
+        ],
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "literatureReference": [
+      9673580,
+      {
+        "dbId": 9673518,
+        "displayName": "Gastrointestinal stromal tumours: origin and molecular oncology",
+        "title": "Gastrointestinal stromal tumours: origin and molecular oncology",
+        "journal": "Nat. Rev. Cancer",
+        "pages": "865-78",
+        "pubMedIdentifier": 22089421,
+        "volume": 11,
+        "year": 2011,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/22089421",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      9673583,
+      {
+        "dbId": 9676091,
+        "displayName": "Constitutive activation of oncogenic PDGFRα-mutant proteins occurring in GIST patients induces receptor mislocalisation and alters PDGFRα signalling characteristics",
+        "title": "Constitutive activation of oncogenic PDGFRα-mutant proteins occurring in GIST patients induces receptor mislocalisation and alters PDGFRα signalling characteristics",
+        "journal": "Cell Commun. Signal",
+        "pages": "21",
+        "pubMedIdentifier": 25880691,
+        "volume": 13,
+        "year": 2015,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/25880691",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      9671447
+    ],
+    "reviewed": [
+      {
+        "dbId": 9676030,
+        "displayName": "Ip, Carman K M, 2020-02-06",
+        "dateTime": "2020-02-06 20:56:18",
+        "className": "InstanceEdit",
+        "schemaClass": "InstanceEdit"
+      }
+    ],
+    "species": [
+      48887
+    ],
+    "summation": [
+      {
+        "dbId": 9673740,
+        "displayName": "PDGFRA is a type III  transmembrane receptor tyrosine kinase...",
+        "text": "PDGFRA is a type III  transmembrane receptor tyrosine kinase. The extracellular domain consists of 5 immunoglobulin (IG) domains that contribute to dimerization and ligand binding. The intracellular region has a juxtamembrane domain that plays a role in autoinhibiting the receptor in the absence of ligand, and a bi-lobed kinase region with an activation loop and the catalytic cleft (reviewed in Klug et al, 2018). Upon ligand binding, PDGFRA undergoes dimerization and transautophosphorylation at at least 11 tyrosine residues in the intracellular domain. These phosphorylated residues are binding sites for downstream effectors of PDGFRA-responsive signaling pathways (reviewed in Klug et al, 2018; Roskoski, 2018). <br>PDGFRA is subject to activating mutations in a number of cancers, including gastrointestinal stromal tumors (GIST), melanoma and haematological cancers (reviewed in Corless et al, 2011; Wang et al, 2016; Roskoski, 2018). The most prevalent mutations in PDGFRA are at residue V561 in the juxtamembrane domain, N659 in the small lobe of the kinase domain and D842 in the activation loop of the kinase domain. PDGFRA is also subject to short deletions in the activation loop segment (reviewed in Roskoski, 2018). Acitvated forms of the protein may signal from the plasma membrane, similar to the wild type receptor, however there is also evidence that some mutants, notably D842V and V561D localize primarily to the Golgi membrane (Bahlawane et al, 2014). Activated PDGFRA mutants signal constitutively in the absence of ligand (reviewed in Roskoski, 2018; Wang et al, 2016; Klug et al, 2018).",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "hasDiagram": true,
+    "hasEHLD": false,
+    "hasEvent": [
+      {
+        "dbId": 9672168,
+        "displayName": "Ligand-independent dimerization of PDGFR mutants",
+        "stId": "R-HSA-9672168",
+        "stIdVersion": "R-HSA-9672168.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Ligand-independent dimerization of PDGFR mutants"
+        ],
+        "releaseDate": "2020-03-17",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "eventOf": [
+          9673767
+        ],
+        "literatureReference": [
+          9673583,
+          9671447,
+          9671911,
+          {
+            "dbId": 9671898,
+            "displayName": "PDGFRA activating mutations in gastrointestinal stromal tumors",
+            "title": "PDGFRA activating mutations in gastrointestinal stromal tumors",
+            "journal": "Science",
+            "pages": "708-10",
+            "pubMedIdentifier": 12522257,
+            "volume": 299,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12522257",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9673515,
+            "displayName": "Gain-of-function mutations of platelet-derived growth factor receptor alpha gene in gastrointestinal stromal tumors",
+            "title": "Gain-of-function mutations of platelet-derived growth factor receptor alpha gene in gastrointestinal stromal tumors",
+            "journal": "Gastroenterology",
+            "pages": "660-7",
+            "pubMedIdentifier": 12949711,
+            "volume": 125,
+            "year": 2003,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/12949711",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9671907,
+            "displayName": "PDGFRA alterations in cancer: characterization of a gain-of-function V536E transmembrane mutant as well as loss-of-function and passenger mutations",
+            "title": "PDGFRA alterations in cancer: characterization of a gain-of-function V536E transmembrane mutant as well as loss-of-function and passenger mutations",
+            "journal": "Oncogene",
+            "pages": "2568-76",
+            "pubMedIdentifier": 23752188,
+            "volume": 33,
+            "year": 2014,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23752188",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9671886,
+            "displayName": "Neomorphic PDGFRA extracellular domain driver mutations are resistant to PDGFRA targeted therapies",
+            "title": "Neomorphic PDGFRA extracellular domain driver mutations are resistant to PDGFRA targeted therapies",
+            "journal": "Nat Commun",
+            "pages": "4583",
+            "pubMedIdentifier": 30389923,
+            "volume": 9,
+            "year": 2018,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/30389923",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          {
+            "dbId": 9676100,
+            "displayName": "GEIS guidelines for gastrointestinal sarcomas (GIST)",
+            "title": "GEIS guidelines for gastrointestinal sarcomas (GIST)",
+            "journal": "Cancer Treat. Rev.",
+            "pages": "107-119",
+            "pubMedIdentifier": 28351781,
+            "volume": 55,
+            "year": 2017,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/28351781",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "isChimeric": false,
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9672175,
+        "displayName": "Autophosphorylation of PDGFR mutant dimers",
+        "stId": "R-HSA-9672175",
+        "stIdVersion": "R-HSA-9672175.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Autophosphorylation of PDGFR mutant dimers"
+        ],
+        "releaseDate": "2020-03-17",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "eventOf": [
+          9673767
+        ],
+        "literatureReference": [
+          9673583,
+          9671447,
+          9671911,
+          9671898,
+          9673515,
+          9671907
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9672164,
+        "displayName": "GRB2:SOS1 complex binds to mutant PDGFR receptor",
+        "stId": "R-HSA-9672164",
+        "stIdVersion": "R-HSA-9672164.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "GRB2:SOS1 complex binds to mutant PDGFR receptor"
+        ],
+        "releaseDate": "2020-03-17",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "eventOf": [
+          9673767
+        ],
+        "literatureReference": [
+          9673518,
+          9673583,
+          9671911,
+          {
+            "dbId": 9673503,
+            "displayName": "Different inhibitory effect of imatinib on phosphorylation of mitogen-activated protein kinase and Akt and on proliferation in cells expressing different types of mutant platelet-derived growth factor receptor-alpha",
+            "title": "Different inhibitory effect of imatinib on phosphorylation of mitogen-activated protein kinase and Akt and on proliferation in cells expressing different types of mutant platelet-derived growth factor receptor-alpha",
+            "journal": "Int. J. Cancer",
+            "pages": "317-21",
+            "pubMedIdentifier": 15221957,
+            "volume": 111,
+            "year": 2004,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/15221957",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          },
+          9671898,
+          9671907,
+          {
+            "dbId": 9676115,
+            "displayName": "Phosphorylation of tyrosine 720 in the platelet-derived growth factor alpha receptor is required for binding of Grb2 and SHP-2 but not for activation of Ras or cell proliferation",
+            "title": "Phosphorylation of tyrosine 720 in the platelet-derived growth factor alpha receptor is required for binding of Grb2 and SHP-2 but not for activation of Ras or cell proliferation",
+            "journal": "Mol. Cell. Biol.",
+            "pages": "6926-36",
+            "pubMedIdentifier": 8943348,
+            "volume": 16,
+            "year": 1996,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/8943348",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9672170,
+        "displayName": "SOS-mediated nucleotide exchange of RAS downstream of mutant PDGFR receptors",
+        "stId": "R-HSA-9672170",
+        "stIdVersion": "R-HSA-9672170.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "SOS-mediated nucleotide exchange of RAS downstream of mutant PDGFR receptors"
+        ],
+        "releaseDate": "2020-03-17",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "eventOf": [
+          9673767
+        ],
+        "literatureReference": [
+          9673518,
+          9673583,
+          9671911,
+          9673503,
+          9671898,
+          9671907
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9672172,
+        "displayName": "PI3-kinase binds to mutant PDGFR receptor",
+        "stId": "R-HSA-9672172",
+        "stIdVersion": "R-HSA-9672172.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "PI3-kinase binds to mutant PDGFR receptor"
+        ],
+        "releaseDate": "2020-03-17",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "eventOf": [
+          9673767
+        ],
+        "literatureReference": [
+          9673518,
+          9673583,
+          9673503,
+          9671898
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9672177,
+        "displayName": "PI3K catalyses the phosphorylation of PIP2 to PIP3 downstream of mutant PDGFR",
+        "stId": "R-HSA-9672177",
+        "stIdVersion": "R-HSA-9672177.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "PI3K catalyses the phosphorylation of PIP2 to PIP3 downstream of mutant PDGFR"
+        ],
+        "releaseDate": "2020-03-17",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628,
+          {
+            "dbId": 12686431,
+            "displayName": "RHEA:21292",
+            "databaseName": "RHEA",
+            "identifier": "21292",
+            "url": "https://www.rhea-db.org/rhea/21292",
+            "className": "DatabaseIdentifier",
+            "schemaClass": "DatabaseIdentifier"
+          }
+        ],
+        "eventOf": [
+          9673767
+        ],
+        "literatureReference": [
+          9673518,
+          9676091,
+          9673503,
+          9671898,
+          {
+            "dbId": 9673539,
+            "displayName": "Novel oncogenic PDGFRA mutations in pediatric high-grade gliomas",
+            "title": "Novel oncogenic PDGFRA mutations in pediatric high-grade gliomas",
+            "journal": "Cancer Res.",
+            "pages": "6219-29",
+            "pubMedIdentifier": 23970477,
+            "volume": 73,
+            "year": 2013,
+            "url": "http://www.ncbi.nlm.nih.gov/pubmed/23970477",
+            "className": "LiteratureReference",
+            "schemaClass": "LiteratureReference"
+          }
+        ],
+        "species": [
+          48887
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 9672176,
+        "displayName": "STAT binds to the mutant PDGFRA receptor",
+        "stId": "R-HSA-9672176",
+        "stIdVersion": "R-HSA-9672176.2",
+        "isInDisease": true,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "STAT binds to the mutant PDGFRA receptor"
+        ],
+        "releaseDate": "2020-03-17",
+        "speciesName": "Homo sapiens",
+        "crossReference": [
+          12000628
+        ],
+        "eventOf": [
+          9673767
+        ],
+        "literatureReference": [
+          9673580,
+          9673518,
+          9671447,
+          9671898,
+          9671907
+        ],
+        "species": [
+          48887
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "normalPathway": {
+      "dbId": 186797,
+      "displayName": "Signaling by PDGF",
+      "stId": "R-HSA-186797",
+      "stIdVersion": "R-HSA-186797.6",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 3,
+      "name": [
+        "Signaling by PDGF"
+      ],
+      "releaseDate": "2009-04-01",
+      "speciesName": "Homo sapiens",
+      "crossReference": [
+        {
+          "dbId": 12838778,
+          "displayName": "BioModels Database:BIOMD0000000288",
+          "databaseName": "BioModels Database",
+          "identifier": "BIOMD0000000288",
+          "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000288",
+          "className": "DatabaseIdentifier",
+          "schemaClass": "DatabaseIdentifier"
+        }
+      ],
+      "literatureReference": [
+        {
+          "dbId": 380726,
+          "displayName": "The PDGF family: four gene products form five dimeric isoforms",
+          "title": "The PDGF family: four gene products form five dimeric isoforms",
+          "journal": "Cytokine Growth Factor Rev",
+          "pages": "197-204",
+          "pubMedIdentifier": 15207811,
+          "volume": 15,
+          "year": 2004,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/15207811",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 380735,
+          "displayName": "Signal transduction via platelet-derived growth factor receptors",
+          "title": "Signal transduction via platelet-derived growth factor receptors",
+          "journal": "Biochim Biophys Acta",
+          "pages": "F79-113",
+          "pubMedIdentifier": 9739761,
+          "volume": 1378,
+          "year": 1998,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/9739761",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        },
+        {
+          "dbId": 380730,
+          "displayName": "Mechanism of action and in vivo role of platelet-derived growth factor",
+          "title": "Mechanism of action and in vivo role of platelet-derived growth factor",
+          "journal": "Physiol Rev",
+          "pages": "1283-316",
+          "pubMedIdentifier": 10508235,
+          "volume": 79,
+          "year": 1999,
+          "url": "http://www.ncbi.nlm.nih.gov/pubmed/10508235",
+          "className": "LiteratureReference",
+          "schemaClass": "LiteratureReference"
+        }
+      ],
+      "species": [
+        48887
+      ],
+      "doi": "10.3180/REACT_16888.1",
+      "hasDiagram": true,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2022-04-07",
+      "diseasePathways": [
+        9673767
+      ],
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  },
+  "contained_events": [
+    {
+      "dbId": 9672177,
+      "displayName": "PI3K catalyses the phosphorylation of PIP2 to PIP3 downstream of mutant PDGFR",
+      "stId": "R-HSA-9672177",
+      "stIdVersion": "R-HSA-9672177.2",
+      "isInDisease": true,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "PI3K catalyses the phosphorylation of PIP2 to PIP3 downstream of mutant PDGFR"
+      ],
+      "releaseDate": "2020-03-17",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 9673767,
+          "displayName": "Signaling by PDGFRA transmembrane, juxtamembrane and kinase domain mutants",
+          "stId": "R-HSA-9673767",
+          "stIdVersion": "R-HSA-9673767.2",
+          "isInDisease": true,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "Signaling by PDGFRA transmembrane, juxtamembrane and kinase domain mutants"
+          ],
+          "releaseDate": "2020-03-17",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": true,
+          "hasEHLD": false,
+          "hasEvent": [
+            {
+              "dbId": 9672168,
+              "displayName": "Ligand-independent dimerization of PDGFR mutants",
+              "stId": "R-HSA-9672168",
+              "stIdVersion": "R-HSA-9672168.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Ligand-independent dimerization of PDGFR mutants"
+              ],
+              "releaseDate": "2020-03-17",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9673767
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9672175,
+              "displayName": "Autophosphorylation of PDGFR mutant dimers",
+              "stId": "R-HSA-9672175",
+              "stIdVersion": "R-HSA-9672175.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Autophosphorylation of PDGFR mutant dimers"
+              ],
+              "releaseDate": "2020-03-17",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9673767
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9672164,
+              "displayName": "GRB2:SOS1 complex binds to mutant PDGFR receptor",
+              "stId": "R-HSA-9672164",
+              "stIdVersion": "R-HSA-9672164.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "GRB2:SOS1 complex binds to mutant PDGFR receptor"
+              ],
+              "releaseDate": "2020-03-17",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9673767
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9672170,
+              "displayName": "SOS-mediated nucleotide exchange of RAS downstream of mutant PDGFR receptors",
+              "stId": "R-HSA-9672170",
+              "stIdVersion": "R-HSA-9672170.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "SOS-mediated nucleotide exchange of RAS downstream of mutant PDGFR receptors"
+              ],
+              "releaseDate": "2020-03-17",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9673767
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9672172,
+              "displayName": "PI3-kinase binds to mutant PDGFR receptor",
+              "stId": "R-HSA-9672172",
+              "stIdVersion": "R-HSA-9672172.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "PI3-kinase binds to mutant PDGFR receptor"
+              ],
+              "releaseDate": "2020-03-17",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9673767
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            9672177,
+            {
+              "dbId": 9672176,
+              "displayName": "STAT binds to the mutant PDGFRA receptor",
+              "stId": "R-HSA-9672176",
+              "stIdVersion": "R-HSA-9672176.2",
+              "isInDisease": true,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "STAT binds to the mutant PDGFRA receptor"
+              ],
+              "releaseDate": "2020-03-17",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9673767
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    9672176,
+    9672164,
+    9672170,
+    9672168,
+    9672175,
+    9672172
+  ]
+}

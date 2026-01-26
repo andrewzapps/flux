@@ -963,5 +963,112 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 9920673,
+      "displayName": "CDK5 phosphorylates PER2 on serine-396",
+      "stId": "R-HSA-9920673",
+      "stIdVersion": "R-HSA-9920673.1",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "CDK5 phosphorylates PER2 on serine-396"
+      ],
+      "releaseDate": "2025-03-26",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 9931530,
+          "displayName": "Phosphorylation and nuclear translocation of the CRY:PER:kinase complex",
+          "stId": "R-HSA-9931530",
+          "stIdVersion": "R-HSA-9931530.2",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "Phosphorylation and nuclear translocation of the CRY:PER:kinase complex"
+          ],
+          "releaseDate": "2025-03-26",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": true,
+          "hasEHLD": false,
+          "hasEvent": [
+            9920673,
+            {
+              "dbId": 9909392,
+              "displayName": "Formation of CRY:PER:Kinase complex",
+              "stId": "R-HSA-9909392",
+              "stIdVersion": "R-HSA-9909392.1",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "Formation of CRY:PER:Kinase complex"
+              ],
+              "releaseDate": "2025-03-26",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9931530
+              ],
+              "isChimeric": false,
+              "category": "uncertain",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 9909369,
+              "displayName": "CSNK1E,CSNK1D phosphorylate CRY and PER proteins",
+              "stId": "R-HSA-9909369",
+              "stIdVersion": "R-HSA-9909369.1",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "CSNK1E,CSNK1D phosphorylate CRY and PER proteins"
+              ],
+              "releaseDate": "2025-03-26",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9931530
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 9909565,
+              "displayName": "p-S-CRY:p-S-PER:CSNK1D,E complex translocates from the cytosol to the nucleus",
+              "stId": "R-HSA-9909565",
+              "stIdVersion": "R-HSA-9909565.1",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "p-S-CRY:p-S-PER:CSNK1D,E complex translocates from the cytosol to the nucleus"
+              ],
+              "releaseDate": "2025-03-26",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                9931530
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    9909392,
+    9909565,
+    9909369
+  ]
 }

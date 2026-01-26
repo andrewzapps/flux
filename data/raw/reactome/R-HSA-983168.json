@@ -1411,5 +1411,224 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 983150,
+      "displayName": "Proteasomal cleavage of substrate",
+      "stId": "R-HSA-983150",
+      "stIdVersion": "R-HSA-983150.3",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Proteasomal cleavage of substrate"
+      ],
+      "releaseDate": "2011-06-14",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 983168,
+          "displayName": "Antigen processing: Ubiquitination & Proteasome degradation",
+          "stId": "R-HSA-983168",
+          "stIdVersion": "R-HSA-983168.4",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "Antigen processing: Ubiquitination & Proteasome degradation"
+          ],
+          "releaseDate": "2011-06-14",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2017-04-20",
+          "hasEvent": [
+            {
+              "dbId": 983153,
+              "displayName": "E1 mediated ubiquitin activation",
+              "stId": "R-HSA-983153",
+              "stIdVersion": "R-HSA-983153.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "E1 mediated ubiquitin activation"
+              ],
+              "releaseDate": "2011-06-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                983168
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 983152,
+              "displayName": "Transfer of ubiquitin from E1 to E2",
+              "stId": "R-HSA-983152",
+              "stIdVersion": "R-HSA-983152.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Transfer of ubiquitin from E1 to E2"
+              ],
+              "releaseDate": "2011-06-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                983168
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 983157,
+              "displayName": "Interaction of E3 with substrate and E2-Ub complex",
+              "stId": "R-HSA-983157",
+              "stIdVersion": "R-HSA-983157.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Interaction of E3 with substrate and E2-Ub complex"
+              ],
+              "releaseDate": "2011-06-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                983168
+              ],
+              "isChimeric": false,
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 983140,
+              "displayName": "Transfer of Ub from E2 to substrate and release of E2",
+              "stId": "R-HSA-983140",
+              "stIdVersion": "R-HSA-983140.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Transfer of Ub from E2 to substrate and release of E2"
+              ],
+              "releaseDate": "2011-06-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                983168
+              ],
+              "isChimeric": false,
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 983156,
+              "displayName": "Polyubiquitination of substrate",
+              "stId": "R-HSA-983156",
+              "stIdVersion": "R-HSA-983156.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Polyubiquitination of substrate"
+              ],
+              "releaseDate": "2011-06-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                983168
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 983147,
+              "displayName": "Release of E3 from polyubiquitinated substrate",
+              "stId": "R-HSA-983147",
+              "stIdVersion": "R-HSA-983147.2",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Release of E3 from polyubiquitinated substrate"
+              ],
+              "releaseDate": "2011-06-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                983168
+              ],
+              "isChimeric": false,
+              "category": "dissociation",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            983150,
+            {
+              "dbId": 983162,
+              "displayName": "Trimming of N-ter extended precursor fragments by cytosolic aminopeptidases",
+              "stId": "R-HSA-983162",
+              "stIdVersion": "R-HSA-983162.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "Trimming of N-ter extended precursor fragments by cytosolic aminopeptidases"
+              ],
+              "releaseDate": "2011-06-14",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                983168
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            },
+            {
+              "dbId": 8940641,
+              "displayName": "THOP1 cleaves oligopeptide fragment (8-16aa)",
+              "stId": "R-HSA-8940641",
+              "stIdVersion": "R-HSA-8940641.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "THOP1 cleaves oligopeptide fragment (8-16aa)"
+              ],
+              "releaseDate": "2017-03-27",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                983168
+              ],
+              "isChimeric": false,
+              "category": "omitted",
+              "className": "Reaction",
+              "schemaClass": "BlackBoxEvent"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "omitted",
+      "className": "Reaction",
+      "schemaClass": "BlackBoxEvent"
+    },
+    983147,
+    983162,
+    8940641,
+    983157,
+    983140,
+    983156,
+    983153,
+    983152
+  ]
 }

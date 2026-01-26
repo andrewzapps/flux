@@ -896,5 +896,140 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 113507,
+      "displayName": "E2F-enabled inhibition of pre-replication complex formation",
+      "stId": "R-HSA-113507",
+      "stIdVersion": "R-HSA-113507.5",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 2,
+      "name": [
+        "E2F-enabled inhibition of pre-replication complex formation"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 113510,
+          "displayName": "E2F mediated regulation of DNA replication",
+          "stId": "R-HSA-113510",
+          "stIdVersion": "R-HSA-113510.5",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 3,
+          "name": [
+            "E2F mediated regulation of DNA replication"
+          ],
+          "releaseDate": "2004-07-06",
+          "speciesName": "Homo sapiens",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2020-06-17",
+          "hasEvent": [
+            {
+              "dbId": 113501,
+              "displayName": "Inhibition of replication initiation of damaged DNA by RB1/E2F1",
+              "stId": "R-HSA-113501",
+              "stIdVersion": "R-HSA-113501.5",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 2,
+              "name": [
+                "Inhibition of replication initiation of damaged DNA by RB1/E2F1"
+              ],
+              "releaseDate": "2004-07-06",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                113510
+              ],
+              "hasDiagram": false,
+              "hasEHLD": false,
+              "lastUpdatedDate": "2020-06-17",
+              "schemaClass": "Pathway",
+              "className": "Pathway"
+            },
+            113507
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "hasDiagram": false,
+      "hasEHLD": false,
+      "lastUpdatedDate": "2017-04-20",
+      "schemaClass": "Pathway",
+      "className": "Pathway"
+    },
+    {
+      "dbId": 113638,
+      "displayName": "Association of Cyclin B/Cdk1 with replicative origin inhibits pre-RC formation",
+      "stId": "R-HSA-113638",
+      "stIdVersion": "R-HSA-113638.4",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Association of Cyclin B/Cdk1 with replicative origin inhibits pre-RC formation"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    113501,
+    {
+      "dbId": 113504,
+      "displayName": "Detection of damage during initiation of DNA synthesis in S-phase",
+      "stId": "R-HSA-113504",
+      "stIdVersion": "R-HSA-113504.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "Detection of damage during initiation of DNA synthesis in S-phase"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "dissociation",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 113643,
+      "displayName": "Replication initiation regulation by Rb1/E2F1",
+      "stId": "R-HSA-113643",
+      "stIdVersion": "R-HSA-113643.3",
+      "isInDisease": false,
+      "isInferred": true,
+      "maxDepth": 1,
+      "name": [
+        "Replication initiation regulation by Rb1/E2F1"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "binding",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    {
+      "dbId": 113503,
+      "displayName": "PP2A mediated localization of RB1 protein in chromatin",
+      "stId": "R-HSA-113503",
+      "stIdVersion": "R-HSA-113503.7",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "PP2A mediated localization of RB1 protein in chromatin"
+      ],
+      "releaseDate": "2004-07-06",
+      "speciesName": "Homo sapiens",
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    }
+  ]
 }

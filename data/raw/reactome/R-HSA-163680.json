@@ -906,5 +906,112 @@
     "schemaClass": "Pathway",
     "className": "Pathway"
   },
-  "contained_events": null
+  "contained_events": [
+    {
+      "dbId": 8848663,
+      "displayName": "ADIPOQ trimer binds ADIPOR dimers",
+      "stId": "R-HSA-8848663",
+      "stIdVersion": "R-HSA-8848663.4",
+      "isInDisease": false,
+      "isInferred": false,
+      "maxDepth": 1,
+      "name": [
+        "ADIPOQ trimer binds ADIPOR dimers"
+      ],
+      "releaseDate": "2016-06-15",
+      "speciesName": "Homo sapiens",
+      "eventOf": [
+        {
+          "dbId": 163680,
+          "displayName": "AMPK inhibits chREBP transcriptional activation activity",
+          "stId": "R-HSA-163680",
+          "stIdVersion": "R-HSA-163680.7",
+          "isInDisease": false,
+          "isInferred": false,
+          "maxDepth": 2,
+          "name": [
+            "AMPK inhibits chREBP transcriptional activation activity"
+          ],
+          "releaseDate": "2005-04-11",
+          "speciesName": "Homo sapiens",
+          "doi": "10.3180/R-HSA-163680.6",
+          "hasDiagram": false,
+          "hasEHLD": false,
+          "lastUpdatedDate": "2023-03-29",
+          "hasEvent": [
+            8848663,
+            {
+              "dbId": 163664,
+              "displayName": "AMP binds to gamma subunit of AMP kinase heterotrimer",
+              "stId": "R-HSA-163664",
+              "stIdVersion": "R-HSA-163664.3",
+              "isInDisease": false,
+              "isInferred": false,
+              "maxDepth": 1,
+              "name": [
+                "AMP binds to gamma subunit of AMP kinase heterotrimer"
+              ],
+              "releaseDate": "2005-09-26",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                163680
+              ],
+              "category": "binding",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 164151,
+              "displayName": "LKB1 phosphorylates the alpha subunit of AMPK heterotrimer",
+              "stId": "R-HSA-164151",
+              "stIdVersion": "R-HSA-164151.4",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "LKB1 phosphorylates the alpha subunit of AMPK heterotrimer"
+              ],
+              "releaseDate": "2005-04-11",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                163680
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            },
+            {
+              "dbId": 163691,
+              "displayName": "Phosphorylation of ChREBP at Serine 556 by AMPK",
+              "stId": "R-HSA-163691",
+              "stIdVersion": "R-HSA-163691.6",
+              "isInDisease": false,
+              "isInferred": true,
+              "maxDepth": 1,
+              "name": [
+                "Phosphorylation of ChREBP at Serine 556 by AMPK"
+              ],
+              "releaseDate": "2005-04-11",
+              "speciesName": "Homo sapiens",
+              "eventOf": [
+                163680
+              ],
+              "category": "transition",
+              "className": "Reaction",
+              "schemaClass": "Reaction"
+            }
+          ],
+          "schemaClass": "Pathway",
+          "className": "Pathway"
+        }
+      ],
+      "isChimeric": false,
+      "category": "transition",
+      "className": "Reaction",
+      "schemaClass": "Reaction"
+    },
+    163664,
+    164151,
+    163691
+  ]
 }
