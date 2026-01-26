@@ -1,0 +1,145 @@
+import json
+from pathlib import Path
+from typing import Dict, List, Optional
+from langchain_experimental.text_splitter import SemanticChunker
+from langchain_ollama import OllamaEmbeddings
+
+
+def normalize_reactome_pathway(raw_data: Dict, chunker=None) -> Optional[Dict]:
+    pathway_id = raw_data.get("pathway_id")
+    details = raw_data.get("details", {})
+    contained_events = raw_data.get("contained_events", [])
+    
+    if not pathway_id or not details:
+        return None
+    
+    display_name = details.get("displayName", "")
+    species = details.get("speciesName", "")
+    
+    summary = details.get("summation", [])
+    description = ""
+    if summary:
+        description = summary[0].get("text", "") if isinstance(summary, list) else str(summary)
+    
+    full_content = f"{display_name}\n\n{description}".strip()
+    
+    document = {
+        "document_type": "pathway",
+        "source": "reactome",
+        "external_id": pathway_id,
+        "title": display_name,
+        "content": full_content,
+        "metadata": {
+            "species": species,
+            "stId": details.get("stId", ""),
+            "isInDisease": details.get("isInDisease", False),
+            "hasDiagram": details.get("hasDiagram", False),
+            "hasEHLD": details.get("hasEHLD", False),
+            "releaseDate": details.get("releaseDate", ""),
+            "releaseVersion": details.get("releaseVersion", ""),
+            "contained_events_count": len(contained_events) if isinstance(contained_events, list) else 0,
+            "contained_events": contained_events if isinstance(contained_events, list) else [],
+            "compartment": details.get("compartment", []),
+            "disease": details.get("disease", [])
+        }
+    }
+    
+    return document
+
+
+def create_chunks_from_document(document: Dict, chunker) -> List[Dict]:
+    content = document.get("content", "")
+    if not content:
+        return []
+    
+    text_chunks = chunker.create_documents([content])
+    
+    chunks = []
+    for idx, chunk in enumerate(text_chunks):
+        chunk_dict = {
+            "document_id": None,
+            "chunk_index": idx,
+            "content": chunk.page_content,
+            "embedding": None,
+            "metadata": {
+                "source": document.get("source"),
+                "external_id": document.get("external_id"),
+                "pathway_name": document.get("title")
+            }
+        }
+        chunks.append(chunk_dict)
+    
+    return chunks
+
+
+def normalize_pathways_from_files(
+    raw_dir: Path,
+    output_file: Path,
+    chunks_output_file: Optional[Path] = None,
+    use_semantic_chunking: bool = True
+) -> tuple[List[Dict], List[Dict]]:
+    documents = []
+    all_chunks = []
+    
+    output_file.parent.mkdir(parents=True, exist_ok=True)
+    
+    if output_file.exists():
+        output_file.unlink()
+    
+    if chunks_output_file:
+        chunks_output_file.parent.mkdir(parents=True, exist_ok=True)
+        if chunks_output_file.exists():
+            chunks_output_file.unlink()
+    
+    chunker = None
+    if use_semantic_chunking:
+        embeddings = OllamaEmbeddings(model="nomic-embed-text")
+        chunker = SemanticChunker(
+            embeddings=embeddings,
+            breakpoint_threshold_type="percentile",
+            breakpoint_threshold_amount=75
+        )
+    
+    json_files = sorted(raw_dir.glob("*.json"))
+    total_files = len(json_files)
+    
+    for idx, json_file in enumerate(json_files, 1):
+        with open(json_file, 'r', encoding='utf-8') as f:
+            raw_data = json.load(f)
+        
+        document = normalize_reactome_pathway(raw_data)
+        if document:
+            documents.append(document)
+            
+            with open(output_file, 'a', encoding='utf-8') as out:
+                out.write(json.dumps(document) + '\n')
+            
+            if use_semantic_chunking and chunker:
+                pathway_id = document.get("external_id", "unknown")
+                print(f"  [{idx}/{total_files}] Chunking {pathway_id}...", end='\r', flush=True)
+                chunks = create_chunks_from_document(document, chunker)
+                if chunks:
+                    all_chunks.extend(chunks)
+                    
+                    if chunks_output_file:
+                        with open(chunks_output_file, 'a', encoding='utf-8') as out:
+                            for chunk in chunks:
+                                out.write(json.dumps(chunk) + '\n')
+    
+    if use_semantic_chunking and chunker:
+        print()
+    
+    return documents, all_chunks
+
+
+if __name__ == "__main__":
+    raw_dir = Path("data/raw/reactome")
+    output_file = Path("data/processed/documents.jsonl")
+    chunks_file = Path("data/processed/chunks.jsonl")
+    
+    documents, chunks = normalize_pathways_from_files(
+        raw_dir,
+        output_file,
+        chunks_output_file=chunks_file,
+        use_semantic_chunking=True
+    )
