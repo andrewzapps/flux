@@ -11,4 +11,4 @@ echo "  DB_BACKEND=$DB_BACKEND"
 echo "  EMBEDDINGS_BACKEND=$EMBEDDINGS_BACKEND"
 echo ""
 
-python -m data.ingest.ingest_reactome "$@"
+python -m data.ingest.reactome.ingest "$@"
