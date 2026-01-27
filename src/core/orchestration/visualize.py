@@ -6,9 +6,12 @@ def visualize_graph(graph, output_path: Optional[str] = None, display_inline: bo
     image_data = graph_data.draw_mermaid_png()
     
     if display_inline:
-        from IPython.display import Image, display
-        display(Image(image_data))
-        return
+        try:
+            from IPython.display import Image, display  # type: ignore[import-untyped]
+            display(Image(image_data))
+            return
+        except ImportError:
+            pass
     
     path = output_path or "graph.png"
     with open(path, "wb") as f:
