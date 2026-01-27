@@ -1,47 +1,177 @@
 # Misky
 
-a knowledge ingestion and retrieval system for biological pathways, designed to ingest Reactome pathways into a PostgreSQL database with redis caching for fast queries
+A corrective RAG agent for biological pathway Q&A, powered by LangGraph.
 
--adaptive rag
--corrective rag
--local persistant memory
--multiagent
+![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)
+![License](https://img.shields.io/badge/license-MIT-green.svg)
 
--note sources are limited for retrieval because semantically embedding each sentence locally takes up a lot of compute and time
+---
 
+## Overview
 
- Project Structure
+Misky is a Retrieval-Augmented Generation (RAG) system designed for answering questions about biological pathways. It ingests data from Reactome, KEGG, and OpenAlex into a hybrid retrieval system combining PostgreSQL vector search with Neo4j knowledge graphs with redis caching for faster queries.
+
+### Key Features
+
+- **Corrective RAG** — Judges retrieval quality and re-retrieves if needed
+- **Hybrid Search** — Combines dense vectors, BM25 keywords, and cross-encoder reranking
+- **Knowledge Graph** — Neo4j integration for pathway relationships
+- **Semantic Caching** — Redis-backed caching for embeddings and answers
+- **Structured Output** — JSON responses with citations and confidence scores
+
+---
+
+## Architecture
+
+![RAG Pipeline](graph.png)
+
+The pipeline follows a corrective RAG pattern:
+
+1. **Query Enhancement** — Compresses or expands queries based on complexity
+2. **Parallel Retrieval** — Searches both PostgreSQL (documents) and Neo4j (pathways)
+3. **Quality Judge** — LLM evaluates if retrieved documents answer the question
+4. **Re-retrieval Loop** — Generates subqueries and re-searches if quality is poor
+5. **Answer Generation** — Synthesizes final answer with citations
+
+---
+
+## Quick Start
+
+### Prerequisites
+
+- Python 3.10+
+- Docker (for PostgreSQL, Redis, Neo4j)
+- OpenAI API key
+
+### Setup
+
+```bash
+# Clone and setup
+git clone https://github.com/andrewzapps/misky.git
+cd misky
+python -m venv venv
+source venv/bin/activate
+pip install -e .
+
+# Configure environment
+cp config/env.example .env
+# Edit .env and add your MCP_OPENAI_API_KEY
+
+# Start services
+docker compose -f config/docker-compose.mcp.yml up -d
+
+# Run the agent
+python scripts/ask_question.py
+```
+
+### Example
+
+```
+Q: How does the PI3K-AKT pathway regulate cell survival?
+
+============================================================
+ANSWER
+============================================================
+
+The PI3K-AKT signaling pathway regulates cell survival through 
+multiple mechanisms:
+
+- AKT phosphorylates and inactivates pro-apoptotic proteins (BAD, BAX)
+- Activates NF-κB which promotes survival gene expression
+- Inhibits FOXO transcription factors that drive apoptosis
+- Promotes cell cycle progression via cyclin D1
+
+----------------------------------------
+Citations:
+  [D1] reactome
+  [D3] reactome
+
+[85% confidence | good | 3.2s]
+```
+
+---
+
+## Project Structure
 
 ```
 misky/
+├── src/core/
+│   ├── orchestration/     # LangGraph pipeline
+│   │   ├── graph.py       # Main workflow
+│   │   ├── nodes.py       # Pipeline steps
+│   │   ├── edges.py       # Conditional routing
+│   │   └── state.py       # State management
+│   ├── retrieval/         # Search components
+│   │   ├── search/        # Hybrid retriever + reranker
+│   │   └── query_ingestion/  # Query preprocessing
+│   ├── generation/        # Answer synthesis
+│   ├── crag/              # Judge + subquery generation
+│   ├── providers/         # DB/LLM clients
+│   └── cache/             # Redis caching
 ├── data/
-│   ├── pathways/          # Source pathway files
-│   ├── raw/               # Raw API responses (JSON)
-│   └── processed/         # Normalized documents and chunks (JSONL)
-├── db/
-│   └── init.sql           # Database schema initialization
-├── src/
-│   └── ingest/            # Ingestion pipeline modules
-│       ├── ingest_reactome.py      # Main orchestration script
-│       ├── reactome_parser.py      # Parses pathway files
-│       ├── pathway_selector.py     # Selects important pathways
-│       ├── reactome_api.py          # Reactome API client
-│       ├── document_normalizer.py  # Normalizes and chunks documents
-│       ├── db_loader.py             # Loads documents to DB
-│       ├── chunk_loader.py          # Loads chunks with embeddings
-│       └── keywords.json            # Priority keywords for selection
-├── docker-compose.yml     # PostgreSQL with pgvector
-├── requirements.txt       # Python dependencies
-└── README.md              # This file
+│   ├── ingest/            # Data ingestion pipelines
+│   └── processed/         # Chunked documents
+├── scripts/
+│   ├── ask_question.py    # Interactive CLI
+│   └── visualize_graph.py # Generate pipeline diagram
+└── config/
+    └── docker-compose.mcp.yml
 ```
 
-## Performance Notes
+---
 
+## Caching with Redis
 
+Misky uses Redis for multi-layer semantic caching to reduce latency and API costs:
+
+| Cache Layer | TTL | Purpose |
+|-------------|-----|---------|
+| **Embeddings** | 7 days | Query vectors are expensive to compute |
+| **Retrieval** | 1 hour | Document rankings for similar queries |
+| **Rerank Scores** | 1 hour | Cross-encoder results |
+| **Semantic Answers** | 30 days | Full answers for semantically similar questions |
+
+The semantic answer cache uses cosine similarity (threshold 0.95) to match new queries against cached answers, so slight rephrasing still hits the cache.
+
+```python
+# Cache is automatic, but can be disabled per-query
+from core.cache import RAGCache
+cache = RAGCache()
+cache.get_semantic_answer(query_embedding)  # Returns cached answer if similar query exists
+```
+
+---
+
+## Data Sources
+
+| Source | Type | Content |
+|--------|------|---------|
+| [Reactome](https://reactome.org/) | Pathways | Biological pathway descriptions and relationships |
+| [KEGG](https://www.kegg.jp/) | Pathways | Metabolic and signaling pathway data |
+| [OpenAlex](https://openalex.org/) | Papers | Academic literature abstracts |
+
+---
+
+## Configuration
+
+Key environment variables in `.env`:
+
+```bash
+# Required
+MCP_OPENAI_API_KEY=sk-proj-...
+
+# Models (defaults shown)
+MCP_CHAT_MODEL=gpt-4o-mini
+MCP_EMBEDDING_MODEL=text-embedding-3-small
+
+# Services
+POSTGRES_HOST=localhost
+REDIS_HOST=localhost
+NEO4J_URI=bolt://localhost:7687
+```
+
+---
 
 ## License
 
-
-## Contributing
-
-
+MIT
