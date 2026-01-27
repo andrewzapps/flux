@@ -36,6 +36,8 @@ class RetrievedChunk:
 
 
 class HybridRetrieverReranker:
+    _cross_encoder_cache = {}
+    
     def __init__(
         self,
         documents: List[Dict],
@@ -74,7 +76,9 @@ class HybridRetrieverReranker:
         self.bm25_retriever = BM25Retriever.from_documents(langchain_docs)
         self.bm25_retriever.k = top_k_bm25
         
-        self.cross_encoder = HuggingFaceCrossEncoder(model_name=cross_encoder_model)
+        if cross_encoder_model not in HybridRetrieverReranker._cross_encoder_cache:
+            HybridRetrieverReranker._cross_encoder_cache[cross_encoder_model] = HuggingFaceCrossEncoder(model_name=cross_encoder_model)
+        self.cross_encoder = HybridRetrieverReranker._cross_encoder_cache[cross_encoder_model]
         
         self.db_client = get_db_client(read_only=True)
     
@@ -161,7 +165,6 @@ class HybridRetrieverReranker:
                 merged[doc_id].bm25_score = rank_score
         
         candidates = list(merged.values())
-        
         query_chunk_pairs = [(query, chunk.text) for chunk in candidates]
         cross_scores = self.cross_encoder.score(query_chunk_pairs)
         

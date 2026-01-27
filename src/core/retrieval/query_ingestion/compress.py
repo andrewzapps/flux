@@ -14,9 +14,17 @@ def load_fillers() -> dict:
         return json.load(f)
 
 
+def _project_root() -> Path:
+    p = Path(__file__).resolve()
+    for _ in range(15):
+        p = p.parent
+        if (p / "system_prompts").is_dir():
+            return p
+    raise FileNotFoundError("Could not find project root (directory containing system_prompts)")
+
+
 def load_compression_prompt() -> str:
-    base_dir = Path(__file__).parent.parent.parent.parent
-    prompt_file = base_dir / "system_prompts" / "query_prompts" / "compression.md"
+    prompt_file = _project_root() / "system_prompts" / "query_prompts" / "compression.md"
     with open(prompt_file, 'r', encoding='utf-8') as f:
         return f.read().strip()
 
@@ -49,21 +57,20 @@ def compress_query_deterministic(query: str) -> str:
     return compressed if compressed else query
 
 
-def compress_query_llm(query: str, model: str = "mistral:7b") -> str:
+def compress_query_llm(query: str, model: str = None) -> str:
+    import os
+    model = model or os.getenv("MCP_CHAT_MODEL", "gpt-4o-mini")
     system_prompt = load_compression_prompt()
     chat_provider = get_chat_provider(model=model, temperature=0.1)
     
-    try:
-        compressed = chat_provider.complete(
-            system=system_prompt,
-            messages=[{"role": "user", "content": query}]
-        ).strip()
-        return compressed if compressed else query
-    except Exception:
-        return compress_query_deterministic(query)
+    compressed = chat_provider.complete(
+        system=system_prompt,
+        messages=[{"role": "user", "content": query}]
+    ).strip()
+    return compressed if compressed else query
 
 
-def compress_query(query: str, use_llm: bool = False, model: str = "mistral:7b") -> str:
+def compress_query(query: str, use_llm: bool = False, model: str = None) -> str:
     if use_llm:
         return compress_query_llm(query, model)
     else:

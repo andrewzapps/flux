@@ -27,6 +27,9 @@ class KnowledgeGraphRetriever:
         self.subgraph_depth = subgraph_depth
     
     def retrieve(self, query: str) -> List[RetrievedChunk]:
+        if self.neo4j_provider is None or not self.neo4j_provider.healthcheck():
+            return []
+        
         query_embedding = self.embedding_provider.embed_query(query)
         
         similar_pathways = self.neo4j_provider.query_similar_pathways(

@@ -14,9 +14,17 @@ def load_fillers() -> dict:
         return json.load(f)
 
 
+def _project_root() -> Path:
+    p = Path(__file__).resolve()
+    for _ in range(15):
+        p = p.parent
+        if (p / "system_prompts").is_dir():
+            return p
+    raise FileNotFoundError("Could not find project root (directory containing system_prompts)")
+
+
 def load_expansion_prompt() -> str:
-    base_dir = Path(__file__).parent.parent.parent.parent
-    prompt_file = base_dir / "system_prompts" / "query_prompts" / "expansion.md"
+    prompt_file = _project_root() / "system_prompts" / "query_prompts" / "expansion.md"
     with open(prompt_file, 'r', encoding='utf-8') as f:
         return f.read().strip()
 
@@ -63,21 +71,20 @@ def expand_query_deterministic(query: str) -> str:
     return expanded.strip()
 
 
-def expand_query_llm(query: str, model: str = "mistral:7b") -> str:
+def expand_query_llm(query: str, model: str = None) -> str:
+    import os
+    model = model or os.getenv("MCP_CHAT_MODEL", "gpt-4o-mini")
     system_prompt = load_expansion_prompt()
     chat_provider = get_chat_provider(model=model, temperature=0.2)
     
-    try:
-        expanded = chat_provider.complete(
-            system=system_prompt,
-            messages=[{"role": "user", "content": query}]
-        ).strip()
-        return expanded if expanded else query
-    except Exception:
-        return expand_query_deterministic(query)
+    expanded = chat_provider.complete(
+        system=system_prompt,
+        messages=[{"role": "user", "content": query}]
+    ).strip()
+    return expanded if expanded else query
 
 
-def expand_query(query: str, use_llm: bool = False, model: str = "mistral:7b") -> str:
+def expand_query(query: str, use_llm: bool = False, model: str = None) -> str:
     if use_llm:
         return expand_query_llm(query, model)
     else:
