@@ -1,6 +1,6 @@
-# Misky
+# misky
 
-A corrective RAG agent for biological pathway Q&A, powered by LangGraph.
+a corrective RAG agent for biological pathway Q&A, powered by LangGraph.
 
 ![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
@@ -9,7 +9,7 @@ A corrective RAG agent for biological pathway Q&A, powered by LangGraph.
 
 ## Overview
 
-Misky is a Retrieval-Augmented Generation (RAG) system designed for answering questions about biological pathways. It ingests data from Reactome, KEGG, and OpenAlex into a hybrid retrieval system combining PostgreSQL vector search with Neo4j knowledge graphs with redis caching for faster queries.
+misky is a Retrieval-Augmented Generation (RAG) system designed for answering questions about biological pathways. It ingests data from Reactome, KEGG, and OpenAlex into a hybrid retrieval system combining PostgreSQL vector search with Neo4j knowledge graphs with redis caching for faster queries.
 
 ### Key Features
 
