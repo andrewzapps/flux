@@ -5,37 +5,24 @@ a corrective RAG agent for biological pathway Q&A, powered by LangGraph.
 ![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
 
----
 
 ## Overview
 
-misky is a Retrieval-Augmented Generation (RAG) system designed for answering questions about biological pathways. It ingests data from Reactome, KEGG, and OpenAlex into a hybrid retrieval system combining PostgreSQL vector search with Neo4j knowledge graphs with redis caching for faster queries.
+misky is a retrieval-augmented generation (RAG) system designed for answering questions about biological pathways. It ingests data from Reactome, KEGG, and OpenAlex into a hybrid retrieval system combining PostgreSQL vector search with Neo4j knowledge graphs with redis caching for faster queries.
 
-### Key Features
+-corrective rag: judge(llm) determines the quality of the retrieved documents and re-retrieves if needed
+-hybrid search: combines dense vectors and bm25 keyword search, rereanked by cross encoder
+-knowledge graph: neo4j graph for pathway relationships, about 15k nodes and 40k relationships
+-caching: redis caching for embedding, retreival, reranking, answers, etc. redis caching allows for faster queries as query vectors and embeddings are expensive and take time to compute. answers are also cached to answer similar quesitons.
+-structured output: generation is enforced by a structred json which includes scores, citation, response time, etc
 
-- **Corrective RAG** — Judges retrieval quality and re-retrieves if needed
-- **Hybrid Search** — Combines dense vectors, BM25 keywords, and cross-encoder reranking
-- **Knowledge Graph** — Neo4j integration for pathway relationships
-- **Semantic Caching** — Redis-backed caching for embeddings and answers
-- **Structured Output** — JSON responses with citations and confidence scores
-
----
 
 ## Architecture
 
 ![RAG Pipeline](graph.png)
 
-The pipeline follows a corrective RAG pattern:
 
-1. **Query Enhancement** — Compresses or expands queries based on complexity
-2. **Parallel Retrieval** — Searches both PostgreSQL (documents) and Neo4j (pathways)
-3. **Quality Judge** — LLM evaluates if retrieved documents answer the question
-4. **Re-retrieval Loop** — Generates subqueries and re-searches if quality is poor
-5. **Answer Generation** — Synthesizes final answer with citations
 
----
-
-## Quick Start
 
 ### Prerequisites
 
@@ -64,7 +51,7 @@ docker compose -f config/docker-compose.mcp.yml up -d
 python scripts/ask_question.py
 ```
 
-### Example
+### example query
 
 ```
 Q: How does the PI3K-AKT pathway regulate cell survival?
@@ -89,49 +76,9 @@ Citations:
 [85% confidence | good | 3.2s]
 ```
 
----
 
-## Project Structure
-
-```
-misky/
-├── src/core/
-│   ├── orchestration/     # LangGraph pipeline
-│   │   ├── graph.py       # Main workflow
-│   │   ├── nodes.py       # Pipeline steps
-│   │   ├── edges.py       # Conditional routing
-│   │   └── state.py       # State management
-│   ├── retrieval/         # Search components
-│   │   ├── search/        # Hybrid retriever + reranker
-│   │   └── query_ingestion/  # Query preprocessing
-│   ├── generation/        # Answer synthesis
-│   ├── crag/              # Judge + subquery generation
-│   ├── providers/         # DB/LLM clients
-│   └── cache/             # Redis caching
-├── data/
-│   ├── ingest/            # Data ingestion pipelines
-│   └── processed/         # Chunked documents
-├── scripts/
-│   ├── ask_question.py    # Interactive CLI
-│   └── visualize_graph.py # Generate pipeline diagram
-└── config/
-    └── docker-compose.mcp.yml
-```
-
----
-
-## Caching with Redis
-
-Misky uses Redis for multi-layer semantic caching to reduce latency and API costs:
-
-| Cache Layer | TTL | Purpose |
-|-------------|-----|---------|
-| **Embeddings** | 7 days | Query vectors are expensive to compute |
-| **Retrieval** | 1 hour | Document rankings for similar queries |
-| **Rerank Scores** | 1 hour | Cross-encoder results |
-| **Semantic Answers** | 30 days | Full answers for semantically similar questions |
-
-The semantic answer cache uses cosine similarity (threshold 0.95) to match new queries against cached answers, so slight rephrasing still hits the cache.
+-caching
+semantic answer cache uses cosine similarity (threshold 0.95) to match new queries against cached answers, so slight rephrasing still hits the cache
 
 ```python
 # Cache is automatic, but can be disabled per-query
@@ -140,17 +87,14 @@ cache = RAGCache()
 cache.get_semantic_answer(query_embedding)  # Returns cached answer if similar query exists
 ```
 
----
 
-## Data Sources
+## data sources
 
-| Source | Type | Content |
-|--------|------|---------|
-| [Reactome](https://reactome.org/) | Pathways | Biological pathway descriptions and relationships |
-| [KEGG](https://www.kegg.jp/) | Pathways | Metabolic and signaling pathway data |
-| [OpenAlex](https://openalex.org/) | Papers | Academic literature abstracts |
+Reactome(https://reactome.org/) contains pathways, biological pathway descriptions and relationships
+KEGG(https://www.kegg.jp/) pathways, metabolic and signaling pathway data 
+OpenAlex(https://openalex.org/) papers, academic literature abstracts 
 
----
+
 
 ## Configuration
 
@@ -170,7 +114,7 @@ REDIS_HOST=localhost
 NEO4J_URI=bolt://localhost:7687
 ```
 
----
+
 
 ## License
 
