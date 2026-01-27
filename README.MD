@@ -6,7 +6,7 @@ a corrective RAG agent for biological pathway Q&A, powered by LangGraph.
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
 
 
-## Overview
+## overview
 
 misky is a retrieval-augmented generation (RAG) system designed for answering questions about biological pathways. It ingests data from Reactome, KEGG, and OpenAlex into a hybrid retrieval system combining PostgreSQL vector search with Neo4j knowledge graphs with redis caching for faster queries.
 
@@ -21,14 +21,14 @@ misky is a retrieval-augmented generation (RAG) system designed for answering qu
 -structured output: generation is enforced by a structred json which includes scores, citation, response time, etc
 
 
-## Architecture
+## architecture
 
 ![RAG Pipeline](graph.png)
 
 
 
 
-### Prerequisites
+### prerequisites
 
 - python 3.10+
 - docker (for PostgreSQL, Redis, Neo4j)
@@ -102,7 +102,7 @@ OpenAlex(https://openalex.org/) papers, academic literature abstracts
 
 
 
-## Configuration
+## configuration
 
 Key environment variables in `.env`:
 
@@ -122,6 +122,6 @@ NEO4J_URI=bolt://localhost:7687
 
 
 
-## License
+## license
 
 MIT
