@@ -13,7 +13,7 @@ load_dotenv()
 
 
 def load_judge_prompt() -> str:
-    base_dir = Path(__file__).parent.parent.parent.parent.parent
+    base_dir = Path(__file__).parent.parent.parent.parent
     prompt_file = base_dir / "system_prompts" / "crag_prompts" / "judge.md"
     with open(prompt_file, 'r', encoding='utf-8') as f:
         return f.read().strip()
@@ -33,7 +33,7 @@ def judge_retrieval(
     model: str = None
 ) -> JudgeResult:
     if model is None:
-        model = os.getenv("JUDGE_MODEL", "qwen2.5:7b-instruct")
+        model = os.getenv("JUDGE_MODEL", os.getenv("MCP_CHAT_MODEL", "gpt-4o-mini"))
     
     if not documents:
         return JudgeResult(
