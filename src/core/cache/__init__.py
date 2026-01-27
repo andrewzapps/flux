@@ -1,17 +1,13 @@
 import json
 import hashlib
 import os
-import logging
 from typing import Optional, List, Dict, Any, Tuple
 from functools import wraps
 import numpy as np
 from dotenv import load_dotenv
 import redis
 
-
 load_dotenv()
-
-logger = logging.getLogger(__name__)
 
 
 class Cache:
@@ -43,84 +39,50 @@ class Cache:
     @property
     def available(self) -> bool:
         if self._available and self._client:
-            try:
-                self._client.ping()
-                return True
-            except Exception:
-                self._available = False
-                return False
+            self._client.ping()
+            return True
         return False
     
     def get_json(self, key: str) -> Optional[Any]:
         if not self.available:
             return None
-        try:
-            value = self._client.get(key)
-            if value is None:
-                return None
-            if isinstance(value, bytes):
-                value = value.decode('utf-8')
-            return json.loads(value)
-        except Exception as e:
-            logger.warning(f"Cache get_json error for key {key}: {e}")
+        value = self._client.get(key)
+        if value is None:
             return None
+        if isinstance(value, bytes):
+            value = value.decode('utf-8')
+        return json.loads(value)
     
     def set_json(self, key: str, value: Any, ttl: int = None) -> bool:
         if not self.available:
             return False
-        try:
-            serialized = json.dumps(value, default=str)
-            if len(serialized.encode('utf-8')) > 512 * 1024 * 1024:
-                logger.warning(f"Cache value too large for key {key}, skipping")
-                return False
-            return self._client.setex(key, ttl or 0, serialized)
-        except Exception as e:
-            logger.warning(f"Cache set_json error for key {key}: {e}")
-            return False
+        serialized = json.dumps(value, default=str)
+        return self._client.setex(key, ttl or 0, serialized)
     
     def get_bytes(self, key: str) -> Optional[bytes]:
         if not self.available:
             return None
-        try:
-            value = self._client.get(key)
-            if value is None:
-                return None
-            if isinstance(value, str):
-                return value.encode('utf-8')
-            return value
-        except Exception as e:
-            logger.warning(f"Cache get_bytes error for key {key}: {e}")
+        value = self._client.get(key)
+        if value is None:
             return None
+        if isinstance(value, str):
+            return value.encode('utf-8')
+        return value
     
     def set_bytes(self, key: str, value: bytes, ttl: int = None) -> bool:
         if not self.available:
             return False
-        try:
-            if len(value) > 512 * 1024 * 1024:
-                logger.warning(f"Cache value too large for key {key}, skipping")
-                return False
-            return self._client.setex(key, ttl or 0, value)
-        except Exception as e:
-            logger.warning(f"Cache set_bytes error for key {key}: {e}")
-            return False
+        return self._client.setex(key, ttl or 0, value)
     
     def delete(self, key: str) -> bool:
         if not self.available:
             return False
-        try:
-            return bool(self._client.delete(key))
-        except Exception as e:
-            logger.warning(f"Cache delete error for key {key}: {e}")
-            return False
+        return bool(self._client.delete(key))
     
     def exists(self, key: str) -> bool:
         if not self.available:
             return False
-        try:
-            return bool(self._client.exists(key))
-        except Exception as e:
-            logger.warning(f"Cache exists error for key {key}: {e}")
-            return False
+        return bool(self._client.exists(key))
 
 
 def normalize_text(text: str) -> str:
@@ -299,35 +261,32 @@ class RAGCache:
         if not self._should_cache():
             return None
         
-        try:
-            if self.cache.available:
-                key_pattern = "sem_ans:*"
-                keys = self.cache._client.keys(key_pattern)
-                
-                if not keys:
-                    return None
-                
-                best_match = None
-                best_sim = 0.0
-                
-                for key in keys[:1000]:
-                    cached = self.cache.get_json(key)
-                    if cached:
-                        cached_emb = np.array(cached.get("embedding", []), dtype=np.float32)
-                        if cached_emb.shape == query_embedding.shape:
-                            norm_q = np.linalg.norm(query_embedding)
-                            norm_c = np.linalg.norm(cached_emb)
-                            if norm_q > 0 and norm_c > 0:
-                                similarity = np.dot(query_embedding, cached_emb) / (norm_q * norm_c)
-                                if similarity > best_sim and similarity >= threshold:
-                                    best_sim = similarity
-                                    best_match = cached
-                
-                return best_match
-        except Exception as e:
-            logger.warning(f"Semantic answer cache lookup error: {e}")
+        if not self.cache.available:
+            return None
         
-        return None
+        key_pattern = "sem_ans:*"
+        keys = self.cache._client.keys(key_pattern)
+        
+        if not keys:
+            return None
+        
+        best_match = None
+        best_sim = 0.0
+        
+        for key in keys[:1000]:
+            cached = self.cache.get_json(key)
+            if cached:
+                cached_emb = np.array(cached.get("embedding", []), dtype=np.float32)
+                if cached_emb.shape == query_embedding.shape:
+                    norm_q = np.linalg.norm(query_embedding)
+                    norm_c = np.linalg.norm(cached_emb)
+                    if norm_q > 0 and norm_c > 0:
+                        similarity = np.dot(query_embedding, cached_emb) / (norm_q * norm_c)
+                        if similarity > best_sim and similarity >= threshold:
+                            best_sim = similarity
+                            best_match = cached
+        
+        return best_match
     
     def set_semantic_answer(
         self,
