@@ -1,12 +1,9 @@
 from abc import ABC, abstractmethod
-from typing import List, Dict, Optional, Any
+from typing import List, Dict, Optional
 import os
-import logging
 from dotenv import load_dotenv
 
 load_dotenv()
-
-logger = logging.getLogger(__name__)
 
 
 class DBClient(ABC):
@@ -94,16 +91,13 @@ class DirectPostgresClient(DBClient):
             conn.close()
     
     def healthcheck(self) -> bool:
-        try:
-            conn = self._get_connection()
-            cur = conn.cursor()
-            cur.execute("SELECT 1")
-            cur.fetchone()
-            cur.close()
-            conn.close()
-            return True
-        except Exception:
-            return False
+        conn = self._get_connection()
+        cur = conn.cursor()
+        cur.execute("SELECT 1")
+        cur.fetchone()
+        cur.close()
+        conn.close()
+        return True
 
 
 class MCPPostgresClient(DBClient):
@@ -114,87 +108,60 @@ class MCPPostgresClient(DBClient):
         else:
             self.mcp_client = mcp_client
         
-        self.read_only = read_only
+        self._direct_client = None
     
-    def _check_read_only(self, sql: str):
-        if self.read_only:
-            sql_upper = sql.strip().upper()
-            allowed_prefixes = ["SELECT", "WITH", "EXPLAIN"]
-            if not any(sql_upper.startswith(prefix) for prefix in allowed_prefixes):
-                raise ValueError(f"Read-only mode: SQL must start with SELECT/WITH/EXPLAIN, got: {sql[:50]}")
+    def _get_direct_client(self):
+        if self._direct_client is None:
+            self._direct_client = DirectPostgresClient()
+        return self._direct_client
+    
+    def _is_read_only_query(self, sql: str) -> bool:
+        sql_upper = sql.strip().upper()
+        read_prefixes = ["SELECT", "WITH", "EXPLAIN", "SHOW"]
+        return any(sql_upper.startswith(prefix) for prefix in read_prefixes)
     
     def query(self, sql: str, params: Optional[List | Dict] = None) -> List[Dict]:
-        import time
-        start_time = time.time()
-        self._check_read_only(sql)
+        import json
         
-        try:
-            tool_args = {"sql": sql}
-            if params:
-                tool_args["params"] = params
+        if not self._is_read_only_query(sql):
+            return self._get_direct_client().query(sql, params)
+        
+        if params:
+            return self._get_direct_client().query(sql, params)
+        
+        result = self.mcp_client.call_tool_sync("query", {"sql": sql})
+        
+        if isinstance(result, list) and len(result) > 0:
+            first_item = result[0]
+            if hasattr(first_item, 'text'):
+                text = first_item.text
+            elif isinstance(first_item, dict):
+                text = first_item.get("text", "")
+            else:
+                text = str(first_item)
             
-            result = self.mcp_client.call_tool_sync("execute_sql", tool_args)
-            
-            latency = time.time() - start_time
-            logger.info(f"MCP PostgreSQL query took {latency:.3f}s")
-            
-            if isinstance(result, list) and len(result) > 0:
-                content = result[0].get("content", [])
-                if content and len(content) > 0:
-                    text = content[0].get("text", "")
-                    if isinstance(text, str):
-                        import json
-                        try:
-                            data = json.loads(text)
-                            if isinstance(data, list):
-                                return data
-                            elif isinstance(data, dict) and "rows" in data:
-                                return data["rows"]
-                        except Exception:
-                            pass
-                    return []
-            return []
-        except Exception as e:
-            logger.error(f"MCP PostgreSQL query failed: {e}")
-            raise RuntimeError(f"MCP PostgreSQL query failed: {e}")
+            if isinstance(text, str) and text:
+                data = json.loads(text)
+                if isinstance(data, list):
+                    return data
+                elif isinstance(data, dict) and "rows" in data:
+                    return data["rows"]
+        return []
     
     def execute(self, sql: str, params: Optional[List | Dict] = None) -> None:
-        import time
-        start_time = time.time()
-        
-        try:
-            tool_args = {"sql": sql}
-            if params:
-                tool_args["params"] = params
-            
-            result = self.mcp_client.call_tool_sync("execute_sql", tool_args)
-            
-            latency = time.time() - start_time
-            logger.info(f"MCP PostgreSQL execute took {latency:.3f}s")
-        except Exception as e:
-            logger.error(f"MCP PostgreSQL execute failed: {e}")
-            raise RuntimeError(f"MCP PostgreSQL execute failed: {e}")
+        return self._get_direct_client().execute(sql, params)
     
     def executemany(self, sql: str, param_sets: List[List | Dict]) -> None:
-        for params in param_sets:
-            self.execute(sql, params)
+        return self._get_direct_client().executemany(sql, param_sets)
     
     def healthcheck(self) -> bool:
-        try:
-            result = self.query("SELECT 1 as health")
-            return len(result) > 0 and result[0].get("health") == 1
-        except Exception:
-            return False
+        result = self.query("SELECT 1 as health")
+        return len(result) > 0 and result[0].get("health") == 1
 
 
 def get_db_client(read_only: bool = False) -> DBClient:
     backend = os.getenv("DB_BACKEND", "direct").lower()
     
     if backend == "mcp":
-        try:
-            return MCPPostgresClient(read_only=read_only)
-        except Exception as e:
-            logger.warning(f"MCP PostgreSQL client failed, falling back to direct: {e}")
-            return DirectPostgresClient()
-    else:
-        return DirectPostgresClient()
+        return MCPPostgresClient(read_only=read_only)
+    return DirectPostgresClient()
