@@ -25,7 +25,7 @@ load_dotenv()
 class FinalAnswerGenerator:
     
     def __init__(self, model: str = None, temperature: float = 0.3):
-        self.model = model or os.getenv("GENERATION_MODEL", "mistral:7b")
+        self.model = model or os.getenv("GENERATION_MODEL", os.getenv("MCP_CHAT_MODEL", "gpt-4o-mini"))
         self.temperature = temperature
     
     def generate(
@@ -57,88 +57,37 @@ class FinalAnswerGenerator:
         
         chat_provider = get_chat_provider(model=self.model, temperature=self.temperature)
         
-        max_retries = 1
-        last_error = None
+        emit_trace(TraceEvent(
+            type="action",
+            message="Generating answer from retrieved evidence",
+            metadata={"model": self.model}
+        ))
         
-        for attempt in range(max_retries + 1):
-            if attempt > 0:
-                emit_trace(TraceEvent(
-                    type="retry",
-                    message=f"Schema invalid; retrying generation (attempt {attempt + 1}/{max_retries + 1})",
-                    metadata={"attempt": attempt + 1, "error": last_error[:100] if last_error else "unknown"}
-                ))
-                
-                repair_prompt = format_repair_prompt(user_prompt, last_error)
-                current_prompt = repair_prompt
-            else:
-                current_prompt = user_prompt
-            
-            try:
-                emit_trace(TraceEvent(
-                    type="action",
-                    message="Generating answer from retrieved evidence",
-                    metadata={"model": self.model}
-                ))
-                
-                response = chat_provider.complete(
-                    system=SYSTEM_PROMPT_FINAL_JSON,
-                    messages=[{"role": "user", "content": current_prompt}]
-                )
-                
-                emit_trace(TraceEvent(
-                    type="validate",
-                    message="Parsing and validating JSON response",
-                    metadata={}
-                ))
-                
-                json_valid, parsed, json_error = validate_json_parse(response)
-                if not json_valid:
-                    last_error = json_error or "Invalid JSON format"
-                    continue
-                
-                emit_trace(TraceEvent(
-                    type="validate",
-                    message="Validating schema structure",
-                    metadata={}
-                ))
-                
-                schema_valid, answer, schema_error = validate_schema(parsed)
-                if not schema_valid:
-                    last_error = schema_error or "Schema validation failed"
-                    continue
-                
-                emit_trace(TraceEvent(
-                    type="validate",
-                    message="Validating citations against retrieved chunks",
-                    metadata={"citations": len(answer.citations)}
-                ))
-                
-                citations_valid, citation_warnings = validate_citations(answer, input_data.chunks)
-                if not citations_valid:
-                    answer.warnings.extend(citation_warnings)
-                
-                num_citations = len(answer.citations)
-                emit_trace(TraceEvent(
-                    type="final",
-                    message=f"Answer ready with {num_citations} citations",
-                    metadata={
-                        "citations": num_citations,
-                        "confidence": answer.confidence,
-                        "quality": answer.retrieval_quality
-                    }
-                ))
-                
-                return answer
-                
-            except Exception as e:
-                last_error = f"Generation error: {str(e)}"
-                if attempt >= max_retries:
-                    break
+        response = chat_provider.complete(
+            system=SYSTEM_PROMPT_FINAL_JSON,
+            messages=[{"role": "user", "content": user_prompt}]
+        )
+        
+        json_valid, parsed, json_error = validate_json_parse(response)
+        if not json_valid:
+            return create_fallback_answer(input_data.question, json_error)
+        
+        schema_valid, answer, schema_error = validate_schema(parsed)
+        if not schema_valid:
+            return create_fallback_answer(input_data.question, schema_error)
+        
+        citations_valid, citation_warnings = validate_citations(answer, input_data.chunks)
+        if not citations_valid:
+            answer.warnings.extend(citation_warnings)
         
         emit_trace(TraceEvent(
             type="final",
-            message="Generation failed; returning fallback answer",
-            metadata={"error": last_error[:100] if last_error else "unknown"}
+            message=f"Answer ready with {len(answer.citations)} citations",
+            metadata={
+                "citations": len(answer.citations),
+                "confidence": answer.confidence,
+                "quality": answer.retrieval_quality
+            }
         ))
         
-        return create_fallback_answer(input_data.question, last_error)
+        return answer

@@ -5,7 +5,7 @@ from pydantic import BaseModel, Field, field_validator, model_serializer
 
 class Citation(BaseModel):
     chunk_id: str
-    source: Literal["neo4j", "postgres", "openalex"]
+    source: str = Field(default="postgres")
     reactome_stid: Optional[str] = None
     span: Optional[str] = None
     quote: Optional[str] = None

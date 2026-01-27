@@ -16,16 +16,16 @@ class TraceEvent:
 
 
 def render_trace(event: TraceEvent) -> str:
-    type_icons = {
-        "plan": "📋",
-        "action": "⚙️",
-        "validate": "✓",
-        "retry": "🔄",
-        "final": "✅"
+    type_prefix = {
+        "plan": "[plan]",
+        "action": "[action]",
+        "validate": "[ok]",
+        "retry": "[retry]",
+        "final": "[done]"
     }
     
-    icon = type_icons.get(event.type, "•")
-    msg = f"{icon} {event.message}"
+    prefix = type_prefix.get(event.type, "")
+    msg = f"{prefix} {event.message}".strip()
     
     if event.metadata:
         parts = []

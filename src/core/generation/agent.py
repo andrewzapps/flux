@@ -1,20 +1,15 @@
-import os
 import sys
 from pathlib import Path
-from typing import Optional, Dict, Any
+from typing import Optional
 from dotenv import load_dotenv
 
 sys.path.insert(0, str(Path(__file__).parent.parent.parent.parent.parent / "src"))
 from core.retrieval.search.unified_retriever import UnifiedRetriever
 from core.retrieval.search.hybrid_retrieve_rerank import HybridRetrieverReranker
-from core.generation import FinalAnswerGenerator, GenerationInput, TraceEvent, render_trace
+from core.generation import FinalAnswerGenerator, GenerationInput, TraceEvent
 from core.generation.schema import FinalAnswer
 
 load_dotenv()
-
-
-def print_trace(event: TraceEvent):
-    print(render_trace(event))
 
 
 def answer_question(
@@ -23,9 +18,6 @@ def answer_question(
     kg_enabled: bool = True,
     trace_cb: Optional[callable] = None
 ) -> FinalAnswer:
-    if trace_cb is None:
-        trace_cb = print_trace
-    
     unified_retriever = UnifiedRetriever(
         postgres_retriever=postgres_retriever,
         kg_enabled=kg_enabled
@@ -57,39 +49,4 @@ def answer_question(
     )
     
     generator = FinalAnswerGenerator()
-    answer = generator.generate(input_data, trace_cb=trace_cb)
-    
-    return answer
-
-
-if __name__ == "__main__":
-    import json
-    
-    question = input("Enter your question: ")
-    
-    answer = answer_question(question)
-    
-    print("\n" + "=" * 60)
-    print("FINAL ANSWER")
-    print("=" * 60)
-    print(answer.answer)
-    print("\nReasoning Summary:", answer.reasoning_summary)
-    print("\nConfidence:", answer.confidence)
-    print("Retrieval Quality:", answer.retrieval_quality)
-    
-    if answer.citations:
-        print(f"\nCitations ({len(answer.citations)}):")
-        for i, citation in enumerate(answer.citations, 1):
-            print(f"  {i}. [{citation.chunk_id}] {citation.source}")
-            if citation.quote:
-                print(f"     Quote: {citation.quote[:100]}...")
-    
-    if answer.warnings:
-        print("\nWarnings:")
-        for warning in answer.warnings:
-            print(f"  - {warning}")
-    
-    print("\n" + "=" * 60)
-    print("JSON OUTPUT")
-    print("=" * 60)
-    print(json.dumps(answer.model_dump(), indent=2))
+    return generator.generate(input_data, trace_cb=trace_cb)
