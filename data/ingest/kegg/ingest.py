@@ -37,7 +37,7 @@ def main(
     if not skip_fetch and not skip_normalize and not skip_load:
         print("\n[Step 1] Parsing KEGG pathways file...")
         parse_kegg_pathways(pathways_file, index_file)
-        print(f"✓ Parsed pathways saved to {index_file}")
+        print(f"Parsed pathways saved to {index_file}")
         
         print("\n[Step 2] Selecting pathways...")
         import json
@@ -52,7 +52,7 @@ def main(
                         continue
         
         selected = all_pathways[:max_pathways]
-        print(f"✓ Selected {len(selected)} pathways")
+        print(f"Selected {len(selected)} pathways")
         
         print("\n[Step 3] Fetching pathway data from KEGG API...")
         client = KEGGAPIClient()
@@ -71,13 +71,13 @@ def main(
             else:
                 failed += 1
         
-        print(f"✓ Fetched {fetched} pathways, {failed} failed")
-        print(f"✓ Raw data saved to {raw_dir}")
+        print(f"Fetched {fetched} pathways, {failed} failed")
+        print(f"Raw data saved to {raw_dir}")
         
         print("\n[Step 4] Normalizing KEGG pathway data...")
         documents = normalize_pathways_from_files(raw_dir, documents_file)
-        print(f"✓ Normalized {len(documents)} documents")
-        print(f"✓ Documents saved to {documents_file}")
+        print(f"Normalized {len(documents)} documents")
+        print(f"Documents saved to {documents_file}")
         
         if documents_file.exists():
             print("\n[Step 5] Loading KEGG pathways into Neo4j knowledge graph...")
@@ -93,7 +93,7 @@ def main(
                             continue
             
             neo4j_inserted, neo4j_skipped = load_kegg_pathways_to_neo4j(kegg_documents)
-            print(f"✓ Inserted {neo4j_inserted} KEGG pathways into Neo4j")
+            print(f"Inserted {neo4j_inserted} KEGG pathways into Neo4j")
             if neo4j_skipped > 0:
                 print(f"  (Skipped {neo4j_skipped} pathways)")
         else:
@@ -121,12 +121,12 @@ def main(
                 if data:
                     save_pathway_data(data, raw_dir)
                     fetched += 1
-            print(f"✓ Fetched {fetched} pathways")
+            print(f"Fetched {fetched} pathways")
         
         if not skip_normalize:
             print("\n[Step 4] Normalizing KEGG pathway data...")
             documents = normalize_pathways_from_files(raw_dir, documents_file)
-            print(f"✓ Normalized {len(documents)} documents")
+            print(f"Normalized {len(documents)} documents")
         
         if not skip_load:
             if documents_file.exists():
@@ -143,7 +143,7 @@ def main(
                                 continue
                 
                 neo4j_inserted, neo4j_skipped = load_kegg_pathways_to_neo4j(kegg_documents)
-                print(f"✓ Inserted {neo4j_inserted} KEGG pathways into Neo4j")
+                print(f"Inserted {neo4j_inserted} KEGG pathways into Neo4j")
                 if neo4j_skipped > 0:
                     print(f"  (Skipped {neo4j_skipped} pathways)")
             else:

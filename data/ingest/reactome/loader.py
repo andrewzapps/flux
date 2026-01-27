@@ -194,7 +194,7 @@ if __name__ == "__main__":
     print("\n[Step 7] Loading pathways into Neo4j knowledge graph...")
     inserted, skipped = load_pathways_to_neo4j(documents)
     
-    print(f"\n✓ Inserted {inserted} pathways into Neo4j")
+    print(f"\nInserted {inserted} pathways into Neo4j")
     if skipped > 0:
         print(f"  (Skipped {skipped} pathways)")
     

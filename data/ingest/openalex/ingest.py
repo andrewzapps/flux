@@ -41,11 +41,11 @@ def main(
     if not skip_fetch and not skip_normalize and not skip_load:
         print("\n[Step 1] Extracting pathway names from Reactome/KEGG...")
         pathway_names = get_pathway_names(base_dir, sources=pathway_sources)
-        print(f"✓ Extracted {len(pathway_names)} pathway names")
+        print(f"Extracted {len(pathway_names)} pathway names")
         
         print("\n[Step 2] Generating search queries...")
         search_queries = generate_search_queries(pathway_names, max_queries=min(50, len(pathway_names)))
-        print(f"✓ Generated {len(search_queries)} search queries")
+        print(f"Generated {len(search_queries)} search queries")
         
         print("\n[Step 3] Searching OpenAlex for papers...")
         client = OpenAlexAPIClient()
@@ -70,7 +70,7 @@ def main(
                     if len(all_papers) >= max_papers:
                         break
         
-        print(f"✓ Found {len(all_papers)} unique papers")
+        print(f"Found {len(all_papers)} unique papers")
         
         print("\n[Step 4] Fetching full paper details...")
         fetched = 0
@@ -88,8 +88,8 @@ def main(
             else:
                 failed += 1
         
-        print(f"✓ Fetched {fetched} papers, {failed} failed")
-        print(f"✓ Raw data saved to {raw_dir}")
+        print(f"Fetched {fetched} papers, {failed} failed")
+        print(f"Raw data saved to {raw_dir}")
         
         print("\n[Step 5] Normalizing papers and creating semantic chunks...")
         documents, chunks = normalize_papers_from_files(
@@ -98,10 +98,10 @@ def main(
             chunks_output_file=chunks_file,
             use_semantic_chunking=True
         )
-        print(f"✓ Normalized {len(documents)} papers")
-        print(f"✓ Documents saved to {documents_file}")
-        print(f"✓ Created {len(chunks)} semantic chunks")
-        print(f"✓ Chunks saved to {chunks_file}")
+        print(f"Normalized {len(documents)} papers")
+        print(f"Documents saved to {documents_file}")
+        print(f"Created {len(chunks)} semantic chunks")
+        print(f"Chunks saved to {chunks_file}")
         
         if documents_file.exists() and chunks_file.exists():
             doc_inserted, doc_skipped, chunk_inserted, chunk_skipped = load_openalex_papers(
@@ -139,7 +139,7 @@ def main(
                 full_paper = client.fetch_paper_data(paper_id)
                 if full_paper:
                     save_paper_data(full_paper, raw_dir)
-            print(f"✓ Fetched papers")
+            print(f"Fetched papers")
         
         if not skip_normalize:
             print("\n[Step 5] Normalizing papers and creating semantic chunks...")
@@ -149,7 +149,7 @@ def main(
                 chunks_output_file=chunks_file,
                 use_semantic_chunking=True
             )
-            print(f"✓ Normalized {len(documents)} papers")
+            print(f"Normalized {len(documents)} papers")
         
         if not skip_load:
             if documents_file.exists() and chunks_file.exists():

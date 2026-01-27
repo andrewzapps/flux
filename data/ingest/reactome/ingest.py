@@ -46,11 +46,11 @@ def main(
     if not skip_fetch and not skip_normalize and not skip_load:
         print("\n[Step 1] Parsing Reactome pathways file...")
         parse_reactome_pathways(pathways_file, index_file)
-        print(f"✓ Parsed pathways saved to {index_file}")
+        print(f"Parsed pathways saved to {index_file}")
         
         print("\n[Step 2] Selecting seed pathways...")
         selected = select_pathways(index_file, max_pathways=max_pathways)
-        print(f"✓ Selected {len(selected)} pathways")
+        print(f"Selected {len(selected)} pathways")
         
         print("\n[Step 3] Fetching pathway data from Reactome API...")
         client = ReactomeAPIClient()
@@ -68,8 +68,8 @@ def main(
             else:
                 failed += 1
         
-        print(f"✓ Fetched {fetched} pathways, {failed} failed")
-        print(f"✓ Raw data saved to {raw_dir}")
+        print(f"Fetched {fetched} pathways, {failed} failed")
+        print(f"Raw data saved to {raw_dir}")
         
         print("\n[Step 4] Normalizing pathway data and creating semantic chunks...")
         documents, chunks = normalize_pathways_from_files(
@@ -78,15 +78,15 @@ def main(
             chunks_output_file=chunks_file,
             use_semantic_chunking=True
         )
-        print(f"✓ Normalized {len(documents)} documents")
-        print(f"✓ Documents saved to {documents_file}")
-        print(f"✓ Created {len(chunks)} semantic chunks with Ollama (nomic-embed-text)")
-        print(f"✓ Chunks saved to {chunks_file}")
+        print(f"Normalized {len(documents)} documents")
+        print(f"Documents saved to {documents_file}")
+        print(f"Created {len(chunks)} semantic chunks with Ollama (nomic-embed-text)")
+        print(f"Chunks saved to {chunks_file}")
         
         if documents_file.exists():
             print("\n[Step 5] Loading documents into PostgreSQL...")
             inserted, skipped = load_documents(documents_file)
-            print(f"✓ Inserted {inserted} documents into database")
+            print(f"Inserted {inserted} documents into database")
             if skipped > 0:
                 print(f"  (Skipped {skipped} due to errors)")
         else:
@@ -95,7 +95,7 @@ def main(
         if chunks_file.exists():
             print("\n[Step 6] Loading chunks into PostgreSQL...")
             chunk_inserted, chunk_skipped = load_chunks(chunks_file, generate_embeddings_flag=True)
-            print(f"✓ Inserted {chunk_inserted} chunks into database")
+            print(f"Inserted {chunk_inserted} chunks into database")
             if chunk_skipped > 0:
                 print(f"  (Skipped {chunk_skipped} chunks)")
         
@@ -113,7 +113,7 @@ def main(
                             continue
             
             neo4j_inserted, neo4j_skipped = load_pathways_to_neo4j(neo4j_documents)
-            print(f"✓ Inserted {neo4j_inserted} pathways into Neo4j")
+            print(f"Inserted {neo4j_inserted} pathways into Neo4j")
             if neo4j_skipped > 0:
                 print(f"  (Skipped {neo4j_skipped} pathways)")
         else:
@@ -129,7 +129,7 @@ def main(
                 if data:
                     save_pathway_data(data, raw_dir)
                     fetched += 1
-            print(f"✓ Fetched {fetched} pathways")
+            print(f"Fetched {fetched} pathways")
         
         if not skip_normalize:
             print("\n[Step 4] Normalizing pathway data and creating semantic chunks...")
@@ -139,20 +139,20 @@ def main(
                 chunks_output_file=chunks_file,
                 use_semantic_chunking=True
             )
-            print(f"✓ Normalized {len(documents)} documents")
+            print(f"Normalized {len(documents)} documents")
         
         if not skip_load:
             if documents_file.exists():
                 print("\n[Step 5] Loading documents into PostgreSQL...")
                 inserted, skipped = load_documents(documents_file)
-                print(f"✓ Inserted {inserted} documents")
+                print(f"Inserted {inserted} documents")
             else:
                 print(f"\n[Step 5] Skipped: documents file not found: {documents_file}")
             
             if chunks_file.exists():
                 print("\n[Step 6] Loading chunks into PostgreSQL...")
                 chunk_inserted, chunk_skipped = load_chunks(chunks_file, generate_embeddings_flag=True)
-                print(f"✓ Inserted {chunk_inserted} chunks")
+                print(f"Inserted {chunk_inserted} chunks")
             
             if documents_file.exists():
                 print("\n[Step 7] Loading pathways into Neo4j knowledge graph...")
@@ -168,7 +168,7 @@ def main(
                                 continue
                 
                 neo4j_inserted, neo4j_skipped = load_pathways_to_neo4j(neo4j_documents)
-                print(f"✓ Inserted {neo4j_inserted} pathways into Neo4j")
+                print(f"Inserted {neo4j_inserted} pathways into Neo4j")
                 if neo4j_skipped > 0:
                     print(f"  (Skipped {neo4j_skipped} pathways)")
             else:

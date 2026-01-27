@@ -16,7 +16,7 @@ def load_openalex_papers(
 ) -> Tuple[int, int, int, int]:
     print("\n[Step 5] Loading papers into PostgreSQL...")
     doc_inserted, doc_skipped = documents.load_documents(documents_file)
-    print(f"✓ Inserted {doc_inserted} papers into documents table")
+    print(f"Inserted {doc_inserted} papers into documents table")
     if doc_skipped > 0:
         print(f"  (Skipped {doc_skipped} papers)")
     
@@ -25,7 +25,7 @@ def load_openalex_papers(
         chunks_file,
         generate_embeddings_flag=generate_embeddings
     )
-    print(f"✓ Inserted {chunk_inserted} chunks into chunks table")
+    print(f"Inserted {chunk_inserted} chunks into chunks table")
     if chunk_skipped > 0:
         print(f"  (Skipped {chunk_skipped} chunks)")
     

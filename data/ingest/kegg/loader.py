@@ -249,7 +249,7 @@ if __name__ == "__main__":
     print("\nLoading KEGG pathways into Neo4j knowledge graph...")
     inserted, skipped = load_kegg_pathways_to_neo4j(documents)
     
-    print(f"\n✓ Inserted {inserted} KEGG pathways into Neo4j")
+    print(f"\nInserted {inserted} KEGG pathways into Neo4j")
     if skipped > 0:
         print(f"  (Skipped {skipped} pathways)")
     
