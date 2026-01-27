@@ -77,7 +77,7 @@ def enhance_query_node(state: dict) -> dict:
     should_expand = should_expand_pre_retrieval(query)
     
     if should_compress:
-        enhanced = compress_query(query, use_llm=False)
+        enhanced = compress_query(query, use_llm=True)
         log_step("Enhancing query", "done", "compressed", time.time() - start)
         add_trace_event(state, TraceEvent(
             type="action",
@@ -85,7 +85,7 @@ def enhance_query_node(state: dict) -> dict:
             metadata={"original_length": len(query), "compressed_length": len(enhanced)}
         ))
     elif should_expand:
-        enhanced = expand_query(query, use_llm=False)
+        enhanced = expand_query(query, use_llm=True)
         log_step("Enhancing query", "done", "expanded", time.time() - start)
         add_trace_event(state, TraceEvent(
             type="action",
