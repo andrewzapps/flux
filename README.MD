@@ -1,4 +1,4 @@
-# misky
+# flux
 
 a corrective RAG agent for biological pathway Q&A, powered by LangGraph.
 
@@ -8,7 +8,7 @@ a corrective RAG agent for biological pathway Q&A, powered by LangGraph.
 
 ## overview
 
-misky is a retrieval-augmented generation (RAG) system designed for answering questions about biological pathways. It ingests data from Reactome, KEGG, and OpenAlex into a hybrid retrieval system combining PostgreSQL vector search with Neo4j knowledge graphs with redis caching for faster queries.
+retrieval-augmented generation (RAG) system designed for answering questions about biological pathways. It ingests data from Reactome, KEGG, and OpenAlex into a hybrid retrieval system combining PostgreSQL vector search with Neo4j knowledge graphs with redis caching for faster queries.
 
 -corrective rag: judge(llm) determines the quality of the retrieved documents and re-retrieves if needed
 
